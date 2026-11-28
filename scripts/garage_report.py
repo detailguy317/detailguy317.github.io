@@ -128,6 +128,7 @@ except Exception:
 reminders = [
     "📨 Check the DG317 email for Formspree questions - answer the good ones (the best become newsletter/YouTube content).",
     "☕ Glance at Ko-fi / PayPal for sales, tips and messages.",
+    "❓ Open admin.html → **Question Trends** to see what people asked DG317 this week (most asked, toughest, PDF ideas). It's kept there on purpose - this report is public, so the questions never get posted here.",
 ]
 if manual_date and age_h(manual_date + "T00:00:00+00:00") and age_h(manual_date + "T00:00:00+00:00") > 24 * 30:
     reminders.append(f"✍️ Hand-written Racing HQ notes (celebs, car-show dates, series status lines) were last refreshed {manual_date}. Ask Claude: *\"refresh the DG317 celeb notes and car show dates\"*.")

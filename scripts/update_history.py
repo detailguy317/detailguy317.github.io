@@ -55,10 +55,19 @@ def pick(day):
             url = ""
             if pages:
                 url = ((pages[0].get("content_urls") or {}).get("desktop") or {}).get("page") or ""
-            label = {"births": "Born: ", "deaths": "Died: "}.get(kind, "")
-            out.append({"y": year, "t": (label + text)[:220], "u": url, "k": kind})
+            label = {"births": "Born: ", "deaths": "Passed away: "}.get(kind, "")
+            out.append({"y": year, "t": passed((label + text)[:220]), "u": url, "k": kind})
     out.sort(key=lambda x: (x["k"] in ("births", "deaths"), -(x["y"] or 0)))
     return out[:8]
+
+def passed(t):
+    """House style: never 'died' on the site - always 'passed away'."""
+    t = re.sub(r"\bDied:", "Passed away:", t)
+    t = re.sub(r"\(died ", "(passed away ", t)
+    t = re.sub(r"\bdied\b", "passed away", t)
+    t = re.sub(r"\bdies\b", "passes away", t)
+    t = re.sub(r"\b[Dd]eath of\b", "passing of", t)
+    return t
 
 def main():
     try:
@@ -67,6 +76,9 @@ def main():
     except Exception:
         old = {"days": {}}
     days = old.get("days", {})
+    for k in days:  # older entries saved before the wording change
+        for it in days[k]:
+            it["t"] = passed(it.get("t", ""))
     today = dt.datetime.now(MT).date()
     for i in range(3):
         d = today + dt.timedelta(days=i)

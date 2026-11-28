@@ -7,6 +7,40 @@ The Sunday **Garage Report** (emailed to you) always shows the next unchecked it
 
 ---
 
+## 🆕 NOV 28 UPGRADE (STEP 1) - App mode (about 10 min)
+Homepage stays exactly the same. What changes is what opens on top of it.
+- [ ] **Don't edit index.html on GitHub until this is uploaded** (the zip has the newest copy).
+- [ ] Back up first: repo page → green **Code** button → **Download ZIP**. Save it.
+- [ ] Unzip **DG317-nov28-step1-app-mode.zip**. Repo page → **Add file → Upload files** → drag in EVERYTHING inside it (the `scripts` folder too) → **Commit changes**. Files: `index.html`, `app-mode.js`, `app-mode.css`, `robots.txt`, `scripts/update_history.py`, `README.md`, `OWNER_TODO.md`.
+- [ ] Wait ~1 minute, then hard-refresh detailguy317.com (Ctrl+Shift+R / pull down on phone). Check:
+  - Homepage looks the same as before.
+  - Click **Stocks** → full window, controls on the left, **Heatmap** first. Tap a tile → details on the right. Only the stock ticker on top.
+  - Click **CarStuff** in the tab bar → only the news ticker on top. **Racing** → the race ticker.
+  - Click the **DG face** → back to the homepage; its label now says the last page (e.g. RACING). Click it again → that page reopens.
+  - On Racing or Stocks, **Pop out ↗** → opens in a NEW TAB straight to that page.
+  - Try the direct links: `detailguy317.com/#stocks`, `#racing`, `#carstuff`, `#dashboard` (use these in social posts).
+- Stock cards now show the market robot's price + move (updated every ~10 min in market hours, may be delayed) instead of the TradingView mini-widget - that's what fixes GM's "Specified symbol does not exist". The **Chart** button is still the live TradingView chart.
+- History wording: the site and the history robot now say **"passed away"** - never "died".
+- robots.txt no longer lists admin.html (that line pointed people right at it). admin.html already tells Google not to list it.
+
+## 🆕 NOV 28 UPGRADE (STEP 2) - Question tracker + better answers (about 25 min)
+Do STEP 1 below first and make sure the site looks right. Then:
+### T. Upload + set up the Ask worker
+- [ ] Unzip **DG317-nov28-step2-questions.zip**. Repo page → **Add file → Upload files** → drag in EVERYTHING inside it (folders too) → **Commit changes**.
+- [ ] **Make the database (free):** dash.cloudflare.com → left menu **Storage & Databases → D1** → **Create database** → name it `dg317-questions` → Create. (You don't type anything into it - the worker builds its own tables on the first question.)
+- [ ] **Make the worker:** **Workers & Pages → Create → Worker** → name it `dg317-ask` → Deploy → **Edit code** → delete what's there → paste ALL of `worker/ask-dg317-worker.js` → **Deploy**.
+- [ ] **Connect the database:** the worker → **Settings → Bindings → Add → D1 database** → Variable name `DB` (capital letters) → pick `dg317-questions` → Save/Deploy.
+- [ ] **Password:** the worker → **Settings → Variables and Secrets → Add** → type **Secret** → `ADMIN_PASSWORD` = the SAME password as GO LIVE → Deploy. (5 wrong tries locks it for 15 minutes.)
+- [ ] **AI answers (optional, about 30¢ per 1,000 questions):** console.anthropic.com (DG317 email) → API Keys → Create key → **Billing → monthly limit $5**. Then add another **Secret** on the worker: `ANTHROPIC_API_KEY` = that key → Deploy. Skip this and the tracker still works - visitors just get the instant answers.
+- [ ] Copy the worker's URL (like `https://dg317-ask.yourname.workers.dev`). On GitHub open **index.html** → pencil → find `aiEndpoint: ""` → paste the URL between the quotes → **Commit**.
+- [ ] Open `detailguy317.com/admin.html` → **❓ Question Trends settings** → paste the same URL → **Save**.
+- [ ] Test: on the site ask "P0420 2014 F-150" → you should see the vehicle boxes fill in. Then in admin.html → **Load trends** → your question shows up.
+- Later (optional): add a plain-text variable `WEB_SEARCH` = `on` on the worker so DG317 can look things up on the web for tougher questions. It costs more (web search is $10 per 1,000 searches, so roughly 1-3¢ per question instead of a fraction of a cent) and shows "Sources" under the answer.
+- What's saved: the question (emails, phone numbers and VINs blanked out), year/make/model/engine, codes, type, whether DG317 answered, and 👍/👎. **Never** IP, name, email or location. Questions stay in admin.html - they're never posted to the public Garage Report.
+- **My Garage:** visitors can tick "Remember as My Garage" in the Ask window. It's saved only in THEIR browser - nothing is kept on our end.
+
+---
+
 ## 🆕 NOV 26 - New homepage + DG317 Dashboard (about 20 min)
 
 ### Q. Upload the homepage + Dashboard (10 min)
@@ -130,13 +164,7 @@ The Sunday **Garage Report** (emailed to you) always shows the next unchecked it
 - [x] Actions → **update-videos** → Run workflow → green ✅ (the robot has been posting race videos since Nov 25). From now on it checks for live racing every 30 minutes.
 - [ ] Also paste the key once into yoursite/admin.html (it stays only in that browser) so you can hand-pick videos.
 
-### G. Make DG317 answer almost anything - AI (20 min, about 30¢ per 1,000 questions)
-The free DG317 already decodes any trouble code, knows 149 codes and 44 common symptoms, spots year/make/model, and links to free help for that exact vehicle. This step adds real AI answers on top.
-- [ ] console.anthropic.com (DG317 email) → API Keys → Create key. **Billing → set a monthly limit of $5** so a flood can never run up a bill.
-- [ ] dash.cloudflare.com (same account as step C) → **Workers & Pages → Create → Worker** → name it `dg317-ask` → Deploy → **Edit code** → paste ALL of `worker/ask-dg317-worker.js` → Deploy.
-- [ ] Worker → **Settings → Variables and Secrets → Add** → type Secret, name `ANTHROPIC_API_KEY`, paste the key → Deploy.
-- [ ] Copy the worker's URL (like `https://dg317-ask.yourname.workers.dev`) into `aiEndpoint: ""` in index.html → Commit.
-- [ ] Ask it something on the site. You should see "🤖 DG317: ..." under the instant answer.
+### G. ~~AI answers~~ → now part of **step T** (top of this list). Skip G - step T sets up the AI answers AND the question tracker in one go.
 
 ### H. Form for later (5 min - only needed when you switch `askMode`)
 - [ ] formspree.io (DG317 email) → New form → copy the ID → paste into `formspreeId` in index.html. Not used while `askMode: "bot"`.

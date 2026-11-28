@@ -181,6 +181,11 @@ footer{margin-top:.5em;font-size:.72em;color:#aaa;text-align:right}
 .ans .tip{color:#ccc;font-size:.93em;margin-top:6px}
 .ans.ai{border-left-color:#4ade80;white-space:pre-wrap}
 .row2{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.askCar{margin:-2px 0 6px}.askCarRow{display:grid;grid-template-columns:90px 1fr 1fr 1fr;gap:6px}.askCarRow input{margin:0!important}
+.askCarFoot{display:flex;flex-wrap:wrap;gap:4px 14px;align-items:center;font-size:12.5px;color:#ccc;margin-top:6px}.askCarFoot label{display:flex;gap:6px;align-items:center;cursor:pointer}
+.askCarFoot input[type=checkbox]{width:auto;margin:0}.askCarFoot small{color:#888;width:100%}.askCarFoot a{color:#ff7f2a;cursor:pointer}
+.aiSrc{margin-top:8px;font-size:12.5px}.aiSrc a{color:#ff7f2a;display:block}.aiRate{margin-top:8px;font-size:12.5px;color:#aaa;display:flex;gap:8px;align-items:center}
+.aiRate button{display:inline-block!important;width:auto!important;margin:0!important;padding:4px 10px!important;font-size:14px!important;background:#222!important;border:1px solid #444!important;transform:none!important;box-shadow:none!important}
 .tiers{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:10px}
 .tier{background:#111;border:1px solid #333;border-radius:10px;padding:14px;display:flex;flex-direction:column}
 .tier:hover{border-color:#ff6600;box-shadow:0 0 14px rgba(255,102,0,.3)}
@@ -301,6 +306,7 @@ footer{margin-top:.5em;font-size:.72em;color:#aaa;text-align:right}
   .vin-response .button-row{flex-direction:column;gap:6px}
   .racing-link-btn{font-size:12px!important;padding:10px 8px!important;min-height:45px}
   .row2{grid-template-columns:1fr}
+  .askCarRow{grid-template-columns:1fr 1fr}
   #previewNote{top:84px}
 }
 /* ===== layout v3: tabs down the left, VIN over question box on the right ===== */
@@ -513,6 +519,9 @@ footer{margin-top:.5em;font-size:.72em;color:#aaa;text-align:right}
 #racingModal .rcSide .hq-open{width:100%!important}
 @media (max-width:900px){.rcCards{grid-template-columns:1fr}.rcSmalls{grid-template-columns:1fr}#racingModal .rcPop{position:static;transform:none;display:block;margin:0 auto 8px}#racingModal .rcPop:hover{transform:none}}
 </style>
+<!-- DG317 app mode: opened straight to a page (#stocks, #racing...)? don't flash the homepage first -->
+<script>(function(){var h=(location.hash||'').slice(1).toLowerCase(),q=location.search;if(/^(dashboard|racing|carstuff|stocks)$/.test(h)||/autoOpenStocks=true|[?&]rc=1/.test(q))document.documentElement.classList.add('appBoot');})();</script>
+<style>html.appBoot body{background:#0b0b0d}html.appBoot #background,html.appBoot .overlay,html.appBoot .home-main,html.appBoot #dgFollow,html.appBoot #dgFace{visibility:hidden}</style>
 </head>
 <body class="v3">
   <div id="background" onclick="hideAllCharts()"></div>
@@ -778,8 +787,7 @@ function popOutDGScanner(){
   closeDGStockModal();
 }
 window.addEventListener('load',function(){
-  if(new URLSearchParams(location.search).get('autoOpenStocks')==='true') setTimeout(openDGStockModal,500);
-  if(new URLSearchParams(location.search).get('rc')==='1') setTimeout(()=>openModal('racingModal'),300);
+  /* ?autoOpenStocks / ?rc=1 links are handled by app-mode.js now (opens straight to the page, no homepage first) */
 });
 
 /* ============ TRADINGVIEW HELPERS ============ */
@@ -1205,6 +1213,10 @@ function closeAllPopups(){ closeStockChartPopup(); [1,2,3].forEach(closeLeftPopu
     <div class="brand"><div class="rule"></div><div class="inner"><div class="word">DETAILGUY317</div><div class="tag">🔧 ASK A MECHANIC 🔧</div></div></div>
 
     <input type="text" id="askQuery" placeholder="Trouble code (P0420) or what's going on..." onkeydown="if(event.key==='Enter')runAsk()">
+    <div class="askCar">
+      <div class="askCarRow"><input id="askYear" inputmode="numeric" maxlength="4" placeholder="Year" aria-label="Year"><input id="askMake" placeholder="Make" aria-label="Make"><input id="askModel" placeholder="Model" aria-label="Model"><input id="askEngine" placeholder="Engine (optional)" aria-label="Engine"></div>
+      <div class="askCarFoot"><label><input type="checkbox" id="askSave"> 🚗 Remember as <b>My Garage</b></label><span id="askMyCar"></span><small>Your vehicle is saved only on this device - never on our end.</small></div>
+    </div>
     <button style="text-align:center" onclick="runAsk()">🔍 Get Instant Answer</button>
     <div id="askInstant"></div>
 
@@ -1538,7 +1550,7 @@ function otdRender(){
     ${otdOff!==0?`<button class="otdToday" onclick="otdOff=0;otdRender()">↩ Back to today</button>`:''}`;
 }
 function openLink(url){ if(!url||url==='#') return; const a=document.createElement('a'); a.href=url; a.target='_blank'; a.rel='noopener'; document.body.appendChild(a); a.click(); a.remove(); }
-function openModal(id){ document.getElementById(id).classList.add('show'); if(id==='racingModal'){ buildRacing(); raceAutoRefresh(true); } if(id==='autoInfoModal'){ buildCarStuff(); enthRender(); otdRender(); const g=document.getElementById('insGrid'); if(g) g.innerHTML=(DG_CONFIG.insurance||[]).map(x=>`<button onclick="openLink('${x.url}')">${x.name}</button>`).join(''); } if(id==='memberModal') buildMembers(); if(id==='seriesModal') buildHQ(); if(id==='kidsModal') buildKids(); }
+function openModal(id){ document.getElementById(id).classList.add('show'); if(id==='racingModal'){ buildRacing(); raceAutoRefresh(true); } if(id==='autoInfoModal'){ buildCarStuff(); enthRender(); otdRender(); const g=document.getElementById('insGrid'); if(g) g.innerHTML=(DG_CONFIG.insurance||[]).map(x=>`<button onclick="openLink('${x.url}')">${x.name}</button>`).join(''); } if(id==='memberModal') buildMembers(); if(id==='seriesModal') buildHQ(); if(id==='kidsModal') buildKids(); if(id==='askModal'&&typeof askCarInit==='function') askCarInit(); }
 function closeModal(id){ document.getElementById(id).classList.remove('show'); if(id==='racingModal'){ stopRacing(); raceAutoRefresh(false); } }
 function bgClose(e,id){ if(e.target===e.currentTarget) closeModal(id); }
 document.addEventListener('keydown',e=>{ if(e.key==='Escape') document.querySelectorAll('.stock-modal.show').forEach(m=>closeModal(m.id)); });
@@ -1707,7 +1719,7 @@ function handleSearch(){
   const codes=(q.toUpperCase().match(/\b[PBCU][0-3][0-9A-F]{3}\b/g)||[]);
   const c=codes[0]; r.innerHTML = c&&DG_DTC[c] ? `<b style="color:#ff7f2a">${c}</b>: ${esc(DG_DTC[c])}` : '🔧 Opening Ask A Mechanic...';
   document.getElementById('askQuery').value=q; document.getElementById('askQuestion').value=q;
-  openModal('askModal'); runAsk();
+  askCarInit(); openModal('askModal'); runAsk();
 }
 function askTail(){
   const m=DG_CONFIG.askMode||'bot';
@@ -1739,8 +1751,20 @@ function dgVehicle(q){
     const i=ql.indexOf(' '+k+' '); if(i>=0){ make=DG_MAKES[k]; const rest=ql.slice(i+k.length+2).trim().split(/\s+/); const w=rest[0]||'';
       if(w&&!/^(with|has|is|my|the|and|code|check|won|wont|keeps|engine|light|that|it)$/.test(w)) model=(w+(/^(f|e|super|grand|town|santa|model)$/.test(w)&&rest[1]?' '+rest[1]:'')).toUpperCase(); break; }
   }
+  if(!make){                                           // "my 2014 F150" - no make typed: work it out from the model
+    for(const [re,mk,nm] of DG_MODELS){ const m=ql.match(re); if(m){ make=mk; model=nm||m[1].toUpperCase().replace(/^F-?(\d{3})$/,'F-$1'); break; } }
+  }
   return {y,make,model};
 }
+const DG_MODELS=[
+ [/ (f-?150|f-?250|f-?350|f-?450) /,'Ford',''],[/ (super ?duty) /,'Ford','SUPER DUTY'],[/ (ranger|bronco sport|bronco|explorer|escape|edge|expedition|mustang|fusion|focus|taurus|maverick|transit|flex|excursion) /,'Ford',''],
+ [/ (silverado|tahoe|suburban|equinox|malibu|camaro|corvette|colorado|traverse|impala|cruze|blazer|trailblazer|express|avalanche|trax|bolt) /,'Chevrolet',''],
+ [/ (sierra|yukon|acadia|terrain|savana|canyon) /,'GMC',''],[/ (escalade|cts|ats|xt5|srx) /,'Cadillac',''],[/ (enclave|encore|lacrosse) /,'Buick',''],
+ [/ (wrangler|grand cherokee|cherokee|gladiator|compass|renegade|liberty|patriot) /,'Jeep',''],[/ (charger|challenger|durango|journey|grand caravan|caravan|dakota) /,'Dodge',''],[/ (pacifica|300c?|town and country) /,'Chrysler',''],
+ [/ (camry|corolla|tacoma|tundra|rav4|highlander|4runner|prius|sienna|sequoia|avalon) /,'Toyota',''],[/ (civic|accord|cr-?v|pilot|odyssey|ridgeline|hr-?v) /,'Honda',''],
+ [/ (altima|sentra|rogue|frontier|titan|maxima|pathfinder|murano|armada) /,'Nissan',''],[/ (elantra|sonata|tucson|santa fe|palisade|kona) /,'Hyundai',''],[/ (sorento|sportage|optima|soul|telluride|forte) /,'Kia',''],
+ [/ (outback|forester|impreza|crosstrek|legacy|ascent|wrx) /,'Subaru',''],[/ (cx-?5|cx-?9|cx-?30|mazda ?3|mazda ?6|miata|mx-?5) /,'Mazda',''],[/ (jetta|passat|golf|tiguan|atlas|beetle) /,'Volkswagen',''],
+ [/ (model [3sxy]) /,'Tesla',''],[/ (navigator|aviator|mkz|mkx|nautilus|corsair) /,'Lincoln','']];
 function dgDecode(c){
   const sys={P:"Powertrain (engine / transmission / emissions)",B:"Body (airbags, seats, lights, comfort)",C:"Chassis (ABS, steering, suspension)",U:"Network (modules not talking to each other)"}[c[0]];
   const mfr=c[1]==='1'||(c[0]!=='P'&&c[1]==='3')||(c[0]==='P'&&c[1]==='3');
@@ -1758,11 +1782,33 @@ function dgHelpLinks(q,v,codes){
   L.push(['💬 See what other owners found (r/MechanicAdvice)','https://www.reddit.com/r/MechanicAdvice/search/?q='+enc(core)]);
   return `<div class="ans helpLinks"><div class="code">Free help for ${veh?esc(veh):'your car'}</div>${v.make?'':'<div class="tip">💡 Add year, make and model (like "2016 F-150") for sharper results.</div>'}${L.map(([t,u])=>`<a href="${u}" target="_blank" rel="noopener">${t}</a>`).join('')}</div>`;
 }
+/* ---- My Garage: the visitor's vehicle, saved ONLY in their own browser ---- */
+function myCar(){ try{ return JSON.parse(localStorage.getItem('dgMyCar')||'null'); }catch(e){ return null; } }
+function askCarInit(){
+  const c=myCar(), F=k=>document.getElementById(k); if(!F('askYear')) return;
+  if(c){ if(!F('askYear').value) F('askYear').value=c.y||''; if(!F('askMake').value) F('askMake').value=c.make||''; if(!F('askModel').value) F('askModel').value=c.model||''; if(!F('askEngine').value) F('askEngine').value=c.engine||''; }
+  F('askSave').checked=!!c;
+  F('askMyCar').innerHTML=c?`My Garage: <b>${esc([c.y,c.make,c.model].filter(Boolean).join(' '))}</b> · <a onclick="forgetMyCar()">forget it</a>`:'';
+}
+function forgetMyCar(){ try{ localStorage.removeItem('dgMyCar'); }catch(e){} ['askYear','askMake','askModel','askEngine'].forEach(k=>document.getElementById(k).value=''); askCarInit(); }
+function askVehicle(q){
+  const F=k=>(document.getElementById(k)||{}).value||'', t=dgVehicle(q);
+  const v={y:F('askYear').trim()||t.y, make:F('askMake').trim()||t.make, model:F('askModel').trim()||t.model, engine:F('askEngine').trim()};
+  ['askYear','askMake','askModel'].forEach((k,i)=>{ const el=document.getElementById(k); if(el&&!el.value) el.value=[v.y,v.make,v.model][i]||''; });
+  const sv=document.getElementById('askSave');
+  if(sv&&sv.checked&&(v.make||v.model)){ try{ localStorage.setItem('dgMyCar',JSON.stringify(v)); }catch(e){} }
+  else if(sv&&!sv.checked){ try{ localStorage.removeItem('dgMyCar'); }catch(e){} }
+  return v;
+}
+async function rateAns(id,up,el){
+  el.parentNode.innerHTML=up?'👍 Thanks!':'👎 Thanks - that helps us fix it.';
+  try{ await fetch(DG_CONFIG.aiEndpoint.replace(/\/+$/,'')+'/rate',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({id,up})}); }catch(e){}
+}
 async function runAsk(){
   const q=document.getElementById('askQuery').value.trim(); const box=document.getElementById('askInstant');
   if(!q){ box.innerHTML=''; return; }
   let html='';
-  const v=dgVehicle(q);
+  const v=askVehicle(q);
   const codes=[...new Set(q.toUpperCase().match(/\b[PBCU][0-3][0-9A-F]{3}\b/g)||[])];
   codes.forEach(c=>{
     const m=DG_DTC[c]; const tip=(DG_DTC_TIPS.find(t=>t[0].test(c))||[])[1];
@@ -1771,15 +1817,22 @@ async function runAsk(){
   const ql=q.toLowerCase();
   DG_SYMPTOMS.map(s=>({s,score:s.k.reduce((n,k)=>n+(ql.includes(k)?k.split(' ').length+1:0),0)})).filter(x=>x.score>0).sort((a,b)=>b.score-a.score).slice(0,3)
     .forEach(({s})=>{ html+=`<div class="ans"><div class="code">${esc(s.q)}</div>${esc(s.a)}</div>`; });
+  const quick=!!html;
   if(!html) html=`<div class="ans">No instant match in DG317's quick list${DG_CONFIG.aiEndpoint?' - DG317 is working on it below.':'.'} ${DG_CONFIG.aiEndpoint?'':askTail()}</div>`;
   html+=dgHelpLinks(q,v,codes);
   box.innerHTML=html;
   if(DG_CONFIG.aiEndpoint && !IS_PREVIEW){
     box.insertAdjacentHTML('beforeend','<div class="ans ai" id="aiAns">🤖 DG317 is thinking...</div>');
+    const a=document.getElementById('aiAns');
     try{
-      const r=await fetch(DG_CONFIG.aiEndpoint,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({question:q})});
-      const j=await r.json(); document.getElementById('aiAns').textContent='🤖 DG317: '+(j.answer||'No answer this time - try adding year/make/model and symptoms.');
-    }catch(e){ document.getElementById('aiAns').textContent='🤖 DG317 is offline right now - try again in a few minutes.'; }
+      const r=await fetch(DG_CONFIG.aiEndpoint.replace(/\/+$/,'')+'/ask',{method:'POST',headers:{'Content-Type':'application/json'},
+        body:JSON.stringify({question:q,vehicle:{year:v.y,make:v.make,model:v.model,engine:v.engine},codes,quick})});
+      const j=await r.json();
+      if(!j.answer){ a.remove(); return; }                       // tracker only (no AI key yet) - nothing extra to show
+      a.textContent='🤖 DG317: '+j.answer;
+      if((j.sources||[]).length) a.insertAdjacentHTML('beforeend','<div class="aiSrc"><b>Sources:</b>'+j.sources.map(x=>`<a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.title)}</a>`).join('')+'</div>');
+      if(j.id) a.insertAdjacentHTML('beforeend',`<div class="aiRate">Did this help? <button type="button" onclick="rateAns(${+j.id},true,this)" aria-label="Yes, it helped">👍</button><button type="button" onclick="rateAns(${+j.id},false,this)" aria-label="No, it didn't help">👎</button></div>`);
+    }catch(e){ a.textContent='🤖 DG317 is offline right now - try again in a few minutes.'; }
   }
 }
 async function sendQuestion(e){
@@ -2739,5 +2792,8 @@ function dV3Fit(){
 addEventListener('keydown',e=>{ if(e.key==='Escape'){ if(document.getElementById('dgBigMap').classList.contains('show')) dBigMap(false); else if(document.body.classList.contains('dashOpen')&&!document.querySelector('.stock-modal.show')) toggleDash(false); } });
 </script>
 
+<!-- DG317 app mode (tab bar, side menus, heatmap, pop out to a new tab) - keep this LAST -->
+<link rel="stylesheet" href="app-mode.css">
+<script src="app-mode.js"></script>
 </body>
 </html>

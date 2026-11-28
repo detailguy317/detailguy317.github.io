@@ -68,6 +68,11 @@ details{background:#111;border:1px solid #333;border-radius:10px;padding:10px 12
 summary{cursor:pointer;color:#ffb380;font-weight:700;font-size:14px}
 .pill{display:inline-block;padding:2px 8px;border-radius:999px;font-size:11px;font-weight:700;background:#333;color:#ccc;margin-left:6px}
 .pill.on{background:#12260f;color:#9fe39a;border:1px solid #3f8f35}
+.qtK{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px;margin:10px 0}.qtK div{background:#111;border:1px solid #333;border-radius:10px;padding:10px}.qtK b{display:block;font-size:22px;color:#fff}.qtK span{font-size:11.5px;color:#999}
+.qtG{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}.qtBox{background:#111;border:1px solid #333;border-radius:10px;padding:10px;font-size:13px}.qtBox h4{color:#ffb380;font-size:13px;margin-bottom:6px}
+.qtBar{display:flex;gap:8px;align-items:center;margin:4px 0}.qtBar span:first-child{flex:0 0 46%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.qtBar i{display:block;height:8px;background:#ff6600;border-radius:4px}.qtBar small{color:#999}
+.qtT{width:100%;border-collapse:collapse;font-size:12.5px;margin-top:10px}.qtT th{text-align:left;color:#999;font-weight:600;padding:6px;border-bottom:1px solid #333}.qtT td{padding:6px;border-bottom:1px solid #222;vertical-align:top}.qtT .bad{color:#fca5a5}
+@media(max-width:760px){.qtK{grid-template-columns:1fr 1fr}.qtG{grid-template-columns:1fr}}
 @media(max-width:760px){.slots{grid-template-columns:1fr}.steps{grid-template-columns:1fr 1fr}.two{grid-template-columns:1fr}}
 </style>
 </head>
@@ -134,6 +139,16 @@ summary{cursor:pointer;color:#ffb380;font-weight:700;font-size:14px}
     <summary>⚙️ GO LIVE settings (one time on each computer/phone)</summary>
     <div class="note">Set up the free Cloudflare helper first (OWNER_TODO step P). Then paste its URL and your password here. They're saved only in this browser.</div>
     <div class="row"><input id="glUrl" placeholder="https://dg317-golive.yourname.workers.dev"><input id="glPw" type="password" placeholder="Your GO LIVE password"><button class="ghost" style="flex:0 0 auto" onclick="saveGL()">Save</button></div>
+  </details>
+
+  <h2>❓ Question Trends <span class="pill" id="qtPill">not set up</span></h2>
+  <div class="note">What people ask DG317 - fully anonymous (no names, emails, IPs or VINs are ever saved). Use it to spot the most common and toughest problems, and pick your next PDF guides. Uses your GO LIVE password.</div>
+  <div class="row"><select id="qtDays" style="flex:0 1 180px"><option value="7">Last 7 days</option><option value="30">Last 30 days</option><option value="365">Last year</option><option value="3650">All time</option></select>
+    <button style="flex:0 0 auto" onclick="qtLoad()">Load trends</button><button class="ghost" style="flex:0 0 auto" onclick="qtCsv()">⬇ Export CSV</button></div>
+  <div id="qtOut" class="note"></div>
+  <details><summary>⚙️ Question Trends settings (one time on each computer/phone)</summary>
+    <div class="note">Paste your Ask worker URL (OWNER_TODO step T). Saved only in this browser. The password is your GO LIVE password (set in GO LIVE settings above).</div>
+    <div class="row"><input id="qtUrl" placeholder="https://dg317-ask.yourname.workers.dev"><button class="ghost" style="flex:0 0 auto" onclick="saveQT()">Save</button></div>
   </details>
 
   <h2>📚 My Library <span class="note" id="libCount"></span></h2>
@@ -372,6 +387,45 @@ window.goLive=async()=>{
   b.disabled=false; b.textContent='GO LIVE';
 };
 render();
+/* ---------- Question Trends (anonymous) ---------- */
+let qtData=null;
+$('qtUrl').value=ls('dg_qt_url'); qtState();
+function qtState(){ const on=!!$('qtUrl').value.trim(); $('qtPill').textContent=on?'ready':'not set up'; $('qtPill').className='pill'+(on?' on':''); }
+window.saveQT=()=>{ ls('dg_qt_url',$('qtUrl').value.trim()); qtState(); $('qtOut').innerHTML='<span class="ok">Saved on this device.</span>'; };
+window.qtLoad=async()=>{
+  const u=$('qtUrl').value.trim().replace(/\/+$/,''), pw=$('glPw').value;
+  if(!u){ $('qtOut').innerHTML='<span class="warn">Add your Ask worker URL in the settings below first.</span>'; return; }
+  if(!pw){ $('qtOut').innerHTML='<span class="warn">Save your password in GO LIVE settings first.</span>'; return; }
+  $('qtOut').textContent='Loading...';
+  try{
+    const r=await fetch(u+'/trends',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({password:pw,days:$('qtDays').value})});
+    const j=await r.json(); if(j.error){ $('qtOut').innerHTML='<span class="err">'+esc(j.error)+'</span>'; return; }
+    qtData=j; qtRender(j);
+  }catch(e){ $('qtOut').innerHTML='<span class="err">Could not reach the Ask worker - check the URL.</span>'; }
+};
+function qtBars(list){ const mx=Math.max(1,...list.map(x=>x.n)); return list.length?list.slice(0,10).map(x=>`<div class="qtBar"><span title="${esc(x.k)}">${esc(x.k)}</span><i style="width:${Math.round(x.n/mx*100)}px"></i><small>${x.n}</small></div>`).join(''):'<small>Nothing yet</small>'; }
+function qtIdeas(j){
+  const out=[]; j.codes.slice(0,4).forEach(c=>out.push(`<b>${esc(c.k)}</b> - causes &amp; fixes guide <small>(asked ${c.n}x)</small>`));
+  j.vehicles.filter(v=>v.k.split(' ').length>=3).slice(0,3).forEach(v=>out.push(`<b>${esc(v.k)}</b> - common problems guide <small>(${v.n} questions)</small>`));
+  j.kinds.filter(k=>k.k!=='code'&&k.k!=='symptom').slice(0,2).forEach(k=>out.push(`<b>${esc(k.k)}</b> questions - FAQ guide <small>(${k.n})</small>`));
+  return out.length?out.map(x=>`<div style="margin:4px 0">📘 ${x}</div>`).join(''):'<small>Ideas show up once questions come in.</small>';
+}
+function qtRender(j){
+  const pct=(a)=>j.total?Math.round(a/j.total*100)+'%':'-';
+  const row=r=>`<tr><td>${esc(new Date(r.ts).toLocaleDateString())}</td><td>${esc([r.year,r.make,r.model,r.engine].filter(Boolean).join(' '))}</td><td>${esc(r.q)}</td><td>${esc(r.codes||'')}</td><td>${esc(r.kind||'')}</td><td class="${(!r.quick&&!r.ai)||r.rating<0?'bad':''}">${r.ai?'AI':r.quick?'quick list':'no'}${r.rating>0?' 👍':r.rating<0?' 👎':''}</td></tr>`;
+  $('qtOut').innerHTML=`<div class="qtK"><div><b>${j.total}</b><span>questions</span></div><div><b>${pct(j.aiAnswered)}</b><span>AI answered</span></div><div><b>${pct(j.quickMatched)}</b><span>quick-list match</span></div><div><b>${j.thumbsUp} / ${j.thumbsDown}</b><span>👍 / 👎</span></div><div><b>${j.struggled.length}</b><span>bot struggled</span></div></div>
+   <div class="qtG"><div class="qtBox"><h4>🚗 Most asked vehicles</h4>${qtBars(j.vehicles)}</div><div class="qtBox"><h4>⚠️ Top trouble codes</h4>${qtBars(j.codes)}</div><div class="qtBox"><h4>📘 PDF guide ideas</h4>${qtIdeas(j)}</div>
+   <div class="qtBox"><h4>🏭 Top makes</h4>${qtBars(j.makes)}</div><div class="qtBox"><h4>🧭 Question types</h4>${qtBars(j.kinds)}</div><div class="qtBox"><h4>🧠 Toughest (bot struggled / 👎)</h4>${j.struggled.slice(0,8).map(r=>`<div style="margin:4px 0">${esc(r.q.slice(0,110))} <small>${esc([r.year,r.make,r.model].filter(Boolean).join(' '))}</small></div>`).join('')||'<small>None - nice.</small>'}</div></div>
+   <table class="qtT"><thead><tr><th>Date</th><th>Vehicle</th><th>Question</th><th>Codes</th><th>Type</th><th>Answered</th></tr></thead><tbody>${j.rows.slice(0,100).map(row).join('')}</tbody></table>
+   ${j.rows.length>100?'<div class="note">Showing the newest 100 - Export CSV has all of them.</div>':''}`;
+}
+window.qtCsv=()=>{
+  if(!qtData){ $('qtOut').innerHTML='<span class="warn">Load trends first.</span>'; return; }
+  const cell=v=>'"'+String(v==null?'':v).replace(/"/g,'""')+'"';
+  const csv=['date,year,make,model,engine,question,codes,type,quick_list,ai,rating'].concat(qtData.rows.map(r=>[r.ts,r.year,r.make,r.model,r.engine,r.q,r.codes,r.kind,r.quick,r.ai,r.rating].map(cell).join(','))).join('\n');
+  const a=document.createElement('a'); a.href=URL.createObjectURL(new Blob([csv],{type:'text/csv'})); a.download='dg317-questions-'+new Date().toISOString().slice(0,10)+'.csv'; a.click();
+};
+
 }
 </script>
 </body>

@@ -12,6 +12,7 @@ Racing · Repairs · Automotive News · Information. A free car-help site that r
 |---|---|
 | `index.html` | The whole site: homepage, Racing HQ, stocks, CarStuff, Jr Mechanics, Ask DG317, memberships. All settings live at the top in **`DG_CONFIG`**. |
 | `privacy.html` | Privacy & disclaimer page (Cloudflare + Google Analytics, Ko-fi/Stripe, affiliates, car-advice disclaimer). |
+| `app-mode.js` + `app-mode.css` | **App mode** (added Nov 28): Dashboard / Racing / CarStuff / Stocks open full-window with the tab bar, side menus, the right ticker per page, the stock heatmap, Pop out to a new tab, direct links (#dashboard #racing #carstuff #stocks), and the DG face that remembers the last page. Keep both next to index.html. |
 | `admin.html` | Your private race-video picker. It isn't linked anywhere on the site. |
 | `racing.html` | Racing pop-out window. |
 | `dtc-data.js` | DG317's free brain: 149 trouble codes, first-check tips and 44 common symptoms. |
@@ -22,7 +23,7 @@ Racing · Repairs · Automotive News · Information. A free car-help site that r
 | `data/*.js` (others) | Written by the robots. Don't edit by hand. |
 | `guides/` | The 7 **free** PDF guides. **Never put the paid PDFs here**, because anyone could download them. The paid ones live only in the Ko-fi Shop. |
 | `scripts/` + `.github/workflows/` | The robots (free on a public repo). |
-| `worker/ask-dg317-worker.js` | Optional AI answers (Cloudflare Worker + Claude Haiku, about 30¢ per 1,000 questions, with a $5/month cap). |
+| `worker/ask-dg317-worker.js` | **Ask worker v2** (Nov 28): AI answers that use the visitor's year/make/model (Claude Haiku, about 30¢ per 1,000 questions, $5/month cap; optional web search) + the anonymous question tracker (free Cloudflare D1) that feeds **Question Trends** in admin.html. Setup = OWNER_TODO step T. |
 | `sitemap.xml`, `robots.txt` | For Google and Bing. admin.html is hidden from search. |
 | `CNAME`, `webback.jpg`, `moonimage.png` | **Keep these.** They hold your domain name and your background pictures. |
 
@@ -51,7 +52,7 @@ If a robot turns red ❌ in the Actions tab, open the run and read its last line
 - `freeMode`: true = no prices anywhere
 - `askMode`: `"bot"` (launch setting, nothing lands on you), `"stumper"` or `"personal"`
 - `soon: true` on a tier shows it as "Coming soon"
-- `aiEndpoint`: paste the Cloudflare Worker URL to turn on AI answers
+- `aiEndpoint`: paste the Ask worker URL (step T) to turn on AI answers + the anonymous question tracker
 - `cfAnalyticsToken`: Cloudflare Web Analytics (already set)
 - `tickerSpeed`: news reader-board speed (60 is normal)
 - `socials`: paste your DG317 social links. Blank ones stay hidden.

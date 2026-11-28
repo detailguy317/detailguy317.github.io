@@ -1,0 +1,152 @@
+/* =====================================================================
+   DG317 APP MODE (added 2026-11-28)
+   Dashboard / Racing / CarStuff / Stocks open full-window with a tab bar,
+   a side menu for the controls, and the ticker that fits the page.
+   The homepage itself is NOT touched - everything here only applies
+   while one of those pages is open (body.app).
+   ===================================================================== */
+:root{--tkH:0px;--barH:46px;--appTop:calc(var(--tkH) + var(--barH))}
+
+/* boot: opened straight to a page (#stocks etc.) - don't flash the homepage first */
+html.appBoot body{background:#0b0b0d}
+html.appBoot #background,html.appBoot .overlay,html.appBoot .home-main,html.appBoot #dgFollow,html.appBoot #dgFace{visibility:hidden}
+
+/* ---------- tab bar ---------- */
+#appBar{display:none;position:fixed;left:0;right:0;top:var(--tkH);height:var(--barH);z-index:100012;background:#0e0e11;border-bottom:1px solid #3a2414;align-items:center;gap:18px;padding:0 16px;box-sizing:border-box;font-family:Poppins,system-ui,sans-serif}
+body.app #appBar{display:flex}
+#appBar .w{font-weight:800;letter-spacing:3px;color:#ff7f2a;font-size:15px;white-space:nowrap}
+#appBar nav{display:flex;gap:20px;flex:1;min-width:0;overflow-x:auto;scrollbar-width:none;height:100%;align-items:stretch}
+#appBar nav::-webkit-scrollbar{display:none}
+#appBar nav button{all:unset;cursor:pointer;color:#ffe6cc;font:600 14px Poppins,system-ui,sans-serif;padding:0 2px;border-bottom:3px solid transparent;white-space:nowrap;display:flex;align-items:center}
+#appBar nav button:hover{color:#ff7f2a}
+#appBar nav button.on{color:#ff7f2a;font-weight:700;border-bottom-color:#ff6600}
+#appBar nav button:focus-visible,#appBar .pop:focus-visible{outline:2px solid #ff7f2a;outline-offset:2px}
+#appBar .pop{all:unset;cursor:pointer;display:none;flex:none;font:700 13px Poppins,system-ui,sans-serif;padding:7px 14px;border-radius:999px;border:1px solid #ff6600;background:#1a0f08;color:#ff7f2a;white-space:nowrap}
+#appBar .pop:hover{background:#ff6600;color:#111}
+body.app-race #appBar .pop,body.app-stock #appBar .pop{display:block}
+
+/* ---------- tickers follow the page ---------- */
+/* once a page has been opened, the tickers stay put (no replaying the intro fade when you come back home) */
+body.app .ticker-container,body.app .auto-news-ticker,html.appSeen .ticker-container,html.appSeen .auto-news-ticker{opacity:1!important;animation:none!important}
+body.app-stock .auto-news-ticker{visibility:hidden!important}
+body.app-car .ticker-container{visibility:hidden!important}
+body.app-car .auto-news-ticker{top:0!important}
+body.app-race .ticker-container,body.app-race .auto-news-ticker{visibility:hidden!important}
+#raceTicker{display:none;position:fixed;top:0;left:0;right:0;height:38px;z-index:100009;background:rgba(10,10,10,.97);border-bottom:2px solid #ff6600;overflow:hidden;align-items:center;font:600 15px Poppins,system-ui,sans-serif;color:#ffe6cc}
+body.app-race #raceTicker{display:flex}
+#raceTicker .rt{display:flex;gap:34px;width:max-content;white-space:nowrap;padding-left:16px;animation:rtMove var(--rtDur,60s) linear infinite}
+#raceTicker:hover .rt{animation-play-state:paused}
+#raceTicker .rt b{color:#ff7f2a}#raceTicker .rt .lv{color:#f87171}
+#raceTicker a{color:inherit;text-decoration:none}
+@keyframes rtMove{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+
+/* ---------- hide the homepage while a page is open ---------- */
+body.app .overlay,body.app .home-main,body.app .home-main *,body.app #dgFollow,body.app #previewNote{visibility:hidden!important}
+body.app{overflow:hidden}
+
+/* ---------- DG face = open/close on every page ---------- */
+body.app #dgFace{z-index:100030}
+body.app #dgFace .head{width:calc(72 * var(--px,1px));height:calc(76 * var(--px,1px))}
+
+/* ---------- dashboard: fill to the bottom, no gap ---------- */
+body.app-dash #dgDash{top:var(--appTop)!important;bottom:0!important}
+
+
+/* ---------- Racing + CarStuff: full window ---------- */
+body.app #racingModal.show,body.app #autoInfoModal.show{top:var(--appTop);padding:0;background:#0b0b0d;overflow:hidden;z-index:100004}
+body.app #racingModal .modal-content,body.app #autoInfoModal .modal-content{max-width:none!important;width:100%;height:100%;margin:0;padding:0;border:0;border-radius:0;box-shadow:none;display:flex;background:#0b0b0d;box-sizing:border-box}
+body.app #racingModal .close-btn,body.app #autoInfoModal .close-btn,body.app #racingModal .rcPop{display:none!important}
+
+/* ---------- Stocks: full window ---------- */
+body.app #dgStockModal{padding:var(--appTop) 0 0!important;background:#0b0b0d;z-index:100004}
+body.app #dgStockModal .dgModalWindow{width:100%;max-width:none;border:0;border-radius:0;box-shadow:none;padding:0;flex-direction:row;animation:none;background:#0b0b0d}
+body.app #dgStockModal .dgClose,body.app #dgStockModal .dgPopOut{display:none!important}
+
+/* ---------- side menu + main area ---------- */
+.appRail{width:250px;flex:none;overflow-y:auto;overflow-x:hidden;border-right:1px solid #2a1a10;background:#101013;padding:14px 12px;box-sizing:border-box;display:flex;flex-direction:column;gap:14px;scrollbar-width:thin;scrollbar-color:#ff6600 transparent}
+.appMain{flex:1;min-width:0;overflow-y:auto;padding:14px 18px 130px;box-sizing:border-box;scrollbar-color:#ff6600 transparent}
+.appLab{font:700 11px Poppins,system-ui,sans-serif;letter-spacing:1px;color:#a89888;margin:0 0 4px}
+.appBrandRail{margin-top:auto;padding-top:14px;border-top:1px solid #2a1a10;text-align:center}
+.appBrandRail .brand,.appBrandRail .dgBrand{margin:0!important;transform:scale(.62);transform-origin:center top;height:70px}
+.appBrandFoot{margin:30px 0 10px;padding-top:20px;border-top:1px solid #3a2414}
+
+/* racing side list */
+.rcRail{display:flex;flex-direction:column;gap:6px}
+.rcRail button{all:unset;box-sizing:border-box;cursor:pointer;width:100%;border:1px solid #2a1a10;border-radius:10px;background:#141418;color:#ffe6cc;padding:8px 10px;display:flex;flex-direction:column;gap:3px;font-family:Poppins,system-ui,sans-serif}
+.rcRail button:hover{border-color:#ff6600}
+.rcRail button.on{border-color:#ff6600;background:#1a0f08}
+.rcRail button b{font-size:13px;font-weight:600;line-height:1.3}
+.rcRail button small{font-size:11px;color:#a89888}
+.rcRail .rcB{align-self:flex-start}
+body.app #racingModal .appRail .rcBtns{grid-template-columns:1fr;margin:0}
+body.app #racingModal .appRail .brown-btn{margin:0}
+body.app #racingModal .appRail .chips{display:flex;flex-direction:column;gap:6px}
+body.app #racingModal .appRail .hq-open{margin:0}
+body.app #racingModal .rcMain{flex:999 1 560px}
+body.app #racingModal .rcBig{max-width:calc((100vh - var(--appTop) - 90px) * 16 / 9);margin:0 auto}
+
+/* CarStuff side menu */
+body.app #autoInfoModal .appRail .csTabs{display:flex;flex-direction:column;gap:4px;padding:0;margin:0;background:none;border:0}
+body.app #autoInfoModal .appRail .csTabs button{margin:0;text-align:left;transform:none}
+body.app #autoInfoModal .appRail .csBubRow{display:flex;flex-direction:column;gap:4px;margin:0 0 10px}
+body.app #autoInfoModal .appRail .csBubRow .lab{font-size:11px;font-weight:700;letter-spacing:1px;color:#a89888}
+body.app #autoInfoModal .appRail .csBub{margin:0;width:100%;text-align:left;transform:none}
+
+/* Stocks side menu */
+body.app #dgStockModal .appRail .dgToolbar{display:flex;flex-direction:column;align-items:stretch;gap:6px;margin:0;flex-wrap:nowrap}
+body.app #dgStockModal .appRail .dgToolbar input{width:100%;box-sizing:border-box;min-width:0}
+body.app #dgStockModal .appRail .dgToolbar button{width:100%;margin:0;text-align:left}
+body.app #dgStockModal .appRail .dgChips{display:flex;flex-direction:column;gap:4px;margin:0;overflow:visible;flex-wrap:nowrap;max-height:none}
+body.app #dgStockModal .appRail .dgChip{width:100%;box-sizing:border-box;text-align:left;margin:0}
+body.app #dgStockModal .appMain{display:flex;flex-direction:column;padding-bottom:20px}
+body.app #dgStockModal .appMain>#dgResults,body.app #dgStockModal .appMain>#dgRanks,body.app #dgStockModal .appMain>#dgSales,body.app #dgStockModal .appMain>#dgFunds{flex:1;min-height:0;overflow-y:auto;padding-bottom:110px}
+.dgCountApp{font-size:12px;color:#b8a898;margin:0 0 8px}
+body.app #dgModalTape{display:none}   /* the stock ticker is already across the top */
+
+/* heatmap */
+#dgHeatWrap{display:none;flex:1;min-height:320px;gap:12px}
+#dgHeat{position:relative;flex:1;min-width:0;border-radius:8px;overflow:hidden;background:#141418}
+#dgHeat .ht{all:unset;box-sizing:border-box;position:absolute;cursor:pointer;border:1px solid #0b0b0d;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1px;color:#fff;font-family:Poppins,system-ui,sans-serif;text-align:center;overflow:hidden;line-height:1.1}
+#dgHeat .ht:hover,#dgHeat .ht.on{outline:3px solid #ff7f2a;outline-offset:-3px;z-index:2}
+#dgHeat .ht b{font-weight:800}#dgHeat .ht span{font-weight:600}
+.dgHeatLegend{display:flex;gap:10px;align-items:center;font-size:12px;color:#b8a898;flex-wrap:wrap;margin:0 0 8px}
+.dgHeatLegend i{display:inline-block;width:14px;height:10px;border-radius:2px;vertical-align:middle;margin-right:3px}
+#dgHeatInfo{display:none;width:270px;flex:none;border:1px solid #ff6600;border-radius:12px;background:#121216;padding:14px;box-sizing:border-box;flex-direction:column;gap:8px;overflow-y:auto;color:#ffe6cc;font-family:Poppins,system-ui,sans-serif}
+#dgHeatInfo.show{display:flex}
+#dgHeatInfo .t{display:flex;justify-content:space-between;align-items:center}
+#dgHeatInfo .t b{font-size:26px;color:#ff7f2a}
+#dgHeatInfo .x{all:unset;cursor:pointer;width:34px;height:34px;border-radius:50%;border:1px solid #3a2a1e;text-align:center;line-height:34px}
+#dgHeatInfo .n{font-size:14px;font-weight:600}
+#dgHeatInfo .m{font-size:12px;color:#a89888;line-height:1.5}
+#dgHeatInfo .bt{all:unset;box-sizing:border-box;cursor:pointer;text-align:center;font:600 13px Poppins,system-ui,sans-serif;padding:9px;border-radius:8px;border:1px solid #3a2a1e;color:#ffe6cc}
+#dgHeatInfo .bt.p{background:#ff6600;border-color:#ff6600;color:#111;font-weight:700}
+#dgHeatInfo .bt:hover{border-color:#ff6600}
+#dgHeatInfo .bt[disabled]{opacity:.4;cursor:not-allowed}
+.dgQuote.app{display:flex;gap:8px;align-items:baseline;flex-wrap:wrap;padding:6px 2px;font-family:Poppins,system-ui,sans-serif}
+.dgQuote.app b{font-size:18px;color:#fff}.dgQuote.app .up{color:#4ade80;font-weight:700}.dgQuote.app .dn{color:#f87171;font-weight:700}.dgQuote.app small{color:#999;font-size:11px;width:100%}
+
+/* ---------- phones + narrow windows: side menu becomes a swipe row on top ---------- */
+@media screen and (max-width:900px), screen and (max-aspect-ratio:4/5){
+  #appBar{gap:12px;padding:0 10px}
+  #appBar .w{display:none}
+  #appBar nav{gap:14px}
+  #appBar nav button{font-size:13px}
+  #appBar .pop{padding:6px 10px;font-size:12px}
+  body.app #racingModal .modal-content,body.app #autoInfoModal .modal-content,body.app #dgStockModal .dgModalWindow{flex-direction:column}
+  .appRail{width:auto;flex-direction:row;overflow-x:auto;overflow-y:hidden;border-right:0;border-bottom:1px solid #2a1a10;padding:8px 10px;gap:10px;max-height:46vh;align-items:flex-start}
+  .appRail>*{flex:none;max-width:82vw}
+  .appRail .appBrandRail{display:none}
+  .rcRail{flex-direction:row}.rcRail button{width:200px}
+  body.app #autoInfoModal .appRail .csTabs{flex-direction:row}
+  body.app #autoInfoModal .appRail .csTabs button{width:auto;white-space:nowrap}
+  body.app #autoInfoModal .appRail .csBubRow{flex-direction:row;flex-wrap:nowrap}
+  body.app #autoInfoModal .appRail .csBub{width:auto;white-space:nowrap}
+  body.app #dgStockModal .appRail .dgChips{flex-direction:row}
+  body.app #dgStockModal .appRail .dgChip{width:auto;white-space:nowrap}
+  body.app #dgStockModal .appRail .dgToolbar{width:240px}
+  .appMain{padding:10px 10px 120px}
+  #dgHeatWrap{flex-direction:column}
+  #dgHeat{min-height:60vh}
+  #dgHeatInfo{width:auto}
+  body.app #racingModal .rcBig{max-width:none}
+}
