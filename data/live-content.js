@@ -1,4 +1,4 @@
-/* DG317 LIVE CONTENT - made with admin.html on 11/28/2026, 4:37:37 PM. Edit with admin.html, then GO LIVE (or paste here + Commit). */
+/* DG317 LIVE CONTENT - made with admin.html on 11/28/2026, 4:52:18 PM. Edit with admin.html, then GO LIVE (or paste here + Commit). */
 window.DG_LIVE = {
   "updated": "2026-11-28",
   "mode": "auto",
@@ -62,17 +62,6 @@ window.DG_LIVE = {
       "end": "finish",
       "endBy": "2026-11-29T03:23:38.779Z",
       "keepUntil": "2026-11-29T06:59:00.000Z",
-      "embed": true
-    },
-    {
-      "type": "live",
-      "id": "UC66lTpcL4h5wqxCWioKQOrg",
-      "title": "MotorWeek Thanksgiving Retro Marathon (1981-2003)",
-      "channel": "MotorWeek",
-      "start": "2026-11-26T01:10:00Z",
-      "end": "2026-11-27T06:59:00Z",
-      "endBy": null,
-      "keepUntil": "2026-11-30T15:00:00Z",
       "embed": true
     }
   ],
