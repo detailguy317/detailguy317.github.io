@@ -66,8 +66,13 @@ body.app #dgStockModal .dgClose,body.app #dgStockModal .dgPopOut{display:none!im
 .appRail{width:250px;flex:none;overflow-y:auto;overflow-x:hidden;border-right:1px solid #2a1a10;background:#101013;padding:14px 12px;box-sizing:border-box;display:flex;flex-direction:column;gap:14px;scrollbar-width:thin;scrollbar-color:#ff6600 transparent}
 .appMain{flex:1;min-width:0;overflow-y:auto;padding:14px 18px 130px;box-sizing:border-box;scrollbar-color:#ff6600 transparent}
 .appLab{font:700 11px Poppins,system-ui,sans-serif;letter-spacing:1px;color:#a89888;margin:0 0 4px}
+/* logos: the box behind the letters matches the page color so there's no dark box */
+body.app .brand .inner,body.app .dgBrand .inner{background:#0b0b0d}
 .appBrandRail{margin-top:auto;padding-top:14px;border-top:1px solid #2a1a10;text-align:center}
-.appBrandRail .brand,.appBrandRail .dgBrand{margin:0!important;transform:scale(.62);transform-origin:center top;height:70px}
+.appBrandRail .dgBrand,.appBrandRail .brand{margin:0!important;padding:0}
+body.app .appBrandRail .dgBrand .inner,body.app .appBrandRail .brand .inner{background:#101013;padding:4px 8px}
+.appBrandRail .dgBrand .word,.appBrandRail .brand .word{font-size:19px;letter-spacing:4px}
+.appBrandRail .dgBrand .tag,.appBrandRail .brand .tag{font-size:9px;letter-spacing:2px;white-space:nowrap}
 .appBrandFoot{margin:30px 0 10px;padding-top:20px;border-top:1px solid #3a2414}
 
 /* racing side list */
@@ -149,4 +154,6 @@ body.app #dgModalTape{display:none}   /* the stock ticker is already across the 
   #dgHeat{min-height:60vh}
   #dgHeatInfo{width:auto}
   body.app #racingModal .rcBig{max-width:none}
+  .appBrandFoot .brand .tag,.appBrandFoot .dgBrand .tag{letter-spacing:2px;font-size:.8em;white-space:nowrap}
+  body.app .brand .inner{padding:8px 16px}
 }

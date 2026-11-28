@@ -160,7 +160,7 @@
     if (bubs){ if (bh) bh.remove(); rail.appendChild(lab('PICK A MAKER OR TOPIC')); rail.appendChild(bubs);
       bubs.addEventListener('click', () => { if (window._csTab && window._csTab !== 'top' && typeof csTab === 'function') csTab('top'); }, true); }
     kids.forEach(k => { if (k.parentNode === box && k !== brand && !k.classList.contains('close-btn')) main.appendChild(k); });
-    if (brand){ const b = el('div', 'appBrandRail'); b.appendChild(brand); rail.appendChild(b); }
+    if (brand){ const f = el('div', 'appBrandFoot'); f.appendChild(brand); main.appendChild(f); }   // logo across the bottom, like Racing
     box.appendChild(rail); box.appendChild(main);
   }
   function layoutStock(){
