@@ -1,16 +1,16 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-11-28T13:57+00:00",
+ "updated": "2026-11-28T21:39+00:00",
  "slots": [
   {
    "type": "video",
-   "id": "dufAL9tg_J4",
-   "title": "Tissot Sprint Build Up | 2026 Valencia GP",
-   "channel": "MotoGP",
+   "id": "WZJTV69vQvQ",
+   "title": "LIVE: 2026 Eibach Gateway Dirt Nationals Track Build - November 28th",
+   "channel": "FloRacing",
    "kind": "live",
-   "date": "2026-11-28T13:30:26Z",
-   "viewers": "15708",
-   "thumb": "https://i.ytimg.com/vi/dufAL9tg_J4/mqdefault.jpg?v=6b0ad835",
+   "date": "2026-11-28T14:57:10Z",
+   "viewers": "58",
+   "thumb": "https://i.ytimg.com/vi/WZJTV69vQvQ/mqdefault.jpg?v=6b037f48",
    "trusted": true,
    "embed": true
   },
@@ -21,20 +21,20 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "19",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=350",
+   "viewers": "20",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=3ad",
    "trusted": true,
    "embed": true
   },
   {
    "type": "video",
-   "id": "BtqlJHptQZk",
-   "title": "Full Race | 6 Hours of Monza 2026 | FIA WEC",
-   "channel": "FIA World Endurance Championship",
+   "id": "a4J1DCg3spg",
+   "title": "2026 MotoGP Awards 🏆",
+   "channel": "MotoGP",
    "kind": "upcoming",
-   "date": "2026-11-29T17:00:00Z",
+   "date": "2026-11-29T17:30:00Z",
    "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/BtqlJHptQZk/mqdefault.jpg",
+   "thumb": "https://i.ytimg.com/vi/a4J1DCg3spg/mqdefault.jpg?v=6b0b0f84",
    "trusted": true,
    "embed": true
   }
@@ -42,13 +42,13 @@ window.DG_RACING_AUTO = {
  "live": [
   {
    "type": "video",
-   "id": "dufAL9tg_J4",
-   "title": "Tissot Sprint Build Up | 2026 Valencia GP",
-   "channel": "MotoGP",
+   "id": "WZJTV69vQvQ",
+   "title": "LIVE: 2026 Eibach Gateway Dirt Nationals Track Build - November 28th",
+   "channel": "FloRacing",
    "kind": "live",
-   "date": "2026-11-28T13:30:26Z",
-   "viewers": "15708",
-   "thumb": "https://i.ytimg.com/vi/dufAL9tg_J4/mqdefault.jpg?v=6b0ad835",
+   "date": "2026-11-28T14:57:10Z",
+   "viewers": "58",
+   "thumb": "https://i.ytimg.com/vi/WZJTV69vQvQ/mqdefault.jpg?v=6b037f48",
    "trusted": true,
    "embed": true
   },
@@ -59,9 +59,57 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "19",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=350",
+   "viewers": "20",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=3ad",
    "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "2-5WBcOFP6o",
+   "title": "🔴LIVE STREAM- Orlando Backside No Prep Racing- 168 Cars LOCKED IN | Sinister Performance x TRC",
+   "channel": "Fueled By Racing",
+   "kind": "live",
+   "date": "2026-11-28T17:49:26Z",
+   "viewers": "556",
+   "thumb": "https://i.ytimg.com/vi/2-5WBcOFP6o/mqdefault.jpg?v=6b04488c",
+   "trusted": false,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "OPG9FI29g4A",
+   "title": "Drag Racing The Mike Ritchie Turkey Bash @Skelton Raceway w/ Our Blessed Shed",
+   "channel": "Our Blessed Shed",
+   "kind": "live",
+   "date": "2026-11-28T17:42:56Z",
+   "viewers": "288",
+   "thumb": "https://i.ytimg.com/vi/OPG9FI29g4A/mqdefault.jpg?v=6b0b0a7a",
+   "trusted": false,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "J5xkpnicODg",
+   "title": "Revisiting the BEST NHRA Drag Racing Game Ever Made! | PS2 LIVE",
+   "channel": "TheKurbster",
+   "kind": "live",
+   "date": "2026-11-28T21:13:54Z",
+   "viewers": "1",
+   "thumb": "https://i.ytimg.com/vi/J5xkpnicODg/mqdefault.jpg?v=6b0b4321",
+   "trusted": false,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "UmCmWIAyxO0",
+   "title": "Need for speed Underground 2 drag racing drone views and races",
+   "channel": "Caffeine Headache ",
+   "kind": "live",
+   "date": "2026-11-28T21:34:57Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/UmCmWIAyxO0/mqdefault.jpg?v=1",
+   "trusted": false,
    "embed": true
   },
   {
@@ -92,13 +140,13 @@ window.DG_RACING_AUTO = {
  "found": [
   {
    "type": "video",
-   "id": "dufAL9tg_J4",
-   "title": "Tissot Sprint Build Up | 2026 Valencia GP",
-   "channel": "MotoGP",
+   "id": "WZJTV69vQvQ",
+   "title": "LIVE: 2026 Eibach Gateway Dirt Nationals Track Build - November 28th",
+   "channel": "FloRacing",
    "kind": "live",
-   "date": "2026-11-28T13:30:26Z",
-   "viewers": "15708",
-   "thumb": "https://i.ytimg.com/vi/dufAL9tg_J4/mqdefault.jpg?v=6b0ad835",
+   "date": "2026-11-28T14:57:10Z",
+   "viewers": "58",
+   "thumb": "https://i.ytimg.com/vi/WZJTV69vQvQ/mqdefault.jpg?v=6b037f48",
    "trusted": true,
    "embed": true
   },
@@ -109,9 +157,57 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "19",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=350",
+   "viewers": "20",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=3ad",
    "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "2-5WBcOFP6o",
+   "title": "🔴LIVE STREAM- Orlando Backside No Prep Racing- 168 Cars LOCKED IN | Sinister Performance x TRC",
+   "channel": "Fueled By Racing",
+   "kind": "live",
+   "date": "2026-11-28T17:49:26Z",
+   "viewers": "556",
+   "thumb": "https://i.ytimg.com/vi/2-5WBcOFP6o/mqdefault.jpg?v=6b04488c",
+   "trusted": false,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "OPG9FI29g4A",
+   "title": "Drag Racing The Mike Ritchie Turkey Bash @Skelton Raceway w/ Our Blessed Shed",
+   "channel": "Our Blessed Shed",
+   "kind": "live",
+   "date": "2026-11-28T17:42:56Z",
+   "viewers": "288",
+   "thumb": "https://i.ytimg.com/vi/OPG9FI29g4A/mqdefault.jpg?v=6b0b0a7a",
+   "trusted": false,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "J5xkpnicODg",
+   "title": "Revisiting the BEST NHRA Drag Racing Game Ever Made! | PS2 LIVE",
+   "channel": "TheKurbster",
+   "kind": "live",
+   "date": "2026-11-28T21:13:54Z",
+   "viewers": "1",
+   "thumb": "https://i.ytimg.com/vi/J5xkpnicODg/mqdefault.jpg?v=6b0b4321",
+   "trusted": false,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "UmCmWIAyxO0",
+   "title": "Need for speed Underground 2 drag racing drone views and races",
+   "channel": "Caffeine Headache ",
+   "kind": "live",
+   "date": "2026-11-28T21:34:57Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/UmCmWIAyxO0/mqdefault.jpg?v=1",
+   "trusted": false,
    "embed": true
   },
   {
@@ -140,6 +236,18 @@ window.DG_RACING_AUTO = {
   },
   {
    "type": "video",
+   "id": "a4J1DCg3spg",
+   "title": "2026 MotoGP Awards 🏆",
+   "channel": "MotoGP",
+   "kind": "upcoming",
+   "date": "2026-11-29T17:30:00Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/a4J1DCg3spg/mqdefault.jpg?v=6b0b0f84",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
    "id": "BtqlJHptQZk",
    "title": "Full Race | 6 Hours of Monza 2026 | FIA WEC",
    "channel": "FIA World Endurance Championship",
@@ -152,25 +260,25 @@ window.DG_RACING_AUTO = {
   },
   {
    "type": "video",
-   "id": "MHuJiq-4kP4",
-   "title": "NHRA Nationals at The Rock Full Broadcast",
-   "channel": "NHRA",
-   "kind": "upcoming",
-   "date": "2026-11-28T17:00:00Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/MHuJiq-4kP4/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
    "id": "rwNGvHZIF5Q",
    "title": "MotorWeek Thanksgiving Retro Marathon | Seasons 1-22 (1981-2003)",
    "channel": "MotorWeek",
    "kind": "loop",
    "date": "2026-11-25T12:52:49Z",
-   "viewers": "440",
+   "viewers": "350",
    "thumb": "https://i.ytimg.com/vi/rwNGvHZIF5Q/mqdefault.jpg?v=6af9b8f2",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "vS3p5tFJ4Fg",
+   "title": "🚨 LIVE: INDYCAR at Kansas Speedway | Full Race Marathon",
+   "channel": "NTT INDYCAR SERIES",
+   "kind": "loop",
+   "date": "2026-11-28T17:00:19Z",
+   "viewers": "39",
+   "thumb": "https://i.ytimg.com/vi/vS3p5tFJ4Fg/mqdefault.jpg?v=6b0af7e5",
    "trusted": true,
    "embed": true
   },
@@ -181,10 +289,166 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "22",
+   "viewers": "35",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
+  },
+  {
+   "type": "video",
+   "id": "lobUp4hj2ts",
+   "title": "Drivers React To Qualifying | 2026 Qatar Grand Prix",
+   "channel": "FORMULA 1",
+   "kind": "recent",
+   "date": "2026-11-28T21:09:35Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/lobUp4hj2ts/mqdefault.jpg",
+   "trusted": true,
+   "embed": false
+  },
+  {
+   "type": "video",
+   "id": "HKQOPEQ6oYQ",
+   "title": "Marc's Sprint Start Drama 😳 | 2026 Valencia GP",
+   "channel": "MotoGP",
+   "kind": "recent",
+   "date": "2026-11-28T20:38:17Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/HKQOPEQ6oYQ/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "v3qLQZmtEPA",
+   "title": "F2 Sprint Race Highlights | 2026 Qatar Grand Prix",
+   "channel": "FORMULA 1",
+   "kind": "recent",
+   "date": "2026-11-28T20:17:40Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/v3qLQZmtEPA/mqdefault.jpg",
+   "trusted": true,
+   "embed": false
+  },
+  {
+   "type": "video",
+   "id": "XgIpc_kWIwo",
+   "title": "Qualifying Highlights | 2026 Qatar Grand Prix",
+   "channel": "FORMULA 1",
+   "kind": "recent",
+   "date": "2026-11-28T19:52:43Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/XgIpc_kWIwo/mqdefault.jpg",
+   "trusted": true,
+   "embed": false
+  },
+  {
+   "type": "video",
+   "id": "C55ilzB9kDY",
+   "title": "AB going A to B‼️ #NHRA",
+   "channel": "NHRA",
+   "kind": "recent",
+   "date": "2026-11-28T19:00:21Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/C55ilzB9kDY/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "2rDRdoSnBLY",
+   "title": "If you could race any class in the Mission Foods Series, which would you pick and why?  #nhra",
+   "channel": "NHRA",
+   "kind": "recent",
+   "date": "2026-11-28T18:43:56Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/2rDRdoSnBLY/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "pkW1veJkqMY",
+   "title": "🚜 Fence build is underway today for the Gateway Dirt Nationals at The Dome at America’s Center!",
+   "channel": "FloRacing",
+   "kind": "recent",
+   "date": "2026-11-28T17:53:01Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/pkW1veJkqMY/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "_AI6Y1wQVO8",
+   "title": "Top 3 Tissot Sprint Moments 💨 | 2026 Valencia GP",
+   "channel": "MotoGP",
+   "kind": "recent",
+   "date": "2026-11-28T17:22:00Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/_AI6Y1wQVO8/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "L-lnDQSnczo",
+   "title": "The Rookie of the year! 💥 #NHRA",
+   "channel": "NHRA",
+   "kind": "recent",
+   "date": "2026-11-28T17:00:34Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/L-lnDQSnczo/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "oSiGB-GXK60",
+   "title": "There's nothing more intense than #SnowballDerby qualifying. #DriveToTheDerby",
+   "channel": "FloRacing",
+   "kind": "recent",
+   "date": "2026-11-28T17:00:16Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/oSiGB-GXK60/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "MHuJiq-4kP4",
+   "title": "NHRA Nationals at The Rock Full Broadcast",
+   "channel": "NHRA",
+   "kind": "recent",
+   "date": "2026-11-28T17:00:07Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/MHuJiq-4kP4/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "mb1RWU3tOvU",
+   "title": "FP3 Highlights | 2026 Qatar Grand Prix",
+   "channel": "FORMULA 1",
+   "kind": "recent",
+   "date": "2026-11-28T16:56:53Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/mb1RWU3tOvU/mqdefault.jpg",
+   "trusted": true,
+   "embed": false
+  },
+  {
+   "type": "video",
+   "id": "8Usm-RFajMg",
+   "title": "The F1 Celebrity LEGO Race in Full",
+   "channel": "FORMULA 1",
+   "kind": "recent",
+   "date": "2026-11-28T15:35:58Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/8Usm-RFajMg/mqdefault.jpg",
+   "trusted": true,
+   "embed": false
   },
   {
    "type": "video",
@@ -272,18 +536,6 @@ window.DG_RACING_AUTO = {
   },
   {
    "type": "video",
-   "id": "Yk6xxWigsyI",
-   "title": "Alex Rins picks his #MotoGPFantasy team!",
-   "channel": "MotoGP",
-   "kind": "recent",
-   "date": "2026-11-28T07:00:00Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/Yk6xxWigsyI/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
    "id": "ST1dgevOTSY",
    "title": "Aaron Cameron and Chaz Mostert's Massive Shunt: Race 36 | 2026 bp Adelaide Grand Final",
    "channel": "Supercars",
@@ -291,18 +543,6 @@ window.DG_RACING_AUTO = {
    "date": "2026-11-28T06:36:08Z",
    "viewers": null,
    "thumb": "https://i.ytimg.com/vi/ST1dgevOTSY/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "mRl3BI3LJ8s",
-   "title": "Marc Marquez breaks lap record in the last 5 minutes of MotoGP Practice | 2026 Valencia GP",
-   "channel": "MotoGP",
-   "kind": "recent",
-   "date": "2026-11-28T06:30:09Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/mRl3BI3LJ8s/mqdefault.jpg",
    "trusted": true,
    "embed": true
   },
@@ -377,198 +617,6 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/a8kAYRodHC4/mqdefault.jpg",
    "trusted": true,
    "embed": true
-  },
-  {
-   "type": "video",
-   "id": "anlcXfpWliA",
-   "title": "The Biggest Upgrades & The 27 Lap Tyre Limit In Qatar | F1 TV Tech Talk",
-   "channel": "FORMULA 1",
-   "kind": "recent",
-   "date": "2026-11-27T21:15:26Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/anlcXfpWliA/mqdefault.jpg",
-   "trusted": true,
-   "embed": false
-  },
-  {
-   "type": "video",
-   "id": "dm-Utl0e23A",
-   "title": "Riders React to Marc's Retirement 🥺 | 2026 Valencia GP",
-   "channel": "MotoGP",
-   "kind": "recent",
-   "date": "2026-11-27T20:29:16Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/dm-Utl0e23A/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "ZZ4ZgM25j1g",
-   "title": "FP2 Highlights | 2026 Qatar Grand Prix",
-   "channel": "FORMULA 1",
-   "kind": "recent",
-   "date": "2026-11-27T20:25:39Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/ZZ4ZgM25j1g/mqdefault.jpg",
-   "trusted": true,
-   "embed": false
-  },
-  {
-   "type": "video",
-   "id": "fuuhsHoQ6Ig",
-   "title": "Them Capco boys! 🔴⚫️ #NHRA",
-   "channel": "NHRA",
-   "kind": "recent",
-   "date": "2026-11-27T19:00:31Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/fuuhsHoQ6Ig/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "Zi0fYxbDrGE",
-   "title": "The Road America Clash: What REALLY Happened? | INDYCAR Film Room",
-   "channel": "NTT INDYCAR SERIES",
-   "kind": "recent",
-   "date": "2026-11-27T19:00:02Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/Zi0fYxbDrGE/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "SQS7o7ATuMA",
-   "title": "What We Learned on Friday 🤯 | 2026 Valencia GP",
-   "channel": "MotoGP",
-   "kind": "recent",
-   "date": "2026-11-27T18:27:10Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/SQS7o7ATuMA/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "ytgDXpvJ3-4",
-   "title": "450 Pro Sport Moto 1 | Thor Mini O's at Gatorback Cycle Park 11/27/26 | Full Race",
-   "channel": "FloRacing",
-   "kind": "recent",
-   "date": "2026-11-27T17:53:01Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/ytgDXpvJ3-4/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "dph5gaessbg",
-   "title": "Funny Cars are awesome! 😎 #NHRA",
-   "channel": "NHRA",
-   "kind": "recent",
-   "date": "2026-11-27T17:00:31Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/dph5gaessbg/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "_JnofhPJM_Q",
-   "title": "Biggest Moments of the Season | FIA WEC",
-   "channel": "FIA World Endurance Championship",
-   "kind": "recent",
-   "date": "2026-11-27T17:00:06Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/_JnofhPJM_Q/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "fHBZtHFSMUA",
-   "title": "FP1 Highlights | 2026 Qatar Grand Prix",
-   "channel": "FORMULA 1",
-   "kind": "recent",
-   "date": "2026-11-27T16:32:24Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/fHBZtHFSMUA/mqdefault.jpg",
-   "trusted": true,
-   "embed": false
-  },
-  {
-   "type": "video",
-   "id": "wx0SXykbS8s",
-   "title": "Are you ready? ⏰ #indycar",
-   "channel": "NTT INDYCAR SERIES",
-   "kind": "recent",
-   "date": "2026-11-27T15:04:23Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/wx0SXykbS8s/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "LLfDvVvbf7g",
-   "title": "A Toyota RAV4 Tuned by Gazoo Racing!",
-   "channel": "MotorWeek",
-   "kind": "recent",
-   "date": "2026-11-27T15:00:10Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/LLfDvVvbf7g/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "wF9omyVHRpk",
-   "title": "🏎️澳門格蘭披治大賽 – 國際汽聯FR世界盃精華   Highlights of the Macau Grand Prix – FIA FR World Cup",
-   "channel": "Macau Grand Prix channel",
-   "kind": "recent",
-   "date": "2026-11-27T08:51:11Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/wF9omyVHRpk/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "fU5pNNuoku4",
-   "title": "🏁澳門GT盃 – 國際汽聯GT世界盃精華   Highlights of the Macau GT Cup – FIA GT World Cup",
-   "channel": "Macau Grand Prix channel",
-   "kind": "recent",
-   "date": "2026-11-27T03:20:00Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/fU5pNNuoku4/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "44RQYQvEM40",
-   "title": "フェネストラズ vs 牧野 チェッカーまで続く壮絶バトル!! DENSO KOBELCO SARD GR Supra vs STANLEY HRC PRELUDE GT",
-   "channel": "SUPER GT Official Channel",
-   "kind": "recent",
-   "date": "2026-11-27T03:00:01Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/44RQYQvEM40/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "hWFwQ6TmHXs",
-   "title": "Behind The Scenes With Kyle Busch For His Final Snowball Derby | Drive to the Derby",
-   "channel": "FloRacing",
-   "kind": "recent",
-   "date": "2026-11-27T00:00:08Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/hWFwQ6TmHXs/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
   }
  ],
  "reel": [
@@ -583,7 +631,7 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/ZPOh8z-Nflc/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 571296
+   "views": 572588
   },
   {
    "type": "video",
@@ -596,7 +644,7 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/1bIXJGSuciI/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 499447
+   "views": 499745
   },
   {
    "type": "video",
@@ -609,7 +657,7 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/BVoDMAELzhU/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 386727
+   "views": 387687
   },
   {
    "type": "video",
@@ -622,7 +670,7 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/HscuA474c4g/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 251796
+   "views": 256416
   },
   {
    "type": "video",
@@ -635,7 +683,7 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/JNjZQQVoNtY/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 172808
+   "views": 172917
   },
   {
    "type": "video",
@@ -648,7 +696,7 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/X0NUtYff9Xc/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 122362
+   "views": 124264
   },
   {
    "type": "video",
@@ -661,7 +709,7 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/wK7DsUfFZ34/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 80681
+   "views": 81265
   },
   {
    "type": "video",
@@ -674,7 +722,7 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/W7VE6CyayRc/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 70640
+   "views": 70643
   },
   {
    "type": "video",
@@ -687,7 +735,20 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/FCyTL00q_no/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 13515
+   "views": 13552
+  },
+  {
+   "type": "video",
+   "id": "6u3ZA4Csq7s",
+   "title": "FULL RACE RE-LIVE: DTM 2021 Norisring | Race 1",
+   "channel": "DTM",
+   "kind": "reel",
+   "date": "2026-11-14T13:00:21Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/6u3ZA4Csq7s/mqdefault.jpg",
+   "trusted": true,
+   "embed": true,
+   "views": 6786
   },
   {
    "type": "video",
@@ -700,7 +761,7 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/z6frFDPwnGo/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 223080
+   "views": 225539
   },
   {
    "type": "video",
@@ -713,85 +774,7 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/WsIlcxfpzAM/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 447192
-  },
-  {
-   "type": "video",
-   "id": "YTaXWh9o9Eg",
-   "title": "Race Highlights: Race 34 | 2026 Penrite Oil Sandown 500",
-   "channel": "Supercars",
-   "kind": "reel",
-   "date": "2026-11-08T07:43:35Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/YTaXWh9o9Eg/mqdefault.jpg",
-   "trusted": true,
-   "embed": true,
-   "views": 242562
-  },
-  {
-   "type": "video",
-   "id": "4gDVze29_6A",
-   "title": "【FULL RACE】2026 AUTOBACS SUPER GT Round3 MOTEGI GT 250km RACE",
-   "channel": "SUPER GT Official Channel",
-   "kind": "reel",
-   "date": "2026-11-13T09:00:06Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/4gDVze29_6A/mqdefault.jpg",
-   "trusted": true,
-   "embed": true,
-   "views": 143977
-  },
-  {
-   "type": "video",
-   "id": "mBcf13A6UVQ",
-   "title": "FULL RACE: Peach State Classic | FloRacing Night in America at Senoia Raceway 11/15/2025",
-   "channel": "FloRacing",
-   "kind": "reel",
-   "date": "2026-11-12T00:00:22Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/mBcf13A6UVQ/mqdefault.jpg",
-   "trusted": true,
-   "embed": true,
-   "views": 96253
-  },
-  {
-   "type": "video",
-   "id": "bCNnpkqhJVM",
-   "title": "MOPAR NHRA Las Vegas Nationals powered by Dodge Elimination Highlights",
-   "channel": "NHRA",
-   "kind": "reel",
-   "date": "2026-11-02T19:25:41Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/bCNnpkqhJVM/mqdefault.jpg",
-   "trusted": true,
-   "embed": true,
-   "views": 44474
-  },
-  {
-   "type": "video",
-   "id": "uzA35UfOyxY",
-   "title": "2026 BFGoodrich 59th SCORE Baja 1000 Presented by Sylvania Off Road — Finish Line Cam, Part 3",
-   "channel": "SCORE International Off-Road Racing",
-   "kind": "reel",
-   "date": "2026-11-14T08:08:25Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/uzA35UfOyxY/mqdefault.jpg",
-   "trusted": true,
-   "embed": true,
-   "views": 58191
-  },
-  {
-   "type": "video",
-   "id": "_TyV-Fpg2Ho",
-   "title": "NASCAR O'Reilly Auto Parts Series Highlights | 2026 Martinsville Speedway",
-   "channel": "NASCAR",
-   "kind": "reel",
-   "date": "2026-10-31T23:25:23Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/_TyV-Fpg2Ho/mqdefault.jpg",
-   "trusted": true,
-   "embed": true,
-   "views": 339683
+   "views": 448987
   },
   {
    "type": "video",
@@ -804,7 +787,85 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/31e7EOvEBU4/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 151319
+   "views": 321629
+  },
+  {
+   "type": "video",
+   "id": "4gDVze29_6A",
+   "title": "【FULL RACE】2026 AUTOBACS SUPER GT Round3 MOTEGI GT 250km RACE",
+   "channel": "SUPER GT Official Channel",
+   "kind": "reel",
+   "date": "2026-11-13T09:00:06Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/4gDVze29_6A/mqdefault.jpg",
+   "trusted": true,
+   "embed": true,
+   "views": 146052
+  },
+  {
+   "type": "video",
+   "id": "mBcf13A6UVQ",
+   "title": "FULL RACE: Peach State Classic | FloRacing Night in America at Senoia Raceway 11/15/2025",
+   "channel": "FloRacing",
+   "kind": "reel",
+   "date": "2026-11-12T00:00:22Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/mBcf13A6UVQ/mqdefault.jpg",
+   "trusted": true,
+   "embed": true,
+   "views": 97483
+  },
+  {
+   "type": "video",
+   "id": "bCNnpkqhJVM",
+   "title": "MOPAR NHRA Las Vegas Nationals powered by Dodge Elimination Highlights",
+   "channel": "NHRA",
+   "kind": "reel",
+   "date": "2026-11-02T19:25:41Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/bCNnpkqhJVM/mqdefault.jpg",
+   "trusted": true,
+   "embed": true,
+   "views": 44521
+  },
+  {
+   "type": "video",
+   "id": "uzA35UfOyxY",
+   "title": "2026 BFGoodrich 59th SCORE Baja 1000 Presented by Sylvania Off Road — Finish Line Cam, Part 3",
+   "channel": "SCORE International Off-Road Racing",
+   "kind": "reel",
+   "date": "2026-11-14T08:08:25Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/uzA35UfOyxY/mqdefault.jpg",
+   "trusted": true,
+   "embed": true,
+   "views": 58203
+  },
+  {
+   "type": "video",
+   "id": "_TyV-Fpg2Ho",
+   "title": "NASCAR O'Reilly Auto Parts Series Highlights | 2026 Martinsville Speedway",
+   "channel": "NASCAR",
+   "kind": "reel",
+   "date": "2026-10-31T23:25:23Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/_TyV-Fpg2Ho/mqdefault.jpg",
+   "trusted": true,
+   "embed": true,
+   "views": 339776
+  },
+  {
+   "type": "video",
+   "id": "YTaXWh9o9Eg",
+   "title": "Race Highlights: Race 34 | 2026 Penrite Oil Sandown 500",
+   "channel": "Supercars",
+   "kind": "reel",
+   "date": "2026-11-08T07:43:35Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/YTaXWh9o9Eg/mqdefault.jpg",
+   "trusted": true,
+   "embed": true,
+   "views": 244958
   },
   {
    "type": "video",
@@ -817,7 +878,7 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/qNWZuzeHNDs/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 77940
+   "views": 78016
   },
   {
    "type": "video",
@@ -830,8 +891,8 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/95ySI94255k/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 51409
+   "views": 51416
   }
  ],
- "reel_at": "2026-11-27T22:33+00:00"
+ "reel_at": "2026-11-28T21:39+00:00"
 };
