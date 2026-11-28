@@ -85,13 +85,29 @@
       } else if (/^#(dashboard|racing|carstuff|stocks)$/i.test(location.hash)) {
         history.replaceState(null, '', location.pathname + location.search);
       }
+      const entering = s && s !== cur;
+      if (cur === 'stock' && s !== 'stock') hideCharts();       // charts belong to the Stocks page
+      if (s === 'stock' && cur !== 'stock') showCharts();
       cur = s;
       if (s === 'race') raceRail();                    // builds the race ticker before we measure
       bar(s); face(s); measure();
       if (s === 'dash' && typeof dashSize === 'function') dashSize();
       if (s === 'stock' && window._dgView === 'heat') heatRender();
+      if (entering) { entering0 = true; restoreSpot(s); setTimeout(() => { restoreSpot(s); entering0 = false; }, 450); }   // again after the page finishes filling in
     } finally { syncing = false; }
   }
+  /* each page picks up right where you left it (this visit only) */
+  const spots = {}; let entering0 = false;
+  const boxOf = k => ({ race: '#racingModal', car: '#autoInfoModal', stock: '#dgStockModal' })[k];
+  function scrollers(k){
+    if (k === 'dash') return [document.querySelector('#dgDash')].filter(Boolean);
+    const b = boxOf(k); if (!b) return [];
+    return Array.from(document.querySelectorAll(b + ' .appMain, ' + b + ' .appRail, ' + b + ' .appMain > #dgResults, ' + b + ' .appMain > #dgRanks, ' + b + ' .appMain > #dgSales, ' + b + ' .appMain > #dgFunds'));
+  }
+  function saveSpot(k){ spots[k] = scrollers(k).map(e => [e.scrollTop, e.scrollLeft]); }
+  let spotT = 0;   // note the spot as you scroll (a hidden page can't be measured afterwards)
+  document.addEventListener('scroll', () => { if (!cur || entering0) return; clearTimeout(spotT); const k = cur; spotT = setTimeout(() => { if (cur === k) saveSpot(k); }, 120); }, true);
+  function restoreSpot(k){ const v = spots[k]; if (!v) return; scrollers(k).forEach((e, i) => { if (v[i]) { e.scrollTop = v[i][0]; e.scrollLeft = v[i][1]; } }); }
   function measure(){                                 // how tall are the tickers that are showing?
     let h = 0;
     ['.ticker-container', '.auto-news-ticker', '#raceTicker'].forEach(q => {
@@ -142,13 +158,43 @@
     const rail = el('aside', 'appRail'), main = el('div', 'appMain');
     const kids = Array.from(box.children);
     rail.appendChild(lab('LIVE · UP NEXT · REPLAYS')); rail.appendChild(el('div', 'rcRail')).id = 'rcRail';
-    const btns = $('raceButtons'); if (btns){ rail.appendChild(lab('RACE BUTTONS')); rail.appendChild(btns); }
-    const chips = $('liveChips');
-    if (chips){ const h = chips.previousElementSibling; if (h && h.tagName === 'H3') h.remove(); rail.appendChild(lab('📺 LIVE NOW CHANNELS')); rail.appendChild(chips); }
-    const hq = box.querySelector('.hq-open'); if (hq) rail.appendChild(hq);
     const head = box.querySelector('.rcHead');
     kids.forEach(k => { if (k !== head && k.parentNode === box && !k.classList.contains('close-btn')) main.appendChild(k); });
     if (head){ const brand = head.querySelector('.brand'); if (brand){ const foot = el('div', 'appBrandFoot'); foot.appendChild(brand); main.appendChild(foot); } head.remove(); }
+    /* slim control strip above the big player: Standings drawer, Racing Links / Live Channels panel, Racing HQ */
+    const mode = main.querySelector('#rcMode'), side = main.querySelector('.rcSide'), grid = main.querySelector('.rcGrid');
+    const linkSec = (Array.from(main.querySelectorAll('.racing-link-btn'))[0] || {}).parentNode;
+    if (grid){
+      const strip = el('div', 'rcStrip');
+      strip.innerHTML = '<button type="button" class="rcPill" data-p="stand">🏁 Standings &amp; Timing</button>' +
+        '<button type="button" class="rcPill" data-p="links" aria-expanded="false">🔗 Racing Links ▾</button>' +
+        '<button type="button" class="rcPill" data-p="chan" aria-expanded="false">🔴 Live Channels ▾</button>' +
+        '<button type="button" class="rcPill" data-p="hq">🏆 Racing HQ</button>';
+      const panel = el('div', 'rcPanel'); panel.id = 'rcPanel';
+      const linksWrap = el('div', 'rcPanLinks'), chanWrap = el('div', 'rcPanChan');
+      if (linkSec){ const sec = linkSec.parentNode; linksWrap.appendChild(linkSec); if (sec && sec !== main && !sec.querySelector('.racing-link-btn')) sec.remove(); }
+      const chips = main.querySelector('#liveChips');
+      if (chips){ const h = chips.previousElementSibling; if (h && h.tagName === 'H3') h.remove(); chips.classList.add('rcChanGrid'); chanWrap.appendChild(chips); chanWrap.appendChild(el('div', 'rcChanNote', 'Opens that series\' live channel on YouTube.')); }
+      panel.appendChild(linksWrap); panel.appendChild(chanWrap);
+      grid.parentNode.insertBefore(strip, grid);
+      if (mode) strip.appendChild(mode);                 // the "LIVE NOW · 2 live races · next live..." line rides in the strip
+      grid.parentNode.insertBefore(panel, grid);
+      // standings become a slide-out drawer on the right
+      if (side){
+        const dr = el('aside', 'rcDrawer'); dr.id = 'rcDrawer'; dr.setAttribute('aria-label', 'Standings and timing');
+        dr.innerHTML = '<button type="button" class="rcDrawerX" aria-label="Close standings">✕</button>';
+        dr.appendChild(side); box.appendChild(dr);
+        dr.querySelector('.rcDrawerX').onclick = () => dr.classList.remove('open');
+      }
+      const hq = side && side.querySelector('.hq-open');
+      strip.querySelectorAll('.rcPill').forEach(b => b.onclick = () => {
+        const k = b.dataset.p;
+        if (k === 'stand'){ const d = $('rcDrawer'); if (d) d.classList.toggle('open'); return; }
+        if (k === 'hq'){ if (hq) hq.click(); return; }
+        const on = panel.dataset.show === k ? '' : k; panel.dataset.show = on;
+        strip.querySelectorAll('[data-p=links],[data-p=chan]').forEach(x => { const o = x.dataset.p === on; x.classList.toggle('on', o); x.setAttribute('aria-expanded', o); x.textContent = x.textContent.replace(/[▾▴]/, o ? '▴' : '▾'); });
+      });
+    }
     box.appendChild(rail); box.appendChild(main);
   }
   function layoutCar(){
@@ -192,14 +238,29 @@
   function raceRail(){
     const box = $('rcRail'); if (!box || typeof RC === 'undefined') return;
     const L = RC.list || [], badge = v => (typeof rcBadge === 'function' ? rcBadge(v) : '');
-    let html = L.map((v, i) => `<button type="button" class="${i === RC.big ? 'on' : ''}" onclick="rcSwap(${i})">${badge(v)}<b>${H(v.title)}</b><small>${H(v.channel || '')}${v.embed === false ? ' · opens on YouTube' : ''}</small></button>`).join('');
+    const SHOW = 10;
+    const item = (v, i) => `<button type="button" class="${i === RC.big ? 'on' : ''}" onclick="rcSwap(${i})">${badge(v)}<b>${H(v.title)}</b><small>${H(v.channel || '')}${v.embed === false ? ' · opens on YouTube' : ''}</small></button>`;
+    let html = L.map((v, i) => (i < SHOW || i === RC.big) ? item(v, i) : '').join('');
     const nx = RC.next;
     if (nx && !L.some(v => v.id === nx.id)){
       const t = typeof rcT === 'function' ? rcT(nx.date) : 0;
       html += `<button type="button" onclick="openLink('https://www.youtube.com/watch?v=${encodeURIComponent(nx.id)}')"><span class="rcB up">STARTS SOON</span><b>${H(nx.title)}</b><small>${H(nx.channel || '')}${t && typeof rcIn === 'function' ? ' · in ' + rcIn(t) : ''}</small></button>`;
     }
     box.innerHTML = html || '<small style="color:#a89888">Nothing to watch yet - the video robot checks every 30 minutes.</small>';
-    raceTicker();
+    raceTicker(); chanNames();
+  }
+  /* friendly names on the Live Now channel buttons (the robot stores YouTube @handles) */
+  const CHAN = {grandepremiodemacau:'Macau GP', supergtofficialchannel:'Super GT', motortrendwatch:'MotorTrend', officialbtcc:'BTCC', fiaformulae:'Formula E',
+    gtworldchallenge:'GT World Challenge', scoreinternational:'SCORE Baja', fiawec:'WEC', formula1:'Formula 1', florracing:'FloRacing', floracing:'FloRacing',
+    imsa:'IMSA', nascar:'NASCAR', indycar:'IndyCar', motogp:'MotoGP', wrc:'WRC', elms:'European Le Mans', fia:'FIA', motorweek:'MotorWeek', dtm:'DTM',
+    supercars:'Supercars', nhra:'NHRA', worldsbk:'WorldSBK', redbullmotorsports:'Red Bull Motorsports', nitrorallycross:'Nitro Rallycross', supercrosslive:'Supercross'};
+  function chanNames(){
+    document.querySelectorAll('#liveChips .chip').forEach(a => {
+      if (a.dataset.nm) return; const m = (a.getAttribute('href') || '').match(/youtube\.com\/@?([^/]+)/i); if (!m) return;
+      const h = decodeURIComponent(m[1]).replace(/^@/, ''), k = h.toLowerCase();
+      const nice = CHAN[k] || h.replace(/^(official|the)/i, '').replace(/(official)?channel$|official$|tv$|live$/i, '').replace(/([a-z])([A-Z])/g, '$1 $2').trim() || h;
+      a.textContent = '🔴 ' + nice; a.title = 'Live channel on YouTube: @' + h; a.dataset.nm = '1';
+    });
   }
   function raceTicker(){
     let t = $('raceTicker');
@@ -322,6 +383,40 @@
     };
   }
 
+  /* ---------- chart pop-ups: bigger, resize from the corner, drag by the title bar ---------- */
+  let parked = [];
+  function hideCharts(){ parked = Array.from(document.querySelectorAll('.left-popup.active, .stock-chart-popup.active')); parked.forEach(p => p.classList.remove('active')); }
+  function showCharts(){ parked.forEach(p => p.classList.add('active')); parked = []; }
+  function popups(){
+    document.querySelectorAll('.left-popup, .stock-chart-popup').forEach(p => {
+      if (p.dataset.app) return; p.dataset.app = '1';
+      const head = p.querySelector('.popup-header'), close = p.querySelector('.popup-close'), ifr = p.querySelector('iframe');
+      if (!head || !close) return;
+      const tools = document.createElement('div'); tools.className = 'popTools';
+      tools.innerHTML = '<button type="button" class="popBtn" data-a="big" title="Make it bigger / smaller">⤢</button><button type="button" class="popBtn" data-a="tv" title="Open this chart on TradingView in a new tab">↗</button>';
+      head.insertBefore(tools, close); tools.appendChild(close);
+      tools.querySelector('[data-a=big]').onclick = e => { e.stopPropagation(); p.classList.toggle('popBig'); p.style.width = p.style.height = p.style.left = p.style.top = ''; };
+      tools.querySelector('[data-a=tv]').onclick = e => {
+        e.stopPropagation(); const src = ifr && ifr.src || ''; const m = src.match(/[?&]symbol=([^&]+)/);
+        const a = document.createElement('a'); a.href = m ? 'https://www.tradingview.com/chart/?symbol=' + m[1] : src; a.target = '_blank'; a.rel = 'noopener'; document.body.appendChild(a); a.click(); a.remove();
+      };
+      let sx, sy, ox, oy, drag = false;               // drag the title bar to move it
+      head.addEventListener('pointerdown', e => {
+        if (e.target.closest('button') || matchMedia('(max-width:900px)').matches) return;
+        const r = p.getBoundingClientRect(); drag = true; sx = e.clientX; sy = e.clientY; ox = r.left; oy = r.top;
+        p.classList.add('popMoving'); p.classList.remove('popBig'); head.setPointerCapture(e.pointerId);
+        p.style.right = 'auto'; p.style.bottom = 'auto'; p.style.left = ox + 'px'; p.style.top = oy + 'px';
+      });
+      head.addEventListener('pointermove', e => { if (!drag) return;
+        p.style.left = Math.max(0, Math.min(innerWidth - 120, ox + e.clientX - sx)) + 'px';
+        p.style.top = Math.max(0, Math.min(innerHeight - 60, oy + e.clientY - sy)) + 'px'; });
+      const stop = () => { drag = false; p.classList.remove('popMoving'); };
+      head.addEventListener('pointerup', stop); head.addEventListener('pointercancel', stop);
+      // while resizing from the corner, keep the chart from grabbing the mouse
+      p.addEventListener('pointerdown', e => { const r = p.getBoundingClientRect(); if (e.clientX > r.right - 22 && e.clientY > r.bottom - 22) { p.classList.add('popMoving'); addEventListener('pointerup', () => p.classList.remove('popMoving'), {once: true}); } });
+    });
+  }
+
   /* ---------- house wording: "passed away", never "died" ---------- */
   window.dgPassed = function(t){
     return String(t == null ? '' : t).replace(/\bDied:/g, 'Passed away:').replace(/\(died /g, '(passed away ').replace(/\bdied\b/g, 'passed away').replace(/\bDied\b/g, 'Passed away').replace(/\bdies\b/g, 'passes away').replace(/\b[Dd]eath of\b/g, 'passing of');
@@ -349,7 +444,7 @@
   }
   addEventListener('hashchange', () => { const s = fromUrl(); if (s && s !== openNow()) appGo(s); });
   function start(){
-    watch(); face(null);
+    watch(); face(null); popups();
     const s = fromUrl();
     if (s) appGo(s);
     setTimeout(() => document.documentElement.classList.remove('appBoot'), 4000);   // never leave the homepage hidden
