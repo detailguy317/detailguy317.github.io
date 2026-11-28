@@ -9,15 +9,15 @@ window.DG_DASH = {
    "v": 90.84,
    "chg": 0.22
   },
-  "crude_at": "2026-11-28T10:14Z"
+  "crude_at": "2026-11-28T19:55Z"
  },
  "newsletter": {
-  "url": "https://themarketmechanics.beehiiv.com/p/let-s-give-thanks-diesel-finally-under-6-even-if-the-dow-is-under-50k",
-  "title": "Let's Give Thanks: diesel finally under $6 even if the Dow is under $50K",
-  "image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/e275030d-b854-40b1-b995-c9dacf5dca53/Retro_Auto_Mechanics_Market_Poster.png?t=1795237142",
-  "desc": "Vol. 1 · No. 37 · Saturday, November 21, 2026",
-  "date": "2026-11-21",
-  "issue": 37
+  "url": "https://themarketmechanics.beehiiv.com/p/ford-floored-it-m-rquez-parks-it-and-wall-street-rebounds-5-6",
+  "title": "Ford floored it, Márquez parks it, and Wall Street rebounds 5.6%",
+  "image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/dab49bc2-ba90-45d7-a1f4-6cac7f9af2df/Hypercar_Unveiled__Market_Mechanics_Weekly.png?t=1795830593",
+  "desc": "Vol. 1 · No. 38 · Saturday, November 28, 2026",
+  "date": "2026-11-28",
+  "issue": 38
  },
- "updated": "2026-11-28T10:14+00:00"
+ "updated": "2026-11-28T19:55+00:00"
 };
