@@ -1,7 +1,7 @@
 /* DG317 first-visit-of-the-day intro
-   DG face starts as a dot on black, spins up with lightning, zig-zags while the
+   DG face starts as a dot on black, spins up with lightning (2 spins, holds a second), zig-zags while the
    homepage fades in, keeps bouncing until the page has loaded, lands on his
-   corner spot and pulses 3 times.
+   corner spot.
    - Plays once per day per browser (localStorage "dgIntroDay" = today's date, stays on the visitor's device)
    - Tap / click / any key skips it
    - Off for "reduce motion" users and for direct links (#racing, #stocks...)
@@ -81,13 +81,6 @@
     H.classList.remove('dgIntro', 'dgLive');
     removeEventListener('resize', size);
   }
-  function pulse() {
-    var h = document.querySelector('#dgFace .head'); if (!h) return;
-    h.animate([{ transform: 'scale(1)', filter: 'drop-shadow(0 0 0 rgba(255,102,0,0))' },
-               { transform: 'scale(1.12)', filter: 'drop-shadow(0 0 14px rgba(255,102,0,.95))' },
-               { transform: 'scale(1)', filter: 'drop-shadow(0 0 0 rgba(255,102,0,0))' }],
-              { duration: 700, iterations: 3, easing: 'ease-in-out' });
-  }
   function skip() {
     if (done) return; done = true;
     anims.forEach(function (a) { try { a.cancel(); } catch (e) {} });
@@ -107,10 +100,15 @@
     mode = 'spin'; zapOn = true; zap();
     await A(face, [{ transform: T(cx, cy, .08, 0) }, { transform: T(cx, cy, BIG, SP) }], { duration: phone ? 800 : 1100, easing: 'ease-out' });
     if (done) return;
+    await A(face, [{ transform: T(cx, cy, BIG, SP) }, { transform: T(cx, cy, BIG, SP + 360) }], { duration: phone ? 600 : 750, easing: 'ease-in-out' });   // one more spin at full size
+    if (done) return;
+    face.style.transform = T(cx, cy, BIG, SP + 360);
+    await wait(1000);   // hold in the middle for a second, lightning still going
+    if (done) return;
     mode = 'bounce';
     var t0 = performance.now();
     A(black, [{ opacity: 1 }, { opacity: .3 }], { duration: MIN, easing: 'ease-in' });   // homepage fades in under him
-    var x = cx, y = cy, s = BIG, r = SP, i = 0;
+    var x = cx, y = cy, s = BIG, r = SP + 360, i = 0;
     while ((performance.now() - t0 < MIN || !loaded) && performance.now() - t0 < MAX) {
       if (done) return;
       var nx = i % 2 ? W * (.55 + Math.random() * .3) : W * (.05 + Math.random() * .3);
@@ -124,10 +122,10 @@
     A(black, [{ opacity: getComputedStyle(black).opacity }, { opacity: 0 }], { duration: 600 });
     await A(face, [{ transform: T(x, y, s, r) }, { transform: T(ex, ey, sc, SP) }], { duration: 600, easing: 'cubic-bezier(.2,.8,.3,1)' });
     if (done) return;
-    done = true; cleanup(); pulse();
+    done = true; cleanup();
   }
 
   function start() { run().catch(function () { done = true; cleanup(); }); }
   if (document.body) start(); else document.addEventListener('DOMContentLoaded', start);
-  setTimeout(function () { if (made.length) { done = true; cleanup(); } }, 9000);   // never leave anyone stuck on black
+  setTimeout(function () { if (made.length) { done = true; cleanup(); } }, 12000);   // never leave anyone stuck on black
 })();

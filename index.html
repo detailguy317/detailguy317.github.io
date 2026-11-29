@@ -523,7 +523,7 @@ footer{margin-top:.5em;font-size:.72em;color:#aaa;text-align:right}
 <script>(function(){var h=(location.hash||'').slice(1).toLowerCase(),q=location.search;if(/^(dashboard|racing|carstuff|stocks)$/.test(h)||/autoOpenStocks=true|[?&]rc=1/.test(q))document.documentElement.classList.add('appBoot');})();</script>
 <style>html.appBoot body{background:#0b0b0d}html.appBoot #background,html.appBoot .overlay,html.appBoot .home-main,html.appBoot #dgFollow,html.appBoot #dgFace{visibility:hidden}</style>
 <!-- DG317 intro: first visit of the day only (date saved in this browser only). Add ?intro=1 to the address to replay it -->
-<script>(function(){try{var h=document.documentElement,q=location.search,d=new Date(),k=d.getFullYear()+'-'+(d.getMonth()+1)+'-'+d.getDate();if(h.classList.contains('appBoot')||/[?&]nointro/.test(q)||matchMedia('(prefers-reduced-motion: reduce)').matches)return;if(!/[?&]intro=1/.test(q)&&localStorage.getItem('dgIntroDay')===k)return;h.classList.add('dgIntro');setTimeout(function(){h.classList.remove('dgIntro')},9500);}catch(e){}})();</script>
+<script>(function(){try{var h=document.documentElement,q=location.search,d=new Date(),k=d.getFullYear()+'-'+(d.getMonth()+1)+'-'+d.getDate();if(h.classList.contains('appBoot')||/[?&]nointro/.test(q)||matchMedia('(prefers-reduced-motion: reduce)').matches)return;if(!/[?&]intro=1/.test(q)&&localStorage.getItem('dgIntroDay')===k)return;h.classList.add('dgIntro');setTimeout(function(){h.classList.remove('dgIntro')},12500);}catch(e){}})();</script>
 <style>html.dgIntro:not(.dgLive)::after{content:"";position:fixed;inset:0;background:#000;z-index:2147483000}html.dgIntro #dgFace{visibility:hidden}</style>
 </head>
 <body class="v3">
