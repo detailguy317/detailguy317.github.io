@@ -1,14 +1,15 @@
 # DG317 video robot: catches LIVE racing on YouTube every 30 minutes, day or night.
+# The Cloudflare GO LIVE worker wakes it every 30 min (GitHub's own timer below is just a slow backup).
 # Needs repo secret YOUTUBE_API_KEY (Settings -> Secrets and variables -> Actions).
 # Uses about 5,000 of the free 10,000 daily YouTube units (see scripts/update_videos.py).
 name: update-videos
 on:
   schedule:
-    - cron: "*/30 * * * *"
+    - cron: "17 */4 * * *"
   workflow_dispatch: {}
 permissions:
   contents: write
-concurrency: { group: dg317-data, cancel-in-progress: false }
+concurrency: { group: dg317-videos, cancel-in-progress: false }   # own line - other robots can't bump it
 jobs:
   update:
     runs-on: ubuntu-latest
