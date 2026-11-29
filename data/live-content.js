@@ -1,4 +1,4 @@
-/* DG317 LIVE CONTENT - made with admin.html on 11/28/2026, 5:00:27 PM. Edit with admin.html, then GO LIVE (or paste here + Commit). */
+/* DG317 LIVE CONTENT - made with admin.html on 11/29/2026, 2:02:27 PM. Edit with admin.html, then GO LIVE (or paste here + Commit). */
 window.DG_LIVE = {
   "updated": "2026-11-29",
   "mode": "auto",
@@ -46,25 +46,12 @@ window.DG_LIVE = {
     "@GTWorld"
   ],
   "humor": [
-    "🔵 FORD: Bronco Raptor Named Best Off-Road SUV by Everybody",
     "🚗 AUTO: NHTSA Announces New Safety Standards for Autonomous Vehicles Mandating Robotic Arm Gestures When Turning or Stopping Completely Ruining All Aerodynamic Gains by not Having Them",
     "🚗 AUTO: Competitor recommends using air fryers for global chip shortage?"
   ],
   "kids": [],
   "giveaways": [],
-  "featured": [
-    {
-      "type": "video",
-      "id": "3F2TfFvpPY8",
-      "title": "LIVE | Race 2 | bp Adelaide Grand Final | 2026 GT World Challenge Australia powered by AWS",
-      "channel": "GTWorld",
-      "start": "2026-11-28T23:23:38.779Z",
-      "end": "finish",
-      "endBy": "2026-11-29T03:23:38.779Z",
-      "keepUntil": "2026-11-29T06:59:00.000Z",
-      "embed": true
-    }
-  ],
+  "featured": [],
   "library": [
     {
       "id": "3F2TfFvpPY8",
