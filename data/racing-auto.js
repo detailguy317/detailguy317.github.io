@@ -1,6 +1,6 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-11-29T21:30+00:00",
+ "updated": "2026-11-29T22:00+00:00",
  "slots": [
   {
    "type": "video",
@@ -9,8 +9,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "8",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=4cd",
+   "viewers": "11",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=4d3",
    "trusted": true,
    "embed": true
   },
@@ -47,8 +47,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "8",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=4cd",
+   "viewers": "11",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=4d3",
    "trusted": true,
    "embed": true
   },
@@ -71,7 +71,7 @@ window.DG_RACING_AUTO = {
    "channel": "Lowcals246",
    "kind": "live",
    "date": "2026-11-29T19:57:17Z",
-   "viewers": "76",
+   "viewers": "66",
    "thumb": "https://i.ytimg.com/vi/4RyZ5MNTBis/mqdefault.jpg?v=6b0c836e",
    "trusted": false,
    "embed": true
@@ -83,7 +83,7 @@ window.DG_RACING_AUTO = {
    "channel": "Mopar Bro",
    "kind": "live",
    "date": "2026-11-15T23:36:50Z",
-   "viewers": "2",
+   "viewers": null,
    "thumb": "https://i.ytimg.com/vi/eesYd1DlpvE/mqdefault.jpg?v=6afa41bc",
    "trusted": false,
    "embed": true
@@ -109,8 +109,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "8",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=4cd",
+   "viewers": "11",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=4d3",
    "trusted": true,
    "embed": true
   },
@@ -133,7 +133,7 @@ window.DG_RACING_AUTO = {
    "channel": "Lowcals246",
    "kind": "live",
    "date": "2026-11-29T19:57:17Z",
-   "viewers": "76",
+   "viewers": "66",
    "thumb": "https://i.ytimg.com/vi/4RyZ5MNTBis/mqdefault.jpg?v=6b0c836e",
    "trusted": false,
    "embed": true
@@ -145,7 +145,7 @@ window.DG_RACING_AUTO = {
    "channel": "Mopar Bro",
    "kind": "live",
    "date": "2026-11-15T23:36:50Z",
-   "viewers": "2",
+   "viewers": null,
    "thumb": "https://i.ytimg.com/vi/eesYd1DlpvE/mqdefault.jpg?v=6afa41bc",
    "trusted": false,
    "embed": true
@@ -181,20 +181,8 @@ window.DG_RACING_AUTO = {
    "channel": "MotorWeek",
    "kind": "loop",
    "date": "2026-11-25T12:52:49Z",
-   "viewers": "584",
+   "viewers": "582",
    "thumb": "https://i.ytimg.com/vi/rwNGvHZIF5Q/mqdefault.jpg?v=6af9b8f2",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "vS3p5tFJ4Fg",
-   "title": "🚨 LIVE: INDYCAR at Kansas Speedway | Full Race Marathon",
-   "channel": "NTT INDYCAR SERIES",
-   "kind": "loop",
-   "date": "2026-11-28T17:00:19Z",
-   "viewers": "63",
-   "thumb": "https://i.ytimg.com/vi/vS3p5tFJ4Fg/mqdefault.jpg?v=6b0af7e5",
    "trusted": true,
    "embed": true
   },
@@ -205,8 +193,32 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "52",
+   "viewers": "70",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "vS3p5tFJ4Fg",
+   "title": "🚨 LIVE: INDYCAR at Kansas Speedway | Full Race Marathon",
+   "channel": "NTT INDYCAR SERIES",
+   "kind": "loop",
+   "date": "2026-11-28T17:00:19Z",
+   "viewers": "43",
+   "thumb": "https://i.ytimg.com/vi/vS3p5tFJ4Fg/mqdefault.jpg?v=6b0af7e5",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "EPT9TOKKX-Q",
+   "title": "Ferran Torres takes a ride on the MotoGP Safety Car 😎⚽",
+   "channel": "MotoGP",
+   "kind": "recent",
+   "date": "2026-11-29T21:30:16Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/EPT9TOKKX-Q/mqdefault.jpg",
    "trusted": true,
    "embed": true
   },
@@ -305,18 +317,6 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/jVMtFjrA3mc/mqdefault.jpg",
    "trusted": true,
    "embed": false
-  },
-  {
-   "type": "video",
-   "id": "NHCP6x_wwgk",
-   "title": "Marc Marquez is now an actual \"former #MotoGP rider\" 😂",
-   "channel": "MotoGP",
-   "kind": "recent",
-   "date": "2026-11-29T17:18:00Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/NHCP6x_wwgk/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
   },
   {
    "type": "video",
