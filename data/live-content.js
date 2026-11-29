@@ -1,6 +1,6 @@
-/* DG317 LIVE CONTENT - made with admin.html on 11/28/2026, 4:52:18 PM. Edit with admin.html, then GO LIVE (or paste here + Commit). */
+/* DG317 LIVE CONTENT - made with admin.html on 11/28/2026, 5:00:27 PM. Edit with admin.html, then GO LIVE (or paste here + Commit). */
 window.DG_LIVE = {
-  "updated": "2026-11-28",
+  "updated": "2026-11-29",
   "mode": "auto",
   "slots": [
     {
@@ -42,12 +42,12 @@ window.DG_LIVE = {
     "@ELMS",
     "@motortrendwatch",
     "@MotorWeek",
-    "@FIA"
+    "@FIA",
+    "@GTWorld"
   ],
   "humor": [
-    "🔵 FORD: Mustang GTD runs for Nurburgring record---(again)!",
     "🔵 FORD: Bronco Raptor Named Best Off-Road SUV by Everybody",
-    "🚗 AUTO: NHTSA Announces New Safety Standards for Autonomous Vehicles Mandating Robotic Arm Gestures When Turning or Stopping Completly Ruining All Aerodynamic Gains by not Having Them",
+    "🚗 AUTO: NHTSA Announces New Safety Standards for Autonomous Vehicles Mandating Robotic Arm Gestures When Turning or Stopping Completely Ruining All Aerodynamic Gains by not Having Them",
     "🚗 AUTO: Competitor recommends using air fryers for global chip shortage?"
   ],
   "kids": [],
