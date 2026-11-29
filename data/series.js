@@ -166,7 +166,7 @@ window.DG_SERIES = {
      hist:[["Season on Wikipedia","https://en.wikipedia.org/w/index.php?search={Y}+NASCAR+Whelen+Euro+Series"]]},
     {id:"supercars", reg:"Asia-Pacific", name:"Repco Supercars (Australia)", tag:"V8 touring", since:1960,
      status:"2026 decider: bp Adelaide Grand Final, Nov 26-29. Toyota joined the grid in 2026.", src:"https://www.supercars.com/events/2026-adelaide",
-     site:"https://www.supercars.com", standings:"https://www.supercars.com", watch:"FOX Sports (US) / Kayo",
+     site:"https://www.supercars.com", standings:"https://www.supercars.com", watch:"SuperView (paid stream, outside AUS/NZ)", watchUrl:"https://www.supercars.com/superview",
      hist:[["Season on Wikipedia","https://en.wikipedia.org/w/index.php?search={Y}+Supercars+Championship"]]},
     {id:"supergt", reg:"Asia-Pacific", name:"Super GT (Japan)", tag:"GT", since:1993,
      status:"Japan's giant GT500/GT300 series",

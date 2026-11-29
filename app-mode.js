@@ -147,6 +147,65 @@
   const built = {};
   function el(tag, cls, html){ const e = document.createElement(tag); if (cls) e.className = cls; if (html != null) e.innerHTML = html; return e; }
   function lab(t){ return el('div', 'appLab', t); }
+  /* phones: the menu folds into a slim bar when you scroll down, and comes back at the top (or when tapped) */
+  const PHONE = matchMedia('screen and (max-width:900px), screen and (max-aspect-ratio:4/5)');
+  /* phones: pick-list bubbles. Tap one -> its options open; pick an option -> it closes and the bubble shows your pick */
+  function phonePicks(rail, before, defs, extra){
+    const bar = el('div', 'phPick'); const btns = {};
+    function close(){ defs.forEach(d => rail.classList.remove('open-' + d.key)); paint(); }
+    function paint(){
+      defs.forEach(d => { const v = d.value(), b = btns[d.key], open = rail.classList.contains('open-' + d.key);
+        b.innerHTML = d.icon + ' ' + (v || d.name) + ' <span>' + (open ? '▴' : '▾') + '</span>'; b.classList.toggle('set', !!v); b.classList.toggle('open', open); });
+      if (extra) extra(bar);
+    }
+    defs.forEach(d => {
+      const b = el('button', 'phBtn'); b.type = 'button'; btns[d.key] = b; bar.appendChild(b);
+      b.onclick = () => { const was = rail.classList.contains('open-' + d.key); defs.forEach(x => rail.classList.remove('open-' + x.key)); if (!was) rail.classList.add('open-' + d.key); paint(); };
+      d.box().addEventListener('click', e => { if (e.target.closest(d.pick)) setTimeout(close, 60); }, true);
+    });
+    before.parentNode.insertBefore(bar, before);
+    paint(); return { paint: paint, close: close };
+  }
+  function carPicks(rail){
+    const bubs = rail.querySelector('#csBubbles'); if (!bubs) return;   // rail isn't on the page yet
+    const B = () => ((window.DG_NEWS || {}).bubbles) || {}, cur = () => { try { return _csBub; } catch (e) { return 'all'; } };
+    const tag = () => bubs.querySelectorAll('.csBubRow').forEach(r => { const t = (r.querySelector('.lab') || {}).textContent || ''; r.classList.add(t === 'MAKERS' ? 'rowMake' : t === 'TOPICS' ? 'rowTopic' : 'rowToday'); });
+    const grpVal = g => { const b = B()[cur()]; return b && b.group === g ? b.label : ''; };
+    const pk = phonePicks(rail, bubs, [
+      { key: 'make', icon: '🚗', name: 'Makers', value: () => grpVal('make'), box: () => bubs, pick: '.rowMake .csBub' },
+      { key: 'topic', icon: '🏷️', name: 'Topics', value: () => grpVal('topic'), box: () => bubs, pick: '.rowTopic .csBub' }
+    ], bar => { let x = bar.querySelector('.phClear'); const on = cur() && cur() !== 'all';
+      if (on && !x){ x = el('button', 'phClear', '✕ Clear'); x.type = 'button'; x.onclick = () => { if (typeof csPick === 'function') csPick('all'); }; bar.appendChild(x); }
+      if (!on && x) x.remove(); });
+    tag();
+    if (typeof window.csBubblesRender === 'function' && !window.csBubblesRender._ph){
+      const orig = window.csBubblesRender; window.csBubblesRender = function(){ const r = orig.apply(this, arguments); tag(); pk.paint(); return r; }; window.csBubblesRender._ph = 1;
+    }
+  }
+  function stockPicks(rail){
+    const tb = rail.querySelector('.dgToolbar'), views = rail.querySelector('.dgViews'), chips = $('dgChips'); if (!tb || !views || !chips) return;
+    const clean = t => (t || '').replace(/^[^A-Za-z0-9]+/, '').trim().toLowerCase().replace(/\b\w/g, c => c.toUpperCase());
+    const pk = phonePicks(rail, chips, [
+      { key: 'view', icon: '👁', name: 'View', value: () => { const b = views.querySelector('.on'); return b ? clean(b.textContent) : ''; }, box: () => views, pick: '.dgViewBtn' },
+      { key: 'cat', icon: '🏷️', name: 'All categories', value: () => { const c = chips.querySelector('.dgChip.active'); return c && c.dataset.c !== 'All' ? c.textContent : ''; }, box: () => chips, pick: '.dgChip' }
+    ]);
+    if (typeof window.dgSetView === 'function' && !window.dgSetView._ph){ const o = window.dgSetView; window.dgSetView = function(){ const r = o.apply(this, arguments); pk.paint(); return r; }; window.dgSetView._ph = 1; }
+    chips.addEventListener('click', () => setTimeout(pk.paint, 80));
+  }
+  function railBar(rail, main){
+    const bar = el('button', 'railBar', '☰ Search & filters <span>▾</span>'); bar.type = 'button';
+    bar.onclick = () => { rail.classList.remove('mini'); rail._hold = Date.now();
+      [main].concat(Array.from(main.querySelectorAll('#dgResults,#dgRanks,#dgSales,#dgFunds'))).forEach(x => { try { x.scrollTo({ top: 0, behavior: 'smooth' }); } catch (e) { x.scrollTop = 0; } }); };
+    rail.insertBefore(bar, rail.firstChild);
+    main.addEventListener('scroll', e => {
+      if (!PHONE.matches) { rail.classList.remove('mini'); return; }
+      const y = e.target.scrollTop || 0;
+      if (Date.now() - (rail._hold || 0) < 900) return;          // just tapped open - let it finish scrolling up
+      if (Date.now() - (rail._fold || 0) < 600) return;          // just folded - the page jumps as it grows; ignore that
+      if (y > 50 && !rail.classList.contains('mini')){ rail.classList.add('mini'); rail._fold = Date.now(); }
+      else if (y < 8 && rail.classList.contains('mini')) rail.classList.remove('mini');
+    }, true);                                                     // capture: the stock lists scroll inside main
+  }
   function layout(s){
     if (built[s]) return; built[s] = true;
     if (s === 'race') layoutRace();
@@ -207,6 +266,7 @@
       bubs.addEventListener('click', () => { if (window._csTab && window._csTab !== 'top' && typeof csTab === 'function') csTab('top'); }, true); }
     kids.forEach(k => { if (k.parentNode === box && k !== brand && !k.classList.contains('close-btn')) main.appendChild(k); });
     if (brand){ const f = el('div', 'appBrandFoot'); f.appendChild(brand); main.appendChild(f); }   // logo across the bottom, like Racing
+    railBar(rail, main); carPicks(rail);
     box.appendChild(rail); box.appendChild(main);
   }
   function layoutStock(){
@@ -216,6 +276,7 @@
     // heatmap view button goes first
     const cards = $('dgBtnCards');
     if (cards && !$('dgBtnHeat')){ const hb = el('button', 'dgViewBtn', '🟩 HEATMAP'); hb.id = 'dgBtnHeat'; hb.type = 'button'; hb.onclick = () => dgSetView('heat'); cards.parentNode.insertBefore(hb, cards); }
+    if (tb && !tb.querySelector('.dgViews')){ const vw = el('div', 'dgViews'); tb.querySelectorAll('.dgViewBtn').forEach(b => vw.appendChild(b)); tb.appendChild(vw); }   // phones: views get their own swipe row
     if (count){ count.classList.add('dgCountApp'); main.appendChild(count); }
     const tape = $('dgModalTape'); if (tape) main.appendChild(tape);
     const kids = Array.from(box.children);
@@ -230,7 +291,9 @@
     kids.forEach(k => { if (k.parentNode === box && k !== tb && k !== chips && k !== brand && !k.classList.contains('dgClose') && !k.classList.contains('dgPopOut')) main.appendChild(k); });
     main.insertBefore(wrap, tape ? tape.nextSibling : (count ? count.nextSibling : main.firstChild));
     if (brand){ const b = el('div', 'appBrandRail'); b.appendChild(brand); rail.appendChild(b); }
+    railBar(rail, main);
     box.appendChild(rail); box.appendChild(main);
+    stockPicks(rail);
     dgSetView('heat');                                   // heatmap is the default view
   }
 

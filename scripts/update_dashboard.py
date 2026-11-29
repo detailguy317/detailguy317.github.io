@@ -60,8 +60,11 @@ if not done:
         m = re.search(r"Data For (\d+)/(\d+)/(\d+)", x)
         week = f"20{m.group(3)[-2:]}-{int(m.group(1)):02d}-{int(m.group(2)):02d}" if m else ""
         body = html.unescape(x)
-        g = re.search(r"Regular Gasoline.*?U\.S\.[ .\t]*([0-9]\.[0-9]{2,3})", body, re.S)
-        d = re.search(r"Diesel.*?U\.S\.[ .\t]*([0-9]\.[0-9]{2,3})", body, re.S)
+        # the feed reads like "U.S. Regular Gasoline Retail Price (Dollars per Gallon) ... 3.642 .. U.S." -
+        # take the first $x.xxx number after each label, whichever side of "U.S." it sits on
+        body = re.sub(r"<[^>]+>", " ", body)
+        g = re.search(r"Regular Gasoline[^$]{0,400}?\b([0-9]\.[0-9]{3})\b", body)
+        d = re.search(r"Diesel Fuel[^$]{0,400}?\b([0-9]\.[0-9]{3})\b", body) or re.search(r"Diesel[^$]{0,400}?\b([0-9]\.[0-9]{3})\b", body)
         if g: set_weekly("gas", week, float(g.group(1)))
         if d: set_weekly("diesel", week, float(d.group(1)))
         log.append(f"fuel: EIA RSS week {week} gas={g and g.group(1)} diesel={d and d.group(1)}")

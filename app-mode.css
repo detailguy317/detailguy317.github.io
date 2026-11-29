@@ -126,6 +126,8 @@ body.app #autoInfoModal .appRail .csBub{margin:0;width:100%;text-align:left;tran
 body.app #dgStockModal .appRail .dgToolbar{display:flex;flex-direction:column;align-items:stretch;gap:6px;margin:0;flex-wrap:nowrap}
 body.app #dgStockModal .appRail .dgToolbar input{width:100%;box-sizing:border-box;min-width:0}
 body.app #dgStockModal .appRail .dgToolbar button{width:100%;margin:0;text-align:left}
+body.app #dgStockModal .appRail .dgViews{display:flex;flex-direction:column;gap:6px}
+.railBar{display:none}
 body.app #dgStockModal .appRail .dgChips{display:flex;flex-direction:column;gap:4px;margin:0;overflow:visible;flex-wrap:nowrap;max-height:none}
 body.app #dgStockModal .appRail .dgChip{width:100%;box-sizing:border-box;text-align:left;margin:0}
 body.app #dgStockModal .appMain{display:flex;flex-direction:column;padding-bottom:20px}
@@ -186,6 +188,45 @@ body.app .stock-chart-popup{right:20px;top:calc(var(--appTop) + 10px)}
   body.app #racingModal .modal-content,body.app #autoInfoModal .modal-content,body.app #dgStockModal .dgModalWindow{flex-direction:column}
   .appRail{width:auto;flex-direction:row;overflow-x:auto;overflow-y:hidden;border-right:0;border-bottom:1px solid #2a1a10;padding:8px 10px;gap:10px;max-height:46vh;align-items:flex-start}
   .appRail>*{flex:none;max-width:82vw}
+  /* CarStuff + Stocks on phones: one row per group, each starting at the left edge (swipe a row to see more) */
+  body.app #autoInfoModal .appRail,body.app #dgStockModal .appRail{flex-direction:column;overflow:visible;max-height:none;gap:7px;padding:8px 10px 9px;align-items:stretch}
+  body.app #autoInfoModal .appRail>*,body.app #dgStockModal .appRail>*{max-width:none;width:100%;box-sizing:border-box}
+  body.app #autoInfoModal .appRail .appLab,body.app #dgStockModal .appRail .appLab{display:none}
+  body.app #autoInfoModal .appRail .csTabs,body.app #autoInfoModal .appRail .csBubRow,body.app #dgStockModal .appRail .dgViews,body.app #dgStockModal .appRail .dgChips{display:flex;flex-direction:row;flex-wrap:nowrap;overflow-x:auto;overflow-y:hidden;gap:6px;margin:0;scrollbar-width:none;-webkit-overflow-scrolling:touch;align-items:center}
+  body.app #autoInfoModal .appRail .csTabs::-webkit-scrollbar,body.app #autoInfoModal .appRail .csBubRow::-webkit-scrollbar,body.app #dgStockModal .appRail .dgViews::-webkit-scrollbar,body.app #dgStockModal .appRail .dgChips::-webkit-scrollbar{display:none}
+  body.app #autoInfoModal .appRail .csBubs{display:flex;flex-direction:column;gap:7px}
+  body.app #autoInfoModal .appRail .csTabs button{flex:none;padding:6px 11px!important;font-size:13px!important;line-height:1.15;min-height:0}
+  body.app #autoInfoModal .appRail .csTabs button small,body.app #autoInfoModal .appRail .csTabs button .sub{font-size:10.5px}
+  body.app #autoInfoModal .appRail .csBubRow .lab{flex:none;min-width:0;font-size:10px;color:#a89888}
+  body.app #autoInfoModal .appRail .csBub{flex:none;padding:5px 11px;font-size:12.5px}
+  body.app #dgStockModal .appRail .dgToolbar{width:100%!important;flex-direction:row;flex-wrap:wrap;align-items:center;gap:6px}
+  body.app #dgStockModal .appRail .dgToolbar input{flex:1 1 0;width:auto;min-width:0;padding:9px 12px;font-size:14px}
+  body.app #dgStockModal .appRail .dgToolbar>button{flex:none;width:auto;padding:9px 12px;font-size:12.5px}
+  body.app #dgStockModal .appRail .dgViews{flex-basis:100%}
+  body.app #dgStockModal .appRail .dgViews .dgViewBtn{flex:none;width:auto;white-space:nowrap;padding:7px 12px;font-size:12px;margin:0}
+  body.app #dgStockModal .appRail .dgChip{flex:none;padding:5px 11px;font-size:12px}
+  /* pick-list bubbles (Makers / Topics, View / Category): options stay tucked away until tapped */
+  .appRail .phPick{display:flex;gap:6px;flex-wrap:wrap;align-items:center}
+  .phPick .phBtn{flex:none;display:flex;align-items:center;gap:6px;padding:7px 13px;border-radius:20px;border:1px solid #ff6600;background:#161616;color:#ffe6cc;font-size:13px;font-weight:700;cursor:pointer;max-width:100%;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .phPick .phBtn span{color:#ff7f2a;font-size:11px}
+  .phPick .phBtn.set{background:#ff6600;color:#000}.phPick .phBtn.set span{color:#000}
+  .phPick .phBtn.open{box-shadow:0 0 0 2px rgba(255,102,0,.35)}
+  .phPick .phClear{flex:none;padding:7px 11px;border-radius:20px;border:1px solid #555;background:transparent;color:#ccc;font-size:12px;cursor:pointer}
+  body.app #autoInfoModal .appRail .phPick .phBtn,body.app #autoInfoModal .appRail .phPick .phClear{width:auto!important;margin:0!important;transform:none!important;min-height:0!important}
+  body.app #autoInfoModal .appRail .phPick .phBtn{padding:7px 13px!important;font-size:13px!important;border-radius:20px!important}
+  body.app #autoInfoModal .appRail .phPick .phBtn:not(.set){background:#161616!important;color:#ffe6cc!important}
+  body.app #autoInfoModal .appRail .phPick .phBtn.set{background:#ff6600!important;color:#000!important}
+  body.app #autoInfoModal .appRail .phPick .phClear{padding:7px 11px!important;font-size:12px!important;border-radius:20px!important;background:transparent!important;color:#ccc!important;border:1px solid #555!important;box-shadow:none!important}
+  body.app #autoInfoModal .appRail .csBubRow{display:none}
+  body.app #autoInfoModal .appRail.open-make .rowMake,body.app #autoInfoModal .appRail.open-topic .rowTopic{display:flex;flex-wrap:wrap;overflow:visible;padding:2px 0 4px}
+  body.app #autoInfoModal .appRail .csBubRow .lab{display:none}
+  body.app #dgStockModal .appRail .dgViews,body.app #dgStockModal .appRail .dgChips{display:none}
+  body.app #dgStockModal .appRail.open-view .dgViews,body.app #dgStockModal .appRail.open-cat .dgChips{display:flex;flex-wrap:wrap;overflow:visible;padding:2px 0 4px}
+  /* folded: just a slim bar */
+  .appRail .railBar{display:none}
+  .appRail.mini{padding:6px 10px}
+  .appRail.mini>*{display:none!important}
+  .appRail.mini>.railBar{display:flex!important;align-items:center;justify-content:space-between;width:100%;padding:8px 12px;border:1px solid #ff6600;border-radius:10px;background:#1a120c;color:#ffcf99;font-weight:700;font-size:13px;letter-spacing:.5px;cursor:pointer}
   .appRail .appBrandRail{display:none}
   .rcRail{flex-direction:row}.rcRail button{width:210px;flex:none}
   #racingModal .appRail .appLab{display:none}
@@ -213,3 +254,5 @@ body.app .stock-chart-popup{right:20px;top:calc(var(--appTop) + 10px)}
   body.app #racingModal .weekend tr{padding:10px 2px;border-bottom:1px solid #2a2a2a}
   body.app #racingModal .weekend td{border:0!important;padding:2px 0!important;overflow-wrap:anywhere}
 }
+.appRail>.railBar{display:none!important}
+.phPick{display:none}

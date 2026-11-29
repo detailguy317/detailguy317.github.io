@@ -43,6 +43,9 @@ def nice(h):
 market_day = NOW.astimezone(MT).weekday() < 5
 CHECKS = [  # (label, file, max hours before it's "stale", note)
     ("Headlines", "data/news.js", 6, "update-feeds robot"),
+    ("Dashboard (gas, markets)", "data/dashboard.js", 6, "update-feeds robot"),
+    ("Today in Car History", "data/onthisday.js", 26, "update-feeds robot"),
+    ("Race schedule", "data/schedule-auto.js", 8, "update-series robot"),
     ("Racing HQ standings + news", "data/series-live.js", 8, "update-series robot"),
     ("F1 standings", "data/series-auto.js", 8, "update-feeds robot"),
     ("Race videos", "data/racing-auto.js", 24 * 2, "update-videos robot - needs YOUTUBE_API_KEY secret"),
@@ -59,7 +62,7 @@ for label, f, mx, note in CHECKS:
     if not ok: problems.append(f"{label} ({nice(h)}) - check the **Actions** tab for a red ❌ run, open it, read the last lines")
 live = load("data/series-live.js") or {}
 fails = (live.get("stats") or {}).get("failed") or []
-if fails:
+if fails and MODE == "weekly":   # cards keep their last good info, so this is a Sunday note, not a daily alarm
     problems.append(f"Series robot couldn't read: {', '.join(fails[:12])}{' ...' if len(fails) > 12 else ''} (those cards keep their last good info - ask Claude to fix the Wikipedia title if it stays broken)")
 
 # ---------------- racing recap ----------------
@@ -158,7 +161,7 @@ if MODE == "daily":
         print("daily: all good, nothing to post"); sys.exit(0)
     title = f"⚠️ DG317 heads-up {date}: a robot needs a look"
     body = "Something on the site hasn't updated on schedule:\n\n" + "\n".join("- " + p for p in problems) + \
-           "\n\nUsually it fixes itself on the next run. If this shows up 2 days in a row, paste the red ❌ run's last lines to Claude."
+           "\n\n🩺 The Robot Doctor (checks every 3 hours) already tried re-running it, so this one needs a person. Actions tab → open the robot's newest red ❌ run → copy the last lines → paste them to Claude."
 else:
     title = f"🔧 DG317 Garage Report - {date}"
     parts = [f"**{'✅ Site is running well.' if not problems else '⚠️ ' + str(len(problems)) + ' thing(s) need a look.'}**", ""]
@@ -170,7 +173,7 @@ else:
     if link_line: parts += ["### Link check", link_line] + dead + [""]
     parts += ["### Reminders"] + ["- " + r for r in reminders] + [""]
     parts += ["### Ideas to make the site better"] + ["- " + i for i in ideas] + [""]
-    parts += ["### Robot health", "| | Data | Last update | Robot |", "|---|---|---|---|"] + health
+    parts += ["### Robot health", "| | Data | Last update | Robot |", "|---|---|---|---|"] + health + ["", "_🩺 Robot Doctor checks every 3 hours and re-runs any robot that falls behind - you only hear about it if the retry fails._"]
     parts += ["", "_Auto-written every Sunday by `scripts/garage_report.py`. Don't close this one - it updates itself._"]
     body = "\n".join(parts)
 

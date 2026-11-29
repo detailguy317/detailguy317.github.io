@@ -9,8 +9,21 @@ The Sunday **Garage Report** (emailed to you) always shows the next unchecked it
 
 ## 🆕 NOV 28 (LATE) - Intro, Racing phone fix, safer AI answers
 - [x] DG face intro (lightning, once a day per visitor) - `intro.js` + `index.html` uploaded. Replay it any time: `detailguy317.com/?intro=1`
-- [ ] **Racing phone wiggle fix:** unzip **DG317-nov28-racing-wiggle-fix.zip** → upload `app-mode.js` + `app-mode.css` → Commit. On your phone, Racing should no longer slide side to side, and the schedule stacks one race per block.
-- [ ] **Teen-safe AI answers (shop class):** Cloudflare → Workers & Pages → **dg317-ask** → **Edit code** → select all + delete → paste ALL of `worker/ask-dg317-worker.js` from **DG317-nov28-ai-update.zip** → **Deploy**. Also upload that zip's `worker/ask-dg317-worker.js` + `OWNER_TODO.md` to GitHub so the copies match. Test: ask "how do I change my brake pads" → the answer should mention jack stands.
+- [x] **Racing phone wiggle fix:** unzip **DG317-nov28-racing-wiggle-fix.zip** → upload `app-mode.js` + `app-mode.css` → Commit. On your phone, Racing should no longer slide side to side, and the schedule stacks one race per block.
+- [x] **Teen-safe AI answers (shop class):** Cloudflare → Workers & Pages → **dg317-ask** → **Edit code** → select all + delete → paste ALL of `worker/ask-dg317-worker.js` from **DG317-nov28-ai-update.zip** → **Deploy**. Also upload that zip's `worker/ask-dg317-worker.js` + `OWNER_TODO.md` to GitHub so the copies match. Test: ask "how do I change my brake pads" → the answer should mention jack stands.
+
+### Nov 29 - phone dashboard, gas/diesel prices, Robot Doctor, SuperView (about 10 min)
+- Phone dashboard: Next Race + Live Now are one card at the top (a race that's LIVE right now always wins, biggest series first - F1, NASCAR, IndyCar, MotoGP...), then Weather → Traffic → Market Mechanics → Markets → the rest. Laptop/PC dashboard layout unchanged (it just picks the right race now too).
+- Gas + diesel: fixed the robot that reads EIA's weekly prices (it was looking on the wrong side of "U.S."). Shows up after the next update-feeds run (every ~2 hrs) - or Actions → update-feeds → Run workflow.
+- CarStuff + Stocks on phones: tidy pick-list bubbles - CarStuff: Show tabs, then **🚗 Makers ▾** and **🏷️ Topics ▾** (tap → options open; pick Ford → they fold away and the bubble says Ford; ✕ Clear goes back to all). Stocks: search + CHART, then **👁 View ▾** and **🏷️ Category ▾**. The menu folds into a slim "☰ Search & filters" bar when you scroll down and comes back at the top or when tapped. Laptop unchanged.
+- beehiiv sign-up form (dark, stacked, orange "Join For Free") is wired into the dashboard's Market Mechanics card (form ID `6b5198f3-...` in `newsletterForm`). If an ad blocker stops it, the old box shows instead. ✅ Nov 29
+- [ ] Unzip **DG317-nov29-final.zip** (has everything from today - skip the earlier Nov 29 zips) → **Add file → Upload files** → drag in `index.html`, `app-mode.js`, `app-mode.css`, `OWNER_TODO.md`, the `data` folder and the `scripts` folder → **Commit changes**.
+- [ ] The workflow file has to be made by hand (the uploader skips `.github`): repo page → **Add file → Create new file** → name it exactly `.github/workflows/robot-doctor.yml` → paste in the `robot-doctor.yml` from the zip → **Commit changes**.
+- [ ] **Actions → robot-doctor → Run workflow** once → green ✅. Open the run → "Check freshness" step shows OK/STALE for every robot.
+- What it does: every 3 hours it checks how fresh each robot's data is. If one fell behind, it re-runs that robot for you. You only get the 6pm ⚠️ heads-up if the retry didn't fix it.
+- The daily heads-up no longer fires just because some series standings couldn't be read (those cards keep their last good info). That list shows in the Sunday report instead.
+- [ ] **Later (ask Claude):** fix the series robot so it reads standings for the ~18 series it misses (NHRA, Formula E, Supercars, BTCC, DTM, Super GT, etc.).
+- Supercars schedule rows now link to **SuperView** (supercars.com/superview, the paid international stream).
 
 ### 🔑 Keys that expire (renew a week early)
 | What | Where it lives | Expires | To renew |
@@ -61,9 +74,9 @@ Do STEP 1 below first and make sure the site looks right. Then:
 - [x] **Actions → update-feeds → Run workflow** once. In a minute or two the Dashboard's gas, diesel, crude and newest issue fill in.
 
 ### R. Make the email box sign people up automatically (5 min)
-- [ ] beehiiv → **Grow → Subscribe forms → New** → pick **Embedded**. Keep it to just the email box + button (no title). Colors: background black/transparent, button #FF6600. **Publish**.
-- [ ] Click **Get embed code**. Copy only the web address inside `src="...."` (it starts with https://).
-- [ ] GitHub → index.html → pencil ✏️ → find `newsletterForm: ""` → paste it between the quotes → **Commit changes**. Until then the box opens your sign-up page with their email filled in.
+- [x] beehiiv → **Grow → Subscribe forms → New** → pick **Embedded**. Keep it to just the email box + button (no title). Colors: background black/transparent, button #FF6600. **Publish**.
+- [x] Click **Get embed code**. Copy only the web address inside `src="...."` (it starts with https://).
+- [x] GitHub → index.html → pencil ✏️ → find `newsletterForm: ""` → paste it between the quotes → **Commit changes**. Until then the box opens your sign-up page with their email filled in.
 
 ### S. Little extras (optional, any time)
 - [ ] **Follow DG317 buttons:** in index.html find `socials:` and paste your YouTube and X links (DG317 accounts only). Blank ones show as grey "soon".

@@ -1378,9 +1378,10 @@ const DG_CONFIG = {
   // News reader-board speed in pixels per second. Lower = slower (40 slow, 60 normal, 90 fast).
   tickerSpeed: 60,
   newsletterUrl: "https://themarketmechanics.beehiiv.com/",
-  // Dashboard email box = real beehiiv sign-up. beehiiv -> Grow -> Subscribe forms -> make an "embedded" form -> copy the
-  // address inside src="..." of the code it gives you and paste it here. Blank = the box opens your sign-up page instead.
-  newsletterForm: "",
+  // Dashboard email box = real beehiiv sign-up form (made Nov 29: dark, orange "Join For Free" button, stacked).
+  // Paste EITHER the form ID from beehiiv's embed code (data-beehiiv-form="...") OR an older embeds.beehiiv.com address.
+  // Blank = the box opens your sign-up page instead.
+  newsletterForm: "6b5198f3-ae19-47f9-ada5-cf46f21c61a0",
   newsletterFormHeight: 60,
   // EV charger finder (U.S. DOE). "DEMO_KEY" works (about 30 looks an hour per visitor). Free own key: developer.nrel.gov/signup
   nrelKey: "DEMO_KEY",
@@ -2147,7 +2148,7 @@ function rcScheduleRows(){
   return mine.concat(auto.map(r=>{ const m=meta.find(x=>x.id===r.sid)||{};
     const day=r.start===r.end?`${wd(r.end)} ${md(r.end)}`:`${wd(r.start)}-${wd(r.end)} ${md(r.start)}-${r.start.slice(5,7)===r.end.slice(5,7)?(+r.end.slice(8)):md(r.end)}`;
     const time=r.exact&&r.race_utc?`Race ${rcMT(r.race_utc)} MT${r.extra?' · '+r.extra:''}`:'Times on the series site';
-    return {day,series:r.series,event:r.event,time,watch:m.watch||'Series site',url:m.site||r.src||''}; }));
+    return {day,series:r.series,event:r.event,time,watch:m.watch||'Series site',url:m.watchUrl||m.site||r.src||''}; }));
 }
 /* race buttons: yours from admin.html, or (if you leave them blank) made by the robot from the next race on the schedule */
 function rcButtons(){
@@ -2412,6 +2413,8 @@ body.dashOpen #dgDash{display:block}
 .t-race{grid-column:3;grid-row:1;background:linear-gradient(160deg,#2a160a,rgba(14,14,14,.94));gap:2px}
 .t-race .ev{font-size:15px;font-weight:700;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .t-race .cd{font-size:21px;font-weight:800;color:#ffe6cc;letter-spacing:1px}
+.t-race .dtv{display:none;font-size:12.5px;color:#ddd;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}#dgDash .t-race .dtv a{all:unset;color:#ffcf99;cursor:pointer;text-decoration:underline}
+#dRaceLive{display:none}
 .t-top{grid-column:3;grid-row:2;gap:3px}
 .t-top .ln{font-size:12px;border:0;padding:0}.t-top .ln:before{content:"⚡ ";color:#ff7f2a}
 .t-mm{grid-column:4;grid-row:1/span 2;gap:8px}
@@ -2482,6 +2485,15 @@ body.dashOpen #dgFollow{display:flex}
   #dgDash .grid{grid-template-columns:1fr;grid-template-rows:none;grid-auto-rows:auto}
   #dgDash .grid>.dt{grid-column:1!important;grid-row:auto!important}
   .t-mk{height:330px}.t-wx{height:330px}.t-mm{height:420px}.t-pie{height:200px}.t-tr{height:300px}
+  /* phone order: race (with live streams) > weather > traffic > newsletter > markets > the rest */
+  #dgDash .grid>.dt{order:9}
+  #dgDash .grid>.t-race{order:1}#dgDash .grid>.t-wx{order:2}#dgDash .grid>.t-tr{order:3}#dgDash .grid>.t-mm{order:4}#dgDash .grid>.t-mk{order:5}
+  #dgDash .grid>.t-live{display:none}
+  #dgDash .t-race .dtv{display:block}
+  #dRaceLive{display:flex;flex-direction:column;gap:4px;margin-top:6px}
+  #dRaceLive .lh{font-size:11px;color:#f87171;font-weight:800;letter-spacing:1px;text-transform:uppercase}
+  #dRaceLive .ln{cursor:pointer;font-size:12.5px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .t-race.isLive{border-color:#d32f2f!important;box-shadow:0 0 14px rgba(211,47,47,.45)}
   #dgFollow{left:0;right:0;bottom:0;height:84px;padding:0 84px 0 10px;justify-content:flex-start;flex-wrap:wrap;align-content:center;background:rgba(5,6,8,.96);border-top:1px solid rgba(255,102,0,.4)}
   body.v3{padding-bottom:70px}
   #dgFollow button{padding:8px 16px;font-size:13px}
@@ -2502,7 +2514,7 @@ body.dashOpen #dgFollow{display:flex}
       <div class="row"><input id="dZip" inputmode="numeric" maxlength="5" placeholder="Your ZIP" aria-label="ZIP code for the forecast" onkeydown="if(event.key==='Enter')dWx()"><button class="btn" onclick="dWx()">Forecast</button></div>
       <div class="fc" id="dFc"></div><div class="tipline" id="dWxTip"></div>
     </div>
-    <div class="dt t-race" style="animation-delay:.12s"><div class="h"><b>🏁 Next Race</b><small>countdown</small></div><div id="dRace"></div><button class="go" onclick="dashGo('racingModal')">▶ Watch in the Race Center</button></div>
+    <div class="dt t-race" style="animation-delay:.12s"><div class="h"><b>🏁 Next Race</b><small>countdown</small></div><div id="dRace"></div><div id="dRaceLive"></div><button class="go" onclick="dashGo('racingModal')">▶ Watch in the Race Center</button></div>
     <div class="dt t-top" style="animation-delay:.18s"><div class="h"><b>📰 Top 5</b><button class="go" style="font-size:11px" onclick="dashGo('autoInfoModal')">All news in CarStuff →</button></div><div id="dTop" style="display:flex;flex-direction:column;gap:3px"></div></div>
     <div class="dt t-mm" style="animation-delay:.24s">
       <div class="h"><b>📧 Market Mechanics</b><small id="dMmWhen">this week</small></div>
@@ -2657,8 +2669,11 @@ function dashBuild(){
   document.getElementById('dMmNo').textContent=[N.issue?'No. '+N.issue:'',N.date?dFmtDate(N.date):''].filter(Boolean).join(' · ');
   if(N.date){ const days=(Date.now()-new Date(N.date+'T12:00:00'))/864e5; document.getElementById('dMmWhen').textContent=days<7.5?'this week':'latest issue'; }
   const form=document.getElementById('dMmForm');
-  if(DG_CONFIG.newsletterForm){ form.innerHTML=`<iframe src="${dEsc(DG_CONFIG.newsletterForm)}" title="Subscribe to The Market Mechanics" scrolling="no" style="height:${+DG_CONFIG.newsletterFormHeight||60}px"></iframe>`; }
-  else form.innerHTML=`<div class="row"><input id="dMmEmail" type="email" placeholder="your@email.com" aria-label="Your email" onkeydown="if(event.key==='Enter')dMmSub()"><button class="btn" onclick="dMmSub()">Free (for now)</button></div>`;
+  const nf=String(DG_CONFIG.newsletterForm||'').trim();
+  if(/^[0-9a-f-]{36}$/i.test(nf)){   // beehiiv's new script form - add it once (the dashboard can open many times)
+    if(form.dataset.bh!==nf){ form.dataset.bh=nf; form.innerHTML=''; const sc=document.createElement('script'); sc.async=true; sc.src='https://subscribe-forms.beehiiv.com/v3/loader.js'; sc.setAttribute('data-beehiiv-form',nf); sc.onerror=()=>{ form.dataset.bh=''; form.innerHTML=dMmFallback(); }; form.appendChild(sc); } }
+  else if(nf){ form.innerHTML=`<iframe src="${dEsc(nf)}" title="Subscribe to The Market Mechanics" scrolling="no" style="height:${+DG_CONFIG.newsletterFormHeight||60}px"></iframe>`; }
+  else form.innerHTML=dMmFallback();
   // pie, history, tip, recalls, auctions, top 5, follow
   dPie(); dHist(); dRecalls(); dAuctions(); dTop(); dFollow();
   document.getElementById('dTip').textContent=DASH_TIPS[Math.floor((Date.now()-new Date().getTimezoneOffset()*6e4)/864e5)%DASH_TIPS.length];
@@ -2666,6 +2681,7 @@ function dashBuild(){
   const C=DG_CONFIG.trafficCity||{name:'Detroit',lat:42.3314,lon:-83.0458};
   dTrSet(C.lat,C.lon,C.name);
 }
+function dMmFallback(){ return `<div class="row"><input id="dMmEmail" type="email" placeholder="your@email.com" aria-label="Your email" onkeydown="if(event.key==='Enter')dMmSub()"><button class="btn" onclick="dMmSub()">Free (for now)</button></div>`; }
 function dashTick(){ dRace(); dLive(); }
 /* ---- weather: free NWS (no key) + ZIP lookup ---- */
 function dWxTipDefault(){ const m=new Date().getMonth(); document.getElementById('dWxTip').textContent=(m>=10||m<=2)?'🔋 Cold mornings are hard on weak batteries - enter your ZIP for tonight\'s low':'🌡 Enter your ZIP for your local forecast + radar'; }
@@ -2691,20 +2707,43 @@ async function dWx(quiet){
   }catch(e){ fc.innerHTML='Forecast not available right now - <a href="https://www.weather.gov/" target="_blank" rel="noopener" style="color:#ff7f2a">weather.gov</a>'; }
 }
 /* ---- next race (schedule robot + manual rows) ---- */
+/* bigger number = bigger race. A race that's live right now always beats one that's just "this weekend". */
+const D_BIG={f1:100,nascar:95,indycar:90,motogp:86,wec:85,imsa:84,nhra:75,supercars:72,fe:70,wsbk:68,wrc:68,nos:66,trucks:64,f2:60,indynxt:58,sx:58,promx:56,btcc:55,dtm:55,supergt:54,gtwc:54,macau:54,dakar:60};
+function dRacePick(){
+  const now=Date.now(); const rows=((window.DG_SCHEDULE||{}).rows||[]).map(r=>{
+    const t=r.race_utc?Date.parse(r.race_utc):Date.parse((r.end||r.start)+'T23:59:00'); const s=r.race_utc?t:Date.parse(r.start+'T08:00:00');
+    const live=r.race_utc?(now>=t-10*6e4&&now<t+3*3600e3):(now>=s&&now<=t);
+    return {r,t,s,live,exact:!!r.race_utc,big:D_BIG[r.sid]||40}; }).filter(x=>x.t&&x.t>now-3*3600e3);
+  if(!rows.length) return null;
+  const liveExact=rows.filter(x=>x.live&&x.exact).sort((a,b)=>b.big-a.big);
+  if(liveExact.length) return liveExact[0];                       // e.g. F1 green flag right now
+  const soon=rows.filter(x=>x.live||(x.exact?x.t:x.s)-now<72*3600e3);   // on now (multi-day) or within 3 days
+  if(soon.length) return soon.sort((a,b)=>b.big-a.big||(a.exact?a.t:a.s)-(b.exact?b.t:b.s))[0];
+  return rows.sort((a,b)=>a.s-b.s)[0];
+}
 function dRace(){
   const el=document.getElementById('dRace'); if(!el) return;
-  const now=Date.now(); const rows=((window.DG_SCHEDULE||{}).rows||[]).map(r=>{
-    const t=r.race_utc?Date.parse(r.race_utc):Date.parse((r.end||r.start)+'T23:59:00'); const s=r.race_utc?t:Date.parse(r.start+'T08:00:00'); return {r,t,s}; })
-    .filter(x=>x.t&&x.t>now-3*3600e3).sort((a,b)=>a.s-b.s);
-  const x=rows[0]; if(!x){ el.innerHTML='<span class="ev">Off-season</span><span style="font-size:12.5px;color:#ddd">Replays are playing in the Race Center</span>'; return; }
-  const r=x.r, live=r.race_utc?(now>=x.t&&now<x.t+3*3600e3):(now>=x.s&&now<=x.t);
+  const now=Date.now(), x=dRacePick();
+  if(!x){ el.innerHTML='<span class="ev">Off-season</span><span style="font-size:12.5px;color:#ddd">Replays are playing in the Race Center</span>'; dRaceLive(null); return; }
+  const r=x.r, live=x.live;
   let when, cd;
   if(r.race_utc){ when=new Date(x.t).toLocaleString('en-US',{weekday:'short',hour:'numeric',minute:'2-digit'}); }
   else when=dFmtDate(r.start,{weekday:'short',month:'short',day:'numeric'})+(r.end&&r.end!==r.start?' - '+dFmtDate(r.end,{month:'short',day:'numeric'}):'');
   const ms=(r.race_utc?x.t:x.s)-now;
-  if(live) cd='<span style="color:#f87171">● ON NOW</span>';
+  if(live) cd=r.race_utc?'<span style="color:#f87171">● LIVE NOW</span>':'<span style="color:#f87171">● THIS WEEKEND</span>';
   else { const d=Math.floor(ms/864e5), h=Math.floor(ms%864e5/36e5), m=Math.floor(ms%36e5/6e4); cd=(d?d+'d ':'')+h+'h '+String(m).padStart(2,'0')+'m'; }
-  el.innerHTML=`<div class="ev">${dEsc(r.series)} · ${dEsc(r.event)}</div><div style="font-size:12.5px;color:#ddd">${dEsc(when)}${r.extra?' · '+dEsc(r.extra):''}</div><div class="cd">${cd}</div>`;
+  const meta=(((window.DG_SERIES||{}).series)||[]).find(s=>s.id===r.sid)||{}, wurl=meta.watchUrl||meta.site||r.src||'';
+  const tv=meta.watch?`<div class="dtv">📺 ${wurl?`<a href="${dEsc(wurl)}" target="_blank" rel="noopener">${dEsc(meta.watch)}</a>`:dEsc(meta.watch)}</div>`:'';
+  el.innerHTML=`<div class="ev">${dEsc(r.series)} · ${dEsc(r.event)}</div><div style="font-size:12.5px;color:#ddd">${live?'Started '+dEsc(when):dEsc(when)}${r.extra&&!live?' · '+dEsc(r.extra):''}</div><div class="cd">${cd}</div>${tv}`;
+  const card=el.closest('.dt'); if(card){ card.classList.toggle('isLive',!!(live&&r.race_utc)); const b=card.querySelector('.h b'); if(b) b.textContent=live&&r.race_utc?'🔴 Live Race':'🏁 Next Race'; const sm=card.querySelector('.h small'); if(sm) sm.textContent=live?'on now':'countdown'; }
+  dRaceLive(x);
+}
+/* phones: the robot's live streams ride inside the race card (the separate Live Now card is hidden there) */
+function dRaceLive(){
+  const box=document.getElementById('dRaceLive'); if(!box) return;
+  const A=window.DG_RACING_AUTO||{}; const seen={};
+  const L=(A.live||[]).filter(v=>v&&v.trusted&&v.embed!==false&&v.kind==='live'&&!seen[v.id]&&(seen[v.id]=1)).sort((a,b)=>(+b.viewers||0)-(+a.viewers||0));
+  box.innerHTML=L.length?'<div class="lh">Streaming free right now</div>'+L.slice(0,3).map(v=>`<div class="ln" onclick="dPlay('${dEsc(v.id)}')" title="${dEsc(v.title)}">🔴 <b>${dEsc(v.channel||'')}</b> · ${dEsc(v.title)}</div>`).join(''):'';
 }
 /* ---- live now (video robot) ---- */
 function dLive(){
