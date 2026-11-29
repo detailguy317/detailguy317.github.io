@@ -5,13 +5,34 @@
                       Generate -> Repository access: ONLY detailguy317.github.io -> Permissions: Contents = Read and write.
      ADMIN_PASSWORD = any long password you make up (you type it once into admin.html on your computer/phone).
    Copy the worker's URL (like https://dg317-golive.yourname.workers.dev) into admin.html -> GO LIVE settings.
-   It can ONLY change data/live-content.js, and only with your password. */
+   It can ONLY change data/live-content.js, and only with your password.
+
+   ALARM CLOCK (added Nov 29): GitHub's own timers often run hours late, so this worker also wakes the
+   video robot every 30 minutes (and the Robot Doctor every 3 hours). To turn it on:
+     1. GitHub token above -> edit it -> Permissions -> also set  Actions = Read and write  -> Update.
+     2. Cloudflare -> this worker -> Settings -> Trigger Events (Triggers) -> Add -> Cron Triggers -> type:  0,30 * * * *  (= every 30 minutes) -> Add.
+   Nothing else to set - it uses the same GITHUB_TOKEN. */
 const REPO = "detailguy317/detailguy317.github.io";
 const FILE = "data/live-content.js";
 const BRANCH = "main";
 const ALLOWED = ["https://detailguy317.com", "https://www.detailguy317.com", "https://detailguy317.github.io"];
 
+// which robots the alarm clock wakes, and how often (minutes)
+const WAKE = [ { wf: "update-videos.yml", every: 30 }, { wf: "robot-doctor.yml", every: 180 } ];
+
 export default {
+  async scheduled(event, env, ctx) {
+    if (!env.GITHUB_TOKEN) return;
+    const t = new Date(event.scheduledTime || Date.now()), mins = t.getUTCHours() * 60 + t.getUTCMinutes();
+    for (const w of WAKE) {
+      if (Math.floor(mins / 30) % (w.every / 30) !== 0) continue;
+      ctx.waitUntil(fetch("https://api.github.com/repos/" + REPO + "/actions/workflows/" + w.wf + "/dispatches", {
+        method: "POST", body: JSON.stringify({ ref: BRANCH }),
+        headers: { "Authorization": "Bearer " + env.GITHUB_TOKEN, "Accept": "application/vnd.github+json",
+                   "User-Agent": "dg317-golive", "X-GitHub-Api-Version": "2022-11-28", "Content-Type": "application/json" }
+      }).then(r => console.log(w.wf, r.status)).catch(e => console.log(w.wf, "failed", String(e))));
+    }
+  },
   async fetch(req, env) {
     const origin = req.headers.get("Origin") || "";
     const cors = { "Access-Control-Allow-Origin": ALLOWED.includes(origin) ? origin : ALLOWED[0],

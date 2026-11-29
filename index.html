@@ -2119,7 +2119,8 @@ function buildRacing(keepList){
   // buttons, timing, lists
   const tim=(L.buttons||[]).find(b=>b.style==='tracking');
   document.getElementById('raceButtons').innerHTML=rcButtons().map(b=>`<button class="brown-btn" onclick="openLink('${esc(b.url)}')">${esc(b.label)}</button>`).join('')
-    +`<button class="brown-btn" onclick="document.getElementById('rcWeekend').scrollIntoView({behavior:'smooth'})">📅 SCHEDULE</button>`;
+    +(()=>{ const n=(rcButtons()._next); const lbl=n?`📅 NEXT: ${n.series} · ${n.event.split(' · ')[0]}${n.race_utc?' · '+rcMT(n.race_utc)+' MT':''}`:'📅 SCHEDULE';
+      return `<button class="brown-btn" onclick="document.getElementById('rcWeekend').scrollIntoView({behavior:'smooth'})">${esc(lbl)}</button>`; })();
   rcTimingRender();
   document.getElementById('weekendTable').innerHTML=rcScheduleRows().map(w=>`<tr><td>${esc(w.day)}</td><td><b>${esc(w.series)}</b><br><span style="color:#aaa">${esc(w.event)}</span></td><td class="t">${esc(w.time)}</td><td>${w.url?`<a href="${esc(w.url)}" target="_blank" rel="noopener">${esc(w.watch||'Info')}</a>`:esc(w.watch)}</td></tr>`).join('')||'<tr><td>No races on the calendar right now - the schedule robot checks every few hours.</td></tr>';
   document.getElementById('liveChips').innerHTML=(L.channels||[]).map(h=>`<a class="chip" href="https://www.youtube.com/${esc(h)}/live" target="_blank" rel="noopener">🔴 ${esc(h.replace('@',''))}</a>`).join('');
@@ -2154,12 +2155,32 @@ function rcScheduleRows(){
 function rcButtons(){
   const L=window.DG_LIVE||{}; const mine=(L.buttons||[]).filter(b=>b.label&&b.url); if(mine.length) return mine;
   const S=((window.DG_SCHEDULE||{}).rows)||[], meta=((window.DG_SERIES||{}).series)||[], now=Date.now();
-  const today=new Date().toLocaleDateString('en-CA',{timeZone:'America/Denver'});
+  const today=new Date().toLocaleDateString('en-CA',{timeZone:'America/Denver'}), mtDay=t=>new Date(t).toLocaleDateString('en-CA',{timeZone:'America/Denver'});
+  const done=rcJustFinished();
+  if(done){   // race over today: show the winner (when the results robot has it), standings, then next race
+    const r=done.r, m=meta.find(x=>x.id===r.sid)||{}, nx=S.find(x=>x!==r&&(x.race_utc?Date.parse(x.race_utc)>now:x.start>today));   // next race that hasn't started yet
+    const out=[{label:done.win?`🏆 ${r.series} · ${r.event}: ${done.win} WINS`:`🏁 ${r.series} · ${r.event}: FINISHED · RESULTS`,url:done.url||r.src||m.site||'#',style:'main'}];
+    if(m.standings) out.push({label:'📋 '+r.series.toUpperCase()+' STANDINGS',url:m.standings,style:'tracking'});
+    out._next=nx; return out;
+  }
   const nx=S.find(r=>r.exact&&r.race_utc&&Date.parse(r.race_utc)>now-3*3600e3)||S.find(r=>r.end>=today); if(!nx) return [];
-  const m=meta.find(x=>x.id===nx.sid)||{};
-  const out=[{label:`🏁 NEXT: ${nx.series} · ${nx.event.split(' · ')[0]}${nx.race_utc?' · '+rcMT(nx.race_utc)+' MT':''}`,url:m.site||nx.src||'#',style:'main'}];
-  const lt=RC_LIVETIMING[nx.sid]; if(lt) out.push({label:'⏱ '+lt[0].toUpperCase(),url:lt[1],style:'tracking'}); else if(m.standings) out.push({label:'📋 '+nx.series.toUpperCase()+' STANDINGS',url:m.standings,style:'tracking'});
+  const m=meta.find(x=>x.id===nx.sid)||{}, t=nx.race_utc?Date.parse(nx.race_utc):0, live=t&&now>=t-10*6e4&&now<t+3*3600e3;
+  const out=[{label:`${live?'🔴 LIVE':'🏁 NEXT'}: ${nx.series} · ${nx.event.split(' · ')[0]}${nx.race_utc&&!live?' · '+rcMT(nx.race_utc)+' MT':''}`,url:m.watchUrl||m.site||nx.src||'#',style:'main'}];
+  const lt=RC_LIVETIMING[nx.sid];
+  if(lt&&live) out.push({label:'⏱ '+lt[0].toUpperCase(),url:lt[1],style:'tracking'});           // live timing only while it's actually on
+  else if(m.standings) out.push({label:'📋 '+nx.series.toUpperCase()+' STANDINGS',url:m.standings,style:'tracking'});
   return out;
+}
+/* a timed race that ended earlier today (Mountain time) - winner from the results robot when it has it (F1 for now) */
+function rcJustFinished(){
+  const S=((window.DG_SCHEDULE||{}).rows)||[], now=Date.now(), today=new Date().toLocaleDateString('en-CA',{timeZone:'America/Denver'});
+  const F=((window.DG_SERIES_AUTO||{}).f1||{}).last||null;
+  const c=S.filter(r=>r.exact&&r.race_utc).map(r=>({r,t:Date.parse(r.race_utc)}))
+    .filter(x=>new Date(x.t).toLocaleDateString('en-CA',{timeZone:'America/Denver'})===today&&now>x.t)
+    .map(x=>{ const res=x.r.sid==='f1'&&F&&F.date===x.r.race_utc.slice(0,10)?F:null;
+      return {...x,win:res&&res.winner,url:res&&res.url,over:(!!res&&now>x.t+60*6e4)||now>x.t+3*3600e3}; })
+    .filter(x=>x.over).sort((a,b)=>b.t-a.t);
+  return c[0]||null;
 }
 function rcIn(t){ const m=Math.round((t-Date.now())/6e4); if(m<=0) return 'a few minutes'; if(m<60) return m+' min'; const h=Math.round(m/60); return h<36?h+'h':Math.round(h/24)+' days'; }
 /* while the racing window is open, re-check the robot's file every 5 minutes so new live streams appear without a refresh */
@@ -2378,8 +2399,11 @@ body.dashOpen .icon.joinBub{display:flex!important;background:linear-gradient(14
 body.dashOpen #dgDash{display:block}
 #dgDash .dz{zoom:var(--dz,1);display:flex;flex-direction:column}
 #dgDash .dTitle{position:relative;display:flex;justify-content:center;align-items:center;height:52px;flex:0 0 auto}
-#dgDash .dTitle:before{content:"";position:absolute;left:22px;right:22px;top:50%;height:2px;background:linear-gradient(90deg,rgba(255,102,0,0),#ff6600,rgba(255,102,0,0))}
-#dgDash .dTitle .bk{position:relative;background:#0a0b0d;padding:0 30px}
+/* orange line on each side of the title - no dark box behind the words */
+#dgDash .dTitle:before,#dgDash .dTitle:after{content:"";flex:1;height:2px;min-width:20px}
+#dgDash .dTitle:before{margin-left:22px;background:linear-gradient(90deg,rgba(255,102,0,0),#ff6600)}
+#dgDash .dTitle:after{margin-right:22px;background:linear-gradient(90deg,#ff6600,rgba(255,102,0,0))}
+#dgDash .dTitle .bk{position:relative;background:transparent;padding:0 22px}
 #dgDash .dTitle span{font-size:24px;font-weight:800;letter-spacing:6px;background-image:linear-gradient(90deg,#ff3b00,#ff6600,#ff7f2a,#ffe6cc,#ff7f2a,#ff6600,#ff3b00);background-size:200% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:dgShim 3s ease-in-out infinite}
 #dgDash .fuel{flex:0 0 auto;display:flex;flex-wrap:wrap;justify-content:center;gap:6px 28px;align-items:baseline;font-size:15px;font-weight:800;margin:0 22px 12px;padding:7px 0;border-top:1px solid rgba(255,102,0,.35);border-bottom:1px solid rgba(255,102,0,.35)}
 #dgDash .fuel>span{animation:dgPulse 7s ease-in-out infinite}
@@ -2415,10 +2439,13 @@ body.dashOpen #dgDash{display:block}
 .t-race .cd{font-size:21px;font-weight:800;color:#ffe6cc;letter-spacing:1px}
 .t-race .dtv{display:none;font-size:12.5px;color:#ddd;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}#dgDash .t-race .dtv a{all:unset;color:#ffcf99;cursor:pointer;text-decoration:underline}
 #dRaceLive{display:none}
+#dMmForm{width:100%}#dMmForm iframe,#dMmForm form,#dMmForm>div{width:100%!important;max-width:100%!important;min-width:0!important}
 .t-top{grid-column:3;grid-row:2;gap:3px}
 .t-top .ln{font-size:12px;border:0;padding:0}.t-top .ln:before{content:"⚡ ";color:#ff7f2a}
 .t-mm{grid-column:4;grid-row:1/span 2;gap:8px}
 .t-mm img{width:100%;flex:1;min-height:0;object-fit:cover;border-radius:9px;border:1px solid #333;background:#1a1a1a}
+.t-mm .tt,.t-mm .m,.t-mm .ft,#dMmForm{flex:none}
+#dMmLink{min-height:70px}
 .t-mm .tt{font-size:12.5px;font-weight:700;line-height:1.3;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
 .t-mm iframe{width:100%;border:0;background:transparent}
 .t-mm .ft{font-size:10.5px;color:#aaa;text-align:center}
@@ -2484,7 +2511,7 @@ body.dashOpen #dgFollow{display:flex}
   #dgDash .dscroll{padding:0 10px 110px}
   #dgDash .grid{grid-template-columns:1fr;grid-template-rows:none;grid-auto-rows:auto}
   #dgDash .grid>.dt{grid-column:1!important;grid-row:auto!important}
-  .t-mk{height:330px}.t-wx{height:330px}.t-mm{height:420px}.t-pie{height:200px}.t-tr{height:300px}
+  .t-mk{height:330px}.t-wx{height:330px}.t-mm{height:auto}#dMmLink{height:190px;flex:none}.t-pie{height:200px}.t-tr{height:300px}
   /* phone order: race (with live streams) > weather > traffic > newsletter > markets > the rest */
   #dgDash .grid>.dt{order:9}
   #dgDash .grid>.t-race{order:1}#dgDash .grid>.t-wx{order:2}#dgDash .grid>.t-tr{order:3}#dgDash .grid>.t-mm{order:4}#dgDash .grid>.t-mk{order:5}
@@ -2642,7 +2669,7 @@ function dFmtDate(iso,opt){ const d=new Date(iso.length<=10?iso+'T12:00:00':iso)
 function dashBuild(){
   const D=window.DG_DASH||{}, F=D.fuel||{};
   // fuel strip
-  const arrow=(o)=>o&&o.prev!=null&&o.v!==o.prev?(o.v<o.prev?' <span style="color:#4ade80">▼</span>':' <span style="color:#f87171">▲</span>'):'';
+  const arrow=(o)=>o&&o.prev!=null&&o.v!==o.prev?(o.v<o.prev?' <span style="color:#4ade80">▼</span>':' <span style="color:#f87171">▲</span>')+` <small style="color:#a89888;font-weight:400">was $${Number(o.prev).toFixed(2)}</small>`:'';
   const pct=(o)=>o&&o.chg!=null?` <span style="color:${o.chg<0?'#f87171':'#4ade80'}">${o.chg>0?'+':''}${o.chg.toFixed(1)}%</span>`:'';
   const money=(o,n)=>o&&o.v!=null?'$'+Number(o.v).toFixed(n):'…';
   const wk=F.gas&&F.gas.week?' · week of '+dFmtDate(F.gas.week,{month:'short',day:'numeric'}):'';
@@ -2652,8 +2679,8 @@ function dashBuild(){
   // markets (TradingView quotes - same widget family as the stock scanner)
   dgEmbed(document.getElementById('dMk'),'market-quotes',{width:'100%',height:'100%',symbolsGroups:[{name:'Markets',symbols:[
     {name:'FOREXCOM:SPXUSD',displayName:'S&P 500'},{name:'FOREXCOM:NSXUSD',displayName:'Nasdaq 100'},{name:'FOREXCOM:DJI',displayName:'Dow 30'},
-    {name:'TVC:RUT',displayName:'Russell 2000'},{name:'AMEX:SPY',displayName:'SPY'},{name:'TVC:VIX',displayName:'VIX fear gauge'},
-    {name:'TVC:DXY',displayName:'U.S. dollar'},{name:'TVC:USOIL',displayName:'Crude oil'},{name:'TVC:GOLD',displayName:'Gold'},
+    {name:'AMEX:IWM',displayName:'Small caps (IWM)'},{name:'AMEX:SPY',displayName:'SPY'},{name:'AMEX:VIXY',displayName:'Volatility (VIXY)'},
+    {name:'AMEX:UUP',displayName:'U.S. dollar (UUP)'},{name:'TVC:USOIL',displayName:'Crude oil'},{name:'TVC:GOLD',displayName:'Gold'},
     {name:'TVC:US10Y',displayName:'10-yr Treasury'},{name:'BITSTAMP:BTCUSD',displayName:'Bitcoin'}]}],
     showSymbolLogo:false,isTransparent:true,colorTheme:'dark',locale:'en',backgroundColor:'rgba(0,0,0,0)'});
   // weather

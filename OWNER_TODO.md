@@ -25,6 +25,14 @@ The Sunday **Garage Report** (emailed to you) always shows the next unchecked it
 - [ ] **Later (ask Claude):** fix the series robot so it reads standings for the ~18 series it misses (NHRA, Formula E, Supercars, BTCC, DTM, Super GT, etc.).
 - Supercars schedule rows now link to **SuperView** (supercars.com/superview, the paid international stream).
 
+### Nov 29 (afternoon) - race buttons, dashboard title, video robot alarm clock (about 15 min)
+- [ ] Unzip **DG317-nov29-race-alarm.zip** → upload `index.html`, `scripts/update_feeds.py`, `worker/go-live-worker.js` → **Commit**.
+- [ ] **update-videos.yml** (by hand - uploader skips `.github`): repo → `.github/workflows/update-videos.yml` → pencil ✏️ → select all → paste the `update-videos.yml` from the zip → **Commit**. (Gives the video robot its own line so other robots can't bump it.)
+- [ ] **GitHub token** (the GO LIVE one): github.com → Settings → Developer settings → Fine-grained tokens → click it → **Edit** → Permissions → **Actions: Read and write** (keep Contents: Read and write) → **Update**.
+- [ ] **Cloudflare** → Workers → **dg317-golive** → Edit code → select all → paste ALL of `worker/go-live-worker.js` → **Deploy**. Then Settings → **Triggers / Trigger Events** → Add → **Cron Triggers** → `0,30 * * * *` → Add.
+- [ ] Check in an hour: Actions → **update-videos** should show runs every ~30 min ("workflow_dispatch").
+- What changed: race buttons show the winner after a race (F1 now; others say FINISHED · RESULTS), live timing only while a race is actually on, the 3rd button says what's next. Dashboard title has no dark box. Markets box uses ETFs for the rows TradingView left blank. Fuel strip shows last week's prices.
+
 ### 🔑 Keys that expire (renew a week early)
 | What | Where it lives | Expires | To renew |
 |---|---|---|---|

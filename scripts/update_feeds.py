@@ -311,7 +311,16 @@ def f1():
                            "team": (d.get("Constructors") or [{}])[0].get("name", "")})
         except Exception as e:
             print(f"note: couldn't add {y} champion yet: {e}")
-    out = {"updated": now.isoformat(), "f1": {"season": cur["season"], "round": cur["round"], "standings": rows, "champions": champs}}
+    last = None                                            # the most recent race's result (winner + podium) for the "just finished" buttons
+    try:
+        r = json.loads(get(base + "current/last/results.json"))["MRData"]["RaceTable"]["Races"][0]
+        pod = [{"pos": int(x["position"]), "name": x["Driver"]["givenName"] + " " + x["Driver"]["familyName"],
+                "team": (x.get("Constructor") or {}).get("name", "")} for x in r["Results"][:3]]
+        last = {"round": r["round"], "race": r["raceName"], "date": r["date"], "winner": pod[0]["name"] if pod else "", "podium": pod,
+                "url": r.get("url", "")}
+    except Exception as e:
+        print(f"note: no last-race result yet: {e}")
+    out = {"updated": now.isoformat(), "f1": {"season": cur["season"], "round": cur["round"], "standings": rows, "champions": champs, "last": last}}
     open(os.path.join(ROOT, "data", "series-auto.js"), "w", encoding="utf-8").write(
         "/* Written automatically by scripts/update_feeds.py - don't edit by hand. */\nwindow.DG_SERIES_AUTO = " + json.dumps(out, ensure_ascii=False) + ";\n")
     print(f"ok   F1: {len(rows)} drivers, {len(champs)} champions")
