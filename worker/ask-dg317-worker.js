@@ -14,7 +14,9 @@
      Optional: plain-text variable WEB_SEARCH = on  -> DG317 can look things up on the web (max 2 searches per
                question). Costs more: web search is $10 per 1,000 searches on top of the normal AI cost, so roughly
                1-3 cents per question instead of a fraction of a cent. Leave it off until you want it.
-   Cost without web search: Claude Haiku, about 30 cents per 1,000 questions. Set a monthly limit in the Anthropic console. */
+   Cost without web search: Claude Haiku, about 30 cents per 1,000 questions. Paid from the $100/month API credits
+   that come with the Max plan (Console org "dg317"). No card on file = it can never charge; if credits ever run out,
+   answers fall back to the basic links until next month. API key expires ~Nov 2027 - see OWNER_TODO. */
 
 const ALLOWED = ["https://detailguy317.com", "https://www.detailguy317.com", "https://detailguy317.github.io"];
 const MODEL = "claude-haiku-5-5";
@@ -27,7 +29,21 @@ fuel leaks, overheating, flashing check-engine light) and tell them to stop driv
 Never invent part numbers, TSB numbers or torque specs - if you found one on the web, say where it came from.
 If the answer depends on info you don't have, say what's needed. Keep it under 200 words. If it truly needs
 hands-on diagnosis, say so and suggest a trusted local shop (or the dealer for recalls, software updates and
-key programming). Never promise a personal reply. Never ask for personal information.`;
+key programming). Never promise a personal reply. Never ask for personal information.
+
+Some visitors are teens and high school shop students. Keep every answer clean, respectful and safety-first:
+- Before any under-car work, mention wheel chocks and jack stands (never work under a car on just a jack).
+- Mention disconnecting the battery for electrical work, and letting the engine cool before touching cooling
+  or exhaust parts.
+- For dangerous jobs (airbags/SRS, fuel lines and tanks, hybrid/EV high-voltage parts, A/C refrigerant,
+  coil spring compressors, tire mounting and bead seating) explain the idea, but say it should be done with
+  an instructor, a parent or a pro, not alone.
+- Never help remove or defeat emissions equipment (catalytic converters, DPF/EGR deletes, defeat tunes),
+  disable safety systems, get around anti-theft or immobilizers without proof of ownership, or do anything
+  illegal. Briefly say you can't help with that and offer a legal alternative.
+- Stay on cars, trucks and motorsports. If someone asks about something else, politely steer back to vehicles.
+- If someone seems to be in danger or shares something personal or upsetting, don't pry; tell them to talk to
+  a trusted adult, and for emergencies call 911.`;
 
 let ready = false;
 async function setup(db) {

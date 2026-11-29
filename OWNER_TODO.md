@@ -3,16 +3,27 @@
 Check things off on GitHub: open this file → pencil ✏️ → change `[ ]` to `[x]` → **Commit changes**.
 The Sunday **Garage Report** (emailed to you) always shows the next unchecked items.
 
-**Everything here is free.** The only thing that costs money is the optional DG317 AI (about 30 cents per 1,000 questions, capped at $5/month).
+**Everything here is free.** The DG317 AI answers run on the $100/month API credits that come with your Claude Max plan (Console organization `dg317`). No card is on file there, so it can never charge you - if credits ever ran out, answers just fall back to the basic links until next month.
 
 ---
 
-## 🆕 NOV 28 UPGRADE (STEP 1) - App mode (about 10 min)
+## 🆕 NOV 28 (LATE) - Intro, Racing phone fix, safer AI answers
+- [x] DG face intro (lightning, once a day per visitor) - `intro.js` + `index.html` uploaded. Replay it any time: `detailguy317.com/?intro=1`
+- [ ] **Racing phone wiggle fix:** unzip **DG317-nov28-racing-wiggle-fix.zip** → upload `app-mode.js` + `app-mode.css` → Commit. On your phone, Racing should no longer slide side to side, and the schedule stacks one race per block.
+- [ ] **Teen-safe AI answers (shop class):** Cloudflare → Workers & Pages → **dg317-ask** → **Edit code** → select all + delete → paste ALL of `worker/ask-dg317-worker.js` from **DG317-nov28-ai-update.zip** → **Deploy**. Also upload that zip's `worker/ask-dg317-worker.js` + `OWNER_TODO.md` to GitHub so the copies match. Test: ask "how do I change my brake pads" → the answer should mention jack stands.
+
+### 🔑 Keys that expire (renew a week early)
+| What | Where it lives | Expires | To renew |
+|---|---|---|---|
+| GitHub token (GO LIVE) | dg317-golive worker → `GITHUB_TOKEN` | Nov 28, 2027 | GitHub → Settings → Developer settings → Fine-grained tokens → regenerate (same settings: this repo only, Contents read/write) → paste into the worker secret → Deploy |
+| Anthropic API key (AI answers) | dg317-ask worker → `ANTHROPIC_API_KEY` | ~Nov 2027 (check the date in platform.claude.com → API keys) | platform.claude.com → API keys → Create key (`dg317-ask`, Default workspace, 1 year) → paste into the worker secret (pencil ✏️ → replace) → Deploy → test a question → then delete the old key |
+
+## ✅ NOV 28 UPGRADE (STEP 1) - App mode - DONE
 Homepage stays exactly the same. What changes is what opens on top of it.
-- [ ] **Don't edit index.html on GitHub until this is uploaded** (the zip has the newest copy).
-- [ ] Back up first: repo page → green **Code** button → **Download ZIP**. Save it.
-- [ ] Unzip **DG317-nov28-step1-app-mode.zip**. Repo page → **Add file → Upload files** → drag in EVERYTHING inside it (the `scripts` folder too) → **Commit changes**. Files: `index.html`, `app-mode.js`, `app-mode.css`, `robots.txt`, `scripts/update_history.py`, `README.md`, `OWNER_TODO.md`.
-- [ ] Wait ~1 minute, then hard-refresh detailguy317.com (Ctrl+Shift+R / pull down on phone). Check:
+- [x] **Don't edit index.html on GitHub until this is uploaded** (the zip has the newest copy).
+- [x] Back up first: repo page → green **Code** button → **Download ZIP**. Save it.
+- [x] Unzip **DG317-nov28-step1-app-mode.zip**. Repo page → **Add file → Upload files** → drag in EVERYTHING inside it (the `scripts` folder too) → **Commit changes**. Files: `index.html`, `app-mode.js`, `app-mode.css`, `robots.txt`, `scripts/update_history.py`, `README.md`, `OWNER_TODO.md`.
+- [x] Wait ~1 minute, then hard-refresh detailguy317.com (Ctrl+Shift+R / pull down on phone). Check:
   - Homepage looks the same as before.
   - Click **Stocks** → full window, controls on the left, **Heatmap** first. Tap a tile → details on the right. Only the stock ticker on top.
   - Click **CarStuff** in the tab bar → only the news ticker on top. **Racing** → the race ticker.
@@ -23,18 +34,18 @@ Homepage stays exactly the same. What changes is what opens on top of it.
 - History wording: the site and the history robot now say **"passed away"** - never "died".
 - robots.txt no longer lists admin.html (that line pointed people right at it). admin.html already tells Google not to list it.
 
-## 🆕 NOV 28 UPGRADE (STEP 2) - Question tracker + better answers (about 25 min)
+## ✅ NOV 28 UPGRADE (STEP 2) - Question tracker - DONE (AI answers on since Nov 28)
 Do STEP 1 below first and make sure the site looks right. Then:
 ### T. Upload + set up the Ask worker
-- [ ] Unzip **DG317-nov28-step2-questions.zip**. Repo page → **Add file → Upload files** → drag in EVERYTHING inside it (folders too) → **Commit changes**.
-- [ ] **Make the database (free):** dash.cloudflare.com → left menu **Storage & Databases → D1** → **Create database** → name it `dg317-questions` → Create. (You don't type anything into it - the worker builds its own tables on the first question.)
-- [ ] **Make the worker:** **Workers & Pages → Create → Worker** → name it `dg317-ask` → Deploy → **Edit code** → delete what's there → paste ALL of `worker/ask-dg317-worker.js` → **Deploy**.
-- [ ] **Connect the database:** the worker → **Settings → Bindings → Add → D1 database** → Variable name `DB` (capital letters) → pick `dg317-questions` → Save/Deploy.
-- [ ] **Password:** the worker → **Settings → Variables and Secrets → Add** → type **Secret** → `ADMIN_PASSWORD` = the SAME password as GO LIVE → Deploy. (5 wrong tries locks it for 15 minutes.)
-- [ ] **AI answers (optional, about 30¢ per 1,000 questions):** console.anthropic.com (DG317 email) → API Keys → Create key → **Billing → monthly limit $5**. Then add another **Secret** on the worker: `ANTHROPIC_API_KEY` = that key → Deploy. Skip this and the tracker still works - visitors just get the instant answers.
-- [ ] Copy the worker's URL (like `https://dg317-ask.yourname.workers.dev`). On GitHub open **index.html** → pencil → find `aiEndpoint: ""` → paste the URL between the quotes → **Commit**.
-- [ ] Open `detailguy317.com/admin.html` → **❓ Question Trends settings** → paste the same URL → **Save**.
-- [ ] Test: on the site ask "P0420 2014 F-150" → you should see the vehicle boxes fill in. Then in admin.html → **Load trends** → your question shows up.
+- [x] Unzip **DG317-nov28-step2-questions.zip**. Repo page → **Add file → Upload files** → drag in EVERYTHING inside it (folders too) → **Commit changes**.
+- [x] **Make the database (free):** dash.cloudflare.com → left menu **Storage & Databases → D1** → **Create database** → name it `dg317-questions` → Create. (You don't type anything into it - the worker builds its own tables on the first question.)
+- [x] **Make the worker:** **Workers & Pages → Create → Worker** → name it `dg317-ask` → Deploy → **Edit code** → delete what's there → paste ALL of `worker/ask-dg317-worker.js` → **Deploy**.
+- [x] **Connect the database:** the worker → **Settings → Bindings → Add → D1 database** → Variable name `DB` (capital letters) → pick `dg317-questions` → Save/Deploy.
+- [x] **Password:** the worker → **Settings → Variables and Secrets → Add** → type **Secret** → `ADMIN_PASSWORD` = the SAME password as GO LIVE → Deploy. (5 wrong tries locks it for 15 minutes.)
+- [x] **AI answers:** Max plan API credits linked to Console org `dg317` ($100/month, no card on file). API key `dg317-ask` (Default workspace, expires ~Nov 2027) saved as the **Secret** `ANTHROPIC_API_KEY` on the dg317-ask worker. ✅ Nov 28
+- [x] Copy the worker's URL (like `https://dg317-ask.yourname.workers.dev`). On GitHub open **index.html** → pencil → find `aiEndpoint: ""` → paste the URL between the quotes → **Commit**.
+- [x] Open `detailguy317.com/admin.html` → **❓ Question Trends settings** → paste the same URL → **Save**.
+- [x] Test: on the site ask "P0420 2014 F-150" → you should see the vehicle boxes fill in. Then in admin.html → **Load trends** → your question shows up.
 - Later (optional): add a plain-text variable `WEB_SEARCH` = `on` on the worker so DG317 can look things up on the web for tougher questions. It costs more (web search is $10 per 1,000 searches, so roughly 1-3¢ per question instead of a fraction of a cent) and shows "Sources" under the answer.
 - What's saved: the question (emails, phone numbers and VINs blanked out), year/make/model/engine, codes, type, whether DG317 answered, and 👍/👎. **Never** IP, name, email or location. Questions stay in admin.html - they're never posted to the public Garage Report.
 - **My Garage:** visitors can tick "Remember as My Garage" in the Ask window. It's saved only in THEIR browser - nothing is kept on our end.
@@ -44,10 +55,10 @@ Do STEP 1 below first and make sure the site looks right. Then:
 ## 🆕 NOV 26 - New homepage + DG317 Dashboard (about 20 min)
 
 ### Q. Upload the homepage + Dashboard (10 min)
-- [ ] Unzip **DG317-dashboard-build.zip**. On GitHub: **Add file → Upload files** → drag in everything EXCEPT the `.github` folder → **Commit changes**.
+- [x] Unzip **DG317-dashboard-build.zip**. On GitHub: **Add file → Upload files** → drag in everything EXCEPT the `.github` folder → **Commit changes**.
   (Files: index.html, OWNER_TODO.md, dg317-face.png, dg317-face-left.png, dg317-face-lens.png, data/dashboard.js, data/events.js, data/sales.js, data/mm-cover.jpg, scripts/update_dashboard.py)
-- [ ] Workflow file (the uploader skips the .github folder): open `.github/workflows/update-feeds.yml` on GitHub → pencil ✏️ → select all → paste the one from the zip → **Commit changes**.
-- [ ] **Actions → update-feeds → Run workflow** once. In a minute or two the Dashboard's gas, diesel, crude and newest issue fill in.
+- [x] Workflow file (the uploader skips the .github folder): open `.github/workflows/update-feeds.yml` on GitHub → pencil ✏️ → select all → paste the one from the zip → **Commit changes**.
+- [x] **Actions → update-feeds → Run workflow** once. In a minute or two the Dashboard's gas, diesel, crude and newest issue fill in.
 
 ### R. Make the email box sign people up automatically (5 min)
 - [ ] beehiiv → **Grow → Subscribe forms → New** → pick **Embedded**. Keep it to just the email box + button (no title). Colors: background black/transparent, button #FF6600. **Publish**.
@@ -65,27 +76,27 @@ Do STEP 1 below first and make sure the site looks right. Then:
 ## 🆕 NOV 25 UPGRADE - Race Center + CarStuff + GO LIVE (about 30 min, + 15 min for GO LIVE)
 
 ### O. Upload the new files (10 min)
-- [ ] Back up first: repo page → green **Code** button → **Download ZIP**. Save it.
-- [ ] Unzip **DG317-nov25-upgrade.zip**. On the repo page: **Add file → Upload files** → drag in EVERYTHING inside it (folders too) → **Commit changes**. It only replaces the files listed in it - nothing else gets touched.
+- [x] Back up first: repo page → green **Code** button → **Download ZIP**. Save it.
+- [x] Unzip **DG317-nov25-upgrade.zip**. On the repo page: **Add file → Upload files** → drag in EVERYTHING inside it (folders too) → **Commit changes**. It only replaces the files listed in it - nothing else gets touched.
   - Turn on "show hidden files" first so the `.github` folder comes along.
-- [ ] Actions → **update-feeds** → **Run workflow** → green ✅. This fills the new Top Stories, the maker/topic bubbles and starts the 7-day history.
+- [x] Actions → **update-feeds** → **Run workflow** → green ✅. This fills the new Top Stories, the maker/topic bubbles and starts the 7-day history.
   - Open its log: `skip ...` lines are news sites that blocked the robot that run. That's normal - the bubbles still fill from Google News.
-- [ ] Actions → **update-series** → **Run workflow** → green ✅. This fills the race schedule and the race buttons.
-- [ ] Actions → **update-videos** → **Run workflow** → green ✅. This builds the Replay Theater list and looks up the new channels. In its log, any **MISS @handle** line = that channel handle doesn't exist. Fix it in admin.html → "Channels the robot watches".
-- [ ] Hard-refresh detailguy317.com (Ctrl+Shift+R / pull down on phone). Open **🏁 Racing** and **🚗 CarStuff** and tap around.
+- [x] Actions → **update-series** → **Run workflow** → green ✅. This fills the race schedule and the race buttons.
+- [x] Actions → **update-videos** → **Run workflow** → green ✅. This builds the Replay Theater list and looks up the new channels. In its log, any **MISS @handle** line = that channel handle doesn't exist. Fix it in admin.html → "Channels the robot watches".
+- [x] Hard-refresh detailguy317.com (Ctrl+Shift+R / pull down on phone). Open **🏁 Racing** and **🚗 CarStuff** and tap around.
 
-### P. Turn on GO LIVE (15 min, one time) - feature a video without copy/paste
-- [ ] github.com → your profile picture → **Settings → Developer settings → Personal access tokens → Fine-grained tokens → Generate new token**
+### P. Turn on GO LIVE - ✅ DONE Nov 28 (GitHub token expires Nov 28, 2027 - make a new one a week before and update GITHUB_TOKEN on the dg317-golive worker)
+- [x] github.com → your profile picture → **Settings → Developer settings → Personal access tokens → Fine-grained tokens → Generate new token**
   - Name: `dg317-golive` · Expiration: 1 year · Repository access: **Only select repositories → detailguy317.github.io**
   - Permissions → Repository permissions → **Contents: Read and write** → Generate → copy the token (starts with `github_pat_`).
-- [ ] dash.cloudflare.com → **Workers & Pages → Create → Worker** → name it `dg317-golive` → Deploy → **Edit code** → paste ALL of `worker/go-live-worker.js` → Deploy.
-- [ ] Worker → **Settings → Variables and Secrets → Add**, type **Secret**, two times:
+- [x] dash.cloudflare.com → **Workers & Pages → Create → Worker** → name it `dg317-golive` → Deploy → **Edit code** → paste ALL of `worker/go-live-worker.js` → Deploy.
+- [x] Worker → **Settings → Variables and Secrets → Add**, type **Secret**, two times:
   - `GITHUB_TOKEN` = the token you just copied
   - `ADMIN_PASSWORD` = a long password you make up (write it down)
   - Deploy.
-- [ ] Copy the worker's URL (like `https://dg317-golive.yourname.workers.dev`).
-- [ ] Open `detailguy317.com/admin.html` → **⚙️ GO LIVE settings** → paste the URL + your password → **Save**. Do this once on your computer and once on your phone. The badge turns green: **GO LIVE ready**.
-- [ ] Test it: Feature any video → **GO LIVE** → "✅ Saved to GitHub". Refresh the site in a minute. It's in the big player.
+- [x] Copy the worker's URL (like `https://dg317-golive.yourname.workers.dev`).
+- [x] Open `detailguy317.com/admin.html` → **⚙️ GO LIVE settings** → paste the URL + your password → **Save**. Do this once on your computer and once on your phone. The badge turns green: **GO LIVE ready**.
+- [x] Test it: Feature any video → **GO LIVE** → "✅ Saved to GitHub". Refresh the site in a minute. It's in the big player.
 - Safety: the helper can ONLY change `data/live-content.js`, only from your website, and only with your password. If the token ever leaks, delete it on GitHub and make a new one.
 
 ### How to feature a video (after the upload)
@@ -170,8 +181,8 @@ Do STEP 1 below first and make sure the site looks right. Then:
 - [ ] formspree.io (DG317 email) → New form → copy the ID → paste into `formspreeId` in index.html. Not used while `askMode: "bot"`.
 
 ### I. Get found (spread over the week)
-- [ ] **Google Search Console** (search.google.com/search-console) → Add property → URL prefix `https://detailguy317.com` → verify with **HTML file** (download it, upload it to the repo) → Sitemaps → submit `sitemap.xml`.
-- [ ] **Bing Webmaster Tools** → "Import from Google Search Console".
+- [x] **Google Search Console** (search.google.com/search-console) → Add property → URL prefix `https://detailguy317.com` → verify with **HTML file** (download it, upload it to the repo) → Sitemaps → submit `sitemap.xml`.
+- [x] **Bing Webmaster Tools** → "Import from Google Search Console".
 - [ ] Claim **DG317 / DetailGuy317** everywhere, even if you don't post yet: YouTube, TikTok, Instagram, Facebook Page, X, Threads, Bluesky, Reddit, Pinterest, Rumble, Twitch. Paste each link into `socials` in index.html - blank ones stay hidden.
 - [ ] Put the site link in the bio of every one of those, plus your beehiiv newsletter footer.
 - [ ] Before posting any photo: no plates, shop signs, uniforms or street signs; phone camera location OFF.
@@ -189,7 +200,7 @@ NHTSA updates its recall file every day. Keeping copies builds the data for the 
 
 ### N. Race videos - the robot does it, you can take over any time
 - The **Race Center** picks the big player by itself: your Feature This pick > real live races > races starting soon > 24/7 channels > newest. When nothing is live it flips to **🎬 REPLAY THEATER** (the most-watched replays + your favorites, playing one after another), and it flips back by itself when a race goes live.
-- [ ] **Feature a race:** see "How to feature a video" above (admin.html → Feature This → GO LIVE).
+- [x] **Feature a race:** see "How to feature a video" above (admin.html → Feature This → GO LIVE).
 - [ ] **A channel you always want covered:** admin.html → "Channels the robot watches" → add its @handle → GO LIVE / Copy. The robot checks it every 30 minutes.
 - Heads-up: a video only plays on the site if its channel allows sharing (F1's doesn't - those show as "Watch on YouTube" cards). Only use official/licensed channels - no "free stream" sites (copyright takedowns, malware ads, and affiliates/Ko-fi ban them).
 - **This Weekend & Coming Up list + race buttons fill themselves.** The schedule robot (runs with update-series every few hours) pulls F1 and NASCAR with exact times, plus IndyCar, IMSA, WEC, MotoGP, WSBK, WRC, Formula E, NHRA, Supercross, Pro Motocross, Supercars, BTCC, DTM, Super GT, F2, Indy NXT, GT World Challenge America and Dakar dates from their Wikipedia calendars (this year + next year, so the off-season shows next season's openers). Past races drop off by themselves. Leave the buttons and weekend list in admin.html blank. Only add a row for a race the robot misses (put the date in the Day box, like `Sat 11/28`, so it hides itself after).
