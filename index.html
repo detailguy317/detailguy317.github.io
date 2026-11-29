@@ -2676,13 +2676,13 @@ function dashBuild(){
   document.getElementById('dFuel').innerHTML=`<span>⛽ Gas <b>${money(F.gas,2)}</b>${arrow(F.gas)}</span><span>🚛 Diesel <b>${money(F.diesel,2)}</b>${arrow(F.diesel)}</span>
     <span>🛢 WTI crude <b>${money(F.wti,2)}</b>${pct(F.wti)}</span><span>🛢 Brent <b>${money(F.brent,2)}</b>${pct(F.brent)}</span>
     <small>U.S. averages · gas &amp; diesel weekly (EIA)${wk} · crude futures</small>`;
-  // markets (TradingView quotes - same widget family as the stock scanner)
-  dgEmbed(document.getElementById('dMk'),'market-quotes',{width:'100%',height:'100%',symbolsGroups:[{name:'Markets',symbols:[
-    {name:'FOREXCOM:SPXUSD',displayName:'S&P 500'},{name:'FOREXCOM:NSXUSD',displayName:'Nasdaq 100'},{name:'FOREXCOM:DJI',displayName:'Dow 30'},
-    {name:'AMEX:IWM',displayName:'Small caps (IWM)'},{name:'AMEX:SPY',displayName:'SPY'},{name:'AMEX:VIXY',displayName:'Volatility (VIXY)'},
-    {name:'AMEX:UUP',displayName:'U.S. dollar (UUP)'},{name:'TVC:USOIL',displayName:'Crude oil'},{name:'TVC:GOLD',displayName:'Gold'},
-    {name:'TVC:US10Y',displayName:'10-yr Treasury'},{name:'BITSTAMP:BTCUSD',displayName:'Bitcoin'}]}],
-    showSymbolLogo:false,isTransparent:true,colorTheme:'dark',locale:'en',backgroundColor:'rgba(0,0,0,0)'});
+  // markets (TradingView "market overview" list: name, price and % change only - made for narrow spots, no side-scrolling columns)
+  const MK=[['FOREXCOM:SPXUSD','S&P 500'],['FOREXCOM:NSXUSD','Nasdaq 100'],['FOREXCOM:DJI','Dow 30'],['AMEX:IWM','Small caps (IWM)'],
+    ['AMEX:VIXY','Volatility (VIXY)'],['AMEX:UUP','U.S. dollar (UUP)'],['TVC:USOIL','Crude oil'],['TVC:GOLD','Gold'],
+    ['TVC:US10Y','10-yr Treasury'],['BITSTAMP:BTCUSD','Bitcoin']];
+  dgEmbed(document.getElementById('dMk'),'market-overview',{colorTheme:'dark',dateRange:'1D',showChart:false,locale:'en',
+    width:'100%',height:'100%',largeChartUrl:'',isTransparent:true,showSymbolLogo:false,showFloatingTooltip:false,
+    tabs:[{title:'Today',symbols:MK.map(([s,d])=>({s,d}))}]});
   // weather
   const zip=(()=>{ try{ return localStorage.getItem('dgZip')||''; }catch(e){ return ''; } })();
   document.getElementById('dRadar').src='https://radar.weather.gov/ridge/standard/CONUS_loop.gif';
