@@ -9,7 +9,17 @@ window.DG_DASH = {
    "v": 90.84,
    "chg": 0.22
   },
-  "crude_at": "2026-11-29T10:12Z"
+  "crude_at": "2026-11-29T19:32Z",
+  "gas": {
+   "v": 3.642,
+   "prev": 3.805,
+   "week": "2026-11-23"
+  },
+  "diesel": {
+   "v": 5.695,
+   "prev": 5.937,
+   "week": "2026-11-23"
+  }
  },
  "newsletter": {
   "url": "https://themarketmechanics.beehiiv.com/p/ford-floored-it-m-rquez-parks-it-and-wall-street-rebounds-5-6",
@@ -19,5 +29,5 @@ window.DG_DASH = {
   "date": "2026-11-28",
   "issue": 38
  },
- "updated": "2026-11-29T10:12+00:00"
+ "updated": "2026-11-29T19:32+00:00"
 };
