@@ -111,6 +111,9 @@ body.app #racingModal .rcPanel .rcChanGrid{margin-top:0}
 #racingModal .rcDrawerX{all:unset;cursor:pointer;float:right;width:34px;height:34px;line-height:34px;text-align:center;border-radius:50%;border:1px solid #3a2a1e;color:#ffe6cc;margin:0 0 6px 6px}
 #racingModal .rcDrawerX:hover{border-color:#ff6600;color:#ff7f2a}
 body:not(.app-race) .rcDrawer{display:none}
+/* closed drawer parked off-screen was making Racing ~190px too wide on phones (side-to-side wiggle) */
+.rcDrawer:not(.open){visibility:hidden;transition:transform .25s ease,visibility 0s .25s}
+body.app #racingModal .appMain{overflow-x:hidden;overscroll-behavior-x:none}
 
 /* CarStuff side menu */
 body.app #autoInfoModal .appRail .csTabs{display:flex;flex-direction:column;gap:4px;padding:0;margin:0;background:none;border:0}
@@ -203,4 +206,10 @@ body.app .stock-chart-popup{right:20px;top:calc(var(--appTop) + 10px)}
   .left-popup.popBig,.stock-chart-popup.popBig{left:2vw!important;right:2vw!important}
   .appBrandFoot .brand .tag,.appBrandFoot .dgBrand .tag{letter-spacing:2px;font-size:.8em;white-space:nowrap}
   body.app .brand .inner{padding:8px 16px}
+}
+/* phones: stack the race schedule rows so the table fits the screen (no side-to-side wiggle) */
+@media screen and (max-width:900px), screen and (max-aspect-ratio:4/5){
+  body.app #racingModal .weekend,body.app #racingModal .weekend tbody,body.app #racingModal .weekend tr,body.app #racingModal .weekend td{display:block;width:auto}
+  body.app #racingModal .weekend tr{padding:10px 2px;border-bottom:1px solid #2a2a2a}
+  body.app #racingModal .weekend td{border:0!important;padding:2px 0!important;overflow-wrap:anywhere}
 }

@@ -183,7 +183,7 @@
       if (side){
         const dr = el('aside', 'rcDrawer'); dr.id = 'rcDrawer'; dr.setAttribute('aria-label', 'Standings and timing');
         dr.innerHTML = '<button type="button" class="rcDrawerX" aria-label="Close standings">✕</button>';
-        dr.appendChild(side); box.appendChild(dr);
+        dr.appendChild(side); ($('racingModal') || box).appendChild(dr);   // on the modal, not inside the scrolling column (it made phones wiggle side to side)
         dr.querySelector('.rcDrawerX').onclick = () => dr.classList.remove('open');
       }
       const hq = side && side.querySelector('.hq-open');
