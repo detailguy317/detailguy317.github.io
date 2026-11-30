@@ -1,6 +1,6 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-11-30T18:30+00:00",
+ "updated": "2026-11-30T19:00+00:00",
  "slots": [
   {
    "type": "video",
@@ -9,8 +9,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "32",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=5cc",
+   "viewers": "29",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=5d1",
    "trusted": true,
    "embed": true
   },
@@ -28,13 +28,13 @@ window.DG_RACING_AUTO = {
   },
   {
    "type": "video",
-   "id": "J1dvLKRvsCY",
-   "title": "DRIVEN: 10 Years of Gateway Dirt Nationals - The Next Level (Episode 2)",
+   "id": "FIiIhtwhUuI",
+   "title": "FULL RACE: 2026 USAC Turkey Night Grand Prix at Ventura Raceway | Sweet Mfg. Race of the Week",
    "channel": "FloRacing",
    "kind": "upcoming",
-   "date": "2026-12-01T00:00:00Z",
+   "date": "2026-12-01T01:00:00Z",
    "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/J1dvLKRvsCY/mqdefault.jpg",
+   "thumb": "https://i.ytimg.com/vi/FIiIhtwhUuI/mqdefault.jpg",
    "trusted": true,
    "embed": true
   }
@@ -47,8 +47,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "32",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=5cc",
+   "viewers": "29",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=5d1",
    "trusted": true,
    "embed": true
   },
@@ -97,8 +97,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "32",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=5cc",
+   "viewers": "29",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=5d1",
    "trusted": true,
    "embed": true
   },
@@ -152,6 +152,18 @@ window.DG_RACING_AUTO = {
   },
   {
    "type": "video",
+   "id": "FIiIhtwhUuI",
+   "title": "FULL RACE: 2026 USAC Turkey Night Grand Prix at Ventura Raceway | Sweet Mfg. Race of the Week",
+   "channel": "FloRacing",
+   "kind": "upcoming",
+   "date": "2026-12-01T01:00:00Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/FIiIhtwhUuI/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
    "id": "J1dvLKRvsCY",
    "title": "DRIVEN: 10 Years of Gateway Dirt Nationals - The Next Level (Episode 2)",
    "channel": "FloRacing",
@@ -169,7 +181,7 @@ window.DG_RACING_AUTO = {
    "channel": "NTT INDYCAR SERIES",
    "kind": "loop",
    "date": "2026-11-28T17:00:19Z",
-   "viewers": "119",
+   "viewers": "123",
    "thumb": "https://i.ytimg.com/vi/vS3p5tFJ4Fg/mqdefault.jpg?v=6b0af7e5",
    "trusted": true,
    "embed": true
@@ -181,7 +193,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "36",
+   "viewers": "31",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
@@ -555,18 +567,6 @@ window.DG_RACING_AUTO = {
    "date": "2026-11-29T05:14:45Z",
    "viewers": null,
    "thumb": "https://i.ytimg.com/vi/rwArf4slbOk/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "8Exe2gZmUTw",
-   "title": "Valvoline Highlights: Race 2 | Dunlop Super2 | 2026 bp Adelaide Grand Final",
-   "channel": "Supercars",
-   "kind": "recent",
-   "date": "2026-11-29T05:11:01Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/8Exe2gZmUTw/mqdefault.jpg",
    "trusted": true,
    "embed": true
   }
