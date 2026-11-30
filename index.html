@@ -738,7 +738,8 @@ const DG = (window.DG_STOCKS || []);
 const DG_BY_T = {}; DG.forEach(s => DG_BY_T[s.t] = s);
 const DG_CATS = [...new Set(DG.map(s => s.c))];
 let dgActiveCat = 'All';
-const tvSym = s => s.x + ':' + s.t;
+const TV_FIX = { GM: 'BATS:GM' };   // TradingView's free widgets show "!" for NYSE:GM - the Cboe (BATS) listing of the same stock works
+const tvSym = s => TV_FIX[s.t] || (s.x + ':' + s.t);
 
 /* symbols for the top ticker tape + modal tape */
 const DG_TAPE = ['TSLA','F','GM','STLA','TM','HMC','RACE','RIVN','LCID','NIO','XPEV','LI','HOG','PCAR','CMI',

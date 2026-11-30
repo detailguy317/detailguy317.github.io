@@ -137,7 +137,8 @@
   /* ---------- DG face ---------- */
   function face(s){
     const f = $('dgFace'), l = $('dgFaceLbl'); if (!f) return;
-    f.onclick = appFace; f.removeAttribute('onclick');
+    if (f.hasAttribute('onclick')) f.removeAttribute('onclick');   // remove the old one FIRST (removing it later would wipe ours too)
+    f.onclick = appFace;
     if (l) l.textContent = s ? '✖ CLOSE' : SECS[last].label;
     f.setAttribute('aria-label', s ? 'Close this page and go to the homepage' : 'Open ' + SECS[last].name);
     f.setAttribute('aria-expanded', !!s);
