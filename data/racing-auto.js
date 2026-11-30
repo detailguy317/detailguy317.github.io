@@ -1,6 +1,6 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-11-30T16:00+00:00",
+ "updated": "2026-11-30T16:30+00:00",
  "slots": [
   {
    "type": "video",
@@ -9,8 +9,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "21",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=5ae",
+   "viewers": "29",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=5b4",
    "trusted": true,
    "embed": true
   },
@@ -47,8 +47,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "21",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=5ae",
+   "viewers": "29",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=5b4",
    "trusted": true,
    "embed": true
   },
@@ -85,8 +85,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "21",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=5ae",
+   "viewers": "29",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=5b4",
    "trusted": true,
    "embed": true
   },
@@ -145,7 +145,7 @@ window.DG_RACING_AUTO = {
    "channel": "NTT INDYCAR SERIES",
    "kind": "loop",
    "date": "2026-11-28T17:00:19Z",
-   "viewers": "42",
+   "viewers": "67",
    "thumb": "https://i.ytimg.com/vi/vS3p5tFJ4Fg/mqdefault.jpg?v=6b0af7e5",
    "trusted": true,
    "embed": true
@@ -157,7 +157,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "28",
+   "viewers": "31",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
@@ -571,7 +571,7 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/ZPOh8z-Nflc/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 573749
+   "views": 574694
   },
   {
    "type": "video",
@@ -584,7 +584,7 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/1bIXJGSuciI/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 500129
+   "views": 500429
   },
   {
    "type": "video",
@@ -597,7 +597,7 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/31e7EOvEBU4/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 430208
+   "views": 476819
   },
   {
    "type": "video",
@@ -610,7 +610,7 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/HscuA474c4g/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 260713
+   "views": 263349
   },
   {
    "type": "video",
@@ -623,7 +623,7 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/JNjZQQVoNtY/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 173114
+   "views": 173248
   },
   {
    "type": "video",
@@ -636,7 +636,7 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/X0NUtYff9Xc/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 126044
+   "views": 127435
   },
   {
    "type": "video",
@@ -649,7 +649,7 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/wK7DsUfFZ34/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 81683
+   "views": 82194
   },
   {
    "type": "video",
@@ -662,7 +662,7 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/W7VE6CyayRc/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 70656
+   "views": 70674
   },
   {
    "type": "video",
@@ -675,7 +675,20 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/FCyTL00q_no/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 13568
+   "views": 13580
+  },
+  {
+   "type": "video",
+   "id": "6u3ZA4Csq7s",
+   "title": "FULL RACE RE-LIVE: DTM 2021 Norisring | Race 1",
+   "channel": "DTM",
+   "kind": "reel",
+   "date": "2026-11-14T13:00:21Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/6u3ZA4Csq7s/mqdefault.jpg",
+   "trusted": true,
+   "embed": true,
+   "views": 6808
   },
   {
    "type": "video",
@@ -688,7 +701,7 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/z6frFDPwnGo/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 227805
+   "views": 229538
   },
   {
    "type": "video",
@@ -701,7 +714,7 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/WsIlcxfpzAM/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 450819
+   "views": 452487
   },
   {
    "type": "video",
@@ -714,7 +727,7 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/BVoDMAELzhU/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 388437
+   "views": 389052
   },
   {
    "type": "video",
@@ -727,7 +740,7 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/4gDVze29_6A/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 147931
+   "views": 149091
   },
   {
    "type": "video",
@@ -740,7 +753,7 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/mBcf13A6UVQ/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 98512
+   "views": 99476
   },
   {
    "type": "video",
@@ -753,7 +766,7 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/v8eNV12d3nE/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 58955
+   "views": 59431
   },
   {
    "type": "video",
@@ -766,7 +779,7 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/_TyV-Fpg2Ho/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 339844
+   "views": 339941
   },
   {
    "type": "video",
@@ -779,7 +792,7 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/LajjCRpzAAs/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 266750
+   "views": 282822
   },
   {
    "type": "video",
@@ -792,7 +805,7 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/qNWZuzeHNDs/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 78098
+   "views": 78147
   },
   {
    "type": "video",
@@ -805,8 +818,8 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/uzA35UfOyxY/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 58216
+   "views": 58230
   }
  ],
- "reel_at": "2026-11-29T20:08+00:00"
+ "reel_at": "2026-11-30T16:30+00:00"
 };
