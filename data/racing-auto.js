@@ -1,6 +1,6 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-11-30T01:30+00:00",
+ "updated": "2026-11-30T02:00+00:00",
  "slots": [
   {
    "type": "video",
@@ -9,8 +9,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "7",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=4fd",
+   "viewers": "9",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=503",
    "trusted": true,
    "embed": true
   },
@@ -47,20 +47,20 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "7",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=4fd",
+   "viewers": "9",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=503",
    "trusted": true,
    "embed": true
   },
   {
    "type": "video",
-   "id": "jwdNs9phhB0",
-   "title": "part 2 drag racing at bushy Park sunday 29 november this live is a test to see how it goes",
-   "channel": "Lowcals246",
+   "id": "rOBP83MhI7I",
+   "title": "DRAG BIKES  3.9 ET  PRO 4 Racing🏁DARKHEART DRAGS 🏁 giggles 💜 #SecondLife",
+   "channel": "Layla Anis",
    "kind": "live",
-   "date": "2026-11-29T22:49:02Z",
-   "viewers": "75",
-   "thumb": "https://i.ytimg.com/vi/jwdNs9phhB0/mqdefault.jpg?v=6b0cabc9",
+   "date": "2026-11-30T02:00:28Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/rOBP83MhI7I/mqdefault.jpg?v=6b0cd8b3",
    "trusted": false,
    "embed": true
   },
@@ -97,20 +97,20 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "7",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=4fd",
+   "viewers": "9",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=503",
    "trusted": true,
    "embed": true
   },
   {
    "type": "video",
-   "id": "jwdNs9phhB0",
-   "title": "part 2 drag racing at bushy Park sunday 29 november this live is a test to see how it goes",
-   "channel": "Lowcals246",
+   "id": "rOBP83MhI7I",
+   "title": "DRAG BIKES  3.9 ET  PRO 4 Racing🏁DARKHEART DRAGS 🏁 giggles 💜 #SecondLife",
+   "channel": "Layla Anis",
    "kind": "live",
-   "date": "2026-11-29T22:49:02Z",
-   "viewers": "75",
-   "thumb": "https://i.ytimg.com/vi/jwdNs9phhB0/mqdefault.jpg?v=6b0cabc9",
+   "date": "2026-11-30T02:00:28Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/rOBP83MhI7I/mqdefault.jpg?v=6b0cd8b3",
    "trusted": false,
    "embed": true
   },
@@ -169,7 +169,7 @@ window.DG_RACING_AUTO = {
    "channel": "NTT INDYCAR SERIES",
    "kind": "loop",
    "date": "2026-11-28T17:00:19Z",
-   "viewers": "119",
+   "viewers": "144",
    "thumb": "https://i.ytimg.com/vi/vS3p5tFJ4Fg/mqdefault.jpg?v=6b0af7e5",
    "trusted": true,
    "embed": true
@@ -181,7 +181,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "34",
+   "viewers": "33",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
