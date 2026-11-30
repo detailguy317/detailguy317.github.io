@@ -1,6 +1,6 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-11-29T23:30+00:00",
+ "updated": "2026-11-30T00:00+00:00",
  "slots": [
   {
    "type": "video",
@@ -9,20 +9,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "4",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=4e5",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "BtqlJHptQZk",
-   "title": "Full Race | 6 Hours of Monza 2026 | FIA WEC",
-   "channel": "FIA World Endurance Championship",
-   "kind": "live",
-   "date": "2026-11-29T17:00:07Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/BtqlJHptQZk/mqdefault.jpg",
+   "viewers": "10",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=4eb",
    "trusted": true,
    "embed": true
   },
@@ -37,6 +25,18 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/J1dvLKRvsCY/mqdefault.jpg",
    "trusted": true,
    "embed": true
+  },
+  {
+   "type": "video",
+   "id": "rwNGvHZIF5Q",
+   "title": "MotorWeek Thanksgiving Retro Marathon | Seasons 1-22 (1981-2003)",
+   "channel": "MotorWeek",
+   "kind": "loop",
+   "date": "2026-11-25T12:52:49Z",
+   "viewers": "670",
+   "thumb": "https://i.ytimg.com/vi/rwNGvHZIF5Q/mqdefault.jpg?v=6af9b8f2",
+   "trusted": true,
+   "embed": true
   }
  ],
  "live": [
@@ -47,20 +47,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "4",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=4e5",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "BtqlJHptQZk",
-   "title": "Full Race | 6 Hours of Monza 2026 | FIA WEC",
-   "channel": "FIA World Endurance Championship",
-   "kind": "live",
-   "date": "2026-11-29T17:00:07Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/BtqlJHptQZk/mqdefault.jpg",
+   "viewers": "10",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=4eb",
    "trusted": true,
    "embed": true
   },
@@ -71,7 +59,7 @@ window.DG_RACING_AUTO = {
    "channel": "Lowcals246",
    "kind": "live",
    "date": "2026-11-29T22:49:02Z",
-   "viewers": "50",
+   "viewers": "63",
    "thumb": "https://i.ytimg.com/vi/jwdNs9phhB0/mqdefault.jpg?v=6b0cabc9",
    "trusted": false,
    "embed": true
@@ -109,20 +97,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "4",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=4e5",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "BtqlJHptQZk",
-   "title": "Full Race | 6 Hours of Monza 2026 | FIA WEC",
-   "channel": "FIA World Endurance Championship",
-   "kind": "live",
-   "date": "2026-11-29T17:00:07Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/BtqlJHptQZk/mqdefault.jpg",
+   "viewers": "10",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=4eb",
    "trusted": true,
    "embed": true
   },
@@ -133,7 +109,7 @@ window.DG_RACING_AUTO = {
    "channel": "Lowcals246",
    "kind": "live",
    "date": "2026-11-29T22:49:02Z",
-   "viewers": "50",
+   "viewers": "63",
    "thumb": "https://i.ytimg.com/vi/jwdNs9phhB0/mqdefault.jpg?v=6b0cabc9",
    "trusted": false,
    "embed": true
@@ -181,20 +157,8 @@ window.DG_RACING_AUTO = {
    "channel": "MotorWeek",
    "kind": "loop",
    "date": "2026-11-25T12:52:49Z",
-   "viewers": "635",
+   "viewers": "670",
    "thumb": "https://i.ytimg.com/vi/rwNGvHZIF5Q/mqdefault.jpg?v=6af9b8f2",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "YA1ruaeoZZY",
-   "title": "LIVE NOW: FloRacing 24/7",
-   "channel": "FloRacing",
-   "kind": "loop",
-   "date": "2025-10-14T14:49:37Z",
-   "viewers": "72",
-   "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
   },
@@ -205,8 +169,32 @@ window.DG_RACING_AUTO = {
    "channel": "NTT INDYCAR SERIES",
    "kind": "loop",
    "date": "2026-11-28T17:00:19Z",
-   "viewers": "60",
+   "viewers": "50",
    "thumb": "https://i.ytimg.com/vi/vS3p5tFJ4Fg/mqdefault.jpg?v=6b0af7e5",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "YA1ruaeoZZY",
+   "title": "LIVE NOW: FloRacing 24/7",
+   "channel": "FloRacing",
+   "kind": "loop",
+   "date": "2025-10-14T14:49:37Z",
+   "viewers": "46",
+   "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "9GCXngihkeM",
+   "title": "93 will always be more than a number for #MotoGP. Thank you, Marc",
+   "channel": "MotoGP",
+   "kind": "recent",
+   "date": "2026-11-29T23:30:32Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/9GCXngihkeM/mqdefault.jpg",
    "trusted": true,
    "embed": true
   },
@@ -308,18 +296,6 @@ window.DG_RACING_AUTO = {
   },
   {
    "type": "video",
-   "id": "1TzIktPTSBI",
-   "title": "Your top three relive the season finale 👀",
-   "channel": "MotoGP",
-   "kind": "recent",
-   "date": "2026-11-29T18:18:09Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/1TzIktPTSBI/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
    "id": "07bi4V9-cQk",
    "title": "LIVE: Qatar Grand Prix Post-Race Show",
    "channel": "FORMULA 1",
@@ -375,6 +351,18 @@ window.DG_RACING_AUTO = {
    "date": "2026-11-29T17:00:22Z",
    "viewers": null,
    "thumb": "https://i.ytimg.com/vi/Yd4SWxAHZ7M/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "BtqlJHptQZk",
+   "title": "Full Race | 6 Hours of Monza 2026 | FIA WEC",
+   "channel": "FIA World Endurance Championship",
+   "kind": "recent",
+   "date": "2026-11-29T17:00:07Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/BtqlJHptQZk/mqdefault.jpg",
    "trusted": true,
    "embed": true
   },
