@@ -1,6 +1,6 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-11-30T19:00+00:00",
+ "updated": "2026-11-30T19:30+00:00",
  "slots": [
   {
    "type": "video",
@@ -9,8 +9,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "29",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=5d1",
+   "viewers": "25",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=5d7",
    "trusted": true,
    "embed": true
   },
@@ -47,21 +47,9 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "29",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=5d1",
+   "viewers": "25",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=5d7",
    "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "x2z1-elrli8",
-   "title": "GT Nitro: Drag Racing-Car We Beat the FastervBoss Car/ Live Gmeplay",
-   "channel": "robex angel ",
-   "kind": "live",
-   "date": "2026-11-30T16:28:42Z",
-   "viewers": "1",
-   "thumb": "https://i.ytimg.com/vi/x2z1-elrli8/mqdefault.jpg?v=6b0da7fc",
-   "trusted": false,
    "embed": true
   },
   {
@@ -97,21 +85,9 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "29",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=5d1",
+   "viewers": "25",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=5d7",
    "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "x2z1-elrli8",
-   "title": "GT Nitro: Drag Racing-Car We Beat the FastervBoss Car/ Live Gmeplay",
-   "channel": "robex angel ",
-   "kind": "live",
-   "date": "2026-11-30T16:28:42Z",
-   "viewers": "1",
-   "thumb": "https://i.ytimg.com/vi/x2z1-elrli8/mqdefault.jpg?v=6b0da7fc",
-   "trusted": false,
    "embed": true
   },
   {
@@ -181,7 +157,7 @@ window.DG_RACING_AUTO = {
    "channel": "NTT INDYCAR SERIES",
    "kind": "loop",
    "date": "2026-11-28T17:00:19Z",
-   "viewers": "123",
+   "viewers": "119",
    "thumb": "https://i.ytimg.com/vi/vS3p5tFJ4Fg/mqdefault.jpg?v=6b0af7e5",
    "trusted": true,
    "embed": true
@@ -193,8 +169,56 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "31",
+   "viewers": "36",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "7alUVxCQDW4",
+   "title": "Kimi capitalises on George’s bad luck | Qatar GP Review | F1 Nation Podcast",
+   "channel": "FORMULA 1",
+   "kind": "recent",
+   "date": "2026-11-30T19:00:23Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/7alUVxCQDW4/mqdefault.jpg",
+   "trusted": true,
+   "embed": false
+  },
+  {
+   "type": "video",
+   "id": "z-QZlsbu4Vk",
+   "title": "The stars aligned for the season finale! ✨🤩",
+   "channel": "MotoGP",
+   "kind": "recent",
+   "date": "2026-11-30T19:00:10Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/z-QZlsbu4Vk/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "GR-caYX8XN0",
+   "title": "Pro Stock Power 💪 #NHRA",
+   "channel": "NHRA",
+   "kind": "recent",
+   "date": "2026-11-30T19:00:03Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/GR-caYX8XN0/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "qwacq_mKgUw",
+   "title": "85 MINUTES of Insane INDYCAR Onboard Action!",
+   "channel": "NTT INDYCAR SERIES",
+   "kind": "recent",
+   "date": "2026-11-30T18:52:31Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/qwacq_mKgUw/mqdefault.jpg",
    "trusted": true,
    "embed": true
   },
@@ -303,18 +327,6 @@ window.DG_RACING_AUTO = {
    "date": "2026-11-29T21:30:16Z",
    "viewers": null,
    "thumb": "https://i.ytimg.com/vi/EPT9TOKKX-Q/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "LDrR298foU0",
-   "title": "The 🔚 - Marc Marquez walks out of the MotoGP Awards",
-   "channel": "MotoGP",
-   "kind": "recent",
-   "date": "2026-11-29T19:20:37Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/LDrR298foU0/mqdefault.jpg",
    "trusted": true,
    "embed": true
   },
@@ -543,30 +555,6 @@ window.DG_RACING_AUTO = {
    "date": "2026-11-29T05:35:45Z",
    "viewers": null,
    "thumb": "https://i.ytimg.com/vi/omd22gO6xT4/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "hJMCWRPE5Ic",
-   "title": "85th Turkey Night Grand Prix | USAC Midgets at Ventura Raceway 11/28/26 | Highlights",
-   "channel": "FloRacing",
-   "kind": "recent",
-   "date": "2026-11-29T05:23:22Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/hJMCWRPE5Ic/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "rwArf4slbOk",
-   "title": "A wild start to the last race of the season 🤯 #RepcoSC #Supercars",
-   "channel": "Supercars",
-   "kind": "recent",
-   "date": "2026-11-29T05:14:45Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/rwArf4slbOk/mqdefault.jpg",
    "trusted": true,
    "embed": true
   }
