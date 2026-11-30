@@ -1,6 +1,6 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-11-30T03:00+00:00",
+ "updated": "2026-11-30T03:30+00:00",
  "slots": [
   {
    "type": "video",
@@ -9,8 +9,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "11",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=50f",
+   "viewers": "17",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=515",
    "trusted": true,
    "embed": true
   },
@@ -33,7 +33,7 @@ window.DG_RACING_AUTO = {
    "channel": "MotorWeek",
    "kind": "loop",
    "date": "2026-11-25T12:52:49Z",
-   "viewers": "633",
+   "viewers": "614",
    "thumb": "https://i.ytimg.com/vi/rwNGvHZIF5Q/mqdefault.jpg?v=6af9b8f2",
    "trusted": true,
    "embed": true
@@ -47,9 +47,21 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "11",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=50f",
+   "viewers": "17",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=515",
    "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "ZeKYncwoUuQ",
+   "title": "DRAG RACING 🏎️ 🚦🏍️LIVE‼️ BEST DAMN  TRACK IN TX SHOW EM UP SATURDAYS TNT GRUDGE ‼️ MUST L👀K🔥SUB 🔔💪🏿",
+   "channel": "The Kings World 🌍 (MrTopOffJking)",
+   "kind": "live",
+   "date": "2026-11-30T03:13:34Z",
+   "viewers": "1",
+   "thumb": "https://i.ytimg.com/vi/ZeKYncwoUuQ/mqdefault.jpg?v=6b0ce9b5",
+   "trusted": false,
    "embed": true
   },
   {
@@ -85,9 +97,21 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "11",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=50f",
+   "viewers": "17",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=515",
    "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "ZeKYncwoUuQ",
+   "title": "DRAG RACING 🏎️ 🚦🏍️LIVE‼️ BEST DAMN  TRACK IN TX SHOW EM UP SATURDAYS TNT GRUDGE ‼️ MUST L👀K🔥SUB 🔔💪🏿",
+   "channel": "The Kings World 🌍 (MrTopOffJking)",
+   "kind": "live",
+   "date": "2026-11-30T03:13:34Z",
+   "viewers": "1",
+   "thumb": "https://i.ytimg.com/vi/ZeKYncwoUuQ/mqdefault.jpg?v=6b0ce9b5",
+   "trusted": false,
    "embed": true
   },
   {
@@ -133,7 +157,7 @@ window.DG_RACING_AUTO = {
    "channel": "MotorWeek",
    "kind": "loop",
    "date": "2026-11-25T12:52:49Z",
-   "viewers": "633",
+   "viewers": "614",
    "thumb": "https://i.ytimg.com/vi/rwNGvHZIF5Q/mqdefault.jpg?v=6af9b8f2",
    "trusted": true,
    "embed": true
@@ -145,7 +169,7 @@ window.DG_RACING_AUTO = {
    "channel": "NTT INDYCAR SERIES",
    "kind": "loop",
    "date": "2026-11-28T17:00:19Z",
-   "viewers": "98",
+   "viewers": "114",
    "thumb": "https://i.ytimg.com/vi/vS3p5tFJ4Fg/mqdefault.jpg?v=6b0af7e5",
    "trusted": true,
    "embed": true
@@ -157,8 +181,20 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "28",
+   "viewers": "31",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "R7_GGMrxphY",
+   "title": "最後に一花咲かせよう!! ダンロップラストイヤー 大草＆フラガ 表彰台獲得 Modulo HRC PRELUDE GT",
+   "channel": "SUPER GT Official Channel",
+   "kind": "recent",
+   "date": "2026-11-30T03:00:32Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/R7_GGMrxphY/mqdefault.jpg",
    "trusted": true,
    "embed": true
   },
@@ -531,30 +567,6 @@ window.DG_RACING_AUTO = {
    "date": "2026-11-29T03:21:46Z",
    "viewers": null,
    "thumb": "https://i.ytimg.com/vi/T03eo2ZqB0w/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "hx7nyl3ri6c",
-   "title": "LIVE | Race 3 | bp Adelaide Grand Final | 2026 GT1 Race Club",
-   "channel": "GTWorld",
-   "kind": "recent",
-   "date": "2026-11-29T00:17:06Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/hx7nyl3ri6c/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "4P_RPlyzuic",
-   "title": "250 Pro Sport Moto 2 | Thor Mini O's at Gatorback Cycle Park 11/28/26 | Full Race",
-   "channel": "FloRacing",
-   "kind": "recent",
-   "date": "2026-11-28T23:46:41Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/4P_RPlyzuic/mqdefault.jpg",
    "trusted": true,
    "embed": true
   }
