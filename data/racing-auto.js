@@ -1,6 +1,6 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-11-30T17:00+00:00",
+ "updated": "2026-11-30T17:30+00:00",
  "slots": [
   {
    "type": "video",
@@ -9,8 +9,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "31",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=5ba",
+   "viewers": "24",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=5c0",
    "trusted": true,
    "embed": true
   },
@@ -47,21 +47,9 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "31",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=5ba",
+   "viewers": "24",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=5c0",
    "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "x2z1-elrli8",
-   "title": "GT Nitro: Drag Racing-Car We Beat the FastervBoss Car/ Live Gmeplay",
-   "channel": "robex angel ",
-   "kind": "live",
-   "date": "2026-11-30T16:28:42Z",
-   "viewers": "2",
-   "thumb": "https://i.ytimg.com/vi/x2z1-elrli8/mqdefault.jpg?v=6b0da7fc",
-   "trusted": false,
    "embed": true
   },
   {
@@ -71,8 +59,20 @@ window.DG_RACING_AUTO = {
    "channel": "Mopar Bro",
    "kind": "live",
    "date": "2026-11-15T23:36:50Z",
-   "viewers": null,
+   "viewers": "1",
    "thumb": "https://i.ytimg.com/vi/eesYd1DlpvE/mqdefault.jpg?v=6afa41bc",
+   "trusted": false,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "x2z1-elrli8",
+   "title": "GT Nitro: Drag Racing-Car We Beat the FastervBoss Car/ Live Gmeplay",
+   "channel": "robex angel ",
+   "kind": "live",
+   "date": "2026-11-30T16:28:42Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/x2z1-elrli8/mqdefault.jpg?v=6b0da7fc",
    "trusted": false,
    "embed": true
   },
@@ -97,21 +97,9 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "31",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=5ba",
+   "viewers": "24",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=5c0",
    "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "x2z1-elrli8",
-   "title": "GT Nitro: Drag Racing-Car We Beat the FastervBoss Car/ Live Gmeplay",
-   "channel": "robex angel ",
-   "kind": "live",
-   "date": "2026-11-30T16:28:42Z",
-   "viewers": "2",
-   "thumb": "https://i.ytimg.com/vi/x2z1-elrli8/mqdefault.jpg?v=6b0da7fc",
-   "trusted": false,
    "embed": true
   },
   {
@@ -121,8 +109,20 @@ window.DG_RACING_AUTO = {
    "channel": "Mopar Bro",
    "kind": "live",
    "date": "2026-11-15T23:36:50Z",
-   "viewers": null,
+   "viewers": "1",
    "thumb": "https://i.ytimg.com/vi/eesYd1DlpvE/mqdefault.jpg?v=6afa41bc",
+   "trusted": false,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "x2z1-elrli8",
+   "title": "GT Nitro: Drag Racing-Car We Beat the FastervBoss Car/ Live Gmeplay",
+   "channel": "robex angel ",
+   "kind": "live",
+   "date": "2026-11-30T16:28:42Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/x2z1-elrli8/mqdefault.jpg?v=6b0da7fc",
    "trusted": false,
    "embed": true
   },
@@ -169,7 +169,7 @@ window.DG_RACING_AUTO = {
    "channel": "NTT INDYCAR SERIES",
    "kind": "loop",
    "date": "2026-11-28T17:00:19Z",
-   "viewers": "78",
+   "viewers": "100",
    "thumb": "https://i.ytimg.com/vi/vS3p5tFJ4Fg/mqdefault.jpg?v=6b0af7e5",
    "trusted": true,
    "embed": true
@@ -181,8 +181,20 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "34",
+   "viewers": "38",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "CCJa63ZMzYs",
+   "title": "Nitro breathing monster 🐲 #NHRA",
+   "channel": "NHRA",
+   "kind": "recent",
+   "date": "2026-11-30T17:00:21Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/CCJa63ZMzYs/mqdefault.jpg",
    "trusted": true,
    "embed": true
   },
@@ -555,18 +567,6 @@ window.DG_RACING_AUTO = {
    "date": "2026-11-29T00:17:06Z",
    "viewers": null,
    "thumb": "https://i.ytimg.com/vi/hx7nyl3ri6c/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "4P_RPlyzuic",
-   "title": "250 Pro Sport Moto 2 | Thor Mini O's at Gatorback Cycle Park 11/28/26 | Full Race",
-   "channel": "FloRacing",
-   "kind": "recent",
-   "date": "2026-11-28T23:46:41Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/4P_RPlyzuic/mqdefault.jpg",
    "trusted": true,
    "embed": true
   }
