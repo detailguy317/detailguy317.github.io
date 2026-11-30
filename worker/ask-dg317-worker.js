@@ -78,12 +78,12 @@ function same(a, b) {                                  // password check that ta
 }
 
 async function askAI(env, q, v, codes) {
-  if (!env.ANTHROPIC_API_KEY) return { answer: null, sources: [], searched: 0 };
+  if (!env.ANTHROPIC_API_KEY) { console.log("AI skipped: no ANTHROPIC_API_KEY secret on this worker"); return { answer: null, sources: [], searched: 0 }; }
   const veh = [v.year, v.make, v.model, v.engine].filter(Boolean).join(" ");
   const content = `${veh ? "Vehicle: " + veh + "\n" : "Vehicle: not given\n"}${codes.length ? "Trouble codes: " + codes.join(", ") + "\n" : ""}Question: ${q}`;
   const search = String(env.WEB_SEARCH || "").toLowerCase() === "on";
   const call = async (withSearch) => {
-    const body = { model: MODEL, max_tokens: withSearch ? 700 : 450, system: SYSTEM, messages: [{ role: "user", content }] };
+    const body = { model: MODEL, max_tokens: withSearch ? 2000 : 1500, system: SYSTEM, messages: [{ role: "user", content }] };   // roomy: newer models may think before writing (answers are still kept short by the instructions)
     if (withSearch) body.tools = [{ type: "web_search_20250305", name: "web_search", max_uses: 2, user_location: { type: "approximate", country: "US" } }];
     return fetch("https://api.anthropic.com/v1/messages", {
       method: "POST",
@@ -93,7 +93,11 @@ async function askAI(env, q, v, codes) {
   };
   let r = await call(search), used = search;
   if (!r.ok && search) { r = await call(false); used = false; }   // web search not available -> answer without it
-  if (!r.ok) return { answer: null, sources: [], searched: 0, error: true };
+  if (!r.ok) {                                          // write Anthropic's reason to the log (Cloudflare -> dg317-ask -> Logs), never the key
+    let why = ""; try { const e = await r.json(); why = ((e.error || {}).type || "") + ": " + ((e.error || {}).message || ""); } catch (x) {}
+    console.log("AI call failed", r.status, why.slice(0, 300));
+    return { answer: null, sources: [], searched: 0, error: r.status + " " + why.slice(0, 160) };
+  }
   const j = await r.json(), blocks = j.content || [];
   let lastTool = -1; blocks.forEach((b, i) => { if (b.type === "web_search_tool_result") lastTool = i; });
   const textBlocks = blocks.slice(lastTool + 1).filter(b => b.type === "text");
@@ -101,7 +105,8 @@ async function askAI(env, q, v, codes) {
   const seen = new Set(), sources = [];
   textBlocks.forEach(b => (b.citations || []).forEach(c => { if (c.url && !seen.has(c.url) && sources.length < 4) { seen.add(c.url); sources.push({ title: clip(c.title || c.url, 90), url: c.url }); } }));
   const searched = blocks.filter(b => b.type === "server_tool_use").length;
-  return { answer: answer || null, sources, searched: used ? searched : 0 };
+  if (!answer) console.log("AI reply had no text - stop:", j.stop_reason, "| blocks:", blocks.map(b => b.type).join(",") || "none", "| model:", j.model || MODEL);
+  return { answer: answer || null, sources, searched: used ? searched : 0, error: answer ? undefined : "empty reply (" + (j.stop_reason || "?") + ")" };
 }
 
 async function trends(env, days) {
@@ -167,7 +172,7 @@ export default {
     const v = { year: clip(String(v0.year || "").replace(/[^0-9]/g, ""), 4), make: clip(v0.make, 30), model: clip(v0.model, 40), engine: clip(v0.engine, 30) };
     const codes = [...new Set((q.toUpperCase().match(/\b[PBCU][0-3][0-9A-F]{3}\b/g) || []).concat((body.codes || []).map(c => String(c).toUpperCase()).filter(c => /^[PBCU][0-3][0-9A-F]{3}$/.test(c))))].slice(0, 8);
     let res = { answer: null, sources: [], searched: 0 };
-    try { res = await askAI(env, q, v, codes); } catch (e) {}
+    try { res = await askAI(env, q, v, codes); } catch (e) { console.log("AI call crashed", String(e).slice(0, 300)); res = { answer: null, error: "crash " + String(e).slice(0, 120) }; }
     let id = null;
     if (env.DB) {
       try {
@@ -177,6 +182,7 @@ export default {
         id = (r.meta && r.meta.last_row_id) || null;
       } catch (e) {}
     }
-    return json({ answer: res.answer, sources: res.sources, id }, 200, cors);
+    if (!res.answer) console.log("no AI answer for this question:", res.error || "no key / no reply");
+    return json({ answer: res.answer, sources: res.sources, id, aiError: res.answer ? undefined : (res.error || "no key") }, 200, cors);
   }
 };
