@@ -1,6 +1,6 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-11-30T20:00+00:00",
+ "updated": "2026-11-30T20:30+00:00",
  "slots": [
   {
    "type": "video",
@@ -9,20 +9,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "33",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=5dd",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "mBhxVAJTO6w",
-   "title": "LIVE: Snowball Derby Kickoff Show",
-   "channel": "FloRacing",
-   "kind": "upcoming",
-   "date": "2026-12-02T01:00:00Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/mBhxVAJTO6w/mqdefault.jpg?v=6b0b5276",
+   "viewers": "31",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=5e3",
    "trusted": true,
    "embed": true
   },
@@ -37,6 +25,18 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/FIiIhtwhUuI/mqdefault.jpg",
    "trusted": true,
    "embed": true
+  },
+  {
+   "type": "video",
+   "id": "J1dvLKRvsCY",
+   "title": "DRIVEN: 10 Years of Gateway Dirt Nationals - The Next Level (Episode 2)",
+   "channel": "FloRacing",
+   "kind": "upcoming",
+   "date": "2026-12-01T00:00:00Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/J1dvLKRvsCY/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
   }
  ],
  "live": [
@@ -47,8 +47,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "33",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=5dd",
+   "viewers": "31",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=5e3",
    "trusted": true,
    "embed": true
   },
@@ -85,8 +85,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "33",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=5dd",
+   "viewers": "31",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=5e3",
    "trusted": true,
    "embed": true
   },
@@ -112,18 +112,6 @@ window.DG_RACING_AUTO = {
    "viewers": null,
    "thumb": "https://i.ytimg.com/vi/ANbro7RcpkE/mqdefault.jpg?v=6af5a3c7",
    "trusted": false,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "mBhxVAJTO6w",
-   "title": "LIVE: Snowball Derby Kickoff Show",
-   "channel": "FloRacing",
-   "kind": "upcoming",
-   "date": "2026-12-02T01:00:00Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/mBhxVAJTO6w/mqdefault.jpg?v=6b0b5276",
-   "trusted": true,
    "embed": true
   },
   {
@@ -157,7 +145,7 @@ window.DG_RACING_AUTO = {
    "channel": "NTT INDYCAR SERIES",
    "kind": "loop",
    "date": "2026-11-28T17:00:19Z",
-   "viewers": "89",
+   "viewers": "91",
    "thumb": "https://i.ytimg.com/vi/vS3p5tFJ4Fg/mqdefault.jpg?v=6b0af7e5",
    "trusted": true,
    "embed": true
@@ -555,6 +543,18 @@ window.DG_RACING_AUTO = {
    "date": "2026-11-29T05:35:45Z",
    "viewers": null,
    "thumb": "https://i.ytimg.com/vi/omd22gO6xT4/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "rwArf4slbOk",
+   "title": "A wild start to the last race of the season 🤯 #RepcoSC #Supercars",
+   "channel": "Supercars",
+   "kind": "recent",
+   "date": "2026-11-29T05:14:45Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/rwArf4slbOk/mqdefault.jpg",
    "trusted": true,
    "embed": true
   }
