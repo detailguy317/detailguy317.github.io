@@ -1,6 +1,6 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-11-30T18:00+00:00",
+ "updated": "2026-11-30T18:30+00:00",
  "slots": [
   {
    "type": "video",
@@ -9,8 +9,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "28",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=5c6",
+   "viewers": "32",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=5cc",
    "trusted": true,
    "embed": true
   },
@@ -47,8 +47,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "28",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=5c6",
+   "viewers": "32",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=5cc",
    "trusted": true,
    "embed": true
   },
@@ -59,7 +59,7 @@ window.DG_RACING_AUTO = {
    "channel": "robex angel ",
    "kind": "live",
    "date": "2026-11-30T16:28:42Z",
-   "viewers": "4",
+   "viewers": "1",
    "thumb": "https://i.ytimg.com/vi/x2z1-elrli8/mqdefault.jpg?v=6b0da7fc",
    "trusted": false,
    "embed": true
@@ -97,8 +97,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "28",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=5c6",
+   "viewers": "32",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=5cc",
    "trusted": true,
    "embed": true
   },
@@ -109,7 +109,7 @@ window.DG_RACING_AUTO = {
    "channel": "robex angel ",
    "kind": "live",
    "date": "2026-11-30T16:28:42Z",
-   "viewers": "4",
+   "viewers": "1",
    "thumb": "https://i.ytimg.com/vi/x2z1-elrli8/mqdefault.jpg?v=6b0da7fc",
    "trusted": false,
    "embed": true
@@ -169,7 +169,7 @@ window.DG_RACING_AUTO = {
    "channel": "NTT INDYCAR SERIES",
    "kind": "loop",
    "date": "2026-11-28T17:00:19Z",
-   "viewers": "107",
+   "viewers": "119",
    "thumb": "https://i.ytimg.com/vi/vS3p5tFJ4Fg/mqdefault.jpg?v=6b0af7e5",
    "trusted": true,
    "embed": true
@@ -181,8 +181,32 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "33",
+   "viewers": "36",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "0gcB2u-12hU",
+   "title": "Radio Rewind | 2026 Qatar Grand Prix | Lenovo",
+   "channel": "FORMULA 1",
+   "kind": "recent",
+   "date": "2026-11-30T18:00:40Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/0gcB2u-12hU/mqdefault.jpg",
+   "trusted": true,
+   "embed": false
+  },
+  {
+   "type": "video",
+   "id": "VWvFBNuw3RA",
+   "title": "Is a meme intervention needed? 😂 #INDYCAR #davidmalukas",
+   "channel": "NTT INDYCAR SERIES",
+   "kind": "recent",
+   "date": "2026-11-30T17:57:12Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/VWvFBNuw3RA/mqdefault.jpg",
    "trusted": true,
    "embed": true
   },
@@ -543,30 +567,6 @@ window.DG_RACING_AUTO = {
    "date": "2026-11-29T05:11:01Z",
    "viewers": null,
    "thumb": "https://i.ytimg.com/vi/8Exe2gZmUTw/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "T03eo2ZqB0w",
-   "title": "Turkey Night GP Saturday | USCS Non-Wing Sprints at Ventura Raceway 11/28/26 | Highlights",
-   "channel": "FloRacing",
-   "kind": "recent",
-   "date": "2026-11-29T03:21:46Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/T03eo2ZqB0w/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "hx7nyl3ri6c",
-   "title": "LIVE | Race 3 | bp Adelaide Grand Final | 2026 GT1 Race Club",
-   "channel": "GTWorld",
-   "kind": "recent",
-   "date": "2026-11-29T00:17:06Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/hx7nyl3ri6c/mqdefault.jpg",
    "trusted": true,
    "embed": true
   }
