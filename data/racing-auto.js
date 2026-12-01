@@ -1,6 +1,6 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-01T01:00+00:00",
+ "updated": "2026-12-01T01:30+00:00",
  "slots": [
   {
    "type": "video",
@@ -9,8 +9,20 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "25",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=619",
+   "viewers": "21",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=61f",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "FIiIhtwhUuI",
+   "title": "FULL RACE: 2026 USAC Turkey Night Grand Prix at Ventura Raceway | Sweet Mfg. Race of the Week",
+   "channel": "FloRacing",
+   "kind": "live",
+   "date": "2026-12-01T01:00:08Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/FIiIhtwhUuI/mqdefault.jpg",
    "trusted": true,
    "embed": true
   },
@@ -21,20 +33,8 @@ window.DG_RACING_AUTO = {
    "channel": "NTT INDYCAR SERIES",
    "kind": "loop",
    "date": "2026-11-28T17:00:19Z",
-   "viewers": "85",
+   "viewers": "114",
    "thumb": "https://i.ytimg.com/vi/vS3p5tFJ4Fg/mqdefault.jpg?v=6b0af7e5",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "YA1ruaeoZZY",
-   "title": "LIVE NOW: FloRacing 24/7",
-   "channel": "FloRacing",
-   "kind": "loop",
-   "date": "2025-10-14T14:49:37Z",
-   "viewers": "82",
-   "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
   }
@@ -47,8 +47,20 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "25",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=619",
+   "viewers": "21",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=61f",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "FIiIhtwhUuI",
+   "title": "FULL RACE: 2026 USAC Turkey Night Grand Prix at Ventura Raceway | Sweet Mfg. Race of the Week",
+   "channel": "FloRacing",
+   "kind": "live",
+   "date": "2026-12-01T01:00:08Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/FIiIhtwhUuI/mqdefault.jpg",
    "trusted": true,
    "embed": true
   },
@@ -59,8 +71,8 @@ window.DG_RACING_AUTO = {
    "channel": "Drag Racing LIVE",
    "kind": "live",
    "date": "2026-12-01T01:00:36Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/eYS9E1294R0/mqdefault.jpg",
+   "viewers": "12",
+   "thumb": "https://i.ytimg.com/vi/eYS9E1294R0/mqdefault.jpg?v=6",
    "trusted": false,
    "embed": true
   },
@@ -97,8 +109,20 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "25",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=619",
+   "viewers": "21",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=61f",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "FIiIhtwhUuI",
+   "title": "FULL RACE: 2026 USAC Turkey Night Grand Prix at Ventura Raceway | Sweet Mfg. Race of the Week",
+   "channel": "FloRacing",
+   "kind": "live",
+   "date": "2026-12-01T01:00:08Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/FIiIhtwhUuI/mqdefault.jpg",
    "trusted": true,
    "embed": true
   },
@@ -109,8 +133,8 @@ window.DG_RACING_AUTO = {
    "channel": "Drag Racing LIVE",
    "kind": "live",
    "date": "2026-12-01T01:00:36Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/eYS9E1294R0/mqdefault.jpg",
+   "viewers": "12",
+   "thumb": "https://i.ytimg.com/vi/eYS9E1294R0/mqdefault.jpg?v=6",
    "trusted": false,
    "embed": true
   },
@@ -145,7 +169,7 @@ window.DG_RACING_AUTO = {
    "channel": "NTT INDYCAR SERIES",
    "kind": "loop",
    "date": "2026-11-28T17:00:19Z",
-   "viewers": "85",
+   "viewers": "114",
    "thumb": "https://i.ytimg.com/vi/vS3p5tFJ4Fg/mqdefault.jpg?v=6b0af7e5",
    "trusted": true,
    "embed": true
@@ -157,7 +181,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "82",
+   "viewers": "66",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
@@ -555,18 +579,6 @@ window.DG_RACING_AUTO = {
    "date": "2026-11-29T05:35:45Z",
    "viewers": null,
    "thumb": "https://i.ytimg.com/vi/omd22gO6xT4/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "rwArf4slbOk",
-   "title": "A wild start to the last race of the season 🤯 #RepcoSC #Supercars",
-   "channel": "Supercars",
-   "kind": "recent",
-   "date": "2026-11-29T05:14:45Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/rwArf4slbOk/mqdefault.jpg",
    "trusted": true,
    "embed": true
   }
