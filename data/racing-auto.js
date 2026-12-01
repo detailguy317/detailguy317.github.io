@@ -1,6 +1,6 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-01T10:30+00:00",
+ "updated": "2026-12-01T11:00+00:00",
  "slots": [
   {
    "type": "video",
@@ -9,8 +9,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "25",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=68d",
+   "viewers": "21",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=693",
    "trusted": true,
    "embed": true
   },
@@ -21,7 +21,7 @@ window.DG_RACING_AUTO = {
    "channel": "NTT INDYCAR SERIES",
    "kind": "loop",
    "date": "2026-11-28T17:00:19Z",
-   "viewers": "43",
+   "viewers": "37",
    "thumb": "https://i.ytimg.com/vi/vS3p5tFJ4Fg/mqdefault.jpg?v=6b0af7e5",
    "trusted": true,
    "embed": true
@@ -33,7 +33,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "28",
+   "viewers": "24",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
@@ -47,8 +47,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "25",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=68d",
+   "viewers": "21",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=693",
    "trusted": true,
    "embed": true
   },
@@ -85,8 +85,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "25",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=68d",
+   "viewers": "21",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=693",
    "trusted": true,
    "embed": true
   },
@@ -121,7 +121,7 @@ window.DG_RACING_AUTO = {
    "channel": "NTT INDYCAR SERIES",
    "kind": "loop",
    "date": "2026-11-28T17:00:19Z",
-   "viewers": "43",
+   "viewers": "37",
    "thumb": "https://i.ytimg.com/vi/vS3p5tFJ4Fg/mqdefault.jpg?v=6b0af7e5",
    "trusted": true,
    "embed": true
@@ -133,7 +133,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "28",
+   "viewers": "24",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
@@ -201,7 +201,7 @@ window.DG_RACING_AUTO = {
   {
    "type": "video",
    "id": "7alUVxCQDW4",
-   "title": "Kimi capitalises on George’s bad luck | Qatar GP Review | F1 Nation Podcast",
+   "title": "Kimi Capitalises On George’s Bad Luck | Qatar GP Review | F1 Nation Podcast",
    "channel": "FORMULA 1",
    "kind": "recent",
    "date": "2026-11-30T19:00:23Z",
@@ -291,30 +291,6 @@ window.DG_RACING_AUTO = {
    "date": "2026-11-30T03:00:32Z",
    "viewers": null,
    "thumb": "https://i.ytimg.com/vi/R7_GGMrxphY/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "9GCXngihkeM",
-   "title": "93 will always be more than a number for #MotoGP. Thank you, Marc",
-   "channel": "MotoGP",
-   "kind": "recent",
-   "date": "2026-11-29T23:30:32Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/9GCXngihkeM/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "HWtwAWRJDBU",
-   "title": "The end of an era 🏁 | 2026 MotoGP",
-   "channel": "MotoGP",
-   "kind": "recent",
-   "date": "2026-11-29T22:00:37Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/HWtwAWRJDBU/mqdefault.jpg",
    "trusted": true,
    "embed": true
   },
@@ -555,6 +531,30 @@ window.DG_RACING_AUTO = {
    "date": "2026-11-29T05:35:45Z",
    "viewers": null,
    "thumb": "https://i.ytimg.com/vi/omd22gO6xT4/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "hx7nyl3ri6c",
+   "title": "LIVE | Race 3 | bp Adelaide Grand Final | 2026 GT1 Race Club",
+   "channel": "GTWorld",
+   "kind": "recent",
+   "date": "2026-11-29T00:17:06Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/hx7nyl3ri6c/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "3F2TfFvpPY8",
+   "title": "LIVE | Race 2 | bp Adelaide Grand Final | 2026 GT World Challenge Australia powered by AWS",
+   "channel": "GTWorld",
+   "kind": "recent",
+   "date": "2026-11-28T22:40:20Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/3F2TfFvpPY8/mqdefault.jpg",
    "trusted": true,
    "embed": true
   }
