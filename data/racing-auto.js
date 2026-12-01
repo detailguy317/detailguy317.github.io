@@ -1,6 +1,6 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-01T02:00+00:00",
+ "updated": "2026-12-01T02:25+00:00",
  "slots": [
   {
    "type": "video",
@@ -9,8 +9,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "24",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=625",
+   "viewers": "22",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=629",
    "trusted": true,
    "embed": true
   },
@@ -21,7 +21,7 @@ window.DG_RACING_AUTO = {
    "channel": "NTT INDYCAR SERIES",
    "kind": "loop",
    "date": "2026-11-28T17:00:19Z",
-   "viewers": "82",
+   "viewers": "81",
    "thumb": "https://i.ytimg.com/vi/vS3p5tFJ4Fg/mqdefault.jpg?v=6b0af7e5",
    "trusted": true,
    "embed": true
@@ -33,7 +33,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "77",
+   "viewers": "69",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
@@ -47,20 +47,32 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "24",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=625",
+   "viewers": "22",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=629",
    "trusted": true,
    "embed": true
   },
   {
    "type": "video",
-   "id": "eYS9E1294R0",
-   "title": "Top Fuel Racer Jake Opatrny Returns to Drag Racing LIVE! 11/30/26",
-   "channel": "Drag Racing LIVE",
+   "id": "0pa1oXB_6XI",
+   "title": "Funny Car Drag Racing 🏁 Pleiades 🏁 giggles 💜 #SecondLife",
+   "channel": "Layla Anis",
    "kind": "live",
-   "date": "2026-12-01T01:00:36Z",
-   "viewers": "7",
-   "thumb": "https://i.ytimg.com/vi/eYS9E1294R0/mqdefault.jpg?v=b",
+   "date": "2026-12-01T02:23:35Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/0pa1oXB_6XI/mqdefault.jpg?v=6b0e2f9e",
+   "trusted": false,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "SCbx-Fzm-rU",
+   "title": "GTA VI para la noche y mucho drag racing",
+   "channel": "Yabi",
+   "kind": "live",
+   "date": "2026-12-01T02:01:38Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/SCbx-Fzm-rU/mqdefault.jpg?v=5",
    "trusted": false,
    "embed": true
   },
@@ -97,20 +109,32 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "24",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=625",
+   "viewers": "22",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=629",
    "trusted": true,
    "embed": true
   },
   {
    "type": "video",
-   "id": "eYS9E1294R0",
-   "title": "Top Fuel Racer Jake Opatrny Returns to Drag Racing LIVE! 11/30/26",
-   "channel": "Drag Racing LIVE",
+   "id": "0pa1oXB_6XI",
+   "title": "Funny Car Drag Racing 🏁 Pleiades 🏁 giggles 💜 #SecondLife",
+   "channel": "Layla Anis",
    "kind": "live",
-   "date": "2026-12-01T01:00:36Z",
-   "viewers": "7",
-   "thumb": "https://i.ytimg.com/vi/eYS9E1294R0/mqdefault.jpg?v=b",
+   "date": "2026-12-01T02:23:35Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/0pa1oXB_6XI/mqdefault.jpg?v=6b0e2f9e",
+   "trusted": false,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "SCbx-Fzm-rU",
+   "title": "GTA VI para la noche y mucho drag racing",
+   "channel": "Yabi",
+   "kind": "live",
+   "date": "2026-12-01T02:01:38Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/SCbx-Fzm-rU/mqdefault.jpg?v=5",
    "trusted": false,
    "embed": true
   },
@@ -145,7 +169,7 @@ window.DG_RACING_AUTO = {
    "channel": "NTT INDYCAR SERIES",
    "kind": "loop",
    "date": "2026-11-28T17:00:19Z",
-   "viewers": "82",
+   "viewers": "81",
    "thumb": "https://i.ytimg.com/vi/vS3p5tFJ4Fg/mqdefault.jpg?v=6b0af7e5",
    "trusted": true,
    "embed": true
@@ -157,7 +181,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "77",
+   "viewers": "69",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
@@ -555,18 +579,6 @@ window.DG_RACING_AUTO = {
    "date": "2026-11-29T05:50:12Z",
    "viewers": null,
    "thumb": "https://i.ytimg.com/vi/S83vO0cj6KA/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "omd22gO6xT4",
-   "title": "Another huge twist in this title race 😬 #RepcoSC #Supercars",
-   "channel": "Supercars",
-   "kind": "recent",
-   "date": "2026-11-29T05:35:45Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/omd22gO6xT4/mqdefault.jpg",
    "trusted": true,
    "embed": true
   }
