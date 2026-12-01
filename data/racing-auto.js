@@ -1,6 +1,6 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-01T19:30+00:00",
+ "updated": "2026-12-01T20:00+00:00",
  "slots": [
   {
    "type": "video",
@@ -9,8 +9,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "18",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=6f7",
+   "viewers": "23",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=6fc",
    "trusted": true,
    "embed": true
   },
@@ -21,7 +21,7 @@ window.DG_RACING_AUTO = {
    "channel": "NTT INDYCAR SERIES",
    "kind": "loop",
    "date": "2026-11-28T17:00:19Z",
-   "viewers": "114",
+   "viewers": "89",
    "thumb": "https://i.ytimg.com/vi/vS3p5tFJ4Fg/mqdefault.jpg?v=6b0af7e5",
    "trusted": true,
    "embed": true
@@ -33,7 +33,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "62",
+   "viewers": "59",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
@@ -47,8 +47,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "18",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=6f7",
+   "viewers": "23",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=6fc",
    "trusted": true,
    "embed": true
   },
@@ -85,8 +85,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "18",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=6f7",
+   "viewers": "23",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=6fc",
    "trusted": true,
    "embed": true
   },
@@ -121,7 +121,7 @@ window.DG_RACING_AUTO = {
    "channel": "NTT INDYCAR SERIES",
    "kind": "loop",
    "date": "2026-11-28T17:00:19Z",
-   "viewers": "114",
+   "viewers": "89",
    "thumb": "https://i.ytimg.com/vi/vS3p5tFJ4Fg/mqdefault.jpg?v=6b0af7e5",
    "trusted": true,
    "embed": true
@@ -133,8 +133,20 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "62",
+   "viewers": "59",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "XJ7Kjza1jQo",
+   "title": "Fabio Quartararo tops first 850cc test! 🛠️ | 2027 Valencia Test HIGHLIGHTS",
+   "channel": "MotoGP",
+   "kind": "recent",
+   "date": "2026-12-01T19:45:14Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/XJ7Kjza1jQo/mqdefault.jpg",
    "trusted": true,
    "embed": true
   },
@@ -543,18 +555,6 @@ window.DG_RACING_AUTO = {
    "date": "2026-11-29T08:30:11Z",
    "viewers": null,
    "thumb": "https://i.ytimg.com/vi/zChe17E1FRs/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "QSMdCKtOuzc",
-   "title": "The moment he has dreamt of all his life 👏🏆#RepcoSC #Supercars",
-   "channel": "Supercars",
-   "kind": "recent",
-   "date": "2026-11-29T07:26:33Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/QSMdCKtOuzc/mqdefault.jpg",
    "trusted": true,
    "embed": true
   }
