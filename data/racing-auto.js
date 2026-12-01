@@ -1,6 +1,6 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-01T22:30+00:00",
+ "updated": "2026-12-01T22:45+00:00",
  "slots": [
   {
    "type": "video",
@@ -9,8 +9,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "22",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=71a",
+   "viewers": "20",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=71d",
    "trusted": true,
    "embed": true
   },
@@ -21,7 +21,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "78",
+   "viewers": "84",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
@@ -33,7 +33,7 @@ window.DG_RACING_AUTO = {
    "channel": "NTT INDYCAR SERIES",
    "kind": "loop",
    "date": "2026-11-28T17:00:19Z",
-   "viewers": "73",
+   "viewers": "68",
    "thumb": "https://i.ytimg.com/vi/vS3p5tFJ4Fg/mqdefault.jpg?v=6b0af7e5",
    "trusted": true,
    "embed": true
@@ -47,9 +47,21 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "22",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=71a",
+   "viewers": "20",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=71d",
    "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "FN-VOoj6prQ",
+   "title": "Power Hour #293 - 2026 NHRA Nitro Funny Car Champion JR Todd | Drag Racing",
+   "channel": "CompetitionPlusTV",
+   "kind": "live",
+   "date": "2026-12-01T22:31:19Z",
+   "viewers": "21",
+   "thumb": "https://i.ytimg.com/vi/FN-VOoj6prQ/mqdefault.jpg?v=6b0ed670",
+   "trusted": false,
    "embed": true
   },
   {
@@ -85,9 +97,21 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "22",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=71a",
+   "viewers": "20",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=71d",
    "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "FN-VOoj6prQ",
+   "title": "Power Hour #293 - 2026 NHRA Nitro Funny Car Champion JR Todd | Drag Racing",
+   "channel": "CompetitionPlusTV",
+   "kind": "live",
+   "date": "2026-12-01T22:31:19Z",
+   "viewers": "21",
+   "thumb": "https://i.ytimg.com/vi/FN-VOoj6prQ/mqdefault.jpg?v=6b0ed670",
+   "trusted": false,
    "embed": true
   },
   {
@@ -121,7 +145,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "78",
+   "viewers": "84",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
@@ -133,7 +157,7 @@ window.DG_RACING_AUTO = {
    "channel": "NTT INDYCAR SERIES",
    "kind": "loop",
    "date": "2026-11-28T17:00:19Z",
-   "viewers": "73",
+   "viewers": "68",
    "thumb": "https://i.ytimg.com/vi/vS3p5tFJ4Fg/mqdefault.jpg?v=6b0af7e5",
    "trusted": true,
    "embed": true
@@ -543,18 +567,6 @@ window.DG_RACING_AUTO = {
    "date": "2026-11-29T09:00:39Z",
    "viewers": null,
    "thumb": "https://i.ytimg.com/vi/4BGr-MZYjRA/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "zChe17E1FRs",
-   "title": "A moment years in the making, and one Broc Feeney's family will never forget. ❤️#RepcoSC #Supercars",
-   "channel": "Supercars",
-   "kind": "recent",
-   "date": "2026-11-29T08:30:11Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/zChe17E1FRs/mqdefault.jpg",
    "trusted": true,
    "embed": true
   }
