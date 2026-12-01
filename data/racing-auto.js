@@ -1,6 +1,6 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-01T14:00+00:00",
+ "updated": "2026-12-01T14:30+00:00",
  "slots": [
   {
    "type": "video",
@@ -9,8 +9,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "25",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=6b5",
+   "viewers": "23",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=6bb",
    "trusted": true,
    "embed": true
   },
@@ -21,7 +21,7 @@ window.DG_RACING_AUTO = {
    "channel": "NTT INDYCAR SERIES",
    "kind": "loop",
    "date": "2026-11-28T17:00:19Z",
-   "viewers": "44",
+   "viewers": "46",
    "thumb": "https://i.ytimg.com/vi/vS3p5tFJ4Fg/mqdefault.jpg?v=6b0af7e5",
    "trusted": true,
    "embed": true
@@ -33,7 +33,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "24",
+   "viewers": "26",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
@@ -47,8 +47,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "25",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=6b5",
+   "viewers": "23",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=6bb",
    "trusted": true,
    "embed": true
   },
@@ -85,8 +85,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "25",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=6b5",
+   "viewers": "23",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=6bb",
    "trusted": true,
    "embed": true
   },
@@ -121,7 +121,7 @@ window.DG_RACING_AUTO = {
    "channel": "NTT INDYCAR SERIES",
    "kind": "loop",
    "date": "2026-11-28T17:00:19Z",
-   "viewers": "44",
+   "viewers": "46",
    "thumb": "https://i.ytimg.com/vi/vS3p5tFJ4Fg/mqdefault.jpg?v=6b0af7e5",
    "trusted": true,
    "embed": true
@@ -133,8 +133,44 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "24",
+   "viewers": "26",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "NZJrvLF2bX8",
+   "title": "Kimi Antonelli's Fastest Lap | 2026 Qatar Grand Prix | DHL",
+   "channel": "FORMULA 1",
+   "kind": "recent",
+   "date": "2026-12-01T14:00:22Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/NZJrvLF2bX8/mqdefault.jpg",
+   "trusted": true,
+   "embed": false
+  },
+  {
+   "type": "video",
+   "id": "xcHUxbAu_aw",
+   "title": "Practice starts with the 2027 MotoGP bikes 👀",
+   "channel": "MotoGP",
+   "kind": "recent",
+   "date": "2026-12-01T14:00:01Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/xcHUxbAu_aw/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "OhU47Z0WWzc",
+   "title": "Blasting into MotoGP's new era at the Valencia Test  🔥",
+   "channel": "MotoGP",
+   "kind": "recent",
+   "date": "2026-12-01T13:58:35Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/OhU47Z0WWzc/mqdefault.jpg",
    "trusted": true,
    "embed": true
   },
@@ -392,18 +428,6 @@ window.DG_RACING_AUTO = {
   },
   {
    "type": "video",
-   "id": "of-KqpIWtDQ",
-   "title": "LIVE: Qatar Grand Prix Build-Up & Drivers' Presentation",
-   "channel": "FORMULA 1",
-   "kind": "recent",
-   "date": "2026-11-29T13:59:22Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/of-KqpIWtDQ/mqdefault.jpg",
-   "trusted": true,
-   "embed": false
-  },
-  {
-   "type": "video",
    "id": "CtAur1OV4x4",
    "title": "FULL RACE RE-LIVE: DTM 2022 Lausitzring | Race 2",
    "channel": "DTM",
@@ -531,30 +555,6 @@ window.DG_RACING_AUTO = {
    "date": "2026-11-29T05:35:45Z",
    "viewers": null,
    "thumb": "https://i.ytimg.com/vi/omd22gO6xT4/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "hx7nyl3ri6c",
-   "title": "LIVE | Race 3 | bp Adelaide Grand Final | 2026 GT1 Race Club",
-   "channel": "GTWorld",
-   "kind": "recent",
-   "date": "2026-11-29T00:17:06Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/hx7nyl3ri6c/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "3F2TfFvpPY8",
-   "title": "LIVE | Race 2 | bp Adelaide Grand Final | 2026 GT World Challenge Australia powered by AWS",
-   "channel": "GTWorld",
-   "kind": "recent",
-   "date": "2026-11-28T22:40:20Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/3F2TfFvpPY8/mqdefault.jpg",
    "trusted": true,
    "embed": true
   }
