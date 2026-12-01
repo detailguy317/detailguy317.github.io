@@ -1,6 +1,6 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-01T07:00+00:00",
+ "updated": "2026-12-01T07:30+00:00",
  "slots": [
   {
    "type": "video",
@@ -9,8 +9,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "19",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=661",
+   "viewers": "15",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=667",
    "trusted": true,
    "embed": true
   },
@@ -33,7 +33,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "35",
+   "viewers": "37",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
@@ -47,21 +47,9 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "19",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=661",
+   "viewers": "15",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=667",
    "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "SCbx-Fzm-rU",
-   "title": "GTA VI para la noche y mucho drag racing",
-   "channel": "Yabi",
-   "kind": "live",
-   "date": "2026-12-01T02:01:38Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/SCbx-Fzm-rU/mqdefault.jpg?v=3c",
-   "trusted": false,
    "embed": true
   },
   {
@@ -97,21 +85,9 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "19",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=661",
+   "viewers": "15",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=667",
    "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "SCbx-Fzm-rU",
-   "title": "GTA VI para la noche y mucho drag racing",
-   "channel": "Yabi",
-   "kind": "live",
-   "date": "2026-12-01T02:01:38Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/SCbx-Fzm-rU/mqdefault.jpg?v=3c",
-   "trusted": false,
    "embed": true
   },
   {
@@ -157,7 +133,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "35",
+   "viewers": "37",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
@@ -567,6 +543,18 @@ window.DG_RACING_AUTO = {
    "date": "2026-11-29T05:50:12Z",
    "viewers": null,
    "thumb": "https://i.ytimg.com/vi/S83vO0cj6KA/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "omd22gO6xT4",
+   "title": "Another huge twist in this title race 😬 #RepcoSC #Supercars",
+   "channel": "Supercars",
+   "kind": "recent",
+   "date": "2026-11-29T05:35:45Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/omd22gO6xT4/mqdefault.jpg",
    "trusted": true,
    "embed": true
   }
