@@ -1,6 +1,6 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-01T23:00+00:00",
+ "updated": "2026-12-01T23:30+00:00",
  "slots": [
   {
    "type": "video",
@@ -9,8 +9,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "21",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=720",
+   "viewers": "22",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=726",
    "trusted": true,
    "embed": true
   },
@@ -21,7 +21,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "77",
+   "viewers": "69",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
@@ -33,7 +33,7 @@ window.DG_RACING_AUTO = {
    "channel": "NTT INDYCAR SERIES",
    "kind": "loop",
    "date": "2026-11-28T17:00:19Z",
-   "viewers": "70",
+   "viewers": "56",
    "thumb": "https://i.ytimg.com/vi/vS3p5tFJ4Fg/mqdefault.jpg?v=6b0af7e5",
    "trusted": true,
    "embed": true
@@ -47,8 +47,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "21",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=720",
+   "viewers": "22",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=726",
    "trusted": true,
    "embed": true
   },
@@ -59,7 +59,7 @@ window.DG_RACING_AUTO = {
    "channel": "CompetitionPlusTV",
    "kind": "live",
    "date": "2026-12-01T22:31:19Z",
-   "viewers": "22",
+   "viewers": "18",
    "thumb": "https://i.ytimg.com/vi/FN-VOoj6prQ/mqdefault.jpg?v=6b0ed670",
    "trusted": false,
    "embed": true
@@ -97,8 +97,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "21",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=720",
+   "viewers": "22",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=726",
    "trusted": true,
    "embed": true
   },
@@ -109,7 +109,7 @@ window.DG_RACING_AUTO = {
    "channel": "CompetitionPlusTV",
    "kind": "live",
    "date": "2026-12-01T22:31:19Z",
-   "viewers": "22",
+   "viewers": "18",
    "thumb": "https://i.ytimg.com/vi/FN-VOoj6prQ/mqdefault.jpg?v=6b0ed670",
    "trusted": false,
    "embed": true
@@ -145,7 +145,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "77",
+   "viewers": "69",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
@@ -157,8 +157,20 @@ window.DG_RACING_AUTO = {
    "channel": "NTT INDYCAR SERIES",
    "kind": "loop",
    "date": "2026-11-28T17:00:19Z",
-   "viewers": "70",
+   "viewers": "56",
    "thumb": "https://i.ytimg.com/vi/vS3p5tFJ4Fg/mqdefault.jpg?v=6b0af7e5",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "73xRNpTfX58",
+   "title": "Penrite Racing claim Teams' Championship Award | 2026 Repco Supercars Championship",
+   "channel": "Supercars",
+   "kind": "recent",
+   "date": "2026-12-01T23:03:37Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/73xRNpTfX58/mqdefault.jpg",
    "trusted": true,
    "embed": true
   },
@@ -555,18 +567,6 @@ window.DG_RACING_AUTO = {
    "date": "2026-11-29T09:30:24Z",
    "viewers": null,
    "thumb": "https://i.ytimg.com/vi/Of241A_yS-8/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "4BGr-MZYjRA",
-   "title": "Race Highlights: Race 37 | 2026 bp Adelaide Grand Final",
-   "channel": "Supercars",
-   "kind": "recent",
-   "date": "2026-11-29T09:00:39Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/4BGr-MZYjRA/mqdefault.jpg",
    "trusted": true,
    "embed": true
   }
