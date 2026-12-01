@@ -1,6 +1,6 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-01T02:25+00:00",
+ "updated": "2026-12-01T02:30+00:00",
  "slots": [
   {
    "type": "video",
@@ -10,7 +10,7 @@ window.DG_RACING_AUTO = {
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
    "viewers": "22",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=629",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=62b",
    "trusted": true,
    "embed": true
   },
@@ -21,7 +21,7 @@ window.DG_RACING_AUTO = {
    "channel": "NTT INDYCAR SERIES",
    "kind": "loop",
    "date": "2026-11-28T17:00:19Z",
-   "viewers": "81",
+   "viewers": "89",
    "thumb": "https://i.ytimg.com/vi/vS3p5tFJ4Fg/mqdefault.jpg?v=6b0af7e5",
    "trusted": true,
    "embed": true
@@ -33,7 +33,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "69",
+   "viewers": "67",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
@@ -48,7 +48,7 @@ window.DG_RACING_AUTO = {
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
    "viewers": "22",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=629",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=62b",
    "trusted": true,
    "embed": true
   },
@@ -59,7 +59,7 @@ window.DG_RACING_AUTO = {
    "channel": "Layla Anis",
    "kind": "live",
    "date": "2026-12-01T02:23:35Z",
-   "viewers": null,
+   "viewers": "3",
    "thumb": "https://i.ytimg.com/vi/0pa1oXB_6XI/mqdefault.jpg?v=6b0e2f9e",
    "trusted": false,
    "embed": true
@@ -72,7 +72,7 @@ window.DG_RACING_AUTO = {
    "kind": "live",
    "date": "2026-12-01T02:01:38Z",
    "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/SCbx-Fzm-rU/mqdefault.jpg?v=5",
+   "thumb": "https://i.ytimg.com/vi/SCbx-Fzm-rU/mqdefault.jpg?v=6",
    "trusted": false,
    "embed": true
   },
@@ -110,7 +110,7 @@ window.DG_RACING_AUTO = {
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
    "viewers": "22",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=629",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=62b",
    "trusted": true,
    "embed": true
   },
@@ -121,7 +121,7 @@ window.DG_RACING_AUTO = {
    "channel": "Layla Anis",
    "kind": "live",
    "date": "2026-12-01T02:23:35Z",
-   "viewers": null,
+   "viewers": "3",
    "thumb": "https://i.ytimg.com/vi/0pa1oXB_6XI/mqdefault.jpg?v=6b0e2f9e",
    "trusted": false,
    "embed": true
@@ -134,7 +134,7 @@ window.DG_RACING_AUTO = {
    "kind": "live",
    "date": "2026-12-01T02:01:38Z",
    "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/SCbx-Fzm-rU/mqdefault.jpg?v=5",
+   "thumb": "https://i.ytimg.com/vi/SCbx-Fzm-rU/mqdefault.jpg?v=6",
    "trusted": false,
    "embed": true
   },
@@ -169,7 +169,7 @@ window.DG_RACING_AUTO = {
    "channel": "NTT INDYCAR SERIES",
    "kind": "loop",
    "date": "2026-11-28T17:00:19Z",
-   "viewers": "81",
+   "viewers": "89",
    "thumb": "https://i.ytimg.com/vi/vS3p5tFJ4Fg/mqdefault.jpg?v=6b0af7e5",
    "trusted": true,
    "embed": true
@@ -181,7 +181,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "69",
+   "viewers": "67",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
