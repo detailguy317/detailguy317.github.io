@@ -1,6 +1,6 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-01T00:00+00:00",
+ "updated": "2026-12-01T00:30+00:00",
  "slots": [
   {
    "type": "video",
@@ -10,19 +10,7 @@ window.DG_RACING_AUTO = {
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
    "viewers": "25",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=60d",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "J1dvLKRvsCY",
-   "title": "DRIVEN: 10 Years of Gateway Dirt Nationals - The Next Level (Episode 3)",
-   "channel": "FloRacing",
-   "kind": "live",
-   "date": "2026-12-01T00:00:08Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/J1dvLKRvsCY/mqdefault.jpg",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=613",
    "trusted": true,
    "embed": true
   },
@@ -33,8 +21,20 @@ window.DG_RACING_AUTO = {
    "channel": "NTT INDYCAR SERIES",
    "kind": "loop",
    "date": "2026-11-28T17:00:19Z",
-   "viewers": "71",
+   "viewers": "78",
    "thumb": "https://i.ytimg.com/vi/vS3p5tFJ4Fg/mqdefault.jpg?v=6b0af7e5",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "YA1ruaeoZZY",
+   "title": "LIVE NOW: FloRacing 24/7",
+   "channel": "FloRacing",
+   "kind": "loop",
+   "date": "2025-10-14T14:49:37Z",
+   "viewers": "76",
+   "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
   }
@@ -48,19 +48,7 @@ window.DG_RACING_AUTO = {
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
    "viewers": "25",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=60d",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "J1dvLKRvsCY",
-   "title": "DRIVEN: 10 Years of Gateway Dirt Nationals - The Next Level (Episode 3)",
-   "channel": "FloRacing",
-   "kind": "live",
-   "date": "2026-12-01T00:00:08Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/J1dvLKRvsCY/mqdefault.jpg",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=613",
    "trusted": true,
    "embed": true
   },
@@ -98,19 +86,7 @@ window.DG_RACING_AUTO = {
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
    "viewers": "25",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=60d",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "J1dvLKRvsCY",
-   "title": "DRIVEN: 10 Years of Gateway Dirt Nationals - The Next Level (Episode 3)",
-   "channel": "FloRacing",
-   "kind": "live",
-   "date": "2026-12-01T00:00:08Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/J1dvLKRvsCY/mqdefault.jpg",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=613",
    "trusted": true,
    "embed": true
   },
@@ -145,7 +121,7 @@ window.DG_RACING_AUTO = {
    "channel": "NTT INDYCAR SERIES",
    "kind": "loop",
    "date": "2026-11-28T17:00:19Z",
-   "viewers": "71",
+   "viewers": "78",
    "thumb": "https://i.ytimg.com/vi/vS3p5tFJ4Fg/mqdefault.jpg?v=6b0af7e5",
    "trusted": true,
    "embed": true
@@ -157,8 +133,32 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "48",
+   "viewers": "76",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "iecmz5UaXEQ",
+   "title": "😃 Even if he's in the B-Main, Tyler Carpenter says he'll be smiling at the #GatewayDirt Nationals.",
+   "channel": "FloRacing",
+   "kind": "recent",
+   "date": "2026-12-01T00:00:26Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/iecmz5UaXEQ/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "J1dvLKRvsCY",
+   "title": "DRIVEN: 10 Years of Gateway Dirt Nationals - The Next Level (Episode 3)",
+   "channel": "FloRacing",
+   "kind": "recent",
+   "date": "2026-12-01T00:00:08Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/J1dvLKRvsCY/mqdefault.jpg",
    "trusted": true,
    "embed": true
   },
@@ -555,18 +555,6 @@ window.DG_RACING_AUTO = {
    "date": "2026-11-29T05:11:01Z",
    "viewers": null,
    "thumb": "https://i.ytimg.com/vi/8Exe2gZmUTw/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "hx7nyl3ri6c",
-   "title": "LIVE | Race 3 | bp Adelaide Grand Final | 2026 GT1 Race Club",
-   "channel": "GTWorld",
-   "kind": "recent",
-   "date": "2026-11-29T00:17:06Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/hx7nyl3ri6c/mqdefault.jpg",
    "trusted": true,
    "embed": true
   }
