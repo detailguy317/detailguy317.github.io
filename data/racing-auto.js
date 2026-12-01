@@ -1,6 +1,6 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-01T17:00+00:00",
+ "updated": "2026-12-01T17:30+00:00",
  "slots": [
   {
    "type": "video",
@@ -9,8 +9,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "28",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=6d9",
+   "viewers": "26",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=6df",
    "trusted": true,
    "embed": true
   },
@@ -21,7 +21,7 @@ window.DG_RACING_AUTO = {
    "channel": "NTT INDYCAR SERIES",
    "kind": "loop",
    "date": "2026-11-28T17:00:19Z",
-   "viewers": "93",
+   "viewers": "130",
    "thumb": "https://i.ytimg.com/vi/vS3p5tFJ4Fg/mqdefault.jpg?v=6b0af7e5",
    "trusted": true,
    "embed": true
@@ -33,7 +33,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "52",
+   "viewers": "67",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
@@ -47,8 +47,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "28",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=6d9",
+   "viewers": "26",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=6df",
    "trusted": true,
    "embed": true
   },
@@ -85,8 +85,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "28",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=6d9",
+   "viewers": "26",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=6df",
    "trusted": true,
    "embed": true
   },
@@ -121,7 +121,7 @@ window.DG_RACING_AUTO = {
    "channel": "NTT INDYCAR SERIES",
    "kind": "loop",
    "date": "2026-11-28T17:00:19Z",
-   "viewers": "93",
+   "viewers": "130",
    "thumb": "https://i.ytimg.com/vi/vS3p5tFJ4Fg/mqdefault.jpg?v=6b0af7e5",
    "trusted": true,
    "embed": true
@@ -133,8 +133,56 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "52",
+   "viewers": "67",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "TLVUrActZaE",
+   "title": "Full Analysis Of George Russell's Race To Forget In Qatar! | F1 TV's Palmer's Analysis",
+   "channel": "FORMULA 1",
+   "kind": "recent",
+   "date": "2026-12-01T17:02:08Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/TLVUrActZaE/mqdefault.jpg",
+   "trusted": true,
+   "embed": false
+  },
+  {
+   "type": "video",
+   "id": "0vKCpiQsEmc",
+   "title": "Ford GT BURSTS Into Flames During Pit Stop! | 6 Hours of Nürburgring 2016 | FIA WEC",
+   "channel": "FIA World Endurance Championship",
+   "kind": "recent",
+   "date": "2026-12-01T17:00:40Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/0vKCpiQsEmc/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "XXykSInZ6Pg",
+   "title": "Speed never lies! 💨 #NHRA",
+   "channel": "NHRA",
+   "kind": "recent",
+   "date": "2026-12-01T17:00:38Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/XXykSInZ6Pg/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "HRttb5hRszY",
+   "title": "❤️ Racers remember the legacy of Kyle Busch at the Snowball Derby. #DrivetotheDerby #SnowballDerby",
+   "channel": "FloRacing",
+   "kind": "recent",
+   "date": "2026-12-01T17:00:20Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/HRttb5hRszY/mqdefault.jpg",
    "trusted": true,
    "embed": true
   },
@@ -173,30 +221,6 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/NZJrvLF2bX8/mqdefault.jpg",
    "trusted": true,
    "embed": false
-  },
-  {
-   "type": "video",
-   "id": "xcHUxbAu_aw",
-   "title": "Practice starts with the 2027 MotoGP bikes 👀",
-   "channel": "MotoGP",
-   "kind": "recent",
-   "date": "2026-12-01T14:00:01Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/xcHUxbAu_aw/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "OhU47Z0WWzc",
-   "title": "Blasting into MotoGP's new era at the Valencia Test  🔥",
-   "channel": "MotoGP",
-   "kind": "recent",
-   "date": "2026-12-01T13:58:35Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/OhU47Z0WWzc/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
   },
   {
    "type": "video",
@@ -404,18 +428,6 @@ window.DG_RACING_AUTO = {
   },
   {
    "type": "video",
-   "id": "jVMtFjrA3mc",
-   "title": "F2 Feature Race Highlights | 2026 Qatar Grand Prix",
-   "channel": "FORMULA 1",
-   "kind": "recent",
-   "date": "2026-11-29T17:33:43Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/jVMtFjrA3mc/mqdefault.jpg",
-   "trusted": true,
-   "embed": false
-  },
-  {
-   "type": "video",
    "id": "ZiJF0U38dDU",
    "title": "2027 Ford GT41 Le Mans Hypercar: Here’s What We Know About Ford’s New 5.4-Liter V-8 Racer",
    "channel": "MotorTrend Channel",
@@ -543,18 +555,6 @@ window.DG_RACING_AUTO = {
    "date": "2026-11-29T07:23:10Z",
    "viewers": null,
    "thumb": "https://i.ytimg.com/vi/DVxHLK35ffQ/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "iGxjJOx_j1I",
-   "title": "What a difference 12 months make 🤩#RepcoSC #Supercars",
-   "channel": "Supercars",
-   "kind": "recent",
-   "date": "2026-11-29T07:09:16Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/iGxjJOx_j1I/mqdefault.jpg",
    "trusted": true,
    "embed": true
   }
