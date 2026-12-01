@@ -1,6 +1,6 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-01T13:30+00:00",
+ "updated": "2026-12-01T14:00+00:00",
  "slots": [
   {
    "type": "video",
@@ -9,8 +9,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "20",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=6af",
+   "viewers": "25",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=6b5",
    "trusted": true,
    "embed": true
   },
@@ -21,7 +21,7 @@ window.DG_RACING_AUTO = {
    "channel": "NTT INDYCAR SERIES",
    "kind": "loop",
    "date": "2026-11-28T17:00:19Z",
-   "viewers": "49",
+   "viewers": "44",
    "thumb": "https://i.ytimg.com/vi/vS3p5tFJ4Fg/mqdefault.jpg?v=6b0af7e5",
    "trusted": true,
    "embed": true
@@ -33,7 +33,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "19",
+   "viewers": "24",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
@@ -47,21 +47,9 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "20",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=6af",
+   "viewers": "25",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=6b5",
    "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "ANbro7RcpkE",
-   "title": "Drag Racing – Hellcats, HEMI Builds, Street Cars & Full Quarter Mile Runs",
-   "channel": "CJR PERFORMANCE",
-   "kind": "live",
-   "date": "2026-11-12T11:32:46Z",
-   "viewers": "1",
-   "thumb": "https://i.ytimg.com/vi/ANbro7RcpkE/mqdefault.jpg?v=6af5a3c7",
-   "trusted": false,
    "embed": true
   },
   {
@@ -73,6 +61,18 @@ window.DG_RACING_AUTO = {
    "date": "2026-11-15T23:36:50Z",
    "viewers": null,
    "thumb": "https://i.ytimg.com/vi/eesYd1DlpvE/mqdefault.jpg?v=6afa41bc",
+   "trusted": false,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "ANbro7RcpkE",
+   "title": "Drag Racing – Hellcats, HEMI Builds, Street Cars & Full Quarter Mile Runs",
+   "channel": "CJR PERFORMANCE",
+   "kind": "live",
+   "date": "2026-11-12T11:32:46Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/ANbro7RcpkE/mqdefault.jpg?v=6af5a3c7",
    "trusted": false,
    "embed": true
   }
@@ -85,21 +85,9 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "20",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=6af",
+   "viewers": "25",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=6b5",
    "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "ANbro7RcpkE",
-   "title": "Drag Racing – Hellcats, HEMI Builds, Street Cars & Full Quarter Mile Runs",
-   "channel": "CJR PERFORMANCE",
-   "kind": "live",
-   "date": "2026-11-12T11:32:46Z",
-   "viewers": "1",
-   "thumb": "https://i.ytimg.com/vi/ANbro7RcpkE/mqdefault.jpg?v=6af5a3c7",
-   "trusted": false,
    "embed": true
   },
   {
@@ -116,12 +104,24 @@ window.DG_RACING_AUTO = {
   },
   {
    "type": "video",
+   "id": "ANbro7RcpkE",
+   "title": "Drag Racing – Hellcats, HEMI Builds, Street Cars & Full Quarter Mile Runs",
+   "channel": "CJR PERFORMANCE",
+   "kind": "live",
+   "date": "2026-11-12T11:32:46Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/ANbro7RcpkE/mqdefault.jpg?v=6af5a3c7",
+   "trusted": false,
+   "embed": true
+  },
+  {
+   "type": "video",
    "id": "vS3p5tFJ4Fg",
    "title": "🚨 LIVE: INDYCAR at Kansas Speedway | Full Race Marathon",
    "channel": "NTT INDYCAR SERIES",
    "kind": "loop",
    "date": "2026-11-28T17:00:19Z",
-   "viewers": "49",
+   "viewers": "44",
    "thumb": "https://i.ytimg.com/vi/vS3p5tFJ4Fg/mqdefault.jpg?v=6b0af7e5",
    "trusted": true,
    "embed": true
@@ -133,7 +133,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "19",
+   "viewers": "24",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
