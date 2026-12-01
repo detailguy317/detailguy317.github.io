@@ -1,6 +1,6 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-01T05:30+00:00",
+ "updated": "2026-12-01T06:00+00:00",
  "slots": [
   {
    "type": "video",
@@ -9,8 +9,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "31",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=64e",
+   "viewers": "25",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=655",
    "trusted": true,
    "embed": true
   },
@@ -21,7 +21,7 @@ window.DG_RACING_AUTO = {
    "channel": "NTT INDYCAR SERIES",
    "kind": "loop",
    "date": "2026-11-28T17:00:19Z",
-   "viewers": "94",
+   "viewers": "113",
    "thumb": "https://i.ytimg.com/vi/vS3p5tFJ4Fg/mqdefault.jpg?v=6b0af7e5",
    "trusted": true,
    "embed": true
@@ -47,8 +47,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "31",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=64e",
+   "viewers": "25",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=655",
    "trusted": true,
    "embed": true
   },
@@ -60,7 +60,7 @@ window.DG_RACING_AUTO = {
    "kind": "live",
    "date": "2026-12-01T02:01:38Z",
    "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/SCbx-Fzm-rU/mqdefault.jpg?v=2a",
+   "thumb": "https://i.ytimg.com/vi/SCbx-Fzm-rU/mqdefault.jpg?v=30",
    "trusted": false,
    "embed": true
   },
@@ -97,8 +97,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "31",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=64e",
+   "viewers": "25",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=655",
    "trusted": true,
    "embed": true
   },
@@ -110,7 +110,7 @@ window.DG_RACING_AUTO = {
    "kind": "live",
    "date": "2026-12-01T02:01:38Z",
    "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/SCbx-Fzm-rU/mqdefault.jpg?v=2a",
+   "thumb": "https://i.ytimg.com/vi/SCbx-Fzm-rU/mqdefault.jpg?v=30",
    "trusted": false,
    "embed": true
   },
@@ -145,7 +145,7 @@ window.DG_RACING_AUTO = {
    "channel": "NTT INDYCAR SERIES",
    "kind": "loop",
    "date": "2026-11-28T17:00:19Z",
-   "viewers": "94",
+   "viewers": "113",
    "thumb": "https://i.ytimg.com/vi/vS3p5tFJ4Fg/mqdefault.jpg?v=6b0af7e5",
    "trusted": true,
    "embed": true
