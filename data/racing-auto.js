@@ -1,6 +1,6 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-02T12:00+00:00",
+ "updated": "2026-12-02T12:30+00:00",
  "slots": [
   {
    "type": "video",
@@ -9,8 +9,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "18",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=7bc",
+   "viewers": "13",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=7c1",
    "trusted": true,
    "embed": true
   },
@@ -21,7 +21,7 @@ window.DG_RACING_AUTO = {
    "channel": "NTT INDYCAR SERIES",
    "kind": "loop",
    "date": "2026-11-28T17:00:19Z",
-   "viewers": "47",
+   "viewers": "40",
    "thumb": "https://i.ytimg.com/vi/vS3p5tFJ4Fg/mqdefault.jpg?v=6b0af7e5",
    "trusted": true,
    "embed": true
@@ -33,7 +33,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "25",
+   "viewers": "30",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
@@ -47,8 +47,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "18",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=7bc",
+   "viewers": "13",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=7c1",
    "trusted": true,
    "embed": true
   },
@@ -85,8 +85,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "18",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=7bc",
+   "viewers": "13",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=7c1",
    "trusted": true,
    "embed": true
   },
@@ -121,7 +121,7 @@ window.DG_RACING_AUTO = {
    "channel": "NTT INDYCAR SERIES",
    "kind": "loop",
    "date": "2026-11-28T17:00:19Z",
-   "viewers": "47",
+   "viewers": "40",
    "thumb": "https://i.ytimg.com/vi/vS3p5tFJ4Fg/mqdefault.jpg?v=6b0af7e5",
    "trusted": true,
    "embed": true
@@ -133,8 +133,20 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "25",
+   "viewers": "30",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "B2bweKYxQbg",
+   "title": "MotoGP rookies react to testing new bikes 🗣️ | 2027 Valencia Test",
+   "channel": "MotoGP",
+   "kind": "recent",
+   "date": "2026-12-02T12:00:07Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/B2bweKYxQbg/mqdefault.jpg",
    "trusted": true,
    "embed": true
   },
@@ -543,18 +555,6 @@ window.DG_RACING_AUTO = {
    "date": "2026-11-29T13:00:12Z",
    "viewers": null,
    "thumb": "https://i.ytimg.com/vi/CtAur1OV4x4/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "AblyjYR2_cs",
-   "title": "Sunday Press Conference | 2026 bp Adelaide Grand Final",
-   "channel": "Supercars",
-   "kind": "recent",
-   "date": "2026-11-29T11:30:26Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/AblyjYR2_cs/mqdefault.jpg",
    "trusted": true,
    "embed": true
   }
