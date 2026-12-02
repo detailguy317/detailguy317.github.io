@@ -1,6 +1,6 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-02T11:00+00:00",
+ "updated": "2026-12-02T11:30+00:00",
  "slots": [
   {
    "type": "video",
@@ -10,7 +10,7 @@ window.DG_RACING_AUTO = {
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
    "viewers": "22",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=7b0",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=7b6",
    "trusted": true,
    "embed": true
   },
@@ -33,7 +33,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "26",
+   "viewers": "31",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
@@ -48,7 +48,7 @@ window.DG_RACING_AUTO = {
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
    "viewers": "22",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=7b0",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=7b6",
    "trusted": true,
    "embed": true
   },
@@ -86,7 +86,7 @@ window.DG_RACING_AUTO = {
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
    "viewers": "22",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=7b0",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=7b6",
    "trusted": true,
    "embed": true
   },
@@ -133,7 +133,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "26",
+   "viewers": "31",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
@@ -231,18 +231,6 @@ window.DG_RACING_AUTO = {
    "date": "2026-12-01T18:45:25Z",
    "viewers": null,
    "thumb": "https://i.ytimg.com/vi/zEsJcw2oYuo/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "ndh7PM2jb-c",
-   "title": "El Parce in MotoGP 🇨🇴",
-   "channel": "MotoGP",
-   "kind": "recent",
-   "date": "2026-12-01T17:55:32Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/ndh7PM2jb-c/mqdefault.jpg",
    "trusted": true,
    "embed": true
   },
@@ -555,6 +543,18 @@ window.DG_RACING_AUTO = {
    "date": "2026-11-29T13:00:12Z",
    "viewers": null,
    "thumb": "https://i.ytimg.com/vi/CtAur1OV4x4/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "AblyjYR2_cs",
+   "title": "Sunday Press Conference | 2026 bp Adelaide Grand Final",
+   "channel": "Supercars",
+   "kind": "recent",
+   "date": "2026-11-29T11:30:26Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/AblyjYR2_cs/mqdefault.jpg",
    "trusted": true,
    "embed": true
   }
