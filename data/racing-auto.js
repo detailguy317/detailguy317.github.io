@@ -1,6 +1,6 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-02T15:00+00:00",
+ "updated": "2026-12-02T15:30+00:00",
  "slots": [
   {
    "type": "video",
@@ -9,8 +9,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "13",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=7df",
+   "viewers": "17",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=7e5",
    "trusted": true,
    "embed": true
   },
@@ -21,7 +21,7 @@ window.DG_RACING_AUTO = {
    "channel": "NTT INDYCAR SERIES",
    "kind": "loop",
    "date": "2026-11-28T17:00:19Z",
-   "viewers": "82",
+   "viewers": "94",
    "thumb": "https://i.ytimg.com/vi/vS3p5tFJ4Fg/mqdefault.jpg?v=6b0af7e5",
    "trusted": true,
    "embed": true
@@ -33,7 +33,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "63",
+   "viewers": "54",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
@@ -47,9 +47,21 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "13",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=7df",
+   "viewers": "17",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=7e5",
    "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "ANbro7RcpkE",
+   "title": "Drag Racing – Hellcats, HEMI Builds, Street Cars & Full Quarter Mile Runs",
+   "channel": "CJR PERFORMANCE",
+   "kind": "live",
+   "date": "2026-11-12T11:32:46Z",
+   "viewers": "1",
+   "thumb": "https://i.ytimg.com/vi/ANbro7RcpkE/mqdefault.jpg?v=6af5a3c7",
+   "trusted": false,
    "embed": true
   },
   {
@@ -61,18 +73,6 @@ window.DG_RACING_AUTO = {
    "date": "2026-11-15T23:36:50Z",
    "viewers": null,
    "thumb": "https://i.ytimg.com/vi/eesYd1DlpvE/mqdefault.jpg?v=6afa41bc",
-   "trusted": false,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "ANbro7RcpkE",
-   "title": "Drag Racing – Hellcats, HEMI Builds, Street Cars & Full Quarter Mile Runs",
-   "channel": "CJR PERFORMANCE",
-   "kind": "live",
-   "date": "2026-11-12T11:32:46Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/ANbro7RcpkE/mqdefault.jpg?v=6af5a3c7",
    "trusted": false,
    "embed": true
   }
@@ -85,9 +85,21 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "13",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=7df",
+   "viewers": "17",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=7e5",
    "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "ANbro7RcpkE",
+   "title": "Drag Racing – Hellcats, HEMI Builds, Street Cars & Full Quarter Mile Runs",
+   "channel": "CJR PERFORMANCE",
+   "kind": "live",
+   "date": "2026-11-12T11:32:46Z",
+   "viewers": "1",
+   "thumb": "https://i.ytimg.com/vi/ANbro7RcpkE/mqdefault.jpg?v=6af5a3c7",
+   "trusted": false,
    "embed": true
   },
   {
@@ -104,24 +116,12 @@ window.DG_RACING_AUTO = {
   },
   {
    "type": "video",
-   "id": "ANbro7RcpkE",
-   "title": "Drag Racing – Hellcats, HEMI Builds, Street Cars & Full Quarter Mile Runs",
-   "channel": "CJR PERFORMANCE",
-   "kind": "live",
-   "date": "2026-11-12T11:32:46Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/ANbro7RcpkE/mqdefault.jpg?v=6af5a3c7",
-   "trusted": false,
-   "embed": true
-  },
-  {
-   "type": "video",
    "id": "vS3p5tFJ4Fg",
    "title": "🚨 LIVE: INDYCAR at Kansas Speedway | Full Race Marathon",
    "channel": "NTT INDYCAR SERIES",
    "kind": "loop",
    "date": "2026-11-28T17:00:19Z",
-   "viewers": "82",
+   "viewers": "94",
    "thumb": "https://i.ytimg.com/vi/vS3p5tFJ4Fg/mqdefault.jpg?v=6b0af7e5",
    "trusted": true,
    "embed": true
@@ -133,10 +133,34 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "63",
+   "viewers": "54",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
+  },
+  {
+   "type": "video",
+   "id": "Ho6sXjjO-lA",
+   "title": "Aprilia Make History Again: 2026 MotoGP Constructors' Champions 🏆 | 2026 Valencia GP",
+   "channel": "MotoGP",
+   "kind": "recent",
+   "date": "2026-12-02T15:14:45Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/Ho6sXjjO-lA/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "q_onvtGsFAw",
+   "title": "Fernando Alonso: High Hopes At Aston Martin | F1 Beyond The Grid Podcast",
+   "channel": "FORMULA 1",
+   "kind": "recent",
+   "date": "2026-12-02T15:00:05Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/q_onvtGsFAw/mqdefault.jpg",
+   "trusted": true,
+   "embed": false
   },
   {
    "type": "video",
@@ -243,18 +267,6 @@ window.DG_RACING_AUTO = {
    "date": "2026-12-01T19:00:21Z",
    "viewers": null,
    "thumb": "https://i.ytimg.com/vi/tghzBsgN3JE/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "zEsJcw2oYuo",
-   "title": "From #Moto2 to the big stage 😮‍💨 Izan Guevara first #MotoGP laps 💪",
-   "channel": "MotoGP",
-   "kind": "recent",
-   "date": "2026-12-01T18:45:25Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/zEsJcw2oYuo/mqdefault.jpg",
    "trusted": true,
    "embed": true
   },
@@ -509,18 +521,6 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/EAA--hDGo_E/mqdefault.jpg",
    "trusted": true,
    "embed": true
-  },
-  {
-   "type": "video",
-   "id": "G_FfByX4QBI",
-   "title": "Race Highlights | 2026 Qatar Grand Prix",
-   "channel": "FORMULA 1",
-   "kind": "recent",
-   "date": "2026-11-29T18:38:49Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/G_FfByX4QBI/mqdefault.jpg",
-   "trusted": true,
-   "embed": false
   },
   {
    "type": "video",
