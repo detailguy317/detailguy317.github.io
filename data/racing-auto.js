@@ -1,7 +1,19 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-02T22:00+00:00",
+ "updated": "2026-12-02T22:30+00:00",
  "slots": [
+  {
+   "type": "video",
+   "id": "1DEas9iTtjY",
+   "title": "LIVE: Eibach Gateway Dirt Nationals Kickoff Show",
+   "channel": "FloRacing",
+   "kind": "live",
+   "date": "2026-12-02T22:06:39Z",
+   "viewers": "628",
+   "thumb": "https://i.ytimg.com/vi/1DEas9iTtjY/mqdefault.jpg?v=6b0dd95f",
+   "trusted": true,
+   "embed": true
+  },
   {
    "type": "video",
    "id": "1vaOnc8XbQU",
@@ -9,8 +21,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "20",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=834",
+   "viewers": "16",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=83a",
    "trusted": true,
    "embed": true
   },
@@ -25,21 +37,21 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/bRpTSOaMu4Y/mqdefault.jpg?v=6b107b7a",
    "trusted": true,
    "embed": true
-  },
-  {
-   "type": "video",
-   "id": "YA1ruaeoZZY",
-   "title": "LIVE NOW: FloRacing 24/7",
-   "channel": "FloRacing",
-   "kind": "loop",
-   "date": "2025-10-14T14:49:37Z",
-   "viewers": "66",
-   "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
-   "trusted": true,
-   "embed": true
   }
  ],
  "live": [
+  {
+   "type": "video",
+   "id": "1DEas9iTtjY",
+   "title": "LIVE: Eibach Gateway Dirt Nationals Kickoff Show",
+   "channel": "FloRacing",
+   "kind": "live",
+   "date": "2026-12-02T22:06:39Z",
+   "viewers": "628",
+   "thumb": "https://i.ytimg.com/vi/1DEas9iTtjY/mqdefault.jpg?v=6b0dd95f",
+   "trusted": true,
+   "embed": true
+  },
   {
    "type": "video",
    "id": "1vaOnc8XbQU",
@@ -47,8 +59,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "20",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=834",
+   "viewers": "16",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=83a",
    "trusted": true,
    "embed": true
   },
@@ -80,13 +92,25 @@ window.DG_RACING_AUTO = {
  "found": [
   {
    "type": "video",
+   "id": "1DEas9iTtjY",
+   "title": "LIVE: Eibach Gateway Dirt Nationals Kickoff Show",
+   "channel": "FloRacing",
+   "kind": "live",
+   "date": "2026-12-02T22:06:39Z",
+   "viewers": "628",
+   "thumb": "https://i.ytimg.com/vi/1DEas9iTtjY/mqdefault.jpg?v=6b0dd95f",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
    "id": "1vaOnc8XbQU",
    "title": "More Than Machine Seasons 1 and 2",
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "20",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=834",
+   "viewers": "16",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=83a",
    "trusted": true,
    "embed": true
   },
@@ -133,8 +157,44 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "66",
+   "viewers": "49",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "F5PBNNSkXVY",
+   "title": "Do NASCAR Drivers REALLY Know Their Competition?",
+   "channel": "NASCAR",
+   "kind": "recent",
+   "date": "2026-12-02T22:09:21Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/F5PBNNSkXVY/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "5DDYzuv-2bs",
+   "title": "👀 The first car of the year is on track at the Eibach Gateway Dirt Nationals!",
+   "channel": "FloRacing",
+   "kind": "recent",
+   "date": "2026-12-02T22:05:47Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/5DDYzuv-2bs/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "d8bZVUwqBIo",
+   "title": "cooper flagg, welcome to nascar",
+   "channel": "NASCAR",
+   "kind": "recent",
+   "date": "2026-12-02T22:00:08Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/d8bZVUwqBIo/mqdefault.jpg",
    "trusted": true,
    "embed": true
   },
@@ -452,30 +512,6 @@ window.DG_RACING_AUTO = {
   },
   {
    "type": "video",
-   "id": "FIiIhtwhUuI",
-   "title": "FULL RACE: 2026 USAC Turkey Night Grand Prix at Ventura Raceway | Sweet Mfg. Race of the Week",
-   "channel": "FloRacing",
-   "kind": "recent",
-   "date": "2026-12-01T01:00:08Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/FIiIhtwhUuI/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "iecmz5UaXEQ",
-   "title": "😃 Even if he's in the B-Main, Tyler Carpenter says he'll be smiling at the #GatewayDirt Nationals.",
-   "channel": "FloRacing",
-   "kind": "recent",
-   "date": "2026-12-01T00:00:26Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/iecmz5UaXEQ/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
    "id": "7alUVxCQDW4",
    "title": "Kimi Capitalises On George’s Bad Luck | Qatar GP Review | F1 Nation Podcast",
    "channel": "FORMULA 1",
@@ -531,30 +567,6 @@ window.DG_RACING_AUTO = {
    "date": "2026-11-30T17:00:21Z",
    "viewers": null,
    "thumb": "https://i.ytimg.com/vi/CCJa63ZMzYs/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "R7_GGMrxphY",
-   "title": "最後に一花咲かせよう!! ダンロップラストイヤー 大草＆フラガ 表彰台獲得 Modulo HRC PRELUDE GT",
-   "channel": "SUPER GT Official Channel",
-   "kind": "recent",
-   "date": "2026-11-30T03:00:32Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/R7_GGMrxphY/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "EAA--hDGo_E",
-   "title": "Cleared for takeoff 🛫 #NHRA",
-   "channel": "NHRA",
-   "kind": "recent",
-   "date": "2026-11-29T19:00:37Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/EAA--hDGo_E/mqdefault.jpg",
    "trusted": true,
    "embed": true
   }
