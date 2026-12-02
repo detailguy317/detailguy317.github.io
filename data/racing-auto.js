@@ -1,19 +1,7 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-02T02:30+00:00",
+ "updated": "2026-12-02T03:00+00:00",
  "slots": [
-  {
-   "type": "video",
-   "id": "mBhxVAJTO6w",
-   "title": "LIVE: Snowball Derby Kickoff Show",
-   "channel": "FloRacing",
-   "kind": "live",
-   "date": "2026-12-02T01:19:36Z",
-   "viewers": "147",
-   "thumb": "https://i.ytimg.com/vi/mBhxVAJTO6w/mqdefault.jpg?v=6b0b5276",
-   "trusted": true,
-   "embed": true
-  },
   {
    "type": "video",
    "id": "1vaOnc8XbQU",
@@ -21,8 +9,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "10",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=74a",
+   "viewers": "12",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=750",
    "trusted": true,
    "embed": true
   },
@@ -33,8 +21,20 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "67",
+   "viewers": "57",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "vS3p5tFJ4Fg",
+   "title": "🚨 LIVE: INDYCAR at Kansas Speedway | Full Race Marathon",
+   "channel": "NTT INDYCAR SERIES",
+   "kind": "loop",
+   "date": "2026-11-28T17:00:19Z",
+   "viewers": "47",
+   "thumb": "https://i.ytimg.com/vi/vS3p5tFJ4Fg/mqdefault.jpg?v=6b0af7e5",
    "trusted": true,
    "embed": true
   }
@@ -42,25 +42,13 @@ window.DG_RACING_AUTO = {
  "live": [
   {
    "type": "video",
-   "id": "mBhxVAJTO6w",
-   "title": "LIVE: Snowball Derby Kickoff Show",
-   "channel": "FloRacing",
-   "kind": "live",
-   "date": "2026-12-02T01:19:36Z",
-   "viewers": "147",
-   "thumb": "https://i.ytimg.com/vi/mBhxVAJTO6w/mqdefault.jpg?v=6b0b5276",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
    "id": "1vaOnc8XbQU",
    "title": "More Than Machine Seasons 1 and 2",
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "10",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=74a",
+   "viewers": "12",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=750",
    "trusted": true,
    "embed": true
   },
@@ -71,8 +59,8 @@ window.DG_RACING_AUTO = {
    "channel": "Top Dollar N/T Racing Media",
    "kind": "live",
    "date": "2026-12-01T22:46:50Z",
-   "viewers": "37",
-   "thumb": "https://i.ytimg.com/vi/i0LcRgWKt7s/mqdefault.jpg?v=2d",
+   "viewers": "28",
+   "thumb": "https://i.ytimg.com/vi/i0LcRgWKt7s/mqdefault.jpg?v=33",
    "trusted": false,
    "embed": true
   },
@@ -84,7 +72,7 @@ window.DG_RACING_AUTO = {
    "kind": "live",
    "date": "2026-12-01T23:46:26Z",
    "viewers": "3",
-   "thumb": "https://i.ytimg.com/vi/pvj_H9akhuo/mqdefault.jpg?v=21",
+   "thumb": "https://i.ytimg.com/vi/pvj_H9akhuo/mqdefault.jpg?v=27",
    "trusted": false,
    "embed": true
   },
@@ -116,25 +104,13 @@ window.DG_RACING_AUTO = {
  "found": [
   {
    "type": "video",
-   "id": "mBhxVAJTO6w",
-   "title": "LIVE: Snowball Derby Kickoff Show",
-   "channel": "FloRacing",
-   "kind": "live",
-   "date": "2026-12-02T01:19:36Z",
-   "viewers": "147",
-   "thumb": "https://i.ytimg.com/vi/mBhxVAJTO6w/mqdefault.jpg?v=6b0b5276",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
    "id": "1vaOnc8XbQU",
    "title": "More Than Machine Seasons 1 and 2",
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "10",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=74a",
+   "viewers": "12",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=750",
    "trusted": true,
    "embed": true
   },
@@ -145,8 +121,8 @@ window.DG_RACING_AUTO = {
    "channel": "Top Dollar N/T Racing Media",
    "kind": "live",
    "date": "2026-12-01T22:46:50Z",
-   "viewers": "37",
-   "thumb": "https://i.ytimg.com/vi/i0LcRgWKt7s/mqdefault.jpg?v=2d",
+   "viewers": "28",
+   "thumb": "https://i.ytimg.com/vi/i0LcRgWKt7s/mqdefault.jpg?v=33",
    "trusted": false,
    "embed": true
   },
@@ -158,7 +134,7 @@ window.DG_RACING_AUTO = {
    "kind": "live",
    "date": "2026-12-01T23:46:26Z",
    "viewers": "3",
-   "thumb": "https://i.ytimg.com/vi/pvj_H9akhuo/mqdefault.jpg?v=21",
+   "thumb": "https://i.ytimg.com/vi/pvj_H9akhuo/mqdefault.jpg?v=27",
    "trusted": false,
    "embed": true
   },
@@ -193,7 +169,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "67",
+   "viewers": "57",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
@@ -205,7 +181,7 @@ window.DG_RACING_AUTO = {
    "channel": "NTT INDYCAR SERIES",
    "kind": "loop",
    "date": "2026-11-28T17:00:19Z",
-   "viewers": "46",
+   "viewers": "47",
    "thumb": "https://i.ytimg.com/vi/vS3p5tFJ4Fg/mqdefault.jpg?v=6b0af7e5",
    "trusted": true,
    "embed": true
@@ -591,6 +567,18 @@ window.DG_RACING_AUTO = {
    "date": "2026-11-29T13:00:12Z",
    "viewers": null,
    "thumb": "https://i.ytimg.com/vi/CtAur1OV4x4/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "AblyjYR2_cs",
+   "title": "Sunday Press Conference | 2026 bp Adelaide Grand Final",
+   "channel": "Supercars",
+   "kind": "recent",
+   "date": "2026-11-29T11:30:26Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/AblyjYR2_cs/mqdefault.jpg",
    "trusted": true,
    "embed": true
   }
