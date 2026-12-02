@@ -1,7 +1,31 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-02T15:30+00:00",
+ "updated": "2026-12-02T16:00+00:00",
  "slots": [
+  {
+   "type": "video",
+   "id": "TU1ebLaZrsQ",
+   "title": "LIVE: Eibach Gateway Dirt Nationals Hauler Parking",
+   "channel": "FloRacing",
+   "kind": "live",
+   "date": "2026-12-02T15:49:41Z",
+   "viewers": "100",
+   "thumb": "https://i.ytimg.com/vi/TU1ebLaZrsQ/mqdefault.jpg?v=6b103fd3",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "FbwNI2FcozE",
+   "title": "LIVE: Snowball Derby Hauler Parking Presented by Flying A Motorsports",
+   "channel": "FloRacing",
+   "kind": "live",
+   "date": "2026-12-02T15:26:18Z",
+   "viewers": "43",
+   "thumb": "https://i.ytimg.com/vi/FbwNI2FcozE/mqdefault.jpg?v=6b0dd9ce",
+   "trusted": true,
+   "embed": true
+  },
   {
    "type": "video",
    "id": "1vaOnc8XbQU",
@@ -10,31 +34,7 @@ window.DG_RACING_AUTO = {
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
    "viewers": "17",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=7e5",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "vS3p5tFJ4Fg",
-   "title": "🚨 LIVE: INDYCAR at Kansas Speedway | Full Race Marathon",
-   "channel": "NTT INDYCAR SERIES",
-   "kind": "loop",
-   "date": "2026-11-28T17:00:19Z",
-   "viewers": "94",
-   "thumb": "https://i.ytimg.com/vi/vS3p5tFJ4Fg/mqdefault.jpg?v=6b0af7e5",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "YA1ruaeoZZY",
-   "title": "LIVE NOW: FloRacing 24/7",
-   "channel": "FloRacing",
-   "kind": "loop",
-   "date": "2025-10-14T14:49:37Z",
-   "viewers": "54",
-   "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=7ec",
    "trusted": true,
    "embed": true
   }
@@ -42,26 +42,38 @@ window.DG_RACING_AUTO = {
  "live": [
   {
    "type": "video",
+   "id": "TU1ebLaZrsQ",
+   "title": "LIVE: Eibach Gateway Dirt Nationals Hauler Parking",
+   "channel": "FloRacing",
+   "kind": "live",
+   "date": "2026-12-02T15:49:41Z",
+   "viewers": "100",
+   "thumb": "https://i.ytimg.com/vi/TU1ebLaZrsQ/mqdefault.jpg?v=6b103fd3",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "FbwNI2FcozE",
+   "title": "LIVE: Snowball Derby Hauler Parking Presented by Flying A Motorsports",
+   "channel": "FloRacing",
+   "kind": "live",
+   "date": "2026-12-02T15:26:18Z",
+   "viewers": "43",
+   "thumb": "https://i.ytimg.com/vi/FbwNI2FcozE/mqdefault.jpg?v=6b0dd9ce",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
    "id": "1vaOnc8XbQU",
    "title": "More Than Machine Seasons 1 and 2",
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
    "viewers": "17",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=7e5",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=7ec",
    "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "ANbro7RcpkE",
-   "title": "Drag Racing – Hellcats, HEMI Builds, Street Cars & Full Quarter Mile Runs",
-   "channel": "CJR PERFORMANCE",
-   "kind": "live",
-   "date": "2026-11-12T11:32:46Z",
-   "viewers": "1",
-   "thumb": "https://i.ytimg.com/vi/ANbro7RcpkE/mqdefault.jpg?v=6af5a3c7",
-   "trusted": false,
    "embed": true
   },
   {
@@ -73,6 +85,18 @@ window.DG_RACING_AUTO = {
    "date": "2026-11-15T23:36:50Z",
    "viewers": null,
    "thumb": "https://i.ytimg.com/vi/eesYd1DlpvE/mqdefault.jpg?v=6afa41bc",
+   "trusted": false,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "ANbro7RcpkE",
+   "title": "Drag Racing – Hellcats, HEMI Builds, Street Cars & Full Quarter Mile Runs",
+   "channel": "CJR PERFORMANCE",
+   "kind": "live",
+   "date": "2026-11-12T11:32:46Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/ANbro7RcpkE/mqdefault.jpg?v=6af5a3c7",
    "trusted": false,
    "embed": true
   }
@@ -80,26 +104,38 @@ window.DG_RACING_AUTO = {
  "found": [
   {
    "type": "video",
+   "id": "TU1ebLaZrsQ",
+   "title": "LIVE: Eibach Gateway Dirt Nationals Hauler Parking",
+   "channel": "FloRacing",
+   "kind": "live",
+   "date": "2026-12-02T15:49:41Z",
+   "viewers": "100",
+   "thumb": "https://i.ytimg.com/vi/TU1ebLaZrsQ/mqdefault.jpg?v=6b103fd3",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "FbwNI2FcozE",
+   "title": "LIVE: Snowball Derby Hauler Parking Presented by Flying A Motorsports",
+   "channel": "FloRacing",
+   "kind": "live",
+   "date": "2026-12-02T15:26:18Z",
+   "viewers": "43",
+   "thumb": "https://i.ytimg.com/vi/FbwNI2FcozE/mqdefault.jpg?v=6b0dd9ce",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
    "id": "1vaOnc8XbQU",
    "title": "More Than Machine Seasons 1 and 2",
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
    "viewers": "17",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=7e5",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=7ec",
    "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "ANbro7RcpkE",
-   "title": "Drag Racing – Hellcats, HEMI Builds, Street Cars & Full Quarter Mile Runs",
-   "channel": "CJR PERFORMANCE",
-   "kind": "live",
-   "date": "2026-11-12T11:32:46Z",
-   "viewers": "1",
-   "thumb": "https://i.ytimg.com/vi/ANbro7RcpkE/mqdefault.jpg?v=6af5a3c7",
-   "trusted": false,
    "embed": true
   },
   {
@@ -111,6 +147,18 @@ window.DG_RACING_AUTO = {
    "date": "2026-11-15T23:36:50Z",
    "viewers": null,
    "thumb": "https://i.ytimg.com/vi/eesYd1DlpvE/mqdefault.jpg?v=6afa41bc",
+   "trusted": false,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "ANbro7RcpkE",
+   "title": "Drag Racing – Hellcats, HEMI Builds, Street Cars & Full Quarter Mile Runs",
+   "channel": "CJR PERFORMANCE",
+   "kind": "live",
+   "date": "2026-11-12T11:32:46Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/ANbro7RcpkE/mqdefault.jpg?v=6af5a3c7",
    "trusted": false,
    "embed": true
   },
@@ -121,7 +169,7 @@ window.DG_RACING_AUTO = {
    "channel": "NTT INDYCAR SERIES",
    "kind": "loop",
    "date": "2026-11-28T17:00:19Z",
-   "viewers": "94",
+   "viewers": "122",
    "thumb": "https://i.ytimg.com/vi/vS3p5tFJ4Fg/mqdefault.jpg?v=6b0af7e5",
    "trusted": true,
    "embed": true
@@ -133,7 +181,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "54",
+   "viewers": "49",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
@@ -531,30 +579,6 @@ window.DG_RACING_AUTO = {
    "date": "2026-11-29T17:00:40Z",
    "viewers": null,
    "thumb": "https://i.ytimg.com/vi/ZiJF0U38dDU/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "Yd4SWxAHZ7M",
-   "title": "Matt Smith makin' some power 🚀 #NHRA",
-   "channel": "NHRA",
-   "kind": "recent",
-   "date": "2026-11-29T17:00:22Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/Yd4SWxAHZ7M/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "BtqlJHptQZk",
-   "title": "Full Race | 6 Hours of Monza 2026 | FIA WEC",
-   "channel": "FIA World Endurance Championship",
-   "kind": "recent",
-   "date": "2026-11-29T17:00:07Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/BtqlJHptQZk/mqdefault.jpg",
    "trusted": true,
    "embed": true
   }
