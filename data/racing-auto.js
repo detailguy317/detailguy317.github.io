@@ -1,6 +1,6 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-02T23:00+00:00",
+ "updated": "2026-12-02T23:30+00:00",
  "slots": [
   {
    "type": "video",
@@ -9,7 +9,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "live",
    "date": "2026-12-02T22:06:39Z",
-   "viewers": "829",
+   "viewers": "1290",
    "thumb": "https://i.ytimg.com/vi/1DEas9iTtjY/mqdefault.jpg?v=6b0dd95f",
    "trusted": true,
    "embed": true
@@ -21,8 +21,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "19",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=840",
+   "viewers": "14",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=846",
    "trusted": true,
    "embed": true
   },
@@ -47,7 +47,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "live",
    "date": "2026-12-02T22:06:39Z",
-   "viewers": "829",
+   "viewers": "1290",
    "thumb": "https://i.ytimg.com/vi/1DEas9iTtjY/mqdefault.jpg?v=6b0dd95f",
    "trusted": true,
    "embed": true
@@ -59,21 +59,9 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "19",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=840",
+   "viewers": "14",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=846",
    "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "vxNPzS6VeT4",
-   "title": "SEGA Live #46 - 2026 A/Gas Champion - Ben Christopher| Gasser Drag Racing",
-   "channel": "Southeast Gassers Association",
-   "kind": "live",
-   "date": "2026-12-02T22:31:47Z",
-   "viewers": "22",
-   "thumb": "https://i.ytimg.com/vi/vxNPzS6VeT4/mqdefault.jpg?v=6b0edbc4",
-   "trusted": false,
    "embed": true
   },
   {
@@ -109,7 +97,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "live",
    "date": "2026-12-02T22:06:39Z",
-   "viewers": "829",
+   "viewers": "1290",
    "thumb": "https://i.ytimg.com/vi/1DEas9iTtjY/mqdefault.jpg?v=6b0dd95f",
    "trusted": true,
    "embed": true
@@ -121,21 +109,9 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "19",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=840",
+   "viewers": "14",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=846",
    "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "vxNPzS6VeT4",
-   "title": "SEGA Live #46 - 2026 A/Gas Champion - Ben Christopher| Gasser Drag Racing",
-   "channel": "Southeast Gassers Association",
-   "kind": "live",
-   "date": "2026-12-02T22:31:47Z",
-   "viewers": "22",
-   "thumb": "https://i.ytimg.com/vi/vxNPzS6VeT4/mqdefault.jpg?v=6b0edbc4",
-   "trusted": false,
    "embed": true
   },
   {
@@ -181,7 +157,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "59",
+   "viewers": "74",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
@@ -579,6 +555,18 @@ window.DG_RACING_AUTO = {
    "date": "2026-11-30T17:57:12Z",
    "viewers": null,
    "thumb": "https://i.ytimg.com/vi/VWvFBNuw3RA/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "CCJa63ZMzYs",
+   "title": "Nitro breathing monster 🐲 #NHRA",
+   "channel": "NHRA",
+   "kind": "recent",
+   "date": "2026-11-30T17:00:21Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/CCJa63ZMzYs/mqdefault.jpg",
    "trusted": true,
    "embed": true
   }
