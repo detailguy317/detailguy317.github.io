@@ -1,6 +1,6 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-02T00:30+00:00",
+ "updated": "2026-12-02T01:00+00:00",
  "slots": [
   {
    "type": "video",
@@ -9,20 +9,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "18",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=732",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "WBHVlrTlSlo",
-   "title": "2026 Eibach Gateway Dirt Nationals Preview Show Featuring Cleetus McFarland",
-   "channel": "FloRacing",
-   "kind": "live",
-   "date": "2026-12-02T00:00:07Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/WBHVlrTlSlo/mqdefault.jpg",
+   "viewers": "15",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=738",
    "trusted": true,
    "embed": true
   },
@@ -33,8 +21,20 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "89",
+   "viewers": "108",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "vS3p5tFJ4Fg",
+   "title": "🚨 LIVE: INDYCAR at Kansas Speedway | Full Race Marathon",
+   "channel": "NTT INDYCAR SERIES",
+   "kind": "loop",
+   "date": "2026-11-28T17:00:19Z",
+   "viewers": "55",
+   "thumb": "https://i.ytimg.com/vi/vS3p5tFJ4Fg/mqdefault.jpg?v=6b0af7e5",
    "trusted": true,
    "embed": true
   }
@@ -47,21 +47,21 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "18",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=732",
+   "viewers": "15",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=738",
    "trusted": true,
    "embed": true
   },
   {
    "type": "video",
-   "id": "WBHVlrTlSlo",
-   "title": "2026 Eibach Gateway Dirt Nationals Preview Show Featuring Cleetus McFarland",
-   "channel": "FloRacing",
+   "id": "i0LcRgWKt7s",
+   "title": "Best of 2026 PT 1 TOP DOLLAR NT RACING MEDIA REPLAYS",
+   "channel": "Top Dollar N/T Racing Media",
    "kind": "live",
-   "date": "2026-12-02T00:00:07Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/WBHVlrTlSlo/mqdefault.jpg",
-   "trusted": true,
+   "date": "2026-12-01T22:46:50Z",
+   "viewers": "40",
+   "thumb": "https://i.ytimg.com/vi/i0LcRgWKt7s/mqdefault.jpg?v=1b",
+   "trusted": false,
    "embed": true
   },
   {
@@ -72,7 +72,7 @@ window.DG_RACING_AUTO = {
    "kind": "live",
    "date": "2026-12-01T23:46:26Z",
    "viewers": "5",
-   "thumb": "https://i.ytimg.com/vi/pvj_H9akhuo/mqdefault.jpg?v=9",
+   "thumb": "https://i.ytimg.com/vi/pvj_H9akhuo/mqdefault.jpg?v=f",
    "trusted": false,
    "embed": true
   },
@@ -109,21 +109,21 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "18",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=732",
+   "viewers": "15",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=738",
    "trusted": true,
    "embed": true
   },
   {
    "type": "video",
-   "id": "WBHVlrTlSlo",
-   "title": "2026 Eibach Gateway Dirt Nationals Preview Show Featuring Cleetus McFarland",
-   "channel": "FloRacing",
+   "id": "i0LcRgWKt7s",
+   "title": "Best of 2026 PT 1 TOP DOLLAR NT RACING MEDIA REPLAYS",
+   "channel": "Top Dollar N/T Racing Media",
    "kind": "live",
-   "date": "2026-12-02T00:00:07Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/WBHVlrTlSlo/mqdefault.jpg",
-   "trusted": true,
+   "date": "2026-12-01T22:46:50Z",
+   "viewers": "40",
+   "thumb": "https://i.ytimg.com/vi/i0LcRgWKt7s/mqdefault.jpg?v=1b",
+   "trusted": false,
    "embed": true
   },
   {
@@ -134,7 +134,7 @@ window.DG_RACING_AUTO = {
    "kind": "live",
    "date": "2026-12-01T23:46:26Z",
    "viewers": "5",
-   "thumb": "https://i.ytimg.com/vi/pvj_H9akhuo/mqdefault.jpg?v=9",
+   "thumb": "https://i.ytimg.com/vi/pvj_H9akhuo/mqdefault.jpg?v=f",
    "trusted": false,
    "embed": true
   },
@@ -169,7 +169,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "89",
+   "viewers": "108",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
@@ -183,6 +183,18 @@ window.DG_RACING_AUTO = {
    "date": "2026-11-28T17:00:19Z",
    "viewers": "55",
    "thumb": "https://i.ytimg.com/vi/vS3p5tFJ4Fg/mqdefault.jpg?v=6b0af7e5",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "WBHVlrTlSlo",
+   "title": "2026 Eibach Gateway Dirt Nationals Preview Show Featuring Cleetus McFarland",
+   "channel": "FloRacing",
+   "kind": "recent",
+   "date": "2026-12-02T00:00:07Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/WBHVlrTlSlo/mqdefault.jpg",
    "trusted": true,
    "embed": true
   },
@@ -567,18 +579,6 @@ window.DG_RACING_AUTO = {
    "date": "2026-11-29T11:30:26Z",
    "viewers": null,
    "thumb": "https://i.ytimg.com/vi/AblyjYR2_cs/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "x24LtoQUG_M",
-   "title": "Without a doubt, the coolest POV of the day 😮‍💨 #RepcoSC #Supercars",
-   "channel": "Supercars",
-   "kind": "recent",
-   "date": "2026-11-29T10:00:23Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/x24LtoQUG_M/mqdefault.jpg",
    "trusted": true,
    "embed": true
   }
