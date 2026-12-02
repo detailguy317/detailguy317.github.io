@@ -1,6 +1,6 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-02T17:00+00:00",
+ "updated": "2026-12-02T17:30+00:00",
  "slots": [
   {
    "type": "video",
@@ -9,7 +9,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "live",
    "date": "2026-12-02T15:49:41Z",
-   "viewers": "346",
+   "viewers": "343",
    "thumb": "https://i.ytimg.com/vi/TU1ebLaZrsQ/mqdefault.jpg?v=6b103fd3",
    "trusted": true,
    "embed": true
@@ -21,20 +21,20 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "21",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=7f8",
+   "viewers": "15",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=7fe",
    "trusted": true,
    "embed": true
   },
   {
    "type": "video",
-   "id": "vS3p5tFJ4Fg",
-   "title": "🚨 LIVE: INDYCAR at Kansas Speedway | Full Race Marathon",
-   "channel": "NTT INDYCAR SERIES",
+   "id": "YA1ruaeoZZY",
+   "title": "LIVE NOW: FloRacing 24/7",
+   "channel": "FloRacing",
    "kind": "loop",
-   "date": "2026-11-28T17:00:19Z",
-   "viewers": "144",
-   "thumb": "https://i.ytimg.com/vi/vS3p5tFJ4Fg/mqdefault.jpg?v=6b0af7e5",
+   "date": "2025-10-14T14:49:37Z",
+   "viewers": "45",
+   "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
   }
@@ -47,7 +47,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "live",
    "date": "2026-12-02T15:49:41Z",
-   "viewers": "346",
+   "viewers": "343",
    "thumb": "https://i.ytimg.com/vi/TU1ebLaZrsQ/mqdefault.jpg?v=6b103fd3",
    "trusted": true,
    "embed": true
@@ -59,9 +59,21 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "21",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=7f8",
+   "viewers": "15",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=7fe",
    "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "__SqP354_0A",
+   "title": "🔴 LIVE | NRC MASSIVE COMMUNITY MEET 🚔 DRAG RACING ELIMINATIONS | 10,000 NRC COINS!",
+   "channel": "SEWOD",
+   "kind": "live",
+   "date": "2026-12-02T17:06:47Z",
+   "viewers": "33",
+   "thumb": "https://i.ytimg.com/vi/__SqP354_0A/mqdefault.jpg?v=6b104dd1",
+   "trusted": false,
    "embed": true
   },
   {
@@ -97,7 +109,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "live",
    "date": "2026-12-02T15:49:41Z",
-   "viewers": "346",
+   "viewers": "343",
    "thumb": "https://i.ytimg.com/vi/TU1ebLaZrsQ/mqdefault.jpg?v=6b103fd3",
    "trusted": true,
    "embed": true
@@ -109,9 +121,21 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "21",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=7f8",
+   "viewers": "15",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=7fe",
    "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "__SqP354_0A",
+   "title": "🔴 LIVE | NRC MASSIVE COMMUNITY MEET 🚔 DRAG RACING ELIMINATIONS | 10,000 NRC COINS!",
+   "channel": "SEWOD",
+   "kind": "live",
+   "date": "2026-12-02T17:06:47Z",
+   "viewers": "33",
+   "thumb": "https://i.ytimg.com/vi/__SqP354_0A/mqdefault.jpg?v=6b104dd1",
+   "trusted": false,
    "embed": true
   },
   {
@@ -140,27 +164,27 @@ window.DG_RACING_AUTO = {
   },
   {
    "type": "video",
-   "id": "vS3p5tFJ4Fg",
-   "title": "🚨 LIVE: INDYCAR at Kansas Speedway | Full Race Marathon",
-   "channel": "NTT INDYCAR SERIES",
-   "kind": "loop",
-   "date": "2026-11-28T17:00:19Z",
-   "viewers": "144",
-   "thumb": "https://i.ytimg.com/vi/vS3p5tFJ4Fg/mqdefault.jpg?v=6b0af7e5",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
    "id": "YA1ruaeoZZY",
    "title": "LIVE NOW: FloRacing 24/7",
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "38",
+   "viewers": "45",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
+  },
+  {
+   "type": "video",
+   "id": "eI7gaOu2Kic",
+   "title": "How Do F1 Drivers Stay Safe? | F1 Car vs Road Car | Aramco",
+   "channel": "FORMULA 1",
+   "kind": "recent",
+   "date": "2026-12-02T17:00:25Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/eI7gaOu2Kic/mqdefault.jpg",
+   "trusted": true,
+   "embed": false
   },
   {
    "type": "video",
@@ -557,18 +581,6 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/DKdixNrWU4Q/mqdefault.jpg",
    "trusted": true,
    "embed": false
-  },
-  {
-   "type": "video",
-   "id": "EAA--hDGo_E",
-   "title": "Cleared for takeoff 🛫 #NHRA",
-   "channel": "NHRA",
-   "kind": "recent",
-   "date": "2026-11-29T19:00:37Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/EAA--hDGo_E/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
   }
  ],
  "reel": [
