@@ -1,6 +1,6 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-02T20:00+00:00",
+ "updated": "2026-12-02T20:30+00:00",
  "slots": [
   {
    "type": "video",
@@ -9,7 +9,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "live",
    "date": "2026-12-02T15:49:41Z",
-   "viewers": "343",
+   "viewers": "333",
    "thumb": "https://i.ytimg.com/vi/TU1ebLaZrsQ/mqdefault.jpg?v=6b103fd3",
    "trusted": true,
    "embed": true
@@ -21,20 +21,20 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "24",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=81d",
+   "viewers": "19",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=822",
    "trusted": true,
    "embed": true
   },
   {
    "type": "video",
-   "id": "YA1ruaeoZZY",
-   "title": "LIVE NOW: FloRacing 24/7",
+   "id": "bRpTSOaMu4Y",
+   "title": "LIVE: Snowball Derby Qualifying Draw",
    "channel": "FloRacing",
-   "kind": "loop",
-   "date": "2025-10-14T14:49:37Z",
-   "viewers": "53",
-   "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
+   "kind": "upcoming",
+   "date": "2026-12-02T23:30:00Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/bRpTSOaMu4Y/mqdefault.jpg?v=6b107b7a",
    "trusted": true,
    "embed": true
   }
@@ -47,7 +47,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "live",
    "date": "2026-12-02T15:49:41Z",
-   "viewers": "343",
+   "viewers": "333",
    "thumb": "https://i.ytimg.com/vi/TU1ebLaZrsQ/mqdefault.jpg?v=6b103fd3",
    "trusted": true,
    "embed": true
@@ -59,8 +59,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "24",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=81d",
+   "viewers": "19",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=822",
    "trusted": true,
    "embed": true
   },
@@ -97,7 +97,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "live",
    "date": "2026-12-02T15:49:41Z",
-   "viewers": "343",
+   "viewers": "333",
    "thumb": "https://i.ytimg.com/vi/TU1ebLaZrsQ/mqdefault.jpg?v=6b103fd3",
    "trusted": true,
    "embed": true
@@ -109,8 +109,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "24",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=81d",
+   "viewers": "19",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=822",
    "trusted": true,
    "embed": true
   },
@@ -140,12 +140,24 @@ window.DG_RACING_AUTO = {
   },
   {
    "type": "video",
+   "id": "bRpTSOaMu4Y",
+   "title": "LIVE: Snowball Derby Qualifying Draw",
+   "channel": "FloRacing",
+   "kind": "upcoming",
+   "date": "2026-12-02T23:30:00Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/bRpTSOaMu4Y/mqdefault.jpg?v=6b107b7a",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
    "id": "YA1ruaeoZZY",
    "title": "LIVE NOW: FloRacing 24/7",
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "53",
+   "viewers": "46",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
@@ -555,18 +567,6 @@ window.DG_RACING_AUTO = {
    "date": "2026-11-29T19:00:37Z",
    "viewers": null,
    "thumb": "https://i.ytimg.com/vi/EAA--hDGo_E/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "ZiJF0U38dDU",
-   "title": "2027 Ford GT41 Le Mans Hypercar: Here’s What We Know About Ford’s New 5.4-Liter V-8 Racer",
-   "channel": "MotorTrend Channel",
-   "kind": "recent",
-   "date": "2026-11-29T17:00:40Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/ZiJF0U38dDU/mqdefault.jpg",
    "trusted": true,
    "embed": true
   }
