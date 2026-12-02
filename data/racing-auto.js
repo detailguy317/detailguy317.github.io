@@ -1,6 +1,6 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-02T16:30+00:00",
+ "updated": "2026-12-02T17:00+00:00",
  "slots": [
   {
    "type": "video",
@@ -9,20 +9,8 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "live",
    "date": "2026-12-02T15:49:41Z",
-   "viewers": "330",
+   "viewers": "346",
    "thumb": "https://i.ytimg.com/vi/TU1ebLaZrsQ/mqdefault.jpg?v=6b103fd3",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "FbwNI2FcozE",
-   "title": "LIVE: Snowball Derby Hauler Parking Presented by Flying A Motorsports",
-   "channel": "FloRacing",
-   "kind": "live",
-   "date": "2026-12-02T15:26:18Z",
-   "viewers": "25",
-   "thumb": "https://i.ytimg.com/vi/FbwNI2FcozE/mqdefault.jpg?v=6b0dd9ce",
    "trusted": true,
    "embed": true
   },
@@ -33,8 +21,20 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "17",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=7f2",
+   "viewers": "21",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=7f8",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "vS3p5tFJ4Fg",
+   "title": "🚨 LIVE: INDYCAR at Kansas Speedway | Full Race Marathon",
+   "channel": "NTT INDYCAR SERIES",
+   "kind": "loop",
+   "date": "2026-11-28T17:00:19Z",
+   "viewers": "144",
+   "thumb": "https://i.ytimg.com/vi/vS3p5tFJ4Fg/mqdefault.jpg?v=6b0af7e5",
    "trusted": true,
    "embed": true
   }
@@ -47,20 +47,8 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "live",
    "date": "2026-12-02T15:49:41Z",
-   "viewers": "330",
+   "viewers": "346",
    "thumb": "https://i.ytimg.com/vi/TU1ebLaZrsQ/mqdefault.jpg?v=6b103fd3",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "FbwNI2FcozE",
-   "title": "LIVE: Snowball Derby Hauler Parking Presented by Flying A Motorsports",
-   "channel": "FloRacing",
-   "kind": "live",
-   "date": "2026-12-02T15:26:18Z",
-   "viewers": "25",
-   "thumb": "https://i.ytimg.com/vi/FbwNI2FcozE/mqdefault.jpg?v=6b0dd9ce",
    "trusted": true,
    "embed": true
   },
@@ -71,8 +59,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "17",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=7f2",
+   "viewers": "21",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=7f8",
    "trusted": true,
    "embed": true
   },
@@ -109,20 +97,8 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "live",
    "date": "2026-12-02T15:49:41Z",
-   "viewers": "330",
+   "viewers": "346",
    "thumb": "https://i.ytimg.com/vi/TU1ebLaZrsQ/mqdefault.jpg?v=6b103fd3",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "FbwNI2FcozE",
-   "title": "LIVE: Snowball Derby Hauler Parking Presented by Flying A Motorsports",
-   "channel": "FloRacing",
-   "kind": "live",
-   "date": "2026-12-02T15:26:18Z",
-   "viewers": "25",
-   "thumb": "https://i.ytimg.com/vi/FbwNI2FcozE/mqdefault.jpg?v=6b0dd9ce",
    "trusted": true,
    "embed": true
   },
@@ -133,8 +109,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "17",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=7f2",
+   "viewers": "21",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=7f8",
    "trusted": true,
    "embed": true
   },
@@ -169,7 +145,7 @@ window.DG_RACING_AUTO = {
    "channel": "NTT INDYCAR SERIES",
    "kind": "loop",
    "date": "2026-11-28T17:00:19Z",
-   "viewers": "91",
+   "viewers": "144",
    "thumb": "https://i.ytimg.com/vi/vS3p5tFJ4Fg/mqdefault.jpg?v=6b0af7e5",
    "trusted": true,
    "embed": true
@@ -181,8 +157,20 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "56",
+   "viewers": "38",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "IxMamGSMkjY",
+   "title": "🚛 Hauler parking is underway at the Eibach Gateway Dirt Nationals!",
+   "channel": "FloRacing",
+   "kind": "recent",
+   "date": "2026-12-02T16:28:33Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/IxMamGSMkjY/mqdefault.jpg",
    "trusted": true,
    "embed": true
   },
