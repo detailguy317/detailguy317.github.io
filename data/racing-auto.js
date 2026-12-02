@@ -1,6 +1,6 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-02T06:00+00:00",
+ "updated": "2026-12-02T06:30+00:00",
  "slots": [
   {
    "type": "video",
@@ -9,8 +9,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "9",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=774",
+   "viewers": "5",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=77a",
    "trusted": true,
    "embed": true
   },
@@ -21,7 +21,7 @@ window.DG_RACING_AUTO = {
    "channel": "NTT INDYCAR SERIES",
    "kind": "loop",
    "date": "2026-11-28T17:00:19Z",
-   "viewers": "89",
+   "viewers": "75",
    "thumb": "https://i.ytimg.com/vi/vS3p5tFJ4Fg/mqdefault.jpg?v=6b0af7e5",
    "trusted": true,
    "embed": true
@@ -33,7 +33,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "65",
+   "viewers": "42",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
@@ -47,8 +47,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "9",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=774",
+   "viewers": "5",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=77a",
    "trusted": true,
    "embed": true
   },
@@ -59,8 +59,8 @@ window.DG_RACING_AUTO = {
    "channel": "Top Dollar N/T Racing Media",
    "kind": "live",
    "date": "2026-12-01T22:46:50Z",
-   "viewers": "15",
-   "thumb": "https://i.ytimg.com/vi/i0LcRgWKt7s/mqdefault.jpg?v=57",
+   "viewers": "19",
+   "thumb": "https://i.ytimg.com/vi/i0LcRgWKt7s/mqdefault.jpg?v=5d",
    "trusted": false,
    "embed": true
   },
@@ -97,8 +97,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "9",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=774",
+   "viewers": "5",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=77a",
    "trusted": true,
    "embed": true
   },
@@ -109,8 +109,8 @@ window.DG_RACING_AUTO = {
    "channel": "Top Dollar N/T Racing Media",
    "kind": "live",
    "date": "2026-12-01T22:46:50Z",
-   "viewers": "15",
-   "thumb": "https://i.ytimg.com/vi/i0LcRgWKt7s/mqdefault.jpg?v=57",
+   "viewers": "19",
+   "thumb": "https://i.ytimg.com/vi/i0LcRgWKt7s/mqdefault.jpg?v=5d",
    "trusted": false,
    "embed": true
   },
@@ -145,7 +145,7 @@ window.DG_RACING_AUTO = {
    "channel": "NTT INDYCAR SERIES",
    "kind": "loop",
    "date": "2026-11-28T17:00:19Z",
-   "viewers": "89",
+   "viewers": "75",
    "thumb": "https://i.ytimg.com/vi/vS3p5tFJ4Fg/mqdefault.jpg?v=6b0af7e5",
    "trusted": true,
    "embed": true
@@ -157,8 +157,20 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "65",
+   "viewers": "42",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "y8lS1buXntQ",
+   "title": "Broc Feeney claims Drivers' Championship Award | 2026 Repco Supercars Championship",
+   "channel": "Supercars",
+   "kind": "recent",
+   "date": "2026-12-02T06:00:11Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/y8lS1buXntQ/mqdefault.jpg",
    "trusted": true,
    "embed": true
   },
@@ -555,18 +567,6 @@ window.DG_RACING_AUTO = {
    "date": "2026-11-29T13:00:12Z",
    "viewers": null,
    "thumb": "https://i.ytimg.com/vi/CtAur1OV4x4/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "AblyjYR2_cs",
-   "title": "Sunday Press Conference | 2026 bp Adelaide Grand Final",
-   "channel": "Supercars",
-   "kind": "recent",
-   "date": "2026-11-29T11:30:26Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/AblyjYR2_cs/mqdefault.jpg",
    "trusted": true,
    "embed": true
   }
