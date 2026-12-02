@@ -1,6 +1,6 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-02T00:00+00:00",
+ "updated": "2026-12-02T00:30+00:00",
  "slots": [
   {
    "type": "video",
@@ -10,7 +10,19 @@ window.DG_RACING_AUTO = {
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
    "viewers": "18",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=72c",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=732",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "WBHVlrTlSlo",
+   "title": "2026 Eibach Gateway Dirt Nationals Preview Show Featuring Cleetus McFarland",
+   "channel": "FloRacing",
+   "kind": "live",
+   "date": "2026-12-02T00:00:07Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/WBHVlrTlSlo/mqdefault.jpg",
    "trusted": true,
    "embed": true
   },
@@ -21,20 +33,8 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "101",
+   "viewers": "89",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "vS3p5tFJ4Fg",
-   "title": "🚨 LIVE: INDYCAR at Kansas Speedway | Full Race Marathon",
-   "channel": "NTT INDYCAR SERIES",
-   "kind": "loop",
-   "date": "2026-11-28T17:00:19Z",
-   "viewers": "49",
-   "thumb": "https://i.ytimg.com/vi/vS3p5tFJ4Fg/mqdefault.jpg?v=6b0af7e5",
    "trusted": true,
    "embed": true
   }
@@ -48,7 +48,19 @@ window.DG_RACING_AUTO = {
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
    "viewers": "18",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=72c",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=732",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "WBHVlrTlSlo",
+   "title": "2026 Eibach Gateway Dirt Nationals Preview Show Featuring Cleetus McFarland",
+   "channel": "FloRacing",
+   "kind": "live",
+   "date": "2026-12-02T00:00:07Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/WBHVlrTlSlo/mqdefault.jpg",
    "trusted": true,
    "embed": true
   },
@@ -59,8 +71,8 @@ window.DG_RACING_AUTO = {
    "channel": "Caffeine Headache ",
    "kind": "live",
    "date": "2026-12-01T23:46:26Z",
-   "viewers": "3",
-   "thumb": "https://i.ytimg.com/vi/pvj_H9akhuo/mqdefault.jpg?v=3",
+   "viewers": "5",
+   "thumb": "https://i.ytimg.com/vi/pvj_H9akhuo/mqdefault.jpg?v=9",
    "trusted": false,
    "embed": true
   },
@@ -98,7 +110,19 @@ window.DG_RACING_AUTO = {
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
    "viewers": "18",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=72c",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=732",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "WBHVlrTlSlo",
+   "title": "2026 Eibach Gateway Dirt Nationals Preview Show Featuring Cleetus McFarland",
+   "channel": "FloRacing",
+   "kind": "live",
+   "date": "2026-12-02T00:00:07Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/WBHVlrTlSlo/mqdefault.jpg",
    "trusted": true,
    "embed": true
   },
@@ -109,8 +133,8 @@ window.DG_RACING_AUTO = {
    "channel": "Caffeine Headache ",
    "kind": "live",
    "date": "2026-12-01T23:46:26Z",
-   "viewers": "3",
-   "thumb": "https://i.ytimg.com/vi/pvj_H9akhuo/mqdefault.jpg?v=3",
+   "viewers": "5",
+   "thumb": "https://i.ytimg.com/vi/pvj_H9akhuo/mqdefault.jpg?v=9",
    "trusted": false,
    "embed": true
   },
@@ -145,7 +169,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "101",
+   "viewers": "89",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
@@ -157,7 +181,7 @@ window.DG_RACING_AUTO = {
    "channel": "NTT INDYCAR SERIES",
    "kind": "loop",
    "date": "2026-11-28T17:00:19Z",
-   "viewers": "49",
+   "viewers": "55",
    "thumb": "https://i.ytimg.com/vi/vS3p5tFJ4Fg/mqdefault.jpg?v=6b0af7e5",
    "trusted": true,
    "embed": true
@@ -555,18 +579,6 @@ window.DG_RACING_AUTO = {
    "date": "2026-11-29T10:00:23Z",
    "viewers": null,
    "thumb": "https://i.ytimg.com/vi/x24LtoQUG_M/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "Of241A_yS-8",
-   "title": "It just wasn't meant to be for Matt Payne and Penrite Racing today 🥲#RepcoSC #Supercars",
-   "channel": "Supercars",
-   "kind": "recent",
-   "date": "2026-11-29T09:30:24Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/Of241A_yS-8/mqdefault.jpg",
    "trusted": true,
    "embed": true
   }
