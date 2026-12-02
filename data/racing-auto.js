@@ -1,6 +1,6 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-02T16:00+00:00",
+ "updated": "2026-12-02T16:30+00:00",
  "slots": [
   {
    "type": "video",
@@ -9,7 +9,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "live",
    "date": "2026-12-02T15:49:41Z",
-   "viewers": "100",
+   "viewers": "330",
    "thumb": "https://i.ytimg.com/vi/TU1ebLaZrsQ/mqdefault.jpg?v=6b103fd3",
    "trusted": true,
    "embed": true
@@ -21,7 +21,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "live",
    "date": "2026-12-02T15:26:18Z",
-   "viewers": "43",
+   "viewers": "25",
    "thumb": "https://i.ytimg.com/vi/FbwNI2FcozE/mqdefault.jpg?v=6b0dd9ce",
    "trusted": true,
    "embed": true
@@ -34,7 +34,7 @@ window.DG_RACING_AUTO = {
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
    "viewers": "17",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=7ec",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=7f2",
    "trusted": true,
    "embed": true
   }
@@ -47,7 +47,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "live",
    "date": "2026-12-02T15:49:41Z",
-   "viewers": "100",
+   "viewers": "330",
    "thumb": "https://i.ytimg.com/vi/TU1ebLaZrsQ/mqdefault.jpg?v=6b103fd3",
    "trusted": true,
    "embed": true
@@ -59,7 +59,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "live",
    "date": "2026-12-02T15:26:18Z",
-   "viewers": "43",
+   "viewers": "25",
    "thumb": "https://i.ytimg.com/vi/FbwNI2FcozE/mqdefault.jpg?v=6b0dd9ce",
    "trusted": true,
    "embed": true
@@ -72,7 +72,7 @@ window.DG_RACING_AUTO = {
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
    "viewers": "17",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=7ec",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=7f2",
    "trusted": true,
    "embed": true
   },
@@ -109,7 +109,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "live",
    "date": "2026-12-02T15:49:41Z",
-   "viewers": "100",
+   "viewers": "330",
    "thumb": "https://i.ytimg.com/vi/TU1ebLaZrsQ/mqdefault.jpg?v=6b103fd3",
    "trusted": true,
    "embed": true
@@ -121,7 +121,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "live",
    "date": "2026-12-02T15:26:18Z",
-   "viewers": "43",
+   "viewers": "25",
    "thumb": "https://i.ytimg.com/vi/FbwNI2FcozE/mqdefault.jpg?v=6b0dd9ce",
    "trusted": true,
    "embed": true
@@ -134,7 +134,7 @@ window.DG_RACING_AUTO = {
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
    "viewers": "17",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=7ec",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=7f2",
    "trusted": true,
    "embed": true
   },
@@ -169,7 +169,7 @@ window.DG_RACING_AUTO = {
    "channel": "NTT INDYCAR SERIES",
    "kind": "loop",
    "date": "2026-11-28T17:00:19Z",
-   "viewers": "122",
+   "viewers": "91",
    "thumb": "https://i.ytimg.com/vi/vS3p5tFJ4Fg/mqdefault.jpg?v=6b0af7e5",
    "trusted": true,
    "embed": true
@@ -181,8 +181,20 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "49",
+   "viewers": "56",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "wsqCISGcShg",
+   "title": "🎙️ How the Eibach Gateway Dirt Nationals became a reality for Cleetus McFarland!",
+   "channel": "FloRacing",
+   "kind": "recent",
+   "date": "2026-12-02T16:00:03Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/wsqCISGcShg/mqdefault.jpg",
    "trusted": true,
    "embed": true
   },
@@ -567,18 +579,6 @@ window.DG_RACING_AUTO = {
    "date": "2026-11-29T19:00:37Z",
    "viewers": null,
    "thumb": "https://i.ytimg.com/vi/EAA--hDGo_E/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "ZiJF0U38dDU",
-   "title": "2027 Ford GT41 Le Mans Hypercar: Here’s What We Know About Ford’s New 5.4-Liter V-8 Racer",
-   "channel": "MotorTrend Channel",
-   "kind": "recent",
-   "date": "2026-11-29T17:00:40Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/ZiJF0U38dDU/mqdefault.jpg",
    "trusted": true,
    "embed": true
   }
