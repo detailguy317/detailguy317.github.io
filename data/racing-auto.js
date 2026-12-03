@@ -1,6 +1,6 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-03T02:30+00:00",
+ "updated": "2026-12-03T03:00+00:00",
  "slots": [
   {
    "type": "video",
@@ -9,8 +9,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "16",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=869",
+   "viewers": "12",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=86f",
    "trusted": true,
    "embed": true
   },
@@ -21,7 +21,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "112",
+   "viewers": "111",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
@@ -47,45 +47,9 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "16",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=869",
+   "viewers": "12",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=86f",
    "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "PUhunwawVXA",
-   "title": "Drag Drive Repeat Show EP 177 presented by Summit Racing - PRI Prep",
-   "channel": "DragDriveRepeat",
-   "kind": "live",
-   "date": "2026-12-03T01:02:09Z",
-   "viewers": "27",
-   "thumb": "https://i.ytimg.com/vi/PUhunwawVXA/mqdefault.jpg?v=6b1092a0",
-   "trusted": false,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "XKQwogek4H0",
-   "title": "Drag Drive Repeat Show EP 177 presented by Summit Racing - PRI Prep",
-   "channel": "Narxoleptic Customs",
-   "kind": "live",
-   "date": "2026-12-03T01:01:42Z",
-   "viewers": "4",
-   "thumb": "https://i.ytimg.com/vi/XKQwogek4H0/mqdefault.jpg?v=6b1092a0",
-   "trusted": false,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "ZgkL50MfZ0U",
-   "title": "Drag Drive Repeat Show EP 177 presented by Summit Racing - PRI Prep",
-   "channel": "815 LSx Swaps",
-   "kind": "live",
-   "date": "2026-12-03T01:01:43Z",
-   "viewers": "2",
-   "thumb": "https://i.ytimg.com/vi/ZgkL50MfZ0U/mqdefault.jpg?v=6b1092a0",
-   "trusted": false,
    "embed": true
   },
   {
@@ -95,8 +59,20 @@ window.DG_RACING_AUTO = {
    "channel": "Layla Anis",
    "kind": "live",
    "date": "2026-12-03T02:28:21Z",
-   "viewers": null,
+   "viewers": "2",
    "thumb": "https://i.ytimg.com/vi/GT3_SviS93Q/mqdefault.jpg?v=6b10d3bc",
+   "trusted": false,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "eesYd1DlpvE",
+   "title": "Drag Racing — Muscle Cars, Imports & Exotics | Drag Strips",
+   "channel": "Mopar Bro",
+   "kind": "live",
+   "date": "2026-11-15T23:36:50Z",
+   "viewers": "1",
+   "thumb": "https://i.ytimg.com/vi/eesYd1DlpvE/mqdefault.jpg?v=6afa41bc",
    "trusted": false,
    "embed": true
   },
@@ -108,7 +84,7 @@ window.DG_RACING_AUTO = {
    "kind": "live",
    "date": "2026-12-03T02:23:30Z",
    "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/yoyCdepbI3k/mqdefault.jpg?v=1",
+   "thumb": "https://i.ytimg.com/vi/yoyCdepbI3k/mqdefault.jpg?v=7",
    "trusted": false,
    "embed": true
   },
@@ -120,19 +96,7 @@ window.DG_RACING_AUTO = {
    "kind": "live",
    "date": "2026-12-03T02:13:42Z",
    "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/2_99cb94ifc/mqdefault.jpg?v=3",
-   "trusted": false,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "eesYd1DlpvE",
-   "title": "Drag Racing — Muscle Cars, Imports & Exotics | Drag Strips",
-   "channel": "Mopar Bro",
-   "kind": "live",
-   "date": "2026-11-15T23:36:50Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/eesYd1DlpvE/mqdefault.jpg?v=6afa41bc",
+   "thumb": "https://i.ytimg.com/vi/2_99cb94ifc/mqdefault.jpg?v=9",
    "trusted": false,
    "embed": true
   },
@@ -157,45 +121,9 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "16",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=869",
+   "viewers": "12",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=86f",
    "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "PUhunwawVXA",
-   "title": "Drag Drive Repeat Show EP 177 presented by Summit Racing - PRI Prep",
-   "channel": "DragDriveRepeat",
-   "kind": "live",
-   "date": "2026-12-03T01:02:09Z",
-   "viewers": "27",
-   "thumb": "https://i.ytimg.com/vi/PUhunwawVXA/mqdefault.jpg?v=6b1092a0",
-   "trusted": false,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "XKQwogek4H0",
-   "title": "Drag Drive Repeat Show EP 177 presented by Summit Racing - PRI Prep",
-   "channel": "Narxoleptic Customs",
-   "kind": "live",
-   "date": "2026-12-03T01:01:42Z",
-   "viewers": "4",
-   "thumb": "https://i.ytimg.com/vi/XKQwogek4H0/mqdefault.jpg?v=6b1092a0",
-   "trusted": false,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "ZgkL50MfZ0U",
-   "title": "Drag Drive Repeat Show EP 177 presented by Summit Racing - PRI Prep",
-   "channel": "815 LSx Swaps",
-   "kind": "live",
-   "date": "2026-12-03T01:01:43Z",
-   "viewers": "2",
-   "thumb": "https://i.ytimg.com/vi/ZgkL50MfZ0U/mqdefault.jpg?v=6b1092a0",
-   "trusted": false,
    "embed": true
   },
   {
@@ -205,8 +133,20 @@ window.DG_RACING_AUTO = {
    "channel": "Layla Anis",
    "kind": "live",
    "date": "2026-12-03T02:28:21Z",
-   "viewers": null,
+   "viewers": "2",
    "thumb": "https://i.ytimg.com/vi/GT3_SviS93Q/mqdefault.jpg?v=6b10d3bc",
+   "trusted": false,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "eesYd1DlpvE",
+   "title": "Drag Racing — Muscle Cars, Imports & Exotics | Drag Strips",
+   "channel": "Mopar Bro",
+   "kind": "live",
+   "date": "2026-11-15T23:36:50Z",
+   "viewers": "1",
+   "thumb": "https://i.ytimg.com/vi/eesYd1DlpvE/mqdefault.jpg?v=6afa41bc",
    "trusted": false,
    "embed": true
   },
@@ -218,7 +158,7 @@ window.DG_RACING_AUTO = {
    "kind": "live",
    "date": "2026-12-03T02:23:30Z",
    "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/yoyCdepbI3k/mqdefault.jpg?v=1",
+   "thumb": "https://i.ytimg.com/vi/yoyCdepbI3k/mqdefault.jpg?v=7",
    "trusted": false,
    "embed": true
   },
@@ -230,19 +170,7 @@ window.DG_RACING_AUTO = {
    "kind": "live",
    "date": "2026-12-03T02:13:42Z",
    "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/2_99cb94ifc/mqdefault.jpg?v=3",
-   "trusted": false,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "eesYd1DlpvE",
-   "title": "Drag Racing — Muscle Cars, Imports & Exotics | Drag Strips",
-   "channel": "Mopar Bro",
-   "kind": "live",
-   "date": "2026-11-15T23:36:50Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/eesYd1DlpvE/mqdefault.jpg?v=6afa41bc",
+   "thumb": "https://i.ytimg.com/vi/2_99cb94ifc/mqdefault.jpg?v=9",
    "trusted": false,
    "embed": true
   },
@@ -265,7 +193,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "112",
+   "viewers": "111",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
@@ -627,6 +555,42 @@ window.DG_RACING_AUTO = {
    "date": "2026-12-01T09:00:34Z",
    "viewers": null,
    "thumb": "https://i.ytimg.com/vi/-G2xmCCOWzQ/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "cIvaO4xCsTI",
+   "title": "David Reynolds' Farewell Speech | 2026 Repco Supercars Championship",
+   "channel": "Supercars",
+   "kind": "recent",
+   "date": "2026-12-01T06:00:16Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/cIvaO4xCsTI/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "7alUVxCQDW4",
+   "title": "Kimi Capitalises On George’s Bad Luck | Qatar GP Review | F1 Nation Podcast",
+   "channel": "FORMULA 1",
+   "kind": "recent",
+   "date": "2026-11-30T19:00:23Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/7alUVxCQDW4/mqdefault.jpg",
+   "trusted": true,
+   "embed": false
+  },
+  {
+   "type": "video",
+   "id": "GR-caYX8XN0",
+   "title": "Pro Stock Power 💪 #NHRA",
+   "channel": "NHRA",
+   "kind": "recent",
+   "date": "2026-11-30T19:00:03Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/GR-caYX8XN0/mqdefault.jpg",
    "trusted": true,
    "embed": true
   }
