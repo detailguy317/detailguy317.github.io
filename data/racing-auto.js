@@ -1,6 +1,6 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-03T00:30+00:00",
+ "updated": "2026-12-03T01:00+00:00",
  "slots": [
   {
    "type": "video",
@@ -9,20 +9,8 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "live",
    "date": "2026-12-02T22:06:39Z",
-   "viewers": "1502",
+   "viewers": "1667",
    "thumb": "https://i.ytimg.com/vi/1DEas9iTtjY/mqdefault.jpg?v=6b0dd95f",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "bRpTSOaMu4Y",
-   "title": "LIVE: Snowball Derby Qualifying Draw",
-   "channel": "FloRacing",
-   "kind": "live",
-   "date": "2026-12-02T23:52:51Z",
-   "viewers": "509",
-   "thumb": "https://i.ytimg.com/vi/bRpTSOaMu4Y/mqdefault.jpg?v=6b107b7a",
    "trusted": true,
    "embed": true
   },
@@ -33,8 +21,20 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "16",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=851",
+   "viewers": "19",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=857",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "YA1ruaeoZZY",
+   "title": "LIVE NOW: FloRacing 24/7",
+   "channel": "FloRacing",
+   "kind": "loop",
+   "date": "2025-10-14T14:49:37Z",
+   "viewers": "55",
+   "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
   }
@@ -47,20 +47,8 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "live",
    "date": "2026-12-02T22:06:39Z",
-   "viewers": "1502",
+   "viewers": "1667",
    "thumb": "https://i.ytimg.com/vi/1DEas9iTtjY/mqdefault.jpg?v=6b0dd95f",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "bRpTSOaMu4Y",
-   "title": "LIVE: Snowball Derby Qualifying Draw",
-   "channel": "FloRacing",
-   "kind": "live",
-   "date": "2026-12-02T23:52:51Z",
-   "viewers": "509",
-   "thumb": "https://i.ytimg.com/vi/bRpTSOaMu4Y/mqdefault.jpg?v=6b107b7a",
    "trusted": true,
    "embed": true
   },
@@ -71,8 +59,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "16",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=851",
+   "viewers": "19",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=857",
    "trusted": true,
    "embed": true
   },
@@ -83,7 +71,7 @@ window.DG_RACING_AUTO = {
    "channel": "The Racing Angle",
    "kind": "live",
    "date": "2026-12-03T00:01:05Z",
-   "viewers": null,
+   "viewers": "1",
    "thumb": "https://i.ytimg.com/vi/AIySF_843EI/mqdefault.jpg?v=6b0efb98",
    "trusted": false,
    "embed": true
@@ -95,7 +83,7 @@ window.DG_RACING_AUTO = {
    "channel": "Mopar Bro",
    "kind": "live",
    "date": "2026-11-15T23:36:50Z",
-   "viewers": null,
+   "viewers": "1",
    "thumb": "https://i.ytimg.com/vi/eesYd1DlpvE/mqdefault.jpg?v=6afa41bc",
    "trusted": false,
    "embed": true
@@ -121,20 +109,8 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "live",
    "date": "2026-12-02T22:06:39Z",
-   "viewers": "1502",
+   "viewers": "1667",
    "thumb": "https://i.ytimg.com/vi/1DEas9iTtjY/mqdefault.jpg?v=6b0dd95f",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "bRpTSOaMu4Y",
-   "title": "LIVE: Snowball Derby Qualifying Draw",
-   "channel": "FloRacing",
-   "kind": "live",
-   "date": "2026-12-02T23:52:51Z",
-   "viewers": "509",
-   "thumb": "https://i.ytimg.com/vi/bRpTSOaMu4Y/mqdefault.jpg?v=6b107b7a",
    "trusted": true,
    "embed": true
   },
@@ -145,8 +121,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "16",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=851",
+   "viewers": "19",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=857",
    "trusted": true,
    "embed": true
   },
@@ -157,7 +133,7 @@ window.DG_RACING_AUTO = {
    "channel": "The Racing Angle",
    "kind": "live",
    "date": "2026-12-03T00:01:05Z",
-   "viewers": null,
+   "viewers": "1",
    "thumb": "https://i.ytimg.com/vi/AIySF_843EI/mqdefault.jpg?v=6b0efb98",
    "trusted": false,
    "embed": true
@@ -169,7 +145,7 @@ window.DG_RACING_AUTO = {
    "channel": "Mopar Bro",
    "kind": "live",
    "date": "2026-11-15T23:36:50Z",
-   "viewers": null,
+   "viewers": "1",
    "thumb": "https://i.ytimg.com/vi/eesYd1DlpvE/mqdefault.jpg?v=6afa41bc",
    "trusted": false,
    "embed": true
@@ -193,8 +169,20 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "59",
+   "viewers": "55",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "bRpTSOaMu4Y",
+   "title": "LIVE: Snowball Derby Qualifying Draw",
+   "channel": "FloRacing",
+   "kind": "recent",
+   "date": "2026-12-02T23:52:51Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/bRpTSOaMu4Y/mqdefault.jpg?v=6b107b7a",
    "trusted": true,
    "embed": true
   },
