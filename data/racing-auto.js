@@ -1,6 +1,6 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-03T10:00+00:00",
+ "updated": "2026-12-03T10:30+00:00",
  "slots": [
   {
    "type": "video",
@@ -9,8 +9,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "39",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=8c4",
+   "viewers": "36",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=8ca",
    "trusted": true,
    "embed": true
   },
@@ -21,20 +21,20 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "36",
+   "viewers": "32",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
   },
   {
    "type": "video",
-   "id": "aIct-JakkIk",
-   "title": "The Championship pendulum swung dramatically last weekend 👀 #RepcSC #Supercars",
-   "channel": "Supercars",
+   "id": "489Fqmb3n30",
+   "title": "UNSEEN: The chequered flag falls for the last time for Marc Marquez 🥺 | 2026 Valencia GP",
+   "channel": "MotoGP",
    "kind": "recent",
-   "date": "2026-12-03T07:30:34Z",
+   "date": "2026-12-03T10:00:05Z",
    "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/aIct-JakkIk/mqdefault.jpg",
+   "thumb": "https://i.ytimg.com/vi/489Fqmb3n30/mqdefault.jpg",
    "trusted": true,
    "embed": true
   }
@@ -47,21 +47,9 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "39",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=8c4",
+   "viewers": "36",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=8ca",
    "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "c86fF0jNIM8",
-   "title": "Slot Car Drag Racing Thursday Night 3rd December",
-   "channel": "Outlaw Slot Cars",
-   "kind": "live",
-   "date": "2026-12-03T08:19:53Z",
-   "viewers": "3",
-   "thumb": "https://i.ytimg.com/vi/c86fF0jNIM8/mqdefault.jpg?v=6b112615",
-   "trusted": false,
    "embed": true
   },
   {
@@ -97,21 +85,9 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "39",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=8c4",
+   "viewers": "36",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=8ca",
    "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "c86fF0jNIM8",
-   "title": "Slot Car Drag Racing Thursday Night 3rd December",
-   "channel": "Outlaw Slot Cars",
-   "kind": "live",
-   "date": "2026-12-03T08:19:53Z",
-   "viewers": "3",
-   "thumb": "https://i.ytimg.com/vi/c86fF0jNIM8/mqdefault.jpg?v=6b112615",
-   "trusted": false,
    "embed": true
   },
   {
@@ -145,8 +121,20 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "36",
+   "viewers": "32",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "489Fqmb3n30",
+   "title": "UNSEEN: The chequered flag falls for the last time for Marc Marquez 🥺 | 2026 Valencia GP",
+   "channel": "MotoGP",
+   "kind": "recent",
+   "date": "2026-12-03T10:00:05Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/489Fqmb3n30/mqdefault.jpg",
    "trusted": true,
    "embed": true
   },
