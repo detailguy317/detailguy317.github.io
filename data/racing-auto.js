@@ -1,7 +1,19 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-03T15:30+00:00",
+ "updated": "2026-12-03T16:00+00:00",
  "slots": [
+  {
+   "type": "video",
+   "id": "BmyEbNQW36w",
+   "title": "LIVE PREVIEW: Snowball Derby at Five Flags Speedway - Thursday",
+   "channel": "FloRacing",
+   "kind": "live",
+   "date": "2026-12-03T15:45:56Z",
+   "viewers": "155",
+   "thumb": "https://i.ytimg.com/vi/BmyEbNQW36w/mqdefault.jpg?v=6b0dda38",
+   "trusted": true,
+   "embed": true
+  },
   {
    "type": "video",
    "id": "1vaOnc8XbQU",
@@ -9,32 +21,20 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "21",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=906",
+   "viewers": "28",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=90c",
    "trusted": true,
    "embed": true
   },
   {
    "type": "video",
-   "id": "YA1ruaeoZZY",
-   "title": "LIVE NOW: FloRacing 24/7",
-   "channel": "FloRacing",
-   "kind": "loop",
-   "date": "2025-10-14T14:49:37Z",
-   "viewers": "46",
-   "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "QWXMrwk6Q6g",
-   "title": "Which Off-Roader is the Best Do-It-All Truck?",
-   "channel": "MotorTrend Channel",
-   "kind": "recent",
-   "date": "2026-12-03T15:00:34Z",
+   "id": "3-Mr6UgrEZ4",
+   "title": "2006 Valencia GP | MotoGP™ Full Race",
+   "channel": "MotoGP",
+   "kind": "upcoming",
+   "date": "2026-12-03T17:00:00Z",
    "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/QWXMrwk6Q6g/mqdefault.jpg",
+   "thumb": "https://i.ytimg.com/vi/3-Mr6UgrEZ4/mqdefault.jpg?v=6b118d59",
    "trusted": true,
    "embed": true
   }
@@ -42,13 +42,25 @@ window.DG_RACING_AUTO = {
  "live": [
   {
    "type": "video",
+   "id": "BmyEbNQW36w",
+   "title": "LIVE PREVIEW: Snowball Derby at Five Flags Speedway - Thursday",
+   "channel": "FloRacing",
+   "kind": "live",
+   "date": "2026-12-03T15:45:56Z",
+   "viewers": "155",
+   "thumb": "https://i.ytimg.com/vi/BmyEbNQW36w/mqdefault.jpg?v=6b0dda38",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
    "id": "1vaOnc8XbQU",
    "title": "More Than Machine Seasons 1 and 2",
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "21",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=906",
+   "viewers": "28",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=90c",
    "trusted": true,
    "embed": true
   },
@@ -80,13 +92,25 @@ window.DG_RACING_AUTO = {
  "found": [
   {
    "type": "video",
+   "id": "BmyEbNQW36w",
+   "title": "LIVE PREVIEW: Snowball Derby at Five Flags Speedway - Thursday",
+   "channel": "FloRacing",
+   "kind": "live",
+   "date": "2026-12-03T15:45:56Z",
+   "viewers": "155",
+   "thumb": "https://i.ytimg.com/vi/BmyEbNQW36w/mqdefault.jpg?v=6b0dda38",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
    "id": "1vaOnc8XbQU",
    "title": "More Than Machine Seasons 1 and 2",
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "21",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=906",
+   "viewers": "28",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=90c",
    "trusted": true,
    "embed": true
   },
@@ -116,12 +140,24 @@ window.DG_RACING_AUTO = {
   },
   {
    "type": "video",
+   "id": "3-Mr6UgrEZ4",
+   "title": "2006 Valencia GP | MotoGP™ Full Race",
+   "channel": "MotoGP",
+   "kind": "upcoming",
+   "date": "2026-12-03T17:00:00Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/3-Mr6UgrEZ4/mqdefault.jpg?v=6b118d59",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
    "id": "YA1ruaeoZZY",
    "title": "LIVE NOW: FloRacing 24/7",
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "46",
+   "viewers": "61",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
@@ -416,18 +452,6 @@ window.DG_RACING_AUTO = {
   },
   {
    "type": "video",
-   "id": "WBHVlrTlSlo",
-   "title": "2026 Eibach Gateway Dirt Nationals Preview Show Featuring Cleetus McFarland",
-   "channel": "FloRacing",
-   "kind": "recent",
-   "date": "2026-12-02T00:00:07Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/WBHVlrTlSlo/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
    "id": "73xRNpTfX58",
    "title": "Penrite Racing claim Teams' Championship Award | 2026 Repco Supercars Championship",
    "channel": "Supercars",
@@ -545,18 +569,6 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/cIvaO4xCsTI/mqdefault.jpg",
    "trusted": true,
    "embed": true
-  },
-  {
-   "type": "video",
-   "id": "7alUVxCQDW4",
-   "title": "Kimi Capitalises On George’s Bad Luck | Qatar GP Review | F1 Nation Podcast",
-   "channel": "FORMULA 1",
-   "kind": "recent",
-   "date": "2026-11-30T19:00:23Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/7alUVxCQDW4/mqdefault.jpg",
-   "trusted": true,
-   "embed": false
   }
  ],
  "reel": [
