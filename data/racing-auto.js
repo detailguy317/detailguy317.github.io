@@ -1,6 +1,6 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-03T14:30+00:00",
+ "updated": "2026-12-03T15:00+00:00",
  "slots": [
   {
    "type": "video",
@@ -9,8 +9,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "34",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=8fa",
+   "viewers": "27",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=900",
    "trusted": true,
    "embed": true
   },
@@ -21,20 +21,20 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "37",
+   "viewers": "38",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
   },
   {
    "type": "video",
-   "id": "Dfp9cUmT7WI",
-   "title": "Our Valencia GP was a whole PARTY 🤩🎉🪩",
-   "channel": "MotoGP",
+   "id": "jv6VnT-IdX0",
+   "title": "Porsche vs. Ferrari! Clean move by Bastian Buus 🔥 #dtm #racing #shorts",
+   "channel": "DTM",
    "kind": "recent",
-   "date": "2026-12-03T11:02:26Z",
+   "date": "2026-12-03T15:00:05Z",
    "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/Dfp9cUmT7WI/mqdefault.jpg",
+   "thumb": "https://i.ytimg.com/vi/jv6VnT-IdX0/mqdefault.jpg",
    "trusted": true,
    "embed": true
   }
@@ -47,8 +47,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "34",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=8fa",
+   "viewers": "27",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=900",
    "trusted": true,
    "embed": true
   },
@@ -85,8 +85,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "34",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=8fa",
+   "viewers": "27",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=900",
    "trusted": true,
    "embed": true
   },
@@ -121,8 +121,20 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "37",
+   "viewers": "38",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "jv6VnT-IdX0",
+   "title": "Porsche vs. Ferrari! Clean move by Bastian Buus 🔥 #dtm #racing #shorts",
+   "channel": "DTM",
+   "kind": "recent",
+   "date": "2026-12-03T15:00:05Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/jv6VnT-IdX0/mqdefault.jpg",
    "trusted": true,
    "embed": true
   },
@@ -543,18 +555,6 @@ window.DG_RACING_AUTO = {
    "date": "2026-11-30T19:00:03Z",
    "viewers": null,
    "thumb": "https://i.ytimg.com/vi/GR-caYX8XN0/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "qwacq_mKgUw",
-   "title": "80+ MINUTES of Insane INDYCAR Onboard Action!",
-   "channel": "NTT INDYCAR SERIES",
-   "kind": "recent",
-   "date": "2026-11-30T18:52:31Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/qwacq_mKgUw/mqdefault.jpg",
    "trusted": true,
    "embed": true
   }
