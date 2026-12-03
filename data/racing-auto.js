@@ -1,6 +1,6 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-03T08:00+00:00",
+ "updated": "2026-12-03T08:30+00:00",
  "slots": [
   {
    "type": "video",
@@ -9,8 +9,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "22",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=8ac",
+   "viewers": "26",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=8b2",
    "trusted": true,
    "embed": true
   },
@@ -21,7 +21,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "41",
+   "viewers": "34",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
@@ -47,9 +47,21 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "22",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=8ac",
+   "viewers": "26",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=8b2",
    "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "c86fF0jNIM8",
+   "title": "Slot Car Drag Racing Thursday Night 3rd December",
+   "channel": "Outlaw Slot Cars",
+   "kind": "live",
+   "date": "2026-12-03T08:19:53Z",
+   "viewers": "5",
+   "thumb": "https://i.ytimg.com/vi/c86fF0jNIM8/mqdefault.jpg?v=6b112615",
+   "trusted": false,
    "embed": true
   },
   {
@@ -85,9 +97,21 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "22",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=8ac",
+   "viewers": "26",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=8b2",
    "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "c86fF0jNIM8",
+   "title": "Slot Car Drag Racing Thursday Night 3rd December",
+   "channel": "Outlaw Slot Cars",
+   "kind": "live",
+   "date": "2026-12-03T08:19:53Z",
+   "viewers": "5",
+   "thumb": "https://i.ytimg.com/vi/c86fF0jNIM8/mqdefault.jpg?v=6b112615",
+   "trusted": false,
    "embed": true
   },
   {
@@ -121,7 +145,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "41",
+   "viewers": "34",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
@@ -543,18 +567,6 @@ window.DG_RACING_AUTO = {
    "date": "2026-11-30T19:00:03Z",
    "viewers": null,
    "thumb": "https://i.ytimg.com/vi/GR-caYX8XN0/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "qwacq_mKgUw",
-   "title": "80+ MINUTES of Insane INDYCAR Onboard Action!",
-   "channel": "NTT INDYCAR SERIES",
-   "kind": "recent",
-   "date": "2026-11-30T18:52:31Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/qwacq_mKgUw/mqdefault.jpg",
    "trusted": true,
    "embed": true
   }
