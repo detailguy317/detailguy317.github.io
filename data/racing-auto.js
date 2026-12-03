@@ -1,6 +1,6 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-03T06:30+00:00",
+ "updated": "2026-12-03T07:00+00:00",
  "slots": [
   {
    "type": "video",
@@ -9,8 +9,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "18",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=89a",
+   "viewers": "21",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=8a0",
    "trusted": true,
    "embed": true
   },
@@ -21,7 +21,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "52",
+   "viewers": "43",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
@@ -47,21 +47,9 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "18",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=89a",
+   "viewers": "21",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=8a0",
    "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "8u5g8-F1x2U",
-   "title": "LIVE leopard gecko cam plus NLDR drag racing game",
-   "channel": "Fox Trekker",
-   "kind": "live",
-   "date": "2026-12-03T03:03:16Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/8u5g8-F1x2U/mqdefault.jpg?v=6b10d7b0",
-   "trusted": false,
    "embed": true
   },
   {
@@ -97,21 +85,9 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "18",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=89a",
+   "viewers": "21",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=8a0",
    "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "8u5g8-F1x2U",
-   "title": "LIVE leopard gecko cam plus NLDR drag racing game",
-   "channel": "Fox Trekker",
-   "kind": "live",
-   "date": "2026-12-03T03:03:16Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/8u5g8-F1x2U/mqdefault.jpg?v=6b10d7b0",
-   "trusted": false,
    "embed": true
   },
   {
@@ -145,7 +121,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "52",
+   "viewers": "43",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
@@ -567,6 +543,18 @@ window.DG_RACING_AUTO = {
    "date": "2026-11-30T18:52:31Z",
    "viewers": null,
    "thumb": "https://i.ytimg.com/vi/qwacq_mKgUw/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "VWvFBNuw3RA",
+   "title": "Is a meme intervention needed? 😂 #INDYCAR #davidmalukas",
+   "channel": "NTT INDYCAR SERIES",
+   "kind": "recent",
+   "date": "2026-11-30T17:57:12Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/VWvFBNuw3RA/mqdefault.jpg",
    "trusted": true,
    "embed": true
   }
