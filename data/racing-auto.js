@@ -1,6 +1,6 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-03T03:00+00:00",
+ "updated": "2026-12-03T03:30+00:00",
  "slots": [
   {
    "type": "video",
@@ -9,8 +9,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "12",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=86f",
+   "viewers": "13",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=875",
    "trusted": true,
    "embed": true
   },
@@ -21,20 +21,20 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "111",
+   "viewers": "104",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
   },
   {
    "type": "video",
-   "id": "bRpTSOaMu4Y",
-   "title": "LIVE: Snowball Derby Qualifying Draw",
-   "channel": "FloRacing",
+   "id": "s3d6UhhmkpI",
+   "title": "牧野任祐に祝福の嵐!! チャンピオンだけが見られる景色  ウイニングラン オンボード映像 STANLEY HRC PRELUDE GT",
+   "channel": "SUPER GT Official Channel",
    "kind": "recent",
-   "date": "2026-12-02T23:52:51Z",
+   "date": "2026-12-03T03:00:00Z",
    "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/bRpTSOaMu4Y/mqdefault.jpg",
+   "thumb": "https://i.ytimg.com/vi/s3d6UhhmkpI/mqdefault.jpg",
    "trusted": true,
    "embed": true
   }
@@ -47,21 +47,9 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "12",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=86f",
+   "viewers": "13",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=875",
    "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "GT3_SviS93Q",
-   "title": "Gasser Drag Racing 🏁 Heartland 🏁 giggles 💜 #SecondLife",
-   "channel": "Layla Anis",
-   "kind": "live",
-   "date": "2026-12-03T02:28:21Z",
-   "viewers": "2",
-   "thumb": "https://i.ytimg.com/vi/GT3_SviS93Q/mqdefault.jpg?v=6b10d3bc",
-   "trusted": false,
    "embed": true
   },
   {
@@ -78,25 +66,25 @@ window.DG_RACING_AUTO = {
   },
   {
    "type": "video",
+   "id": "8u5g8-F1x2U",
+   "title": "LIVE leopard gecko cam plus NLDR drag racing game",
+   "channel": "Fox Trekker",
+   "kind": "live",
+   "date": "2026-12-03T03:03:16Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/8u5g8-F1x2U/mqdefault.jpg?v=6b10d7b0",
+   "trusted": false,
+   "embed": true
+  },
+  {
+   "type": "video",
    "id": "yoyCdepbI3k",
    "title": "Carmeet & Drag Racing",
    "channel": "Big JayC",
    "kind": "live",
    "date": "2026-12-03T02:23:30Z",
    "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/yoyCdepbI3k/mqdefault.jpg?v=7",
-   "trusted": false,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "2_99cb94ifc",
-   "title": "BeamNG.drive |Drag Racing",
-   "channel": "JaMatrix",
-   "kind": "live",
-   "date": "2026-12-03T02:13:42Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/2_99cb94ifc/mqdefault.jpg?v=9",
+   "thumb": "https://i.ytimg.com/vi/yoyCdepbI3k/mqdefault.jpg?v=d",
    "trusted": false,
    "embed": true
   },
@@ -121,21 +109,9 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "12",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=86f",
+   "viewers": "13",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=875",
    "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "GT3_SviS93Q",
-   "title": "Gasser Drag Racing 🏁 Heartland 🏁 giggles 💜 #SecondLife",
-   "channel": "Layla Anis",
-   "kind": "live",
-   "date": "2026-12-03T02:28:21Z",
-   "viewers": "2",
-   "thumb": "https://i.ytimg.com/vi/GT3_SviS93Q/mqdefault.jpg?v=6b10d3bc",
-   "trusted": false,
    "embed": true
   },
   {
@@ -152,25 +128,25 @@ window.DG_RACING_AUTO = {
   },
   {
    "type": "video",
+   "id": "8u5g8-F1x2U",
+   "title": "LIVE leopard gecko cam plus NLDR drag racing game",
+   "channel": "Fox Trekker",
+   "kind": "live",
+   "date": "2026-12-03T03:03:16Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/8u5g8-F1x2U/mqdefault.jpg?v=6b10d7b0",
+   "trusted": false,
+   "embed": true
+  },
+  {
+   "type": "video",
    "id": "yoyCdepbI3k",
    "title": "Carmeet & Drag Racing",
    "channel": "Big JayC",
    "kind": "live",
    "date": "2026-12-03T02:23:30Z",
    "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/yoyCdepbI3k/mqdefault.jpg?v=7",
-   "trusted": false,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "2_99cb94ifc",
-   "title": "BeamNG.drive |Drag Racing",
-   "channel": "JaMatrix",
-   "kind": "live",
-   "date": "2026-12-03T02:13:42Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/2_99cb94ifc/mqdefault.jpg?v=9",
+   "thumb": "https://i.ytimg.com/vi/yoyCdepbI3k/mqdefault.jpg?v=d",
    "trusted": false,
    "embed": true
   },
@@ -193,8 +169,20 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "111",
+   "viewers": "104",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "s3d6UhhmkpI",
+   "title": "牧野任祐に祝福の嵐!! チャンピオンだけが見られる景色  ウイニングラン オンボード映像 STANLEY HRC PRELUDE GT",
+   "channel": "SUPER GT Official Channel",
+   "kind": "recent",
+   "date": "2026-12-03T03:00:00Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/s3d6UhhmkpI/mqdefault.jpg",
    "trusted": true,
    "embed": true
   },
