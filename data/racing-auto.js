@@ -1,6 +1,6 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-03T11:00+00:00",
+ "updated": "2026-12-03T11:30+00:00",
  "slots": [
   {
    "type": "video",
@@ -9,8 +9,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "31",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=8d0",
+   "viewers": "33",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=8d6",
    "trusted": true,
    "embed": true
   },
@@ -21,20 +21,20 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "30",
+   "viewers": "29",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
   },
   {
    "type": "video",
-   "id": "489Fqmb3n30",
-   "title": "UNSEEN: The chequered flag falls for the last time for Marc Marquez 🥺 | 2026 Valencia GP",
+   "id": "Dfp9cUmT7WI",
+   "title": "Our Valencia GP was a whole PARTY 🤩🎉🪩",
    "channel": "MotoGP",
    "kind": "recent",
-   "date": "2026-12-03T10:00:05Z",
+   "date": "2026-12-03T11:02:26Z",
    "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/489Fqmb3n30/mqdefault.jpg",
+   "thumb": "https://i.ytimg.com/vi/Dfp9cUmT7WI/mqdefault.jpg",
    "trusted": true,
    "embed": true
   }
@@ -47,8 +47,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "31",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=8d0",
+   "viewers": "33",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=8d6",
    "trusted": true,
    "embed": true
   },
@@ -85,8 +85,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "31",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=8d0",
+   "viewers": "33",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=8d6",
    "trusted": true,
    "embed": true
   },
@@ -121,8 +121,20 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "30",
+   "viewers": "29",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "Dfp9cUmT7WI",
+   "title": "Our Valencia GP was a whole PARTY 🤩🎉🪩",
+   "channel": "MotoGP",
+   "kind": "recent",
+   "date": "2026-12-03T11:02:26Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/Dfp9cUmT7WI/mqdefault.jpg",
    "trusted": true,
    "embed": true
   },
@@ -545,18 +557,6 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/7alUVxCQDW4/mqdefault.jpg",
    "trusted": true,
    "embed": false
-  },
-  {
-   "type": "video",
-   "id": "GR-caYX8XN0",
-   "title": "Pro Stock Power 💪 #NHRA",
-   "channel": "NHRA",
-   "kind": "recent",
-   "date": "2026-11-30T19:00:03Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/GR-caYX8XN0/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
   }
  ],
  "reel": [
