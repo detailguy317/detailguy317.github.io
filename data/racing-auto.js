@@ -1,16 +1,16 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-03T20:00+00:00",
+ "updated": "2026-12-03T20:30+00:00",
  "slots": [
   {
    "type": "video",
-   "id": "BmyEbNQW36w",
-   "title": "LIVE PREVIEW: Snowball Derby at Five Flags Speedway - Thursday",
+   "id": "nwKQc9eLdII",
+   "title": "LIVE FULL RACE: Eibach Gateway Dirt Nationals - Thursday",
    "channel": "FloRacing",
    "kind": "live",
-   "date": "2026-12-03T15:45:56Z",
-   "viewers": "1101",
-   "thumb": "https://i.ytimg.com/vi/BmyEbNQW36w/mqdefault.jpg?v=6b0dda38",
+   "date": "2026-12-03T19:59:24Z",
+   "viewers": "2531",
+   "thumb": "https://i.ytimg.com/vi/nwKQc9eLdII/mqdefault.jpg?v=6b0ddaf1",
    "trusted": true,
    "embed": true
   },
@@ -21,8 +21,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "28",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=93b",
+   "viewers": "23",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=941",
    "trusted": true,
    "embed": true
   },
@@ -33,7 +33,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "55",
+   "viewers": "81",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
@@ -42,13 +42,13 @@ window.DG_RACING_AUTO = {
  "live": [
   {
    "type": "video",
-   "id": "BmyEbNQW36w",
-   "title": "LIVE PREVIEW: Snowball Derby at Five Flags Speedway - Thursday",
+   "id": "nwKQc9eLdII",
+   "title": "LIVE FULL RACE: Eibach Gateway Dirt Nationals - Thursday",
    "channel": "FloRacing",
    "kind": "live",
-   "date": "2026-12-03T15:45:56Z",
-   "viewers": "1101",
-   "thumb": "https://i.ytimg.com/vi/BmyEbNQW36w/mqdefault.jpg?v=6b0dda38",
+   "date": "2026-12-03T19:59:24Z",
+   "viewers": "2531",
+   "thumb": "https://i.ytimg.com/vi/nwKQc9eLdII/mqdefault.jpg?v=6b0ddaf1",
    "trusted": true,
    "embed": true
   },
@@ -59,8 +59,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "28",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=93b",
+   "viewers": "23",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=941",
    "trusted": true,
    "embed": true
   },
@@ -92,13 +92,13 @@ window.DG_RACING_AUTO = {
  "found": [
   {
    "type": "video",
-   "id": "BmyEbNQW36w",
-   "title": "LIVE PREVIEW: Snowball Derby at Five Flags Speedway - Thursday",
+   "id": "nwKQc9eLdII",
+   "title": "LIVE FULL RACE: Eibach Gateway Dirt Nationals - Thursday",
    "channel": "FloRacing",
    "kind": "live",
-   "date": "2026-12-03T15:45:56Z",
-   "viewers": "1101",
-   "thumb": "https://i.ytimg.com/vi/BmyEbNQW36w/mqdefault.jpg?v=6b0dda38",
+   "date": "2026-12-03T19:59:24Z",
+   "viewers": "2531",
+   "thumb": "https://i.ytimg.com/vi/nwKQc9eLdII/mqdefault.jpg?v=6b0ddaf1",
    "trusted": true,
    "embed": true
   },
@@ -109,8 +109,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "28",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=93b",
+   "viewers": "23",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=941",
    "trusted": true,
    "embed": true
   },
@@ -145,7 +145,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "55",
+   "viewers": "81",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
@@ -392,18 +392,6 @@ window.DG_RACING_AUTO = {
   },
   {
    "type": "video",
-   "id": "IxMamGSMkjY",
-   "title": "🚛 Hauler parking is underway at the Eibach Gateway Dirt Nationals!",
-   "channel": "FloRacing",
-   "kind": "recent",
-   "date": "2026-12-02T16:28:33Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/IxMamGSMkjY/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
    "id": "TU1ebLaZrsQ",
    "title": "LIVE: Eibach Gateway Dirt Nationals Hauler Parking",
    "channel": "FloRacing",
@@ -567,6 +555,18 @@ window.DG_RACING_AUTO = {
    "date": "2026-12-01T15:00:25Z",
    "viewers": null,
    "thumb": "https://i.ytimg.com/vi/r45IsUrd2-k/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "-G2xmCCOWzQ",
+   "title": "Brodie Kostecki wins prestigious Jim Richards Award | 2026 Repco Supercars Championship",
+   "channel": "Supercars",
+   "kind": "recent",
+   "date": "2026-12-01T09:00:34Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/-G2xmCCOWzQ/mqdefault.jpg",
    "trusted": true,
    "embed": true
   }
