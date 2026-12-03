@@ -1,6 +1,6 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-03T17:30+00:00",
+ "updated": "2026-12-03T18:00+00:00",
  "slots": [
   {
    "type": "video",
@@ -9,7 +9,7 @@ window.DG_RACING_AUTO = {
    "channel": "MotoGP",
    "kind": "live",
    "date": "2026-12-03T17:00:12Z",
-   "viewers": "1262",
+   "viewers": "1036",
    "thumb": "https://i.ytimg.com/vi/3-Mr6UgrEZ4/mqdefault.jpg?v=6b118d59",
    "trusted": true,
    "embed": true
@@ -21,7 +21,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "live",
    "date": "2026-12-03T15:45:56Z",
-   "viewers": "769",
+   "viewers": "917",
    "thumb": "https://i.ytimg.com/vi/BmyEbNQW36w/mqdefault.jpg?v=6b0dda38",
    "trusted": true,
    "embed": true
@@ -33,8 +33,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "26",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=91e",
+   "viewers": "20",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=924",
    "trusted": true,
    "embed": true
   }
@@ -47,7 +47,7 @@ window.DG_RACING_AUTO = {
    "channel": "MotoGP",
    "kind": "live",
    "date": "2026-12-03T17:00:12Z",
-   "viewers": "1262",
+   "viewers": "1036",
    "thumb": "https://i.ytimg.com/vi/3-Mr6UgrEZ4/mqdefault.jpg?v=6b118d59",
    "trusted": true,
    "embed": true
@@ -59,7 +59,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "live",
    "date": "2026-12-03T15:45:56Z",
-   "viewers": "769",
+   "viewers": "917",
    "thumb": "https://i.ytimg.com/vi/BmyEbNQW36w/mqdefault.jpg?v=6b0dda38",
    "trusted": true,
    "embed": true
@@ -71,8 +71,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "26",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=91e",
+   "viewers": "20",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=924",
    "trusted": true,
    "embed": true
   },
@@ -109,7 +109,7 @@ window.DG_RACING_AUTO = {
    "channel": "MotoGP",
    "kind": "live",
    "date": "2026-12-03T17:00:12Z",
-   "viewers": "1262",
+   "viewers": "1036",
    "thumb": "https://i.ytimg.com/vi/3-Mr6UgrEZ4/mqdefault.jpg?v=6b118d59",
    "trusted": true,
    "embed": true
@@ -121,7 +121,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "live",
    "date": "2026-12-03T15:45:56Z",
-   "viewers": "769",
+   "viewers": "917",
    "thumb": "https://i.ytimg.com/vi/BmyEbNQW36w/mqdefault.jpg?v=6b0dda38",
    "trusted": true,
    "embed": true
@@ -133,8 +133,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "26",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=91e",
+   "viewers": "20",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=924",
    "trusted": true,
    "embed": true
   },
@@ -169,10 +169,22 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "53",
+   "viewers": "56",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
+  },
+  {
+   "type": "video",
+   "id": "ke6hJZraIz4",
+   "title": "Drivers Look Ahead To Race Weekend | 2026 Abu Dhabi Grand Prix",
+   "channel": "FORMULA 1",
+   "kind": "recent",
+   "date": "2026-12-03T17:32:01Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/ke6hJZraIz4/mqdefault.jpg",
+   "trusted": true,
+   "embed": false
   },
   {
    "type": "video",
@@ -555,18 +567,6 @@ window.DG_RACING_AUTO = {
    "date": "2026-12-01T14:00:22Z",
    "viewers": null,
    "thumb": "https://i.ytimg.com/vi/NZJrvLF2bX8/mqdefault.jpg",
-   "trusted": true,
-   "embed": false
-  },
-  {
-   "type": "video",
-   "id": "zUSvNB-JBL0",
-   "title": "Top 10 Onboards | 2026 Qatar Grand Prix | Qatar Airways",
-   "channel": "FORMULA 1",
-   "kind": "recent",
-   "date": "2026-12-01T12:00:14Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/zUSvNB-JBL0/mqdefault.jpg",
    "trusted": true,
    "embed": false
   },
