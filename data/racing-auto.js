@@ -1,19 +1,7 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-03T17:00+00:00",
+ "updated": "2026-12-03T17:30+00:00",
  "slots": [
-  {
-   "type": "video",
-   "id": "BmyEbNQW36w",
-   "title": "LIVE PREVIEW: Snowball Derby at Five Flags Speedway - Thursday",
-   "channel": "FloRacing",
-   "kind": "live",
-   "date": "2026-12-03T15:45:56Z",
-   "viewers": "722",
-   "thumb": "https://i.ytimg.com/vi/BmyEbNQW36w/mqdefault.jpg?v=6b0dda38",
-   "trusted": true,
-   "embed": true
-  },
   {
    "type": "video",
    "id": "3-Mr6UgrEZ4",
@@ -21,8 +9,20 @@ window.DG_RACING_AUTO = {
    "channel": "MotoGP",
    "kind": "live",
    "date": "2026-12-03T17:00:12Z",
-   "viewers": "49",
+   "viewers": "1262",
    "thumb": "https://i.ytimg.com/vi/3-Mr6UgrEZ4/mqdefault.jpg?v=6b118d59",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "BmyEbNQW36w",
+   "title": "LIVE PREVIEW: Snowball Derby at Five Flags Speedway - Thursday",
+   "channel": "FloRacing",
+   "kind": "live",
+   "date": "2026-12-03T15:45:56Z",
+   "viewers": "769",
+   "thumb": "https://i.ytimg.com/vi/BmyEbNQW36w/mqdefault.jpg?v=6b0dda38",
    "trusted": true,
    "embed": true
   },
@@ -34,7 +34,7 @@ window.DG_RACING_AUTO = {
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
    "viewers": "26",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=918",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=91e",
    "trusted": true,
    "embed": true
   }
@@ -42,25 +42,25 @@ window.DG_RACING_AUTO = {
  "live": [
   {
    "type": "video",
-   "id": "BmyEbNQW36w",
-   "title": "LIVE PREVIEW: Snowball Derby at Five Flags Speedway - Thursday",
-   "channel": "FloRacing",
-   "kind": "live",
-   "date": "2026-12-03T15:45:56Z",
-   "viewers": "722",
-   "thumb": "https://i.ytimg.com/vi/BmyEbNQW36w/mqdefault.jpg?v=6b0dda38",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
    "id": "3-Mr6UgrEZ4",
    "title": "2006 Valencia GP | MotoGP™ Full Race",
    "channel": "MotoGP",
    "kind": "live",
    "date": "2026-12-03T17:00:12Z",
-   "viewers": "49",
+   "viewers": "1262",
    "thumb": "https://i.ytimg.com/vi/3-Mr6UgrEZ4/mqdefault.jpg?v=6b118d59",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "BmyEbNQW36w",
+   "title": "LIVE PREVIEW: Snowball Derby at Five Flags Speedway - Thursday",
+   "channel": "FloRacing",
+   "kind": "live",
+   "date": "2026-12-03T15:45:56Z",
+   "viewers": "769",
+   "thumb": "https://i.ytimg.com/vi/BmyEbNQW36w/mqdefault.jpg?v=6b0dda38",
    "trusted": true,
    "embed": true
   },
@@ -72,21 +72,9 @@ window.DG_RACING_AUTO = {
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
    "viewers": "26",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=918",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=91e",
    "trusted": true,
    "embed": true
-  },
-  {
-   "type": "video",
-   "id": "h6uY9sc_3oA",
-   "title": "Weekend Warm-Up | 2026 Abu Dhabi Grand Prix",
-   "channel": "FORMULA 1",
-   "kind": "live",
-   "date": "2026-12-03T16:45:10Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/h6uY9sc_3oA/mqdefault.jpg",
-   "trusted": true,
-   "embed": false
   },
   {
    "type": "video",
@@ -95,7 +83,7 @@ window.DG_RACING_AUTO = {
    "channel": "Mopar Bro",
    "kind": "live",
    "date": "2026-11-15T23:36:50Z",
-   "viewers": "1",
+   "viewers": null,
    "thumb": "https://i.ytimg.com/vi/eesYd1DlpvE/mqdefault.jpg?v=6afa41bc",
    "trusted": false,
    "embed": true
@@ -116,25 +104,25 @@ window.DG_RACING_AUTO = {
  "found": [
   {
    "type": "video",
-   "id": "BmyEbNQW36w",
-   "title": "LIVE PREVIEW: Snowball Derby at Five Flags Speedway - Thursday",
-   "channel": "FloRacing",
-   "kind": "live",
-   "date": "2026-12-03T15:45:56Z",
-   "viewers": "722",
-   "thumb": "https://i.ytimg.com/vi/BmyEbNQW36w/mqdefault.jpg?v=6b0dda38",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
    "id": "3-Mr6UgrEZ4",
    "title": "2006 Valencia GP | MotoGP™ Full Race",
    "channel": "MotoGP",
    "kind": "live",
    "date": "2026-12-03T17:00:12Z",
-   "viewers": "49",
+   "viewers": "1262",
    "thumb": "https://i.ytimg.com/vi/3-Mr6UgrEZ4/mqdefault.jpg?v=6b118d59",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "BmyEbNQW36w",
+   "title": "LIVE PREVIEW: Snowball Derby at Five Flags Speedway - Thursday",
+   "channel": "FloRacing",
+   "kind": "live",
+   "date": "2026-12-03T15:45:56Z",
+   "viewers": "769",
+   "thumb": "https://i.ytimg.com/vi/BmyEbNQW36w/mqdefault.jpg?v=6b0dda38",
    "trusted": true,
    "embed": true
   },
@@ -146,21 +134,9 @@ window.DG_RACING_AUTO = {
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
    "viewers": "26",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=918",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=91e",
    "trusted": true,
    "embed": true
-  },
-  {
-   "type": "video",
-   "id": "h6uY9sc_3oA",
-   "title": "Weekend Warm-Up | 2026 Abu Dhabi Grand Prix",
-   "channel": "FORMULA 1",
-   "kind": "live",
-   "date": "2026-12-03T16:45:10Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/h6uY9sc_3oA/mqdefault.jpg",
-   "trusted": true,
-   "embed": false
   },
   {
    "type": "video",
@@ -169,7 +145,7 @@ window.DG_RACING_AUTO = {
    "channel": "Mopar Bro",
    "kind": "live",
    "date": "2026-11-15T23:36:50Z",
-   "viewers": "1",
+   "viewers": null,
    "thumb": "https://i.ytimg.com/vi/eesYd1DlpvE/mqdefault.jpg?v=6afa41bc",
    "trusted": false,
    "embed": true
@@ -193,10 +169,22 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "43",
+   "viewers": "53",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
+  },
+  {
+   "type": "video",
+   "id": "h6uY9sc_3oA",
+   "title": "Weekend Warm-Up | 2026 Abu Dhabi Grand Prix",
+   "channel": "FORMULA 1",
+   "kind": "recent",
+   "date": "2026-12-03T16:45:10Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/h6uY9sc_3oA/mqdefault.jpg",
+   "trusted": true,
+   "embed": false
   },
   {
    "type": "video",
