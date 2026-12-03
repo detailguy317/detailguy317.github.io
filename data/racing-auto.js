@@ -1,19 +1,7 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-03T18:00+00:00",
+ "updated": "2026-12-03T18:30+00:00",
  "slots": [
-  {
-   "type": "video",
-   "id": "3-Mr6UgrEZ4",
-   "title": "2006 Valencia GP | MotoGP™ Full Race",
-   "channel": "MotoGP",
-   "kind": "live",
-   "date": "2026-12-03T17:00:12Z",
-   "viewers": "1036",
-   "thumb": "https://i.ytimg.com/vi/3-Mr6UgrEZ4/mqdefault.jpg?v=6b118d59",
-   "trusted": true,
-   "embed": true
-  },
   {
    "type": "video",
    "id": "BmyEbNQW36w",
@@ -21,7 +9,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "live",
    "date": "2026-12-03T15:45:56Z",
-   "viewers": "917",
+   "viewers": "1065",
    "thumb": "https://i.ytimg.com/vi/BmyEbNQW36w/mqdefault.jpg?v=6b0dda38",
    "trusted": true,
    "embed": true
@@ -33,8 +21,20 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "20",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=924",
+   "viewers": "23",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=92a",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "YA1ruaeoZZY",
+   "title": "LIVE NOW: FloRacing 24/7",
+   "channel": "FloRacing",
+   "kind": "loop",
+   "date": "2025-10-14T14:49:37Z",
+   "viewers": "61",
+   "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
   }
@@ -42,24 +42,12 @@ window.DG_RACING_AUTO = {
  "live": [
   {
    "type": "video",
-   "id": "3-Mr6UgrEZ4",
-   "title": "2006 Valencia GP | MotoGP™ Full Race",
-   "channel": "MotoGP",
-   "kind": "live",
-   "date": "2026-12-03T17:00:12Z",
-   "viewers": "1036",
-   "thumb": "https://i.ytimg.com/vi/3-Mr6UgrEZ4/mqdefault.jpg?v=6b118d59",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
    "id": "BmyEbNQW36w",
    "title": "LIVE PREVIEW: Snowball Derby at Five Flags Speedway - Thursday",
    "channel": "FloRacing",
    "kind": "live",
    "date": "2026-12-03T15:45:56Z",
-   "viewers": "917",
+   "viewers": "1065",
    "thumb": "https://i.ytimg.com/vi/BmyEbNQW36w/mqdefault.jpg?v=6b0dda38",
    "trusted": true,
    "embed": true
@@ -71,8 +59,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "20",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=924",
+   "viewers": "23",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=92a",
    "trusted": true,
    "embed": true
   },
@@ -104,24 +92,12 @@ window.DG_RACING_AUTO = {
  "found": [
   {
    "type": "video",
-   "id": "3-Mr6UgrEZ4",
-   "title": "2006 Valencia GP | MotoGP™ Full Race",
-   "channel": "MotoGP",
-   "kind": "live",
-   "date": "2026-12-03T17:00:12Z",
-   "viewers": "1036",
-   "thumb": "https://i.ytimg.com/vi/3-Mr6UgrEZ4/mqdefault.jpg?v=6b118d59",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
    "id": "BmyEbNQW36w",
    "title": "LIVE PREVIEW: Snowball Derby at Five Flags Speedway - Thursday",
    "channel": "FloRacing",
    "kind": "live",
    "date": "2026-12-03T15:45:56Z",
-   "viewers": "917",
+   "viewers": "1065",
    "thumb": "https://i.ytimg.com/vi/BmyEbNQW36w/mqdefault.jpg?v=6b0dda38",
    "trusted": true,
    "embed": true
@@ -133,8 +109,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "20",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=924",
+   "viewers": "23",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=92a",
    "trusted": true,
    "embed": true
   },
@@ -169,8 +145,20 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "56",
+   "viewers": "61",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "bh4pTm-QANU",
+   "title": "Marc Marquez's first and last Grand Prix 🔚",
+   "channel": "MotoGP",
+   "kind": "recent",
+   "date": "2026-12-03T18:00:10Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/bh4pTm-QANU/mqdefault.jpg",
    "trusted": true,
    "embed": true
   },
@@ -185,6 +173,18 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/ke6hJZraIz4/mqdefault.jpg",
    "trusted": true,
    "embed": false
+  },
+  {
+   "type": "video",
+   "id": "3-Mr6UgrEZ4",
+   "title": "2006 Valencia GP | MotoGP™ Full Race",
+   "channel": "MotoGP",
+   "kind": "recent",
+   "date": "2026-12-03T17:00:12Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/3-Mr6UgrEZ4/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
   },
   {
    "type": "video",
@@ -569,18 +569,6 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/NZJrvLF2bX8/mqdefault.jpg",
    "trusted": true,
    "embed": false
-  },
-  {
-   "type": "video",
-   "id": "-G2xmCCOWzQ",
-   "title": "Brodie Kostecki wins prestigious Jim Richards Award | 2026 Repco Supercars Championship",
-   "channel": "Supercars",
-   "kind": "recent",
-   "date": "2026-12-01T09:00:34Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/-G2xmCCOWzQ/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
   }
  ],
  "reel": [
