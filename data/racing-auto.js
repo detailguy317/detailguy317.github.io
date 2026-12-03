@@ -1,6 +1,6 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-03T22:30+00:00",
+ "updated": "2026-12-03T23:00+00:00",
  "slots": [
   {
    "type": "video",
@@ -9,7 +9,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "live",
    "date": "2026-12-03T19:59:24Z",
-   "viewers": "11706",
+   "viewers": "12242",
    "thumb": "https://i.ytimg.com/vi/nwKQc9eLdII/mqdefault.jpg?v=6b0ddaf1",
    "trusted": true,
    "embed": true
@@ -21,8 +21,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "26",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=959",
+   "viewers": "17",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=95f",
    "trusted": true,
    "embed": true
   },
@@ -33,7 +33,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "258",
+   "viewers": "266",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
@@ -47,7 +47,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "live",
    "date": "2026-12-03T19:59:24Z",
-   "viewers": "11706",
+   "viewers": "12242",
    "thumb": "https://i.ytimg.com/vi/nwKQc9eLdII/mqdefault.jpg?v=6b0ddaf1",
    "trusted": true,
    "embed": true
@@ -59,9 +59,21 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "26",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=959",
+   "viewers": "17",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=95f",
    "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "eFrZz_S_mm4",
+   "title": "GTA DRAG RACING",
+   "channel": "This Trucking Life",
+   "kind": "live",
+   "date": "2026-12-03T22:37:13Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/eFrZz_S_mm4/mqdefault.jpg?v=5",
+   "trusted": false,
    "embed": true
   },
   {
@@ -97,7 +109,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "live",
    "date": "2026-12-03T19:59:24Z",
-   "viewers": "11706",
+   "viewers": "12242",
    "thumb": "https://i.ytimg.com/vi/nwKQc9eLdII/mqdefault.jpg?v=6b0ddaf1",
    "trusted": true,
    "embed": true
@@ -109,9 +121,21 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "26",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=959",
+   "viewers": "17",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=95f",
    "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "eFrZz_S_mm4",
+   "title": "GTA DRAG RACING",
+   "channel": "This Trucking Life",
+   "kind": "live",
+   "date": "2026-12-03T22:37:13Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/eFrZz_S_mm4/mqdefault.jpg?v=5",
+   "trusted": false,
    "embed": true
   },
   {
@@ -145,7 +169,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "258",
+   "viewers": "266",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
@@ -555,18 +579,6 @@ window.DG_RACING_AUTO = {
    "date": "2026-12-01T15:00:25Z",
    "viewers": null,
    "thumb": "https://i.ytimg.com/vi/r45IsUrd2-k/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "-G2xmCCOWzQ",
-   "title": "Brodie Kostecki wins prestigious Jim Richards Award | 2026 Repco Supercars Championship",
-   "channel": "Supercars",
-   "kind": "recent",
-   "date": "2026-12-01T09:00:34Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/-G2xmCCOWzQ/mqdefault.jpg",
    "trusted": true,
    "embed": true
   }
