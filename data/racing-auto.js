@@ -1,6 +1,6 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-03T00:00+00:00",
+ "updated": "2026-12-03T00:30+00:00",
  "slots": [
   {
    "type": "video",
@@ -9,7 +9,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "live",
    "date": "2026-12-02T22:06:39Z",
-   "viewers": "1338",
+   "viewers": "1502",
    "thumb": "https://i.ytimg.com/vi/1DEas9iTtjY/mqdefault.jpg?v=6b0dd95f",
    "trusted": true,
    "embed": true
@@ -21,7 +21,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "live",
    "date": "2026-12-02T23:52:51Z",
-   "viewers": "205",
+   "viewers": "509",
    "thumb": "https://i.ytimg.com/vi/bRpTSOaMu4Y/mqdefault.jpg?v=6b107b7a",
    "trusted": true,
    "embed": true
@@ -33,8 +33,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "18",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=84c",
+   "viewers": "16",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=851",
    "trusted": true,
    "embed": true
   }
@@ -47,7 +47,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "live",
    "date": "2026-12-02T22:06:39Z",
-   "viewers": "1338",
+   "viewers": "1502",
    "thumb": "https://i.ytimg.com/vi/1DEas9iTtjY/mqdefault.jpg?v=6b0dd95f",
    "trusted": true,
    "embed": true
@@ -59,7 +59,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "live",
    "date": "2026-12-02T23:52:51Z",
-   "viewers": "205",
+   "viewers": "509",
    "thumb": "https://i.ytimg.com/vi/bRpTSOaMu4Y/mqdefault.jpg?v=6b107b7a",
    "trusted": true,
    "embed": true
@@ -71,9 +71,21 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "18",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=84c",
+   "viewers": "16",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=851",
    "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "AIySF_843EI",
+   "title": "The Racing Angle - Episode 52 - Silly Season Shenanigans",
+   "channel": "The Racing Angle",
+   "kind": "live",
+   "date": "2026-12-03T00:01:05Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/AIySF_843EI/mqdefault.jpg?v=6b0efb98",
+   "trusted": false,
    "embed": true
   },
   {
@@ -109,7 +121,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "live",
    "date": "2026-12-02T22:06:39Z",
-   "viewers": "1338",
+   "viewers": "1502",
    "thumb": "https://i.ytimg.com/vi/1DEas9iTtjY/mqdefault.jpg?v=6b0dd95f",
    "trusted": true,
    "embed": true
@@ -121,7 +133,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "live",
    "date": "2026-12-02T23:52:51Z",
-   "viewers": "205",
+   "viewers": "509",
    "thumb": "https://i.ytimg.com/vi/bRpTSOaMu4Y/mqdefault.jpg?v=6b107b7a",
    "trusted": true,
    "embed": true
@@ -133,9 +145,21 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "18",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=84c",
+   "viewers": "16",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=851",
    "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "AIySF_843EI",
+   "title": "The Racing Angle - Episode 52 - Silly Season Shenanigans",
+   "channel": "The Racing Angle",
+   "kind": "live",
+   "date": "2026-12-03T00:01:05Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/AIySF_843EI/mqdefault.jpg?v=6b0efb98",
+   "trusted": false,
    "embed": true
   },
   {
@@ -169,7 +193,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "76",
+   "viewers": "59",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
@@ -567,18 +591,6 @@ window.DG_RACING_AUTO = {
    "date": "2026-11-30T17:57:12Z",
    "viewers": null,
    "thumb": "https://i.ytimg.com/vi/VWvFBNuw3RA/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "CCJa63ZMzYs",
-   "title": "Nitro breathing monster 🐲 #NHRA",
-   "channel": "NHRA",
-   "kind": "recent",
-   "date": "2026-11-30T17:00:21Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/CCJa63ZMzYs/mqdefault.jpg",
    "trusted": true,
    "embed": true
   }
