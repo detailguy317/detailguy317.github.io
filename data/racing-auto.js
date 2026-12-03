@@ -1,6 +1,6 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-03T14:00+00:00",
+ "updated": "2026-12-03T14:30+00:00",
  "slots": [
   {
    "type": "video",
@@ -9,8 +9,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "31",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=8f4",
+   "viewers": "34",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=8fa",
    "trusted": true,
    "embed": true
   },
@@ -21,7 +21,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "40",
+   "viewers": "37",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
@@ -47,8 +47,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "31",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=8f4",
+   "viewers": "34",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=8fa",
    "trusted": true,
    "embed": true
   },
@@ -85,8 +85,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "31",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=8f4",
+   "viewers": "34",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=8fa",
    "trusted": true,
    "embed": true
   },
@@ -121,7 +121,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "40",
+   "viewers": "37",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
@@ -464,18 +464,6 @@ window.DG_RACING_AUTO = {
   },
   {
    "type": "video",
-   "id": "HRttb5hRszY",
-   "title": "❤️ Racers remember the legacy of Kyle Busch at the Snowball Derby. #DrivetotheDerby #SnowballDerby",
-   "channel": "FloRacing",
-   "kind": "recent",
-   "date": "2026-12-01T17:00:20Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/HRttb5hRszY/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
    "id": "r45IsUrd2-k",
    "title": "DTM 2022 Round 2: DEKRA Lausitzring | Official International Highlights",
    "channel": "DTM",
@@ -555,6 +543,18 @@ window.DG_RACING_AUTO = {
    "date": "2026-11-30T19:00:03Z",
    "viewers": null,
    "thumb": "https://i.ytimg.com/vi/GR-caYX8XN0/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "qwacq_mKgUw",
+   "title": "80+ MINUTES of Insane INDYCAR Onboard Action!",
+   "channel": "NTT INDYCAR SERIES",
+   "kind": "recent",
+   "date": "2026-11-30T18:52:31Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/qwacq_mKgUw/mqdefault.jpg",
    "trusted": true,
    "embed": true
   }
