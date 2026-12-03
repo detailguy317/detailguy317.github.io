@@ -1,6 +1,6 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-03T16:30+00:00",
+ "updated": "2026-12-03T17:00+00:00",
  "slots": [
   {
    "type": "video",
@@ -9,8 +9,20 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "live",
    "date": "2026-12-03T15:45:56Z",
-   "viewers": "490",
+   "viewers": "722",
    "thumb": "https://i.ytimg.com/vi/BmyEbNQW36w/mqdefault.jpg?v=6b0dda38",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "3-Mr6UgrEZ4",
+   "title": "2006 Valencia GP | MotoGP™ Full Race",
+   "channel": "MotoGP",
+   "kind": "live",
+   "date": "2026-12-03T17:00:12Z",
+   "viewers": "49",
+   "thumb": "https://i.ytimg.com/vi/3-Mr6UgrEZ4/mqdefault.jpg?v=6b118d59",
    "trusted": true,
    "embed": true
   },
@@ -21,20 +33,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "20",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=912",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "3-Mr6UgrEZ4",
-   "title": "2006 Valencia GP | MotoGP™ Full Race",
-   "channel": "MotoGP",
-   "kind": "upcoming",
-   "date": "2026-12-03T17:00:00Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/3-Mr6UgrEZ4/mqdefault.jpg?v=6b118d59",
+   "viewers": "26",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=918",
    "trusted": true,
    "embed": true
   }
@@ -47,8 +47,20 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "live",
    "date": "2026-12-03T15:45:56Z",
-   "viewers": "490",
+   "viewers": "722",
    "thumb": "https://i.ytimg.com/vi/BmyEbNQW36w/mqdefault.jpg?v=6b0dda38",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "3-Mr6UgrEZ4",
+   "title": "2006 Valencia GP | MotoGP™ Full Race",
+   "channel": "MotoGP",
+   "kind": "live",
+   "date": "2026-12-03T17:00:12Z",
+   "viewers": "49",
+   "thumb": "https://i.ytimg.com/vi/3-Mr6UgrEZ4/mqdefault.jpg?v=6b118d59",
    "trusted": true,
    "embed": true
   },
@@ -59,10 +71,22 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "20",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=912",
+   "viewers": "26",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=918",
    "trusted": true,
    "embed": true
+  },
+  {
+   "type": "video",
+   "id": "h6uY9sc_3oA",
+   "title": "Weekend Warm-Up | 2026 Abu Dhabi Grand Prix",
+   "channel": "FORMULA 1",
+   "kind": "live",
+   "date": "2026-12-03T16:45:10Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/h6uY9sc_3oA/mqdefault.jpg",
+   "trusted": true,
+   "embed": false
   },
   {
    "type": "video",
@@ -71,7 +95,7 @@ window.DG_RACING_AUTO = {
    "channel": "Mopar Bro",
    "kind": "live",
    "date": "2026-11-15T23:36:50Z",
-   "viewers": null,
+   "viewers": "1",
    "thumb": "https://i.ytimg.com/vi/eesYd1DlpvE/mqdefault.jpg?v=6afa41bc",
    "trusted": false,
    "embed": true
@@ -97,8 +121,20 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "live",
    "date": "2026-12-03T15:45:56Z",
-   "viewers": "490",
+   "viewers": "722",
    "thumb": "https://i.ytimg.com/vi/BmyEbNQW36w/mqdefault.jpg?v=6b0dda38",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "3-Mr6UgrEZ4",
+   "title": "2006 Valencia GP | MotoGP™ Full Race",
+   "channel": "MotoGP",
+   "kind": "live",
+   "date": "2026-12-03T17:00:12Z",
+   "viewers": "49",
+   "thumb": "https://i.ytimg.com/vi/3-Mr6UgrEZ4/mqdefault.jpg?v=6b118d59",
    "trusted": true,
    "embed": true
   },
@@ -109,10 +145,22 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "20",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=912",
+   "viewers": "26",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=918",
    "trusted": true,
    "embed": true
+  },
+  {
+   "type": "video",
+   "id": "h6uY9sc_3oA",
+   "title": "Weekend Warm-Up | 2026 Abu Dhabi Grand Prix",
+   "channel": "FORMULA 1",
+   "kind": "live",
+   "date": "2026-12-03T16:45:10Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/h6uY9sc_3oA/mqdefault.jpg",
+   "trusted": true,
+   "embed": false
   },
   {
    "type": "video",
@@ -121,7 +169,7 @@ window.DG_RACING_AUTO = {
    "channel": "Mopar Bro",
    "kind": "live",
    "date": "2026-11-15T23:36:50Z",
-   "viewers": null,
+   "viewers": "1",
    "thumb": "https://i.ytimg.com/vi/eesYd1DlpvE/mqdefault.jpg?v=6afa41bc",
    "trusted": false,
    "embed": true
@@ -140,36 +188,12 @@ window.DG_RACING_AUTO = {
   },
   {
    "type": "video",
-   "id": "3-Mr6UgrEZ4",
-   "title": "2006 Valencia GP | MotoGP™ Full Race",
-   "channel": "MotoGP",
-   "kind": "upcoming",
-   "date": "2026-12-03T17:00:00Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/3-Mr6UgrEZ4/mqdefault.jpg?v=6b118d59",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "h6uY9sc_3oA",
-   "title": "Weekend Warm-Up | 2026 Abu Dhabi Grand Prix",
-   "channel": "FORMULA 1",
-   "kind": "upcoming",
-   "date": "2026-12-03T16:45:00Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/h6uY9sc_3oA/mqdefault.jpg",
-   "trusted": true,
-   "embed": false
-  },
-  {
-   "type": "video",
    "id": "YA1ruaeoZZY",
    "title": "LIVE NOW: FloRacing 24/7",
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "51",
+   "viewers": "43",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
