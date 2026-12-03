@@ -1,6 +1,6 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-03T13:30+00:00",
+ "updated": "2026-12-03T14:00+00:00",
  "slots": [
   {
    "type": "video",
@@ -10,7 +10,7 @@ window.DG_RACING_AUTO = {
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
    "viewers": "31",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=8ee",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=8f4",
    "trusted": true,
    "embed": true
   },
@@ -21,7 +21,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "25",
+   "viewers": "40",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
@@ -48,7 +48,7 @@ window.DG_RACING_AUTO = {
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
    "viewers": "31",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=8ee",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=8f4",
    "trusted": true,
    "embed": true
   },
@@ -86,7 +86,7 @@ window.DG_RACING_AUTO = {
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
    "viewers": "31",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=8ee",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=8f4",
    "trusted": true,
    "embed": true
   },
@@ -121,7 +121,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "25",
+   "viewers": "40",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
@@ -416,18 +416,6 @@ window.DG_RACING_AUTO = {
   },
   {
    "type": "video",
-   "id": "XJ7Kjza1jQo",
-   "title": "Fabio Quartararo tops first 850cc test! 🛠️ | 2027 Valencia Test HIGHLIGHTS",
-   "channel": "MotoGP",
-   "kind": "recent",
-   "date": "2026-12-01T19:45:14Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/XJ7Kjza1jQo/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
    "id": "tghzBsgN3JE",
    "title": "Richard Gadson letting it eat! ⚫️🟠 #NHRA",
    "channel": "NHRA",
@@ -557,6 +545,18 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/7alUVxCQDW4/mqdefault.jpg",
    "trusted": true,
    "embed": false
+  },
+  {
+   "type": "video",
+   "id": "GR-caYX8XN0",
+   "title": "Pro Stock Power 💪 #NHRA",
+   "channel": "NHRA",
+   "kind": "recent",
+   "date": "2026-11-30T19:00:03Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/GR-caYX8XN0/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
   }
  ],
  "reel": [
