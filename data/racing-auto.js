@@ -1,6 +1,6 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-03T01:30+00:00",
+ "updated": "2026-12-03T02:00+00:00",
  "slots": [
   {
    "type": "video",
@@ -9,8 +9,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "16",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=85d",
+   "viewers": "14",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=863",
    "trusted": true,
    "embed": true
   },
@@ -21,7 +21,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "99",
+   "viewers": "101",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
@@ -47,8 +47,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "16",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=85d",
+   "viewers": "14",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=863",
    "trusted": true,
    "embed": true
   },
@@ -59,7 +59,7 @@ window.DG_RACING_AUTO = {
    "channel": "DragDriveRepeat",
    "kind": "live",
    "date": "2026-12-03T01:02:09Z",
-   "viewers": "24",
+   "viewers": "22",
    "thumb": "https://i.ytimg.com/vi/PUhunwawVXA/mqdefault.jpg?v=6b1092a0",
    "trusted": false,
    "embed": true
@@ -71,7 +71,7 @@ window.DG_RACING_AUTO = {
    "channel": "815 LSx Swaps",
    "kind": "live",
    "date": "2026-12-03T01:01:43Z",
-   "viewers": "2",
+   "viewers": "5",
    "thumb": "https://i.ytimg.com/vi/ZgkL50MfZ0U/mqdefault.jpg?v=6b1092a0",
    "trusted": false,
    "embed": true
@@ -83,7 +83,7 @@ window.DG_RACING_AUTO = {
    "channel": "Narxoleptic Customs",
    "kind": "live",
    "date": "2026-12-03T01:01:42Z",
-   "viewers": "2",
+   "viewers": "1",
    "thumb": "https://i.ytimg.com/vi/XKQwogek4H0/mqdefault.jpg?v=6b1092a0",
    "trusted": false,
    "embed": true
@@ -121,8 +121,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "16",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=85d",
+   "viewers": "14",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=863",
    "trusted": true,
    "embed": true
   },
@@ -133,7 +133,7 @@ window.DG_RACING_AUTO = {
    "channel": "DragDriveRepeat",
    "kind": "live",
    "date": "2026-12-03T01:02:09Z",
-   "viewers": "24",
+   "viewers": "22",
    "thumb": "https://i.ytimg.com/vi/PUhunwawVXA/mqdefault.jpg?v=6b1092a0",
    "trusted": false,
    "embed": true
@@ -145,7 +145,7 @@ window.DG_RACING_AUTO = {
    "channel": "815 LSx Swaps",
    "kind": "live",
    "date": "2026-12-03T01:01:43Z",
-   "viewers": "2",
+   "viewers": "5",
    "thumb": "https://i.ytimg.com/vi/ZgkL50MfZ0U/mqdefault.jpg?v=6b1092a0",
    "trusted": false,
    "embed": true
@@ -157,7 +157,7 @@ window.DG_RACING_AUTO = {
    "channel": "Narxoleptic Customs",
    "kind": "live",
    "date": "2026-12-03T01:01:42Z",
-   "viewers": "2",
+   "viewers": "1",
    "thumb": "https://i.ytimg.com/vi/XKQwogek4H0/mqdefault.jpg?v=6b1092a0",
    "trusted": false,
    "embed": true
@@ -193,7 +193,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "99",
+   "viewers": "101",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
