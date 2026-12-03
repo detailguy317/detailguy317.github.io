@@ -1,19 +1,7 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-03T01:00+00:00",
+ "updated": "2026-12-03T01:30+00:00",
  "slots": [
-  {
-   "type": "video",
-   "id": "1DEas9iTtjY",
-   "title": "LIVE: Eibach Gateway Dirt Nationals Kickoff Show",
-   "channel": "FloRacing",
-   "kind": "live",
-   "date": "2026-12-02T22:06:39Z",
-   "viewers": "1667",
-   "thumb": "https://i.ytimg.com/vi/1DEas9iTtjY/mqdefault.jpg?v=6b0dd95f",
-   "trusted": true,
-   "embed": true
-  },
   {
    "type": "video",
    "id": "1vaOnc8XbQU",
@@ -21,8 +9,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "19",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=857",
+   "viewers": "16",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=85d",
    "trusted": true,
    "embed": true
   },
@@ -33,8 +21,20 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "55",
+   "viewers": "99",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "bRpTSOaMu4Y",
+   "title": "LIVE: Snowball Derby Qualifying Draw",
+   "channel": "FloRacing",
+   "kind": "recent",
+   "date": "2026-12-02T23:52:51Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/bRpTSOaMu4Y/mqdefault.jpg",
    "trusted": true,
    "embed": true
   }
@@ -42,37 +42,49 @@ window.DG_RACING_AUTO = {
  "live": [
   {
    "type": "video",
-   "id": "1DEas9iTtjY",
-   "title": "LIVE: Eibach Gateway Dirt Nationals Kickoff Show",
-   "channel": "FloRacing",
-   "kind": "live",
-   "date": "2026-12-02T22:06:39Z",
-   "viewers": "1667",
-   "thumb": "https://i.ytimg.com/vi/1DEas9iTtjY/mqdefault.jpg?v=6b0dd95f",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
    "id": "1vaOnc8XbQU",
    "title": "More Than Machine Seasons 1 and 2",
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "19",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=857",
+   "viewers": "16",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=85d",
    "trusted": true,
    "embed": true
   },
   {
    "type": "video",
-   "id": "AIySF_843EI",
-   "title": "The Racing Angle - Episode 52 - Silly Season Shenanigans",
-   "channel": "The Racing Angle",
+   "id": "PUhunwawVXA",
+   "title": "Drag Drive Repeat Show EP 177 presented by Summit Racing - PRI Prep",
+   "channel": "DragDriveRepeat",
    "kind": "live",
-   "date": "2026-12-03T00:01:05Z",
-   "viewers": "1",
-   "thumb": "https://i.ytimg.com/vi/AIySF_843EI/mqdefault.jpg?v=6b0efb98",
+   "date": "2026-12-03T01:02:09Z",
+   "viewers": "24",
+   "thumb": "https://i.ytimg.com/vi/PUhunwawVXA/mqdefault.jpg?v=6b1092a0",
+   "trusted": false,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "ZgkL50MfZ0U",
+   "title": "Drag Drive Repeat Show EP 177 presented by Summit Racing - PRI Prep",
+   "channel": "815 LSx Swaps",
+   "kind": "live",
+   "date": "2026-12-03T01:01:43Z",
+   "viewers": "2",
+   "thumb": "https://i.ytimg.com/vi/ZgkL50MfZ0U/mqdefault.jpg?v=6b1092a0",
+   "trusted": false,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "XKQwogek4H0",
+   "title": "Drag Drive Repeat Show EP 177 presented by Summit Racing - PRI Prep",
+   "channel": "Narxoleptic Customs",
+   "kind": "live",
+   "date": "2026-12-03T01:01:42Z",
+   "viewers": "2",
+   "thumb": "https://i.ytimg.com/vi/XKQwogek4H0/mqdefault.jpg?v=6b1092a0",
    "trusted": false,
    "embed": true
   },
@@ -83,7 +95,7 @@ window.DG_RACING_AUTO = {
    "channel": "Mopar Bro",
    "kind": "live",
    "date": "2026-11-15T23:36:50Z",
-   "viewers": "1",
+   "viewers": null,
    "thumb": "https://i.ytimg.com/vi/eesYd1DlpvE/mqdefault.jpg?v=6afa41bc",
    "trusted": false,
    "embed": true
@@ -104,37 +116,49 @@ window.DG_RACING_AUTO = {
  "found": [
   {
    "type": "video",
-   "id": "1DEas9iTtjY",
-   "title": "LIVE: Eibach Gateway Dirt Nationals Kickoff Show",
-   "channel": "FloRacing",
-   "kind": "live",
-   "date": "2026-12-02T22:06:39Z",
-   "viewers": "1667",
-   "thumb": "https://i.ytimg.com/vi/1DEas9iTtjY/mqdefault.jpg?v=6b0dd95f",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
    "id": "1vaOnc8XbQU",
    "title": "More Than Machine Seasons 1 and 2",
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "19",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=857",
+   "viewers": "16",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=85d",
    "trusted": true,
    "embed": true
   },
   {
    "type": "video",
-   "id": "AIySF_843EI",
-   "title": "The Racing Angle - Episode 52 - Silly Season Shenanigans",
-   "channel": "The Racing Angle",
+   "id": "PUhunwawVXA",
+   "title": "Drag Drive Repeat Show EP 177 presented by Summit Racing - PRI Prep",
+   "channel": "DragDriveRepeat",
    "kind": "live",
-   "date": "2026-12-03T00:01:05Z",
-   "viewers": "1",
-   "thumb": "https://i.ytimg.com/vi/AIySF_843EI/mqdefault.jpg?v=6b0efb98",
+   "date": "2026-12-03T01:02:09Z",
+   "viewers": "24",
+   "thumb": "https://i.ytimg.com/vi/PUhunwawVXA/mqdefault.jpg?v=6b1092a0",
+   "trusted": false,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "ZgkL50MfZ0U",
+   "title": "Drag Drive Repeat Show EP 177 presented by Summit Racing - PRI Prep",
+   "channel": "815 LSx Swaps",
+   "kind": "live",
+   "date": "2026-12-03T01:01:43Z",
+   "viewers": "2",
+   "thumb": "https://i.ytimg.com/vi/ZgkL50MfZ0U/mqdefault.jpg?v=6b1092a0",
+   "trusted": false,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "XKQwogek4H0",
+   "title": "Drag Drive Repeat Show EP 177 presented by Summit Racing - PRI Prep",
+   "channel": "Narxoleptic Customs",
+   "kind": "live",
+   "date": "2026-12-03T01:01:42Z",
+   "viewers": "2",
+   "thumb": "https://i.ytimg.com/vi/XKQwogek4H0/mqdefault.jpg?v=6b1092a0",
    "trusted": false,
    "embed": true
   },
@@ -145,7 +169,7 @@ window.DG_RACING_AUTO = {
    "channel": "Mopar Bro",
    "kind": "live",
    "date": "2026-11-15T23:36:50Z",
-   "viewers": "1",
+   "viewers": null,
    "thumb": "https://i.ytimg.com/vi/eesYd1DlpvE/mqdefault.jpg?v=6afa41bc",
    "trusted": false,
    "embed": true
@@ -169,7 +193,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "55",
+   "viewers": "99",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
@@ -182,7 +206,7 @@ window.DG_RACING_AUTO = {
    "kind": "recent",
    "date": "2026-12-02T23:52:51Z",
    "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/bRpTSOaMu4Y/mqdefault.jpg?v=6b107b7a",
+   "thumb": "https://i.ytimg.com/vi/bRpTSOaMu4Y/mqdefault.jpg",
    "trusted": true,
    "embed": true
   },
@@ -195,6 +219,18 @@ window.DG_RACING_AUTO = {
    "date": "2026-12-02T22:09:21Z",
    "viewers": null,
    "thumb": "https://i.ytimg.com/vi/F5PBNNSkXVY/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "1DEas9iTtjY",
+   "title": "LIVE: Eibach Gateway Dirt Nationals Kickoff Show",
+   "channel": "FloRacing",
+   "kind": "recent",
+   "date": "2026-12-02T22:06:39Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/1DEas9iTtjY/mqdefault.jpg",
    "trusted": true,
    "embed": true
   },
@@ -555,30 +591,6 @@ window.DG_RACING_AUTO = {
    "date": "2026-11-30T19:00:03Z",
    "viewers": null,
    "thumb": "https://i.ytimg.com/vi/GR-caYX8XN0/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "qwacq_mKgUw",
-   "title": "80+ MINUTES of Insane INDYCAR Onboard Action!",
-   "channel": "NTT INDYCAR SERIES",
-   "kind": "recent",
-   "date": "2026-11-30T18:52:31Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/qwacq_mKgUw/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "VWvFBNuw3RA",
-   "title": "Is a meme intervention needed? 😂 #INDYCAR #davidmalukas",
-   "channel": "NTT INDYCAR SERIES",
-   "kind": "recent",
-   "date": "2026-11-30T17:57:12Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/VWvFBNuw3RA/mqdefault.jpg",
    "trusted": true,
    "embed": true
   }
