@@ -1,6 +1,6 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-03T19:30+00:00",
+ "updated": "2026-12-03T20:00+00:00",
  "slots": [
   {
    "type": "video",
@@ -9,7 +9,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "live",
    "date": "2026-12-03T15:45:56Z",
-   "viewers": "1090",
+   "viewers": "1101",
    "thumb": "https://i.ytimg.com/vi/BmyEbNQW36w/mqdefault.jpg?v=6b0dda38",
    "trusted": true,
    "embed": true
@@ -21,8 +21,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "25",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=935",
+   "viewers": "28",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=93b",
    "trusted": true,
    "embed": true
   },
@@ -33,7 +33,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "59",
+   "viewers": "55",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
@@ -47,7 +47,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "live",
    "date": "2026-12-03T15:45:56Z",
-   "viewers": "1090",
+   "viewers": "1101",
    "thumb": "https://i.ytimg.com/vi/BmyEbNQW36w/mqdefault.jpg?v=6b0dda38",
    "trusted": true,
    "embed": true
@@ -59,8 +59,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "25",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=935",
+   "viewers": "28",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=93b",
    "trusted": true,
    "embed": true
   },
@@ -97,7 +97,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "live",
    "date": "2026-12-03T15:45:56Z",
-   "viewers": "1090",
+   "viewers": "1101",
    "thumb": "https://i.ytimg.com/vi/BmyEbNQW36w/mqdefault.jpg?v=6b0dda38",
    "trusted": true,
    "embed": true
@@ -109,8 +109,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "25",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=935",
+   "viewers": "28",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=93b",
    "trusted": true,
    "embed": true
   },
@@ -145,8 +145,20 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "59",
+   "viewers": "55",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "6oFbKeAEjTc",
+   "title": "Brian Shirley explains what went into bringing his Dale Earnhardt tribute car to #GatewayDirt 🔥",
+   "channel": "FloRacing",
+   "kind": "recent",
+   "date": "2026-12-03T19:47:15Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/6oFbKeAEjTc/mqdefault.jpg",
    "trusted": true,
    "embed": true
   },
@@ -387,18 +399,6 @@ window.DG_RACING_AUTO = {
    "date": "2026-12-02T16:28:33Z",
    "viewers": null,
    "thumb": "https://i.ytimg.com/vi/IxMamGSMkjY/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "wsqCISGcShg",
-   "title": "🎙️ How the Eibach Gateway Dirt Nationals became a reality for Cleetus McFarland!",
-   "channel": "FloRacing",
-   "kind": "recent",
-   "date": "2026-12-02T16:00:03Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/wsqCISGcShg/mqdefault.jpg",
    "trusted": true,
    "embed": true
   },
