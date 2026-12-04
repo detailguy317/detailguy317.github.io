@@ -1,6 +1,6 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-04T11:00+00:00",
+ "updated": "2026-12-04T11:30+00:00",
  "slots": [
   {
    "type": "video",
@@ -9,8 +9,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "27",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=9ef",
+   "viewers": "24",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=9f6",
    "trusted": true,
    "embed": true
   },
@@ -47,8 +47,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "27",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=9ef",
+   "viewers": "24",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=9f6",
    "trusted": true,
    "embed": true
   },
@@ -73,8 +73,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "27",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=9ef",
+   "viewers": "24",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=9f6",
    "trusted": true,
    "embed": true
   },
@@ -121,7 +121,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "42",
+   "viewers": "40",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
@@ -476,18 +476,6 @@ window.DG_RACING_AUTO = {
   },
   {
    "type": "video",
-   "id": "jNFRYyXwkGI",
-   "title": "Rider and Crew Chief: the ultimate duo 🤝 | MotoGP™ Workshop",
-   "channel": "MotoGP",
-   "kind": "recent",
-   "date": "2026-12-02T10:00:15Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/jNFRYyXwkGI/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
    "id": "y8lS1buXntQ",
    "title": "Broc Feeney claims Drivers' Championship Award | 2026 Repco Supercars Championship",
    "channel": "Supercars",
@@ -543,6 +531,18 @@ window.DG_RACING_AUTO = {
    "date": "2026-12-01T17:00:40Z",
    "viewers": null,
    "thumb": "https://i.ytimg.com/vi/0vKCpiQsEmc/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "XXykSInZ6Pg",
+   "title": "Speed never lies! 💨 #NHRA",
+   "channel": "NHRA",
+   "kind": "recent",
+   "date": "2026-12-01T17:00:38Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/XXykSInZ6Pg/mqdefault.jpg",
    "trusted": true,
    "embed": true
   }
