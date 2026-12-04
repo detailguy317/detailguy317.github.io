@@ -1,19 +1,7 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-04T20:30+00:00",
+ "updated": "2026-12-04T21:00+00:00",
  "slots": [
-  {
-   "type": "video",
-   "id": "CmTHxp2kO6Q",
-   "title": "LIVE FULL SHOW: Snowbird Outlaw Nationals at Bradenton Motorsports Park - Friday",
-   "channel": "FloRacing",
-   "kind": "live",
-   "date": "2026-12-04T15:11:07Z",
-   "viewers": "3604",
-   "thumb": "https://i.ytimg.com/vi/CmTHxp2kO6Q/mqdefault.jpg?v=6b0dde47",
-   "trusted": true,
-   "embed": true
-  },
   {
    "type": "video",
    "id": "89EKyYE-_ks",
@@ -21,8 +9,20 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "live",
    "date": "2026-12-04T20:02:23Z",
-   "viewers": "3409",
+   "viewers": "5209",
    "thumb": "https://i.ytimg.com/vi/89EKyYE-_ks/mqdefault.jpg?v=6b0ddbb0",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "CmTHxp2kO6Q",
+   "title": "LIVE FULL SHOW: Snowbird Outlaw Nationals at Bradenton Motorsports Park - Friday",
+   "channel": "FloRacing",
+   "kind": "live",
+   "date": "2026-12-04T15:11:07Z",
+   "viewers": "4543",
+   "thumb": "https://i.ytimg.com/vi/CmTHxp2kO6Q/mqdefault.jpg?v=6b0dde47",
    "trusted": true,
    "embed": true
   },
@@ -33,7 +33,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "live",
    "date": "2026-12-04T18:10:18Z",
-   "viewers": "1018",
+   "viewers": "999",
    "thumb": "https://i.ytimg.com/vi/25Em9UUJhDk/mqdefault.jpg?v=6b0ddc60",
    "trusted": true,
    "embed": true
@@ -42,25 +42,25 @@ window.DG_RACING_AUTO = {
  "live": [
   {
    "type": "video",
-   "id": "CmTHxp2kO6Q",
-   "title": "LIVE FULL SHOW: Snowbird Outlaw Nationals at Bradenton Motorsports Park - Friday",
-   "channel": "FloRacing",
-   "kind": "live",
-   "date": "2026-12-04T15:11:07Z",
-   "viewers": "3604",
-   "thumb": "https://i.ytimg.com/vi/CmTHxp2kO6Q/mqdefault.jpg?v=6b0dde47",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
    "id": "89EKyYE-_ks",
    "title": "LIVE PREVIEW: Eibach Gateway Dirt Nationals - Friday",
    "channel": "FloRacing",
    "kind": "live",
    "date": "2026-12-04T20:02:23Z",
-   "viewers": "3409",
+   "viewers": "5209",
    "thumb": "https://i.ytimg.com/vi/89EKyYE-_ks/mqdefault.jpg?v=6b0ddbb0",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "CmTHxp2kO6Q",
+   "title": "LIVE FULL SHOW: Snowbird Outlaw Nationals at Bradenton Motorsports Park - Friday",
+   "channel": "FloRacing",
+   "kind": "live",
+   "date": "2026-12-04T15:11:07Z",
+   "viewers": "4543",
+   "thumb": "https://i.ytimg.com/vi/CmTHxp2kO6Q/mqdefault.jpg?v=6b0dde47",
    "trusted": true,
    "embed": true
   },
@@ -71,7 +71,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "live",
    "date": "2026-12-04T18:10:18Z",
-   "viewers": "1018",
+   "viewers": "999",
    "thumb": "https://i.ytimg.com/vi/25Em9UUJhDk/mqdefault.jpg?v=6b0ddc60",
    "trusted": true,
    "embed": true
@@ -83,8 +83,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "30",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=a62",
+   "viewers": "29",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=a68",
    "trusted": true,
    "embed": true
   },
@@ -104,25 +104,25 @@ window.DG_RACING_AUTO = {
  "found": [
   {
    "type": "video",
-   "id": "CmTHxp2kO6Q",
-   "title": "LIVE FULL SHOW: Snowbird Outlaw Nationals at Bradenton Motorsports Park - Friday",
-   "channel": "FloRacing",
-   "kind": "live",
-   "date": "2026-12-04T15:11:07Z",
-   "viewers": "3604",
-   "thumb": "https://i.ytimg.com/vi/CmTHxp2kO6Q/mqdefault.jpg?v=6b0dde47",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
    "id": "89EKyYE-_ks",
    "title": "LIVE PREVIEW: Eibach Gateway Dirt Nationals - Friday",
    "channel": "FloRacing",
    "kind": "live",
    "date": "2026-12-04T20:02:23Z",
-   "viewers": "3409",
+   "viewers": "5209",
    "thumb": "https://i.ytimg.com/vi/89EKyYE-_ks/mqdefault.jpg?v=6b0ddbb0",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "CmTHxp2kO6Q",
+   "title": "LIVE FULL SHOW: Snowbird Outlaw Nationals at Bradenton Motorsports Park - Friday",
+   "channel": "FloRacing",
+   "kind": "live",
+   "date": "2026-12-04T15:11:07Z",
+   "viewers": "4543",
+   "thumb": "https://i.ytimg.com/vi/CmTHxp2kO6Q/mqdefault.jpg?v=6b0dde47",
    "trusted": true,
    "embed": true
   },
@@ -133,7 +133,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "live",
    "date": "2026-12-04T18:10:18Z",
-   "viewers": "1018",
+   "viewers": "999",
    "thumb": "https://i.ytimg.com/vi/25Em9UUJhDk/mqdefault.jpg?v=6b0ddc60",
    "trusted": true,
    "embed": true
@@ -145,8 +145,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "30",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=a62",
+   "viewers": "29",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=a68",
    "trusted": true,
    "embed": true
   },
@@ -193,8 +193,20 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "134",
+   "viewers": "141",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "cjlbh1M4PD8",
+   "title": "This is what makes the #Indy500 so special 🏆",
+   "channel": "NTT INDYCAR SERIES",
+   "kind": "recent",
+   "date": "2026-12-04T20:41:51Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/cjlbh1M4PD8/mqdefault.jpg",
    "trusted": true,
    "embed": true
   },
@@ -567,18 +579,6 @@ window.DG_RACING_AUTO = {
    "date": "2026-12-02T14:00:11Z",
    "viewers": null,
    "thumb": "https://i.ytimg.com/vi/6XMQpnTV56k/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "B2bweKYxQbg",
-   "title": "MotoGP rookies react to testing new bikes 🗣️ | 2027 Valencia Test",
-   "channel": "MotoGP",
-   "kind": "recent",
-   "date": "2026-12-02T12:00:07Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/B2bweKYxQbg/mqdefault.jpg",
    "trusted": true,
    "embed": true
   }
