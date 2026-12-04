@@ -1,6 +1,6 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-04T00:00+00:00",
+ "updated": "2026-12-04T00:30+00:00",
  "slots": [
   {
    "type": "video",
@@ -9,7 +9,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "live",
    "date": "2026-12-03T19:59:24Z",
-   "viewers": "18522",
+   "viewers": "21178",
    "thumb": "https://i.ytimg.com/vi/nwKQc9eLdII/mqdefault.jpg?v=6b0ddaf1",
    "trusted": true,
    "embed": true
@@ -21,8 +21,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "20",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=96b",
+   "viewers": "16",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=972",
    "trusted": true,
    "embed": true
   },
@@ -33,7 +33,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "610",
+   "viewers": "834",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
@@ -47,7 +47,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "live",
    "date": "2026-12-03T19:59:24Z",
-   "viewers": "18522",
+   "viewers": "21178",
    "thumb": "https://i.ytimg.com/vi/nwKQc9eLdII/mqdefault.jpg?v=6b0ddaf1",
    "trusted": true,
    "embed": true
@@ -59,21 +59,9 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "20",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=96b",
+   "viewers": "16",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=972",
    "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "hMYouNbN2vU",
-   "title": "Gran Turismio 7 Drag Racing 4k",
-   "channel": "Drew",
-   "kind": "live",
-   "date": "2026-12-03T23:31:42Z",
-   "viewers": "2",
-   "thumb": "https://i.ytimg.com/vi/hMYouNbN2vU/mqdefault.jpg?v=6",
-   "trusted": false,
    "embed": true
   },
   {
@@ -83,8 +71,20 @@ window.DG_RACING_AUTO = {
    "channel": "Brennan Frederick",
    "kind": "live",
    "date": "2026-12-03T23:58:14Z",
-   "viewers": "1",
+   "viewers": "19",
    "thumb": "https://i.ytimg.com/vi/_0nek3BS_XM/mqdefault.jpg?v=6b120206",
+   "trusted": false,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "vdoy6Yd3Raw",
+   "title": "#RPLivePodcast #drag #racing #chisme #dragracing",
+   "channel": "RPM Live Podcast",
+   "kind": "live",
+   "date": "2026-12-04T00:12:26Z",
+   "viewers": "13",
+   "thumb": "https://i.ytimg.com/vi/vdoy6Yd3Raw/mqdefault.jpg?v=4",
    "trusted": false,
    "embed": true
   },
@@ -121,7 +121,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "live",
    "date": "2026-12-03T19:59:24Z",
-   "viewers": "18522",
+   "viewers": "21178",
    "thumb": "https://i.ytimg.com/vi/nwKQc9eLdII/mqdefault.jpg?v=6b0ddaf1",
    "trusted": true,
    "embed": true
@@ -133,21 +133,9 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "20",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=96b",
+   "viewers": "16",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=972",
    "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "hMYouNbN2vU",
-   "title": "Gran Turismio 7 Drag Racing 4k",
-   "channel": "Drew",
-   "kind": "live",
-   "date": "2026-12-03T23:31:42Z",
-   "viewers": "2",
-   "thumb": "https://i.ytimg.com/vi/hMYouNbN2vU/mqdefault.jpg?v=6",
-   "trusted": false,
    "embed": true
   },
   {
@@ -157,8 +145,20 @@ window.DG_RACING_AUTO = {
    "channel": "Brennan Frederick",
    "kind": "live",
    "date": "2026-12-03T23:58:14Z",
-   "viewers": "1",
+   "viewers": "19",
    "thumb": "https://i.ytimg.com/vi/_0nek3BS_XM/mqdefault.jpg?v=6b120206",
+   "trusted": false,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "vdoy6Yd3Raw",
+   "title": "#RPLivePodcast #drag #racing #chisme #dragracing",
+   "channel": "RPM Live Podcast",
+   "kind": "live",
+   "date": "2026-12-04T00:12:26Z",
+   "viewers": "13",
+   "thumb": "https://i.ytimg.com/vi/vdoy6Yd3Raw/mqdefault.jpg?v=4",
    "trusted": false,
    "embed": true
   },
@@ -193,7 +193,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "610",
+   "viewers": "834",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
@@ -607,7 +607,7 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/ys_o9q_swa8/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 2082397
+   "views": 2087028
   },
   {
    "type": "video",
@@ -620,7 +620,7 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/lgO-lYHe2Oc/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 1644716
+   "views": 1645992
   },
   {
    "type": "video",
@@ -633,7 +633,7 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/AKPTv_wZepY/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 824656
+   "views": 825343
   },
   {
    "type": "video",
@@ -646,7 +646,7 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/9UCklJGdvxc/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 650392
+   "views": 651688
   },
   {
    "type": "video",
@@ -659,7 +659,7 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/LjZesf_XlFg/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 553254
+   "views": 553310
   },
   {
    "type": "video",
@@ -672,7 +672,7 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/s3l5PoEnotA/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 545988
+   "views": 546404
   },
   {
    "type": "video",
@@ -685,7 +685,7 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/7UQZagV0TVk/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 533792
+   "views": 533926
   },
   {
    "type": "video",
@@ -698,7 +698,7 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/uo7kW6MY7IU/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 381327
+   "views": 381353
   },
   {
    "type": "video",
@@ -711,7 +711,7 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/8vuhYERNz6s/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 292924
+   "views": 292980
   },
   {
    "type": "video",
@@ -724,7 +724,7 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/PK0oY6H_W18/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 174092
+   "views": 174124
   },
   {
    "type": "video",
@@ -737,7 +737,7 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/SrjHq0NwtPA/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 132435
+   "views": 132465
   },
   {
    "type": "video",
@@ -750,7 +750,7 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/Kck98BkbNMo/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 116859
+   "views": 117067
   },
   {
    "type": "video",
@@ -763,7 +763,7 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/W7VE6CyayRc/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 70707
+   "views": 70720
   },
   {
    "type": "video",
@@ -776,7 +776,7 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/XQik0crDeSQ/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 64134
+   "views": 64177
   },
   {
    "type": "video",
@@ -789,7 +789,7 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/0LjMyEys340/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 35001
+   "views": 35070
   },
   {
    "type": "video",
@@ -802,7 +802,7 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/wxfBR3cesis/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 1454146
+   "views": 1456380
   },
   {
    "type": "video",
@@ -815,7 +815,7 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/ZWIT-nf0n9A/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 490941
+   "views": 490976
   },
   {
    "type": "video",
@@ -828,7 +828,7 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/31e7EOvEBU4/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 590076
+   "views": 614489
   },
   {
    "type": "video",
@@ -841,7 +841,7 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/9Bw8W_LuGYc/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 442598
+   "views": 442937
   },
   {
    "type": "video",
@@ -854,7 +854,7 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/RZx0wH9tTRc/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 511054
+   "views": 511413
   },
   {
    "type": "video",
@@ -867,7 +867,7 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/WxZo8KzXyXs/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 533376
+   "views": 533465
   },
   {
    "type": "video",
@@ -880,7 +880,7 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/SgNlZa0mgX4/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 227551
+   "views": 227563
   },
   {
    "type": "video",
@@ -893,7 +893,7 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/eFf-MlHak6E/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 262224
+   "views": 262473
   },
   {
    "type": "video",
@@ -906,7 +906,7 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/jlYQAGHjg3E/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 159479
+   "views": 159631
   },
   {
    "type": "video",
@@ -919,7 +919,7 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/iSJu_6wSELU/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 130253
+   "views": 130486
   },
   {
    "type": "video",
@@ -932,7 +932,7 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/b0hPiakCUHI/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 93194
+   "views": 93401
   },
   {
    "type": "video",
@@ -945,7 +945,7 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/uzA35UfOyxY/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 58268
+   "views": 58274
   },
   {
    "type": "video",
@@ -958,7 +958,7 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/pQUF9vbcZcQ/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 58793
+   "views": 58811
   },
   {
    "type": "video",
@@ -971,7 +971,7 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/-j6neuJiokg/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 34458
+   "views": 34468
   },
   {
    "type": "video",
@@ -984,8 +984,8 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/_LxhNkPpR8o/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 572012
+   "views": 574806
   }
  ],
- "reel_at": "2026-12-03T04:30+00:00"
+ "reel_at": "2026-12-04T00:30+00:00"
 };
