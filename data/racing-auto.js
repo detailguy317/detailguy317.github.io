@@ -1,6 +1,6 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-04T12:30+00:00",
+ "updated": "2026-12-04T13:00+00:00",
  "slots": [
   {
    "type": "video",
@@ -9,8 +9,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "27",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=a01",
+   "viewers": "22",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=a07",
    "trusted": true,
    "embed": true
   },
@@ -47,8 +47,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "27",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=a01",
+   "viewers": "22",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=a07",
    "trusted": true,
    "embed": true
   },
@@ -73,8 +73,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "27",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=a01",
+   "viewers": "22",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=a07",
    "trusted": true,
    "embed": true
   },
@@ -121,7 +121,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "32",
+   "viewers": "31",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
@@ -440,18 +440,6 @@ window.DG_RACING_AUTO = {
   },
   {
    "type": "video",
-   "id": "eI7gaOu2Kic",
-   "title": "How Do F1 Drivers Stay Safe? | F1 Car vs Road Car | Aramco",
-   "channel": "FORMULA 1",
-   "kind": "recent",
-   "date": "2026-12-02T17:00:25Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/eI7gaOu2Kic/mqdefault.jpg",
-   "trusted": true,
-   "embed": false
-  },
-  {
-   "type": "video",
    "id": "Ho6sXjjO-lA",
    "title": "Aprilia Make History Again: 2026 MotoGP Constructors' Champions 🏆 | 2026 Valencia GP",
    "channel": "MotoGP",
@@ -543,6 +531,18 @@ window.DG_RACING_AUTO = {
    "date": "2026-12-01T17:00:40Z",
    "viewers": null,
    "thumb": "https://i.ytimg.com/vi/0vKCpiQsEmc/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "XXykSInZ6Pg",
+   "title": "Speed never lies! 💨 #NHRA",
+   "channel": "NHRA",
+   "kind": "recent",
+   "date": "2026-12-01T17:00:38Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/XXykSInZ6Pg/mqdefault.jpg",
    "trusted": true,
    "embed": true
   }
