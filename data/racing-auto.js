@@ -1,6 +1,6 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-04T01:09+00:00",
+ "updated": "2026-12-04T01:30+00:00",
  "slots": [
   {
    "type": "video",
@@ -9,7 +9,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "live",
    "date": "2026-12-03T19:59:24Z",
-   "viewers": "20398",
+   "viewers": "21506",
    "thumb": "https://i.ytimg.com/vi/nwKQc9eLdII/mqdefault.jpg?v=6b0ddaf1",
    "trusted": true,
    "embed": true
@@ -21,8 +21,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "21",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=979",
+   "viewers": "22",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=97d",
    "trusted": true,
    "embed": true
   },
@@ -33,7 +33,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "901",
+   "viewers": "904",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
@@ -47,7 +47,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "live",
    "date": "2026-12-03T19:59:24Z",
-   "viewers": "20398",
+   "viewers": "21506",
    "thumb": "https://i.ytimg.com/vi/nwKQc9eLdII/mqdefault.jpg?v=6b0ddaf1",
    "trusted": true,
    "embed": true
@@ -59,21 +59,9 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "21",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=979",
+   "viewers": "22",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=97d",
    "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "vdoy6Yd3Raw",
-   "title": "#RPLivePodcast #drag #racing #chisme #dragracing",
-   "channel": "RPM Live Podcast",
-   "kind": "live",
-   "date": "2026-12-04T00:12:26Z",
-   "viewers": "17",
-   "thumb": "https://i.ytimg.com/vi/vdoy6Yd3Raw/mqdefault.jpg?v=b",
-   "trusted": false,
    "embed": true
   },
   {
@@ -83,7 +71,7 @@ window.DG_RACING_AUTO = {
    "channel": "Brennan Frederick",
    "kind": "live",
    "date": "2026-12-03T23:58:14Z",
-   "viewers": "7",
+   "viewers": "4",
    "thumb": "https://i.ytimg.com/vi/_0nek3BS_XM/mqdefault.jpg?v=6b120206",
    "trusted": false,
    "embed": true
@@ -95,7 +83,7 @@ window.DG_RACING_AUTO = {
    "channel": "Mopar Bro",
    "kind": "live",
    "date": "2026-11-15T23:36:50Z",
-   "viewers": null,
+   "viewers": "1",
    "thumb": "https://i.ytimg.com/vi/eesYd1DlpvE/mqdefault.jpg?v=6afa41bc",
    "trusted": false,
    "embed": true
@@ -121,7 +109,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "live",
    "date": "2026-12-03T19:59:24Z",
-   "viewers": "20398",
+   "viewers": "21506",
    "thumb": "https://i.ytimg.com/vi/nwKQc9eLdII/mqdefault.jpg?v=6b0ddaf1",
    "trusted": true,
    "embed": true
@@ -133,21 +121,9 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "21",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=979",
+   "viewers": "22",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=97d",
    "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "vdoy6Yd3Raw",
-   "title": "#RPLivePodcast #drag #racing #chisme #dragracing",
-   "channel": "RPM Live Podcast",
-   "kind": "live",
-   "date": "2026-12-04T00:12:26Z",
-   "viewers": "17",
-   "thumb": "https://i.ytimg.com/vi/vdoy6Yd3Raw/mqdefault.jpg?v=b",
-   "trusted": false,
    "embed": true
   },
   {
@@ -157,7 +133,7 @@ window.DG_RACING_AUTO = {
    "channel": "Brennan Frederick",
    "kind": "live",
    "date": "2026-12-03T23:58:14Z",
-   "viewers": "7",
+   "viewers": "4",
    "thumb": "https://i.ytimg.com/vi/_0nek3BS_XM/mqdefault.jpg?v=6b120206",
    "trusted": false,
    "embed": true
@@ -169,7 +145,7 @@ window.DG_RACING_AUTO = {
    "channel": "Mopar Bro",
    "kind": "live",
    "date": "2026-11-15T23:36:50Z",
-   "viewers": null,
+   "viewers": "1",
    "thumb": "https://i.ytimg.com/vi/eesYd1DlpvE/mqdefault.jpg?v=6afa41bc",
    "trusted": false,
    "embed": true
@@ -193,7 +169,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "901",
+   "viewers": "904",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
@@ -591,6 +567,18 @@ window.DG_RACING_AUTO = {
    "date": "2026-12-01T17:00:38Z",
    "viewers": null,
    "thumb": "https://i.ytimg.com/vi/XXykSInZ6Pg/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "r45IsUrd2-k",
+   "title": "DTM 2022 Round 2: DEKRA Lausitzring | Official International Highlights",
+   "channel": "DTM",
+   "kind": "recent",
+   "date": "2026-12-01T15:00:25Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/r45IsUrd2-k/mqdefault.jpg",
    "trusted": true,
    "embed": true
   }
