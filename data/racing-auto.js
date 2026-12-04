@@ -1,6 +1,6 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-04T00:30+00:00",
+ "updated": "2026-12-04T01:01+00:00",
  "slots": [
   {
    "type": "video",
@@ -9,7 +9,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "live",
    "date": "2026-12-03T19:59:24Z",
-   "viewers": "21178",
+   "viewers": "19858",
    "thumb": "https://i.ytimg.com/vi/nwKQc9eLdII/mqdefault.jpg?v=6b0ddaf1",
    "trusted": true,
    "embed": true
@@ -21,8 +21,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "16",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=972",
+   "viewers": "21",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=978",
    "trusted": true,
    "embed": true
   },
@@ -33,7 +33,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "834",
+   "viewers": "831",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
@@ -47,7 +47,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "live",
    "date": "2026-12-03T19:59:24Z",
-   "viewers": "21178",
+   "viewers": "19858",
    "thumb": "https://i.ytimg.com/vi/nwKQc9eLdII/mqdefault.jpg?v=6b0ddaf1",
    "trusted": true,
    "embed": true
@@ -59,21 +59,9 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "16",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=972",
+   "viewers": "21",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=978",
    "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "_0nek3BS_XM",
-   "title": "LIVE! Slot Car Drag Racing",
-   "channel": "Brennan Frederick",
-   "kind": "live",
-   "date": "2026-12-03T23:58:14Z",
-   "viewers": "19",
-   "thumb": "https://i.ytimg.com/vi/_0nek3BS_XM/mqdefault.jpg?v=6b120206",
-   "trusted": false,
    "embed": true
   },
   {
@@ -83,8 +71,20 @@ window.DG_RACING_AUTO = {
    "channel": "RPM Live Podcast",
    "kind": "live",
    "date": "2026-12-04T00:12:26Z",
-   "viewers": "13",
-   "thumb": "https://i.ytimg.com/vi/vdoy6Yd3Raw/mqdefault.jpg?v=4",
+   "viewers": "20",
+   "thumb": "https://i.ytimg.com/vi/vdoy6Yd3Raw/mqdefault.jpg?v=a",
+   "trusted": false,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "_0nek3BS_XM",
+   "title": "LIVE! Slot Car Drag Racing",
+   "channel": "Brennan Frederick",
+   "kind": "live",
+   "date": "2026-12-03T23:58:14Z",
+   "viewers": "8",
+   "thumb": "https://i.ytimg.com/vi/_0nek3BS_XM/mqdefault.jpg?v=6b120206",
    "trusted": false,
    "embed": true
   },
@@ -121,7 +121,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "live",
    "date": "2026-12-03T19:59:24Z",
-   "viewers": "21178",
+   "viewers": "19858",
    "thumb": "https://i.ytimg.com/vi/nwKQc9eLdII/mqdefault.jpg?v=6b0ddaf1",
    "trusted": true,
    "embed": true
@@ -133,21 +133,9 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "16",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=972",
+   "viewers": "21",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=978",
    "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "_0nek3BS_XM",
-   "title": "LIVE! Slot Car Drag Racing",
-   "channel": "Brennan Frederick",
-   "kind": "live",
-   "date": "2026-12-03T23:58:14Z",
-   "viewers": "19",
-   "thumb": "https://i.ytimg.com/vi/_0nek3BS_XM/mqdefault.jpg?v=6b120206",
-   "trusted": false,
    "embed": true
   },
   {
@@ -157,8 +145,20 @@ window.DG_RACING_AUTO = {
    "channel": "RPM Live Podcast",
    "kind": "live",
    "date": "2026-12-04T00:12:26Z",
-   "viewers": "13",
-   "thumb": "https://i.ytimg.com/vi/vdoy6Yd3Raw/mqdefault.jpg?v=4",
+   "viewers": "20",
+   "thumb": "https://i.ytimg.com/vi/vdoy6Yd3Raw/mqdefault.jpg?v=a",
+   "trusted": false,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "_0nek3BS_XM",
+   "title": "LIVE! Slot Car Drag Racing",
+   "channel": "Brennan Frederick",
+   "kind": "live",
+   "date": "2026-12-03T23:58:14Z",
+   "viewers": "8",
+   "thumb": "https://i.ytimg.com/vi/_0nek3BS_XM/mqdefault.jpg?v=6b120206",
    "trusted": false,
    "embed": true
   },
@@ -193,7 +193,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "834",
+   "viewers": "831",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
