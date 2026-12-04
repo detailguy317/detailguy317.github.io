@@ -1,6 +1,6 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-04T20:00+00:00",
+ "updated": "2026-12-04T20:30+00:00",
  "slots": [
   {
    "type": "video",
@@ -9,8 +9,20 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "live",
    "date": "2026-12-04T15:11:07Z",
-   "viewers": "3502",
+   "viewers": "3604",
    "thumb": "https://i.ytimg.com/vi/CmTHxp2kO6Q/mqdefault.jpg?v=6b0dde47",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "89EKyYE-_ks",
+   "title": "LIVE PREVIEW: Eibach Gateway Dirt Nationals - Friday",
+   "channel": "FloRacing",
+   "kind": "live",
+   "date": "2026-12-04T20:02:23Z",
+   "viewers": "3409",
+   "thumb": "https://i.ytimg.com/vi/89EKyYE-_ks/mqdefault.jpg?v=6b0ddbb0",
    "trusted": true,
    "embed": true
   },
@@ -21,20 +33,8 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "live",
    "date": "2026-12-04T18:10:18Z",
-   "viewers": "1023",
+   "viewers": "1018",
    "thumb": "https://i.ytimg.com/vi/25Em9UUJhDk/mqdefault.jpg?v=6b0ddc60",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "1vaOnc8XbQU",
-   "title": "More Than Machine Seasons 1 and 2",
-   "channel": "FIA World Rally Championship",
-   "kind": "live",
-   "date": "2026-11-25T15:56:55Z",
-   "viewers": "32",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=a5c",
    "trusted": true,
    "embed": true
   }
@@ -47,8 +47,20 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "live",
    "date": "2026-12-04T15:11:07Z",
-   "viewers": "3502",
+   "viewers": "3604",
    "thumb": "https://i.ytimg.com/vi/CmTHxp2kO6Q/mqdefault.jpg?v=6b0dde47",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "89EKyYE-_ks",
+   "title": "LIVE PREVIEW: Eibach Gateway Dirt Nationals - Friday",
+   "channel": "FloRacing",
+   "kind": "live",
+   "date": "2026-12-04T20:02:23Z",
+   "viewers": "3409",
+   "thumb": "https://i.ytimg.com/vi/89EKyYE-_ks/mqdefault.jpg?v=6b0ddbb0",
    "trusted": true,
    "embed": true
   },
@@ -59,7 +71,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "live",
    "date": "2026-12-04T18:10:18Z",
-   "viewers": "1023",
+   "viewers": "1018",
    "thumb": "https://i.ytimg.com/vi/25Em9UUJhDk/mqdefault.jpg?v=6b0ddc60",
    "trusted": true,
    "embed": true
@@ -71,8 +83,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "32",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=a5c",
+   "viewers": "30",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=a62",
    "trusted": true,
    "embed": true
   },
@@ -97,8 +109,20 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "live",
    "date": "2026-12-04T15:11:07Z",
-   "viewers": "3502",
+   "viewers": "3604",
    "thumb": "https://i.ytimg.com/vi/CmTHxp2kO6Q/mqdefault.jpg?v=6b0dde47",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "89EKyYE-_ks",
+   "title": "LIVE PREVIEW: Eibach Gateway Dirt Nationals - Friday",
+   "channel": "FloRacing",
+   "kind": "live",
+   "date": "2026-12-04T20:02:23Z",
+   "viewers": "3409",
+   "thumb": "https://i.ytimg.com/vi/89EKyYE-_ks/mqdefault.jpg?v=6b0ddbb0",
    "trusted": true,
    "embed": true
   },
@@ -109,7 +133,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "live",
    "date": "2026-12-04T18:10:18Z",
-   "viewers": "1023",
+   "viewers": "1018",
    "thumb": "https://i.ytimg.com/vi/25Em9UUJhDk/mqdefault.jpg?v=6b0ddc60",
    "trusted": true,
    "embed": true
@@ -121,8 +145,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "32",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=a5c",
+   "viewers": "30",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=a62",
    "trusted": true,
    "embed": true
   },
@@ -169,7 +193,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "133",
+   "viewers": "134",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
@@ -416,18 +440,6 @@ window.DG_RACING_AUTO = {
   },
   {
    "type": "video",
-   "id": "h6uY9sc_3oA",
-   "title": "Weekend Warm-Up | 2026 Abu Dhabi Grand Prix",
-   "channel": "FORMULA 1",
-   "kind": "recent",
-   "date": "2026-12-03T16:45:10Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/h6uY9sc_3oA/mqdefault.jpg",
-   "trusted": true,
-   "embed": false
-  },
-  {
-   "type": "video",
    "id": "QWXMrwk6Q6g",
    "title": "Which Off-Roader is the Best Do-It-All Truck?",
    "channel": "MotorTrend Channel",
@@ -583,7 +595,7 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/ys_o9q_swa8/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 2087028
+   "views": 2091826
   },
   {
    "type": "video",
@@ -596,7 +608,7 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/lgO-lYHe2Oc/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 1645992
+   "views": 1647282
   },
   {
    "type": "video",
@@ -609,7 +621,7 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/AKPTv_wZepY/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 825343
+   "views": 826443
   },
   {
    "type": "video",
@@ -622,7 +634,7 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/9UCklJGdvxc/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 651688
+   "views": 653402
   },
   {
    "type": "video",
@@ -635,7 +647,7 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/LjZesf_XlFg/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 553310
+   "views": 553388
   },
   {
    "type": "video",
@@ -648,7 +660,7 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/s3l5PoEnotA/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 546404
+   "views": 546774
   },
   {
    "type": "video",
@@ -661,7 +673,7 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/7UQZagV0TVk/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 533926
+   "views": 534092
   },
   {
    "type": "video",
@@ -674,7 +686,20 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/uo7kW6MY7IU/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 381353
+   "views": 381393
+  },
+  {
+   "type": "video",
+   "id": "nwKQc9eLdII",
+   "title": "LIVE FULL RACE: Eibach Gateway Dirt Nationals - Thursday",
+   "channel": "FloRacing",
+   "kind": "reel",
+   "date": "2026-12-03T19:59:24Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/nwKQc9eLdII/mqdefault.jpg",
+   "trusted": true,
+   "embed": true,
+   "views": 300361
   },
   {
    "type": "video",
@@ -687,20 +712,7 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/8vuhYERNz6s/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 292980
-  },
-  {
-   "type": "video",
-   "id": "PK0oY6H_W18",
-   "title": "Dale Earnhardt Jr. Takes on The CARS Tour at Newport Speedway 10/2/26 | Highlights",
-   "channel": "FloRacing",
-   "kind": "reel",
-   "date": "2026-10-03T14:42:51Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/PK0oY6H_W18/mqdefault.jpg",
-   "trusted": true,
-   "embed": true,
-   "views": 174124
+   "views": 293027
   },
   {
    "type": "video",
@@ -713,7 +725,7 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/SrjHq0NwtPA/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 132465
+   "views": 132488
   },
   {
    "type": "video",
@@ -726,7 +738,7 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/Kck98BkbNMo/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 117067
+   "views": 117156
   },
   {
    "type": "video",
@@ -739,7 +751,7 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/W7VE6CyayRc/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 70720
+   "views": 70723
   },
   {
    "type": "video",
@@ -752,7 +764,7 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/XQik0crDeSQ/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 64177
+   "views": 64208
   },
   {
    "type": "video",
@@ -765,7 +777,7 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/0LjMyEys340/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 35070
+   "views": 35126
   },
   {
    "type": "video",
@@ -778,7 +790,7 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/wxfBR3cesis/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 1456380
+   "views": 1459087
   },
   {
    "type": "video",
@@ -791,7 +803,7 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/ZWIT-nf0n9A/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 490976
+   "views": 491048
   },
   {
    "type": "video",
@@ -804,7 +816,7 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/31e7EOvEBU4/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 614489
+   "views": 627549
   },
   {
    "type": "video",
@@ -817,7 +829,7 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/9Bw8W_LuGYc/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 442937
+   "views": 443277
   },
   {
    "type": "video",
@@ -830,7 +842,7 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/RZx0wH9tTRc/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 511413
+   "views": 511713
   },
   {
    "type": "video",
@@ -843,7 +855,7 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/WxZo8KzXyXs/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 533465
+   "views": 533560
   },
   {
    "type": "video",
@@ -856,7 +868,20 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/SgNlZa0mgX4/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 227563
+   "views": 227584
+  },
+  {
+   "type": "video",
+   "id": "PK0oY6H_W18",
+   "title": "Dale Earnhardt Jr. Takes on The CARS Tour at Newport Speedway 10/2/26 | Highlights",
+   "channel": "FloRacing",
+   "kind": "reel",
+   "date": "2026-10-03T14:42:51Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/PK0oY6H_W18/mqdefault.jpg",
+   "trusted": true,
+   "embed": true,
+   "views": 174200
   },
   {
    "type": "video",
@@ -869,20 +894,7 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/eFf-MlHak6E/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 262473
-  },
-  {
-   "type": "video",
-   "id": "jlYQAGHjg3E",
-   "title": "Craziest Race of the Year | Lucas Oil North/South 100 at Florence Speedway 8/8/26 | Highlights",
-   "channel": "FloRacing",
-   "kind": "reel",
-   "date": "2026-08-09T04:43:33Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/jlYQAGHjg3E/mqdefault.jpg",
-   "trusted": true,
-   "embed": true,
-   "views": 159631
+   "views": 262726
   },
   {
    "type": "video",
@@ -895,7 +907,7 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/iSJu_6wSELU/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 130486
+   "views": 130656
   },
   {
    "type": "video",
@@ -908,7 +920,7 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/b0hPiakCUHI/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 93401
+   "views": 93684
   },
   {
    "type": "video",
@@ -921,7 +933,7 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/uzA35UfOyxY/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 58274
+   "views": 58276
   },
   {
    "type": "video",
@@ -934,7 +946,7 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/pQUF9vbcZcQ/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 58811
+   "views": 58820
   },
   {
    "type": "video",
@@ -947,7 +959,7 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/-j6neuJiokg/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 34468
+   "views": 34470
   },
   {
    "type": "video",
@@ -960,8 +972,8 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/_LxhNkPpR8o/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 574806
+   "views": 578295
   }
  ],
- "reel_at": "2026-12-04T00:30+00:00"
+ "reel_at": "2026-12-04T20:30+00:00"
 };
