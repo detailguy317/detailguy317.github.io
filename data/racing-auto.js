@@ -1,6 +1,6 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-04T21:00+00:00",
+ "updated": "2026-12-04T21:30+00:00",
  "slots": [
   {
    "type": "video",
@@ -9,7 +9,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "live",
    "date": "2026-12-04T20:02:23Z",
-   "viewers": "5209",
+   "viewers": "10230",
    "thumb": "https://i.ytimg.com/vi/89EKyYE-_ks/mqdefault.jpg?v=6b0ddbb0",
    "trusted": true,
    "embed": true
@@ -21,7 +21,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "live",
    "date": "2026-12-04T15:11:07Z",
-   "viewers": "4543",
+   "viewers": "4664",
    "thumb": "https://i.ytimg.com/vi/CmTHxp2kO6Q/mqdefault.jpg?v=6b0dde47",
    "trusted": true,
    "embed": true
@@ -33,7 +33,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "live",
    "date": "2026-12-04T18:10:18Z",
-   "viewers": "999",
+   "viewers": "780",
    "thumb": "https://i.ytimg.com/vi/25Em9UUJhDk/mqdefault.jpg?v=6b0ddc60",
    "trusted": true,
    "embed": true
@@ -47,7 +47,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "live",
    "date": "2026-12-04T20:02:23Z",
-   "viewers": "5209",
+   "viewers": "10230",
    "thumb": "https://i.ytimg.com/vi/89EKyYE-_ks/mqdefault.jpg?v=6b0ddbb0",
    "trusted": true,
    "embed": true
@@ -59,7 +59,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "live",
    "date": "2026-12-04T15:11:07Z",
-   "viewers": "4543",
+   "viewers": "4664",
    "thumb": "https://i.ytimg.com/vi/CmTHxp2kO6Q/mqdefault.jpg?v=6b0dde47",
    "trusted": true,
    "embed": true
@@ -71,7 +71,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "live",
    "date": "2026-12-04T18:10:18Z",
-   "viewers": "999",
+   "viewers": "780",
    "thumb": "https://i.ytimg.com/vi/25Em9UUJhDk/mqdefault.jpg?v=6b0ddc60",
    "trusted": true,
    "embed": true
@@ -83,8 +83,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "29",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=a68",
+   "viewers": "35",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=a6e",
    "trusted": true,
    "embed": true
   },
@@ -109,7 +109,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "live",
    "date": "2026-12-04T20:02:23Z",
-   "viewers": "5209",
+   "viewers": "10230",
    "thumb": "https://i.ytimg.com/vi/89EKyYE-_ks/mqdefault.jpg?v=6b0ddbb0",
    "trusted": true,
    "embed": true
@@ -121,7 +121,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "live",
    "date": "2026-12-04T15:11:07Z",
-   "viewers": "4543",
+   "viewers": "4664",
    "thumb": "https://i.ytimg.com/vi/CmTHxp2kO6Q/mqdefault.jpg?v=6b0dde47",
    "trusted": true,
    "embed": true
@@ -133,7 +133,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "live",
    "date": "2026-12-04T18:10:18Z",
-   "viewers": "999",
+   "viewers": "780",
    "thumb": "https://i.ytimg.com/vi/25Em9UUJhDk/mqdefault.jpg?v=6b0ddc60",
    "trusted": true,
    "embed": true
@@ -145,8 +145,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "29",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=a68",
+   "viewers": "35",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=a6e",
    "trusted": true,
    "embed": true
   },
@@ -193,8 +193,20 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "141",
+   "viewers": "51",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "Sxt6cYkW0w8",
+   "title": "Carson Hocevar Gives Cleetus McFarland Last-Minute Advice At Eibach Gateway Dirt Nationals",
+   "channel": "FloRacing",
+   "kind": "recent",
+   "date": "2026-12-04T21:15:24Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/Sxt6cYkW0w8/mqdefault.jpg",
    "trusted": true,
    "embed": true
   },
@@ -363,18 +375,6 @@ window.DG_RACING_AUTO = {
    "date": "2026-12-04T04:03:34Z",
    "viewers": null,
    "thumb": "https://i.ytimg.com/vi/hvM0NBEPweI/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "rM9r_N3SP-4",
-   "title": "Thursday Night Late Models | Eibach Gateway Dirt Nationals 12/3/26 | Highlights",
-   "channel": "FloRacing",
-   "kind": "recent",
-   "date": "2026-12-04T03:20:49Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/rM9r_N3SP-4/mqdefault.jpg",
    "trusted": true,
    "embed": true
   },
