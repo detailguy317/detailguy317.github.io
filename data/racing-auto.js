@@ -1,6 +1,6 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-04T22:30+00:00",
+ "updated": "2026-12-04T23:00+00:00",
  "slots": [
   {
    "type": "video",
@@ -9,7 +9,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "live",
    "date": "2026-12-04T20:02:23Z",
-   "viewers": "14750",
+   "viewers": "14824",
    "thumb": "https://i.ytimg.com/vi/89EKyYE-_ks/mqdefault.jpg?v=6b0ddbb0",
    "trusted": true,
    "embed": true
@@ -21,7 +21,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "live",
    "date": "2026-12-04T15:11:07Z",
-   "viewers": "4273",
+   "viewers": "3723",
    "thumb": "https://i.ytimg.com/vi/CmTHxp2kO6Q/mqdefault.jpg?v=6b0dde47",
    "trusted": true,
    "embed": true
@@ -33,7 +33,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "live",
    "date": "2026-12-04T18:10:18Z",
-   "viewers": "999",
+   "viewers": "1248",
    "thumb": "https://i.ytimg.com/vi/25Em9UUJhDk/mqdefault.jpg?v=6b0ddc60",
    "trusted": true,
    "embed": true
@@ -47,7 +47,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "live",
    "date": "2026-12-04T20:02:23Z",
-   "viewers": "14750",
+   "viewers": "14824",
    "thumb": "https://i.ytimg.com/vi/89EKyYE-_ks/mqdefault.jpg?v=6b0ddbb0",
    "trusted": true,
    "embed": true
@@ -59,7 +59,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "live",
    "date": "2026-12-04T15:11:07Z",
-   "viewers": "4273",
+   "viewers": "3723",
    "thumb": "https://i.ytimg.com/vi/CmTHxp2kO6Q/mqdefault.jpg?v=6b0dde47",
    "trusted": true,
    "embed": true
@@ -71,7 +71,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "live",
    "date": "2026-12-04T18:10:18Z",
-   "viewers": "999",
+   "viewers": "1248",
    "thumb": "https://i.ytimg.com/vi/25Em9UUJhDk/mqdefault.jpg?v=6b0ddc60",
    "trusted": true,
    "embed": true
@@ -83,8 +83,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "16",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=a7a",
+   "viewers": "20",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=a80",
    "trusted": true,
    "embed": true
   },
@@ -109,7 +109,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "live",
    "date": "2026-12-04T20:02:23Z",
-   "viewers": "14750",
+   "viewers": "14824",
    "thumb": "https://i.ytimg.com/vi/89EKyYE-_ks/mqdefault.jpg?v=6b0ddbb0",
    "trusted": true,
    "embed": true
@@ -121,7 +121,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "live",
    "date": "2026-12-04T15:11:07Z",
-   "viewers": "4273",
+   "viewers": "3723",
    "thumb": "https://i.ytimg.com/vi/CmTHxp2kO6Q/mqdefault.jpg?v=6b0dde47",
    "trusted": true,
    "embed": true
@@ -133,7 +133,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "live",
    "date": "2026-12-04T18:10:18Z",
-   "viewers": "999",
+   "viewers": "1248",
    "thumb": "https://i.ytimg.com/vi/25Em9UUJhDk/mqdefault.jpg?v=6b0ddc60",
    "trusted": true,
    "embed": true
@@ -145,8 +145,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "16",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=a7a",
+   "viewers": "20",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=a80",
    "trusted": true,
    "embed": true
   },
@@ -205,8 +205,32 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "76",
+   "viewers": "82",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "Y8l83nY-png",
+   "title": "Former #NFL quarterback Jay Cutler talks about racing in tonight's Dodge Sno-Brawl. #SnowballDerby",
+   "channel": "FloRacing",
+   "kind": "recent",
+   "date": "2026-12-04T22:57:56Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/Y8l83nY-png/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "lOivTwZ_cpI",
+   "title": "Rampage Jackson talks about strapping into a race car for tonight's Dodge Sno-Brawl. #SnowballDerby",
+   "channel": "FloRacing",
+   "kind": "recent",
+   "date": "2026-12-04T22:48:35Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/lOivTwZ_cpI/mqdefault.jpg",
    "trusted": true,
    "embed": true
   },
@@ -368,18 +392,6 @@ window.DG_RACING_AUTO = {
   },
   {
    "type": "video",
-   "id": "ScQGuxpYROQ",
-   "title": "On-Board: Bobby Pierce Battles For The Win Thursday At The 2026 Eibach Gateway Dirt Nationals",
-   "channel": "FloRacing",
-   "kind": "recent",
-   "date": "2026-12-04T06:31:16Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/ScQGuxpYROQ/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
    "id": "J_tRh4EMwLU",
    "title": "David Reynolds may have a career in stand-up comedy after racing 🤣#RepcoSC #Supercars",
    "channel": "Supercars",
@@ -399,18 +411,6 @@ window.DG_RACING_AUTO = {
    "date": "2026-12-03T21:04:53Z",
    "viewers": null,
    "thumb": "https://i.ytimg.com/vi/-oJ8VGMh8Zw/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "nwKQc9eLdII",
-   "title": "LIVE FULL RACE: Eibach Gateway Dirt Nationals - Thursday",
-   "channel": "FloRacing",
-   "kind": "recent",
-   "date": "2026-12-03T19:59:24Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/nwKQc9eLdII/mqdefault.jpg",
    "trusted": true,
    "embed": true
   },
