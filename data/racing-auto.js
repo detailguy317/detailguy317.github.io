@@ -1,6 +1,6 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-04T18:00+00:00",
+ "updated": "2026-12-04T18:30+00:00",
  "slots": [
   {
    "type": "video",
@@ -9,8 +9,20 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "live",
    "date": "2026-12-04T15:11:07Z",
-   "viewers": "3338",
+   "viewers": "3418",
    "thumb": "https://i.ytimg.com/vi/CmTHxp2kO6Q/mqdefault.jpg?v=6b0dde47",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "25Em9UUJhDk",
+   "title": "LIVE PREVIEW: Snowball Derby at Five Flags Speedway - Friday",
+   "channel": "FloRacing",
+   "kind": "live",
+   "date": "2026-12-04T18:10:18Z",
+   "viewers": "382",
+   "thumb": "https://i.ytimg.com/vi/25Em9UUJhDk/mqdefault.jpg?v=6b0ddc60",
    "trusted": true,
    "embed": true
   },
@@ -21,20 +33,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "39",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=a44",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "uXiu77nT7ZY",
-   "title": "NAPA Auto Parts NHRA Midwest Nationals Full Broadcast",
-   "channel": "NHRA",
-   "kind": "upcoming",
-   "date": "2026-12-05T18:00:00Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/uXiu77nT7ZY/mqdefault.jpg",
+   "viewers": "29",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=a4a",
    "trusted": true,
    "embed": true
   }
@@ -47,8 +47,20 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "live",
    "date": "2026-12-04T15:11:07Z",
-   "viewers": "3338",
+   "viewers": "3418",
    "thumb": "https://i.ytimg.com/vi/CmTHxp2kO6Q/mqdefault.jpg?v=6b0dde47",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "25Em9UUJhDk",
+   "title": "LIVE PREVIEW: Snowball Derby at Five Flags Speedway - Friday",
+   "channel": "FloRacing",
+   "kind": "live",
+   "date": "2026-12-04T18:10:18Z",
+   "viewers": "382",
+   "thumb": "https://i.ytimg.com/vi/25Em9UUJhDk/mqdefault.jpg?v=6b0ddc60",
    "trusted": true,
    "embed": true
   },
@@ -59,9 +71,21 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "39",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=a44",
+   "viewers": "29",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=a4a",
    "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "YyClHTHIywM",
+   "title": "BeamNG.drive |Drag Racing is LIFE",
+   "channel": "JaMatrix",
+   "kind": "live",
+   "date": "2026-12-04T18:28:23Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/YyClHTHIywM/mqdefault.jpg?v=1",
+   "trusted": false,
    "embed": true
   },
   {
@@ -85,8 +109,20 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "live",
    "date": "2026-12-04T15:11:07Z",
-   "viewers": "3338",
+   "viewers": "3418",
    "thumb": "https://i.ytimg.com/vi/CmTHxp2kO6Q/mqdefault.jpg?v=6b0dde47",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "25Em9UUJhDk",
+   "title": "LIVE PREVIEW: Snowball Derby at Five Flags Speedway - Friday",
+   "channel": "FloRacing",
+   "kind": "live",
+   "date": "2026-12-04T18:10:18Z",
+   "viewers": "382",
+   "thumb": "https://i.ytimg.com/vi/25Em9UUJhDk/mqdefault.jpg?v=6b0ddc60",
    "trusted": true,
    "embed": true
   },
@@ -97,9 +133,21 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "39",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=a44",
+   "viewers": "29",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=a4a",
    "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "YyClHTHIywM",
+   "title": "BeamNG.drive |Drag Racing is LIFE",
+   "channel": "JaMatrix",
+   "kind": "live",
+   "date": "2026-12-04T18:28:23Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/YyClHTHIywM/mqdefault.jpg?v=1",
+   "trusted": false,
    "embed": true
   },
   {
@@ -147,6 +195,18 @@ window.DG_RACING_AUTO = {
    "date": "2025-10-14T14:49:37Z",
    "viewers": "154",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "tXUbK5fS0_o",
+   "title": "Tyler Carpenter details what went wrong on Thursday and his chances to make the Gateway finale 🤠",
+   "channel": "FloRacing",
+   "kind": "recent",
+   "date": "2026-12-04T18:15:49Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/tXUbK5fS0_o/mqdefault.jpg",
    "trusted": true,
    "embed": true
   },
@@ -519,42 +579,6 @@ window.DG_RACING_AUTO = {
    "date": "2026-12-02T12:00:07Z",
    "viewers": null,
    "thumb": "https://i.ytimg.com/vi/B2bweKYxQbg/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "y8lS1buXntQ",
-   "title": "Broc Feeney claims Drivers' Championship Award | 2026 Repco Supercars Championship",
-   "channel": "Supercars",
-   "kind": "recent",
-   "date": "2026-12-02T06:00:11Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/y8lS1buXntQ/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "nV67b5b8j80",
-   "title": "オンボードで全部見せます!! イオリベイラ  激走オーバーテイク!! GT300 champion リアライズ日産メカニックチャレンジGT R",
-   "channel": "SUPER GT Official Channel",
-   "kind": "recent",
-   "date": "2026-12-02T03:00:01Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/nV67b5b8j80/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "73xRNpTfX58",
-   "title": "Penrite Racing claim Teams' Championship Award | 2026 Repco Supercars Championship",
-   "channel": "Supercars",
-   "kind": "recent",
-   "date": "2026-12-01T23:03:37Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/73xRNpTfX58/mqdefault.jpg",
    "trusted": true,
    "embed": true
   }
