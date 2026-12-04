@@ -1,6 +1,6 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-04T04:30+00:00",
+ "updated": "2026-12-04T05:00+00:00",
  "slots": [
   {
    "type": "video",
@@ -10,7 +10,19 @@ window.DG_RACING_AUTO = {
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
    "viewers": "17",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=9a2",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=9a7",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "zhutxXaG1Io",
+   "title": "Full Race | 24 Hours of Le Mans 2016 | FIA WEC",
+   "channel": "FIA World Endurance Championship",
+   "kind": "upcoming",
+   "date": "2026-12-05T17:00:00Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/zhutxXaG1Io/mqdefault.jpg",
    "trusted": true,
    "embed": true
   },
@@ -21,20 +33,8 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "323",
+   "viewers": "173",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "hvM0NBEPweI",
-   "title": "Thursday Modified Feature | Eibach Gateway Dirt Nationals 12/3/26 | Highlights",
-   "channel": "FloRacing",
-   "kind": "recent",
-   "date": "2026-12-04T04:03:34Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/hvM0NBEPweI/mqdefault.jpg",
    "trusted": true,
    "embed": true
   }
@@ -48,7 +48,7 @@ window.DG_RACING_AUTO = {
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
    "viewers": "17",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=9a2",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=9a7",
    "trusted": true,
    "embed": true
   },
@@ -86,7 +86,7 @@ window.DG_RACING_AUTO = {
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
    "viewers": "17",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=9a2",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=9a7",
    "trusted": true,
    "embed": true
   },
@@ -116,12 +116,24 @@ window.DG_RACING_AUTO = {
   },
   {
    "type": "video",
+   "id": "zhutxXaG1Io",
+   "title": "Full Race | 24 Hours of Le Mans 2016 | FIA WEC",
+   "channel": "FIA World Endurance Championship",
+   "kind": "upcoming",
+   "date": "2026-12-05T17:00:00Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/zhutxXaG1Io/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
    "id": "YA1ruaeoZZY",
    "title": "LIVE NOW: FloRacing 24/7",
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "323",
+   "viewers": "173",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
@@ -543,18 +555,6 @@ window.DG_RACING_AUTO = {
    "date": "2026-12-01T17:00:38Z",
    "viewers": null,
    "thumb": "https://i.ytimg.com/vi/XXykSInZ6Pg/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "r45IsUrd2-k",
-   "title": "DTM 2022 Round 2: DEKRA Lausitzring | Official International Highlights",
-   "channel": "DTM",
-   "kind": "recent",
-   "date": "2026-12-01T15:00:25Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/r45IsUrd2-k/mqdefault.jpg",
    "trusted": true,
    "embed": true
   }
