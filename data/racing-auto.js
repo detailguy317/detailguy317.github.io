@@ -1,6 +1,6 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-04T06:30+00:00",
+ "updated": "2026-12-04T07:00+00:00",
  "slots": [
   {
    "type": "video",
@@ -9,8 +9,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "24",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=9b9",
+   "viewers": "22",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=9bf",
    "trusted": true,
    "embed": true
   },
@@ -47,8 +47,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "24",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=9b9",
+   "viewers": "22",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=9bf",
    "trusted": true,
    "embed": true
   },
@@ -61,18 +61,6 @@ window.DG_RACING_AUTO = {
    "date": "2026-11-15T23:36:50Z",
    "viewers": null,
    "thumb": "https://i.ytimg.com/vi/eesYd1DlpvE/mqdefault.jpg?v=6afa41bc",
-   "trusted": false,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "ANbro7RcpkE",
-   "title": "Drag Racing – Hellcats, HEMI Builds, Street Cars & Full Quarter Mile Runs",
-   "channel": "CJR PERFORMANCE",
-   "kind": "live",
-   "date": "2026-11-12T11:32:46Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/ANbro7RcpkE/mqdefault.jpg?v=6af5a3c7",
    "trusted": false,
    "embed": true
   }
@@ -85,8 +73,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "24",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=9b9",
+   "viewers": "22",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=9bf",
    "trusted": true,
    "embed": true
   },
@@ -99,18 +87,6 @@ window.DG_RACING_AUTO = {
    "date": "2026-11-15T23:36:50Z",
    "viewers": null,
    "thumb": "https://i.ytimg.com/vi/eesYd1DlpvE/mqdefault.jpg?v=6afa41bc",
-   "trusted": false,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "ANbro7RcpkE",
-   "title": "Drag Racing – Hellcats, HEMI Builds, Street Cars & Full Quarter Mile Runs",
-   "channel": "CJR PERFORMANCE",
-   "kind": "live",
-   "date": "2026-11-12T11:32:46Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/ANbro7RcpkE/mqdefault.jpg?v=6af5a3c7",
    "trusted": false,
    "embed": true
   },
@@ -145,8 +121,32 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "133",
+   "viewers": "116",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "ScQGuxpYROQ",
+   "title": "On-Board: Bobby Pierce Battles For The Win Thursday At The 2026 Eibach Gateway Dirt Nationals",
+   "channel": "FloRacing",
+   "kind": "recent",
+   "date": "2026-12-04T06:31:16Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/ScQGuxpYROQ/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "J_tRh4EMwLU",
+   "title": "David Reynolds may have a career in stand-up comedy after racing 🤣#RepcoSC #Supercars",
+   "channel": "Supercars",
+   "kind": "recent",
+   "date": "2026-12-04T06:30:19Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/J_tRh4EMwLU/mqdefault.jpg",
    "trusted": true,
    "embed": true
   },
@@ -375,18 +375,6 @@ window.DG_RACING_AUTO = {
    "date": "2026-12-02T22:06:39Z",
    "viewers": null,
    "thumb": "https://i.ytimg.com/vi/1DEas9iTtjY/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "5DDYzuv-2bs",
-   "title": "👀 The first car of the year is on track at the Eibach Gateway Dirt Nationals!",
-   "channel": "FloRacing",
-   "kind": "recent",
-   "date": "2026-12-02T22:05:47Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/5DDYzuv-2bs/mqdefault.jpg",
    "trusted": true,
    "embed": true
   },
