@@ -1,6 +1,6 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-04T04:00+00:00",
+ "updated": "2026-12-04T04:30+00:00",
  "slots": [
   {
    "type": "video",
@@ -9,8 +9,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "24",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=99c",
+   "viewers": "17",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=9a2",
    "trusted": true,
    "embed": true
   },
@@ -21,20 +21,20 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "413",
+   "viewers": "323",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
   },
   {
    "type": "video",
-   "id": "rM9r_N3SP-4",
-   "title": "Thursday Night Late Models | Eibach Gateway Dirt Nationals 12/3/26 | Highlights",
+   "id": "hvM0NBEPweI",
+   "title": "Thursday Modified Feature | Eibach Gateway Dirt Nationals 12/3/26 | Highlights",
    "channel": "FloRacing",
    "kind": "recent",
-   "date": "2026-12-04T03:20:49Z",
+   "date": "2026-12-04T04:03:34Z",
    "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/rM9r_N3SP-4/mqdefault.jpg",
+   "thumb": "https://i.ytimg.com/vi/hvM0NBEPweI/mqdefault.jpg",
    "trusted": true,
    "embed": true
   }
@@ -47,8 +47,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "24",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=99c",
+   "viewers": "17",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=9a2",
    "trusted": true,
    "embed": true
   },
@@ -85,8 +85,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "24",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=99c",
+   "viewers": "17",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=9a2",
    "trusted": true,
    "embed": true
   },
@@ -121,8 +121,20 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "413",
+   "viewers": "323",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "hvM0NBEPweI",
+   "title": "Thursday Modified Feature | Eibach Gateway Dirt Nationals 12/3/26 | Highlights",
+   "channel": "FloRacing",
+   "kind": "recent",
+   "date": "2026-12-04T04:03:34Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/hvM0NBEPweI/mqdefault.jpg",
    "trusted": true,
    "embed": true
   },
@@ -158,7 +170,7 @@ window.DG_RACING_AUTO = {
    "kind": "recent",
    "date": "2026-12-03T19:59:24Z",
    "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/nwKQc9eLdII/mqdefault.jpg?v=6b0ddaf1",
+   "thumb": "https://i.ytimg.com/vi/nwKQc9eLdII/mqdefault.jpg",
    "trusted": true,
    "embed": true
   },
@@ -401,18 +413,6 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/eI7gaOu2Kic/mqdefault.jpg",
    "trusted": true,
    "embed": false
-  },
-  {
-   "type": "video",
-   "id": "TU1ebLaZrsQ",
-   "title": "LIVE: Eibach Gateway Dirt Nationals Hauler Parking",
-   "channel": "FloRacing",
-   "kind": "recent",
-   "date": "2026-12-02T15:49:41Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/TU1ebLaZrsQ/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
   },
   {
    "type": "video",
