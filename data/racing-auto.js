@@ -1,6 +1,6 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-04T17:00+00:00",
+ "updated": "2026-12-04T17:30+00:00",
  "slots": [
   {
    "type": "video",
@@ -9,7 +9,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "live",
    "date": "2026-12-04T15:11:07Z",
-   "viewers": "2987",
+   "viewers": "2978",
    "thumb": "https://i.ytimg.com/vi/CmTHxp2kO6Q/mqdefault.jpg?v=6b0dde47",
    "trusted": true,
    "embed": true
@@ -21,8 +21,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "32",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=a38",
+   "viewers": "42",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=a3e",
    "trusted": true,
    "embed": true
   },
@@ -47,7 +47,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "live",
    "date": "2026-12-04T15:11:07Z",
-   "viewers": "2987",
+   "viewers": "2978",
    "thumb": "https://i.ytimg.com/vi/CmTHxp2kO6Q/mqdefault.jpg?v=6b0dde47",
    "trusted": true,
    "embed": true
@@ -59,8 +59,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "32",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=a38",
+   "viewers": "42",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=a3e",
    "trusted": true,
    "embed": true
   },
@@ -85,7 +85,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "live",
    "date": "2026-12-04T15:11:07Z",
-   "viewers": "2987",
+   "viewers": "2978",
    "thumb": "https://i.ytimg.com/vi/CmTHxp2kO6Q/mqdefault.jpg?v=6b0dde47",
    "trusted": true,
    "embed": true
@@ -97,8 +97,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "32",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=a38",
+   "viewers": "42",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=a3e",
    "trusted": true,
    "embed": true
   },
@@ -145,8 +145,32 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "150",
+   "viewers": "159",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "hhaY9jBFkWI",
+   "title": "The BIGGEST Technical Updates Of The 2026 Season! | F1 TV Tech Talk",
+   "channel": "FORMULA 1",
+   "kind": "recent",
+   "date": "2026-12-04T17:15:31Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/hhaY9jBFkWI/mqdefault.jpg",
+   "trusted": true,
+   "embed": false
+  },
+  {
+   "type": "video",
+   "id": "YfaIluepVEs",
+   "title": "Best Overtakes of the Season | FIA WEC",
+   "channel": "FIA World Endurance Championship",
+   "kind": "recent",
+   "date": "2026-12-04T17:00:37Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/YfaIluepVEs/mqdefault.jpg",
    "trusted": true,
    "embed": true
   },
@@ -464,18 +488,6 @@ window.DG_RACING_AUTO = {
   },
   {
    "type": "video",
-   "id": "pb4QXDMpqU8",
-   "title": "Chasing The Dream | 2026 Qatar Grand Prix | F2 Behind The Scenes",
-   "channel": "FORMULA 1",
-   "kind": "recent",
-   "date": "2026-12-02T19:00:35Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/pb4QXDMpqU8/mqdefault.jpg",
-   "trusted": true,
-   "embed": false
-  },
-  {
-   "type": "video",
    "id": "Ho6sXjjO-lA",
    "title": "Aprilia Make History Again: 2026 MotoGP Constructors' Champions 🏆 | 2026 Valencia GP",
    "channel": "MotoGP",
@@ -543,18 +555,6 @@ window.DG_RACING_AUTO = {
    "date": "2026-12-01T23:03:37Z",
    "viewers": null,
    "thumb": "https://i.ytimg.com/vi/73xRNpTfX58/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "tghzBsgN3JE",
-   "title": "Richard Gadson letting it eat! ⚫️🟠 #NHRA",
-   "channel": "NHRA",
-   "kind": "recent",
-   "date": "2026-12-01T19:00:21Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/tghzBsgN3JE/mqdefault.jpg",
    "trusted": true,
    "embed": true
   }
