@@ -1,6 +1,6 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-04T01:01+00:00",
+ "updated": "2026-12-04T01:09+00:00",
  "slots": [
   {
    "type": "video",
@@ -9,7 +9,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "live",
    "date": "2026-12-03T19:59:24Z",
-   "viewers": "19858",
+   "viewers": "20398",
    "thumb": "https://i.ytimg.com/vi/nwKQc9eLdII/mqdefault.jpg?v=6b0ddaf1",
    "trusted": true,
    "embed": true
@@ -22,7 +22,7 @@ window.DG_RACING_AUTO = {
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
    "viewers": "21",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=978",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=979",
    "trusted": true,
    "embed": true
   },
@@ -33,7 +33,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "831",
+   "viewers": "901",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
@@ -47,7 +47,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "live",
    "date": "2026-12-03T19:59:24Z",
-   "viewers": "19858",
+   "viewers": "20398",
    "thumb": "https://i.ytimg.com/vi/nwKQc9eLdII/mqdefault.jpg?v=6b0ddaf1",
    "trusted": true,
    "embed": true
@@ -60,7 +60,7 @@ window.DG_RACING_AUTO = {
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
    "viewers": "21",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=978",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=979",
    "trusted": true,
    "embed": true
   },
@@ -71,8 +71,8 @@ window.DG_RACING_AUTO = {
    "channel": "RPM Live Podcast",
    "kind": "live",
    "date": "2026-12-04T00:12:26Z",
-   "viewers": "20",
-   "thumb": "https://i.ytimg.com/vi/vdoy6Yd3Raw/mqdefault.jpg?v=a",
+   "viewers": "17",
+   "thumb": "https://i.ytimg.com/vi/vdoy6Yd3Raw/mqdefault.jpg?v=b",
    "trusted": false,
    "embed": true
   },
@@ -83,7 +83,7 @@ window.DG_RACING_AUTO = {
    "channel": "Brennan Frederick",
    "kind": "live",
    "date": "2026-12-03T23:58:14Z",
-   "viewers": "8",
+   "viewers": "7",
    "thumb": "https://i.ytimg.com/vi/_0nek3BS_XM/mqdefault.jpg?v=6b120206",
    "trusted": false,
    "embed": true
@@ -121,7 +121,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "live",
    "date": "2026-12-03T19:59:24Z",
-   "viewers": "19858",
+   "viewers": "20398",
    "thumb": "https://i.ytimg.com/vi/nwKQc9eLdII/mqdefault.jpg?v=6b0ddaf1",
    "trusted": true,
    "embed": true
@@ -134,7 +134,7 @@ window.DG_RACING_AUTO = {
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
    "viewers": "21",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=978",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=979",
    "trusted": true,
    "embed": true
   },
@@ -145,8 +145,8 @@ window.DG_RACING_AUTO = {
    "channel": "RPM Live Podcast",
    "kind": "live",
    "date": "2026-12-04T00:12:26Z",
-   "viewers": "20",
-   "thumb": "https://i.ytimg.com/vi/vdoy6Yd3Raw/mqdefault.jpg?v=a",
+   "viewers": "17",
+   "thumb": "https://i.ytimg.com/vi/vdoy6Yd3Raw/mqdefault.jpg?v=b",
    "trusted": false,
    "embed": true
   },
@@ -157,7 +157,7 @@ window.DG_RACING_AUTO = {
    "channel": "Brennan Frederick",
    "kind": "live",
    "date": "2026-12-03T23:58:14Z",
-   "viewers": "8",
+   "viewers": "7",
    "thumb": "https://i.ytimg.com/vi/_0nek3BS_XM/mqdefault.jpg?v=6b120206",
    "trusted": false,
    "embed": true
@@ -193,7 +193,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "831",
+   "viewers": "901",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
