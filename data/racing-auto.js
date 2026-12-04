@@ -1,6 +1,6 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-04T23:00+00:00",
+ "updated": "2026-12-04T23:19+00:00",
  "slots": [
   {
    "type": "video",
@@ -9,7 +9,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "live",
    "date": "2026-12-04T20:02:23Z",
-   "viewers": "14824",
+   "viewers": "16341",
    "thumb": "https://i.ytimg.com/vi/89EKyYE-_ks/mqdefault.jpg?v=6b0ddbb0",
    "trusted": true,
    "embed": true
@@ -21,20 +21,20 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "live",
    "date": "2026-12-04T15:11:07Z",
-   "viewers": "3723",
+   "viewers": "3527",
    "thumb": "https://i.ytimg.com/vi/CmTHxp2kO6Q/mqdefault.jpg?v=6b0dde47",
    "trusted": true,
    "embed": true
   },
   {
    "type": "video",
-   "id": "25Em9UUJhDk",
-   "title": "LIVE PREVIEW: Snowball Derby at Five Flags Speedway - Friday",
-   "channel": "FloRacing",
+   "id": "1vaOnc8XbQU",
+   "title": "More Than Machine Seasons 1 and 2",
+   "channel": "FIA World Rally Championship",
    "kind": "live",
-   "date": "2026-12-04T18:10:18Z",
-   "viewers": "1248",
-   "thumb": "https://i.ytimg.com/vi/25Em9UUJhDk/mqdefault.jpg?v=6b0ddc60",
+   "date": "2026-11-25T15:56:55Z",
+   "viewers": "17",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=a83",
    "trusted": true,
    "embed": true
   }
@@ -47,7 +47,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "live",
    "date": "2026-12-04T20:02:23Z",
-   "viewers": "14824",
+   "viewers": "16341",
    "thumb": "https://i.ytimg.com/vi/89EKyYE-_ks/mqdefault.jpg?v=6b0ddbb0",
    "trusted": true,
    "embed": true
@@ -59,20 +59,8 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "live",
    "date": "2026-12-04T15:11:07Z",
-   "viewers": "3723",
+   "viewers": "3527",
    "thumb": "https://i.ytimg.com/vi/CmTHxp2kO6Q/mqdefault.jpg?v=6b0dde47",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "25Em9UUJhDk",
-   "title": "LIVE PREVIEW: Snowball Derby at Five Flags Speedway - Friday",
-   "channel": "FloRacing",
-   "kind": "live",
-   "date": "2026-12-04T18:10:18Z",
-   "viewers": "1248",
-   "thumb": "https://i.ytimg.com/vi/25Em9UUJhDk/mqdefault.jpg?v=6b0ddc60",
    "trusted": true,
    "embed": true
   },
@@ -83,8 +71,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "20",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=a80",
+   "viewers": "17",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=a83",
    "trusted": true,
    "embed": true
   },
@@ -109,7 +97,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "live",
    "date": "2026-12-04T20:02:23Z",
-   "viewers": "14824",
+   "viewers": "16341",
    "thumb": "https://i.ytimg.com/vi/89EKyYE-_ks/mqdefault.jpg?v=6b0ddbb0",
    "trusted": true,
    "embed": true
@@ -121,20 +109,8 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "live",
    "date": "2026-12-04T15:11:07Z",
-   "viewers": "3723",
+   "viewers": "3527",
    "thumb": "https://i.ytimg.com/vi/CmTHxp2kO6Q/mqdefault.jpg?v=6b0dde47",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "25Em9UUJhDk",
-   "title": "LIVE PREVIEW: Snowball Derby at Five Flags Speedway - Friday",
-   "channel": "FloRacing",
-   "kind": "live",
-   "date": "2026-12-04T18:10:18Z",
-   "viewers": "1248",
-   "thumb": "https://i.ytimg.com/vi/25Em9UUJhDk/mqdefault.jpg?v=6b0ddc60",
    "trusted": true,
    "embed": true
   },
@@ -145,8 +121,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "20",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=a80",
+   "viewers": "17",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=a83",
    "trusted": true,
    "embed": true
   },
@@ -205,7 +181,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "82",
+   "viewers": "163",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
@@ -579,6 +555,18 @@ window.DG_RACING_AUTO = {
    "date": "2026-12-02T15:14:45Z",
    "viewers": null,
    "thumb": "https://i.ytimg.com/vi/Ho6sXjjO-lA/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "6XMQpnTV56k",
+   "title": "Breaking down #MotoGP’s new era in five key points 👀🏍️",
+   "channel": "MotoGP",
+   "kind": "recent",
+   "date": "2026-12-02T14:00:11Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/6XMQpnTV56k/mqdefault.jpg",
    "trusted": true,
    "embed": true
   }
