@@ -1,6 +1,6 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-04T18:30+00:00",
+ "updated": "2026-12-04T19:00+00:00",
  "slots": [
   {
    "type": "video",
@@ -9,7 +9,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "live",
    "date": "2026-12-04T15:11:07Z",
-   "viewers": "3418",
+   "viewers": "3494",
    "thumb": "https://i.ytimg.com/vi/CmTHxp2kO6Q/mqdefault.jpg?v=6b0dde47",
    "trusted": true,
    "embed": true
@@ -21,7 +21,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "live",
    "date": "2026-12-04T18:10:18Z",
-   "viewers": "382",
+   "viewers": "902",
    "thumb": "https://i.ytimg.com/vi/25Em9UUJhDk/mqdefault.jpg?v=6b0ddc60",
    "trusted": true,
    "embed": true
@@ -33,8 +33,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "29",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=a4a",
+   "viewers": "36",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=a50",
    "trusted": true,
    "embed": true
   }
@@ -47,7 +47,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "live",
    "date": "2026-12-04T15:11:07Z",
-   "viewers": "3418",
+   "viewers": "3494",
    "thumb": "https://i.ytimg.com/vi/CmTHxp2kO6Q/mqdefault.jpg?v=6b0dde47",
    "trusted": true,
    "embed": true
@@ -59,7 +59,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "live",
    "date": "2026-12-04T18:10:18Z",
-   "viewers": "382",
+   "viewers": "902",
    "thumb": "https://i.ytimg.com/vi/25Em9UUJhDk/mqdefault.jpg?v=6b0ddc60",
    "trusted": true,
    "embed": true
@@ -71,8 +71,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "29",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=a4a",
+   "viewers": "36",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=a50",
    "trusted": true,
    "embed": true
   },
@@ -83,8 +83,8 @@ window.DG_RACING_AUTO = {
    "channel": "JaMatrix",
    "kind": "live",
    "date": "2026-12-04T18:28:23Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/YyClHTHIywM/mqdefault.jpg?v=1",
+   "viewers": "1",
+   "thumb": "https://i.ytimg.com/vi/YyClHTHIywM/mqdefault.jpg?v=7",
    "trusted": false,
    "embed": true
   },
@@ -109,7 +109,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "live",
    "date": "2026-12-04T15:11:07Z",
-   "viewers": "3418",
+   "viewers": "3494",
    "thumb": "https://i.ytimg.com/vi/CmTHxp2kO6Q/mqdefault.jpg?v=6b0dde47",
    "trusted": true,
    "embed": true
@@ -121,7 +121,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "live",
    "date": "2026-12-04T18:10:18Z",
-   "viewers": "382",
+   "viewers": "902",
    "thumb": "https://i.ytimg.com/vi/25Em9UUJhDk/mqdefault.jpg?v=6b0ddc60",
    "trusted": true,
    "embed": true
@@ -133,8 +133,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "29",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=a4a",
+   "viewers": "36",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=a50",
    "trusted": true,
    "embed": true
   },
@@ -145,8 +145,8 @@ window.DG_RACING_AUTO = {
    "channel": "JaMatrix",
    "kind": "live",
    "date": "2026-12-04T18:28:23Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/YyClHTHIywM/mqdefault.jpg?v=1",
+   "viewers": "1",
+   "thumb": "https://i.ytimg.com/vi/YyClHTHIywM/mqdefault.jpg?v=7",
    "trusted": false,
    "embed": true
   },
@@ -193,8 +193,20 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "154",
+   "viewers": "168",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "ofOqFpP9QPA",
+   "title": "One Lap, One Beer: Jason Feger at the 2026 Eibach Gateway Dirt Nationals",
+   "channel": "FloRacing",
+   "kind": "recent",
+   "date": "2026-12-04T19:00:29Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/ofOqFpP9QPA/mqdefault.jpg",
    "trusted": true,
    "embed": true
   },
@@ -363,18 +375,6 @@ window.DG_RACING_AUTO = {
    "date": "2026-12-03T19:59:24Z",
    "viewers": null,
    "thumb": "https://i.ytimg.com/vi/nwKQc9eLdII/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "6oFbKeAEjTc",
-   "title": "Brian Shirley explains what went into bringing his Dale Earnhardt tribute car to #GatewayDirt 🔥",
-   "channel": "FloRacing",
-   "kind": "recent",
-   "date": "2026-12-03T19:47:15Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/6oFbKeAEjTc/mqdefault.jpg",
    "trusted": true,
    "embed": true
   },
