@@ -1,19 +1,7 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-04T03:30+00:00",
+ "updated": "2026-12-04T04:00+00:00",
  "slots": [
-  {
-   "type": "video",
-   "id": "nwKQc9eLdII",
-   "title": "LIVE FULL RACE: Eibach Gateway Dirt Nationals - Thursday",
-   "channel": "FloRacing",
-   "kind": "live",
-   "date": "2026-12-03T19:59:24Z",
-   "viewers": "15330",
-   "thumb": "https://i.ytimg.com/vi/nwKQc9eLdII/mqdefault.jpg?v=6b0ddaf1",
-   "trusted": true,
-   "embed": true
-  },
   {
    "type": "video",
    "id": "1vaOnc8XbQU",
@@ -21,8 +9,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "25",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=996",
+   "viewers": "24",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=99c",
    "trusted": true,
    "embed": true
   },
@@ -33,8 +21,20 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "966",
+   "viewers": "413",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "rM9r_N3SP-4",
+   "title": "Thursday Night Late Models | Eibach Gateway Dirt Nationals 12/3/26 | Highlights",
+   "channel": "FloRacing",
+   "kind": "recent",
+   "date": "2026-12-04T03:20:49Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/rM9r_N3SP-4/mqdefault.jpg",
    "trusted": true,
    "embed": true
   }
@@ -42,25 +42,13 @@ window.DG_RACING_AUTO = {
  "live": [
   {
    "type": "video",
-   "id": "nwKQc9eLdII",
-   "title": "LIVE FULL RACE: Eibach Gateway Dirt Nationals - Thursday",
-   "channel": "FloRacing",
-   "kind": "live",
-   "date": "2026-12-03T19:59:24Z",
-   "viewers": "15330",
-   "thumb": "https://i.ytimg.com/vi/nwKQc9eLdII/mqdefault.jpg?v=6b0ddaf1",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
    "id": "1vaOnc8XbQU",
    "title": "More Than Machine Seasons 1 and 2",
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "25",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=996",
+   "viewers": "24",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=99c",
    "trusted": true,
    "embed": true
   },
@@ -92,25 +80,13 @@ window.DG_RACING_AUTO = {
  "found": [
   {
    "type": "video",
-   "id": "nwKQc9eLdII",
-   "title": "LIVE FULL RACE: Eibach Gateway Dirt Nationals - Thursday",
-   "channel": "FloRacing",
-   "kind": "live",
-   "date": "2026-12-03T19:59:24Z",
-   "viewers": "15330",
-   "thumb": "https://i.ytimg.com/vi/nwKQc9eLdII/mqdefault.jpg?v=6b0ddaf1",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
    "id": "1vaOnc8XbQU",
    "title": "More Than Machine Seasons 1 and 2",
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "25",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=996",
+   "viewers": "24",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=99c",
    "trusted": true,
    "embed": true
   },
@@ -145,8 +121,20 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "966",
+   "viewers": "413",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "rM9r_N3SP-4",
+   "title": "Thursday Night Late Models | Eibach Gateway Dirt Nationals 12/3/26 | Highlights",
+   "channel": "FloRacing",
+   "kind": "recent",
+   "date": "2026-12-04T03:20:49Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/rM9r_N3SP-4/mqdefault.jpg",
    "trusted": true,
    "embed": true
   },
@@ -159,6 +147,18 @@ window.DG_RACING_AUTO = {
    "date": "2026-12-03T21:04:53Z",
    "viewers": null,
    "thumb": "https://i.ytimg.com/vi/-oJ8VGMh8Zw/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "nwKQc9eLdII",
+   "title": "LIVE FULL RACE: Eibach Gateway Dirt Nationals - Thursday",
+   "channel": "FloRacing",
+   "kind": "recent",
+   "date": "2026-12-03T19:59:24Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/nwKQc9eLdII/mqdefault.jpg?v=6b0ddaf1",
    "trusted": true,
    "embed": true
   },
@@ -555,18 +555,6 @@ window.DG_RACING_AUTO = {
    "date": "2026-12-01T15:00:25Z",
    "viewers": null,
    "thumb": "https://i.ytimg.com/vi/r45IsUrd2-k/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "-G2xmCCOWzQ",
-   "title": "Brodie Kostecki wins prestigious Jim Richards Award | 2026 Repco Supercars Championship",
-   "channel": "Supercars",
-   "kind": "recent",
-   "date": "2026-12-01T09:00:34Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/-G2xmCCOWzQ/mqdefault.jpg",
    "trusted": true,
    "embed": true
   }
