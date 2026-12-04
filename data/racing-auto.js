@@ -1,7 +1,19 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-04T15:00+00:00",
+ "updated": "2026-12-04T15:30+00:00",
  "slots": [
+  {
+   "type": "video",
+   "id": "CmTHxp2kO6Q",
+   "title": "LIVE FULL SHOW: Snowbird Outlaw Nationals at Bradenton Motorsports Park - Friday",
+   "channel": "FloRacing",
+   "kind": "live",
+   "date": "2026-12-04T15:11:07Z",
+   "viewers": "565",
+   "thumb": "https://i.ytimg.com/vi/CmTHxp2kO6Q/mqdefault.jpg?v=6b0dde47",
+   "trusted": true,
+   "embed": true
+  },
   {
    "type": "video",
    "id": "1vaOnc8XbQU",
@@ -9,8 +21,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "31",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=a20",
+   "viewers": "34",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=a26",
    "trusted": true,
    "embed": true
   },
@@ -25,21 +37,21 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/uXiu77nT7ZY/mqdefault.jpg",
    "trusted": true,
    "embed": true
-  },
-  {
-   "type": "video",
-   "id": "zhutxXaG1Io",
-   "title": "Full Race | 24 Hours of Le Mans 2016 | FIA WEC",
-   "channel": "FIA World Endurance Championship",
-   "kind": "upcoming",
-   "date": "2026-12-05T17:00:00Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/zhutxXaG1Io/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
   }
  ],
  "live": [
+  {
+   "type": "video",
+   "id": "CmTHxp2kO6Q",
+   "title": "LIVE FULL SHOW: Snowbird Outlaw Nationals at Bradenton Motorsports Park - Friday",
+   "channel": "FloRacing",
+   "kind": "live",
+   "date": "2026-12-04T15:11:07Z",
+   "viewers": "565",
+   "thumb": "https://i.ytimg.com/vi/CmTHxp2kO6Q/mqdefault.jpg?v=6b0dde47",
+   "trusted": true,
+   "embed": true
+  },
   {
    "type": "video",
    "id": "1vaOnc8XbQU",
@@ -47,8 +59,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "31",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=a20",
+   "viewers": "34",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=a26",
    "trusted": true,
    "embed": true
   },
@@ -59,7 +71,7 @@ window.DG_RACING_AUTO = {
    "channel": "Mopar Bro",
    "kind": "live",
    "date": "2026-11-15T23:36:50Z",
-   "viewers": null,
+   "viewers": "1",
    "thumb": "https://i.ytimg.com/vi/eesYd1DlpvE/mqdefault.jpg?v=6afa41bc",
    "trusted": false,
    "embed": true
@@ -68,13 +80,25 @@ window.DG_RACING_AUTO = {
  "found": [
   {
    "type": "video",
+   "id": "CmTHxp2kO6Q",
+   "title": "LIVE FULL SHOW: Snowbird Outlaw Nationals at Bradenton Motorsports Park - Friday",
+   "channel": "FloRacing",
+   "kind": "live",
+   "date": "2026-12-04T15:11:07Z",
+   "viewers": "565",
+   "thumb": "https://i.ytimg.com/vi/CmTHxp2kO6Q/mqdefault.jpg?v=6b0dde47",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
    "id": "1vaOnc8XbQU",
    "title": "More Than Machine Seasons 1 and 2",
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "31",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=a20",
+   "viewers": "34",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=a26",
    "trusted": true,
    "embed": true
   },
@@ -85,7 +109,7 @@ window.DG_RACING_AUTO = {
    "channel": "Mopar Bro",
    "kind": "live",
    "date": "2026-11-15T23:36:50Z",
-   "viewers": null,
+   "viewers": "1",
    "thumb": "https://i.ytimg.com/vi/eesYd1DlpvE/mqdefault.jpg?v=6afa41bc",
    "trusted": false,
    "embed": true
@@ -121,8 +145,32 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "84",
+   "viewers": "156",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "8uRld8sRagY",
+   "title": "FP2 Highlights | 2026 Abu Dhabi Grand Prix",
+   "channel": "FORMULA 1",
+   "kind": "recent",
+   "date": "2026-12-04T15:26:49Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/8uRld8sRagY/mqdefault.jpg",
+   "trusted": true,
+   "embed": false
+  },
+  {
+   "type": "video",
+   "id": "lH26N9WOJYE",
+   "title": "Maro Engel sends it on Ricardo Feller! 🚀 #DTM #racing #shorts",
+   "channel": "DTM",
+   "kind": "recent",
+   "date": "2026-12-04T15:00:00Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/lH26N9WOJYE/mqdefault.jpg",
    "trusted": true,
    "embed": true
   },
@@ -392,18 +440,6 @@ window.DG_RACING_AUTO = {
   },
   {
    "type": "video",
-   "id": "1DEas9iTtjY",
-   "title": "LIVE: Eibach Gateway Dirt Nationals Kickoff Show",
-   "channel": "FloRacing",
-   "kind": "recent",
-   "date": "2026-12-02T22:06:39Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/1DEas9iTtjY/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
    "id": "d8bZVUwqBIo",
    "title": "cooper flagg, welcome to nascar",
    "channel": "NASCAR",
@@ -519,30 +555,6 @@ window.DG_RACING_AUTO = {
    "date": "2026-12-01T19:00:21Z",
    "viewers": null,
    "thumb": "https://i.ytimg.com/vi/tghzBsgN3JE/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "0vKCpiQsEmc",
-   "title": "Ford GT BURSTS Into Flames During Pit Stop! | 6 Hours of Nürburgring 2016 | FIA WEC",
-   "channel": "FIA World Endurance Championship",
-   "kind": "recent",
-   "date": "2026-12-01T17:00:40Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/0vKCpiQsEmc/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "XXykSInZ6Pg",
-   "title": "Speed never lies! 💨 #NHRA",
-   "channel": "NHRA",
-   "kind": "recent",
-   "date": "2026-12-01T17:00:38Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/XXykSInZ6Pg/mqdefault.jpg",
    "trusted": true,
    "embed": true
   }
