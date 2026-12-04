@@ -1,6 +1,6 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-03T23:30+00:00",
+ "updated": "2026-12-04T00:00+00:00",
  "slots": [
   {
    "type": "video",
@@ -9,7 +9,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "live",
    "date": "2026-12-03T19:59:24Z",
-   "viewers": "16181",
+   "viewers": "18522",
    "thumb": "https://i.ytimg.com/vi/nwKQc9eLdII/mqdefault.jpg?v=6b0ddaf1",
    "trusted": true,
    "embed": true
@@ -21,8 +21,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "22",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=965",
+   "viewers": "20",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=96b",
    "trusted": true,
    "embed": true
   },
@@ -33,7 +33,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "486",
+   "viewers": "610",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
@@ -47,7 +47,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "live",
    "date": "2026-12-03T19:59:24Z",
-   "viewers": "16181",
+   "viewers": "18522",
    "thumb": "https://i.ytimg.com/vi/nwKQc9eLdII/mqdefault.jpg?v=6b0ddaf1",
    "trusted": true,
    "embed": true
@@ -59,9 +59,33 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "22",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=965",
+   "viewers": "20",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=96b",
    "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "hMYouNbN2vU",
+   "title": "Gran Turismio 7 Drag Racing 4k",
+   "channel": "Drew",
+   "kind": "live",
+   "date": "2026-12-03T23:31:42Z",
+   "viewers": "2",
+   "thumb": "https://i.ytimg.com/vi/hMYouNbN2vU/mqdefault.jpg?v=6",
+   "trusted": false,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "_0nek3BS_XM",
+   "title": "LIVE! Slot Car Drag Racing",
+   "channel": "Brennan Frederick",
+   "kind": "live",
+   "date": "2026-12-03T23:58:14Z",
+   "viewers": "1",
+   "thumb": "https://i.ytimg.com/vi/_0nek3BS_XM/mqdefault.jpg?v=6b120206",
+   "trusted": false,
    "embed": true
   },
   {
@@ -97,7 +121,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "live",
    "date": "2026-12-03T19:59:24Z",
-   "viewers": "16181",
+   "viewers": "18522",
    "thumb": "https://i.ytimg.com/vi/nwKQc9eLdII/mqdefault.jpg?v=6b0ddaf1",
    "trusted": true,
    "embed": true
@@ -109,9 +133,33 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "22",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=965",
+   "viewers": "20",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=96b",
    "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "hMYouNbN2vU",
+   "title": "Gran Turismio 7 Drag Racing 4k",
+   "channel": "Drew",
+   "kind": "live",
+   "date": "2026-12-03T23:31:42Z",
+   "viewers": "2",
+   "thumb": "https://i.ytimg.com/vi/hMYouNbN2vU/mqdefault.jpg?v=6",
+   "trusted": false,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "_0nek3BS_XM",
+   "title": "LIVE! Slot Car Drag Racing",
+   "channel": "Brennan Frederick",
+   "kind": "live",
+   "date": "2026-12-03T23:58:14Z",
+   "viewers": "1",
+   "thumb": "https://i.ytimg.com/vi/_0nek3BS_XM/mqdefault.jpg?v=6b120206",
+   "trusted": false,
    "embed": true
   },
   {
@@ -145,7 +193,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "486",
+   "viewers": "610",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
@@ -543,30 +591,6 @@ window.DG_RACING_AUTO = {
    "date": "2026-12-01T17:00:38Z",
    "viewers": null,
    "thumb": "https://i.ytimg.com/vi/XXykSInZ6Pg/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "r45IsUrd2-k",
-   "title": "DTM 2022 Round 2: DEKRA Lausitzring | Official International Highlights",
-   "channel": "DTM",
-   "kind": "recent",
-   "date": "2026-12-01T15:00:25Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/r45IsUrd2-k/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "-G2xmCCOWzQ",
-   "title": "Brodie Kostecki wins prestigious Jim Richards Award | 2026 Repco Supercars Championship",
-   "channel": "Supercars",
-   "kind": "recent",
-   "date": "2026-12-01T09:00:34Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/-G2xmCCOWzQ/mqdefault.jpg",
    "trusted": true,
    "embed": true
   }
