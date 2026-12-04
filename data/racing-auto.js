@@ -1,6 +1,6 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-04T21:30+00:00",
+ "updated": "2026-12-04T22:00+00:00",
  "slots": [
   {
    "type": "video",
@@ -9,7 +9,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "live",
    "date": "2026-12-04T20:02:23Z",
-   "viewers": "10230",
+   "viewers": "13058",
    "thumb": "https://i.ytimg.com/vi/89EKyYE-_ks/mqdefault.jpg?v=6b0ddbb0",
    "trusted": true,
    "embed": true
@@ -21,7 +21,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "live",
    "date": "2026-12-04T15:11:07Z",
-   "viewers": "4664",
+   "viewers": "4790",
    "thumb": "https://i.ytimg.com/vi/CmTHxp2kO6Q/mqdefault.jpg?v=6b0dde47",
    "trusted": true,
    "embed": true
@@ -33,7 +33,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "live",
    "date": "2026-12-04T18:10:18Z",
-   "viewers": "780",
+   "viewers": "863",
    "thumb": "https://i.ytimg.com/vi/25Em9UUJhDk/mqdefault.jpg?v=6b0ddc60",
    "trusted": true,
    "embed": true
@@ -47,7 +47,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "live",
    "date": "2026-12-04T20:02:23Z",
-   "viewers": "10230",
+   "viewers": "13058",
    "thumb": "https://i.ytimg.com/vi/89EKyYE-_ks/mqdefault.jpg?v=6b0ddbb0",
    "trusted": true,
    "embed": true
@@ -59,7 +59,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "live",
    "date": "2026-12-04T15:11:07Z",
-   "viewers": "4664",
+   "viewers": "4790",
    "thumb": "https://i.ytimg.com/vi/CmTHxp2kO6Q/mqdefault.jpg?v=6b0dde47",
    "trusted": true,
    "embed": true
@@ -71,7 +71,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "live",
    "date": "2026-12-04T18:10:18Z",
-   "viewers": "780",
+   "viewers": "863",
    "thumb": "https://i.ytimg.com/vi/25Em9UUJhDk/mqdefault.jpg?v=6b0ddc60",
    "trusted": true,
    "embed": true
@@ -83,8 +83,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "35",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=a6e",
+   "viewers": "28",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=a74",
    "trusted": true,
    "embed": true
   },
@@ -109,7 +109,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "live",
    "date": "2026-12-04T20:02:23Z",
-   "viewers": "10230",
+   "viewers": "13058",
    "thumb": "https://i.ytimg.com/vi/89EKyYE-_ks/mqdefault.jpg?v=6b0ddbb0",
    "trusted": true,
    "embed": true
@@ -121,7 +121,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "live",
    "date": "2026-12-04T15:11:07Z",
-   "viewers": "4664",
+   "viewers": "4790",
    "thumb": "https://i.ytimg.com/vi/CmTHxp2kO6Q/mqdefault.jpg?v=6b0dde47",
    "trusted": true,
    "embed": true
@@ -133,7 +133,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "live",
    "date": "2026-12-04T18:10:18Z",
-   "viewers": "780",
+   "viewers": "863",
    "thumb": "https://i.ytimg.com/vi/25Em9UUJhDk/mqdefault.jpg?v=6b0ddc60",
    "trusted": true,
    "embed": true
@@ -145,8 +145,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "35",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=a6e",
+   "viewers": "28",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=a74",
    "trusted": true,
    "embed": true
   },
@@ -160,6 +160,18 @@ window.DG_RACING_AUTO = {
    "viewers": null,
    "thumb": "https://i.ytimg.com/vi/eesYd1DlpvE/mqdefault.jpg?v=6afa41bc",
    "trusted": false,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "E5c61ldTaCE",
+   "title": "WRC More Than Machine S3 E1: The Fog of War | Rallye Monte-Carlo",
+   "channel": "FIA World Rally Championship",
+   "kind": "upcoming",
+   "date": "2026-12-06T10:00:00Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/E5c61ldTaCE/mqdefault.jpg",
+   "trusted": true,
    "embed": true
   },
   {
@@ -193,8 +205,20 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "51",
+   "viewers": "69",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "Dw6Q0iWhjms",
+   "title": "Tyler Erb is hoping his new dad strength and senses help him tackle Friday night at #GatewayDirt",
+   "channel": "FloRacing",
+   "kind": "recent",
+   "date": "2026-12-04T21:30:24Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/Dw6Q0iWhjms/mqdefault.jpg",
    "trusted": true,
    "embed": true
   },
@@ -363,18 +387,6 @@ window.DG_RACING_AUTO = {
    "date": "2026-12-04T06:30:19Z",
    "viewers": null,
    "thumb": "https://i.ytimg.com/vi/J_tRh4EMwLU/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "hvM0NBEPweI",
-   "title": "Thursday Modified Feature | Eibach Gateway Dirt Nationals 12/3/26 | Highlights",
-   "channel": "FloRacing",
-   "kind": "recent",
-   "date": "2026-12-04T04:03:34Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/hvM0NBEPweI/mqdefault.jpg",
    "trusted": true,
    "embed": true
   },
@@ -567,18 +579,6 @@ window.DG_RACING_AUTO = {
    "date": "2026-12-02T15:14:45Z",
    "viewers": null,
    "thumb": "https://i.ytimg.com/vi/Ho6sXjjO-lA/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "6XMQpnTV56k",
-   "title": "Breaking down #MotoGP’s new era in five key points 👀🏍️",
-   "channel": "MotoGP",
-   "kind": "recent",
-   "date": "2026-12-02T14:00:11Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/6XMQpnTV56k/mqdefault.jpg",
    "trusted": true,
    "embed": true
   }
