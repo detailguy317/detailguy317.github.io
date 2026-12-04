@@ -1,6 +1,6 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-04T07:30+00:00",
+ "updated": "2026-12-04T08:00+00:00",
  "slots": [
   {
    "type": "video",
@@ -10,7 +10,7 @@ window.DG_RACING_AUTO = {
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
    "viewers": "24",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=9c5",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=9cb",
    "trusted": true,
    "embed": true
   },
@@ -48,7 +48,7 @@ window.DG_RACING_AUTO = {
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
    "viewers": "24",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=9c5",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=9cb",
    "trusted": true,
    "embed": true
   },
@@ -74,7 +74,7 @@ window.DG_RACING_AUTO = {
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
    "viewers": "24",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=9c5",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=9cb",
    "trusted": true,
    "embed": true
   },
@@ -121,8 +121,20 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "105",
+   "viewers": "85",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "5VN1VymPTW8",
+   "title": "Hear from Bobby Pierce after a big win Thursday at the Eibach #GatewayDirt Nationals 🎤",
+   "channel": "FloRacing",
+   "kind": "recent",
+   "date": "2026-12-04T07:21:44Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/5VN1VymPTW8/mqdefault.jpg",
    "trusted": true,
    "embed": true
   },
@@ -339,18 +351,6 @@ window.DG_RACING_AUTO = {
    "date": "2026-12-03T03:00:00Z",
    "viewers": null,
    "thumb": "https://i.ytimg.com/vi/s3d6UhhmkpI/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "bRpTSOaMu4Y",
-   "title": "LIVE: Snowball Derby Qualifying Draw",
-   "channel": "FloRacing",
-   "kind": "recent",
-   "date": "2026-12-02T23:52:51Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/bRpTSOaMu4Y/mqdefault.jpg",
    "trusted": true,
    "embed": true
   },
