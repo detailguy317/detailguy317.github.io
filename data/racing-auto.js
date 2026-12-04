@@ -1,6 +1,6 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-04T19:30+00:00",
+ "updated": "2026-12-04T20:00+00:00",
  "slots": [
   {
    "type": "video",
@@ -9,7 +9,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "live",
    "date": "2026-12-04T15:11:07Z",
-   "viewers": "3493",
+   "viewers": "3502",
    "thumb": "https://i.ytimg.com/vi/CmTHxp2kO6Q/mqdefault.jpg?v=6b0dde47",
    "trusted": true,
    "embed": true
@@ -21,7 +21,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "live",
    "date": "2026-12-04T18:10:18Z",
-   "viewers": "966",
+   "viewers": "1023",
    "thumb": "https://i.ytimg.com/vi/25Em9UUJhDk/mqdefault.jpg?v=6b0ddc60",
    "trusted": true,
    "embed": true
@@ -33,8 +33,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "34",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=a56",
+   "viewers": "32",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=a5c",
    "trusted": true,
    "embed": true
   }
@@ -47,7 +47,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "live",
    "date": "2026-12-04T15:11:07Z",
-   "viewers": "3493",
+   "viewers": "3502",
    "thumb": "https://i.ytimg.com/vi/CmTHxp2kO6Q/mqdefault.jpg?v=6b0dde47",
    "trusted": true,
    "embed": true
@@ -59,7 +59,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "live",
    "date": "2026-12-04T18:10:18Z",
-   "viewers": "966",
+   "viewers": "1023",
    "thumb": "https://i.ytimg.com/vi/25Em9UUJhDk/mqdefault.jpg?v=6b0ddc60",
    "trusted": true,
    "embed": true
@@ -71,8 +71,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "34",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=a56",
+   "viewers": "32",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=a5c",
    "trusted": true,
    "embed": true
   },
@@ -97,7 +97,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "live",
    "date": "2026-12-04T15:11:07Z",
-   "viewers": "3493",
+   "viewers": "3502",
    "thumb": "https://i.ytimg.com/vi/CmTHxp2kO6Q/mqdefault.jpg?v=6b0dde47",
    "trusted": true,
    "embed": true
@@ -109,7 +109,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "live",
    "date": "2026-12-04T18:10:18Z",
-   "viewers": "966",
+   "viewers": "1023",
    "thumb": "https://i.ytimg.com/vi/25Em9UUJhDk/mqdefault.jpg?v=6b0ddc60",
    "trusted": true,
    "embed": true
@@ -121,8 +121,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "34",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=a56",
+   "viewers": "32",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=a5c",
    "trusted": true,
    "embed": true
   },
@@ -169,8 +169,20 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "153",
+   "viewers": "133",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "ixZgh4yWzq8",
+   "title": "🗣️ Sheppy likes what he saw last night as its his turn to race tonight at #GatewayDirt 😤",
+   "channel": "FloRacing",
+   "kind": "recent",
+   "date": "2026-12-04T19:39:36Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/ixZgh4yWzq8/mqdefault.jpg",
    "trusted": true,
    "embed": true
   },
@@ -555,18 +567,6 @@ window.DG_RACING_AUTO = {
    "date": "2026-12-02T12:00:07Z",
    "viewers": null,
    "thumb": "https://i.ytimg.com/vi/B2bweKYxQbg/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "y8lS1buXntQ",
-   "title": "Broc Feeney claims Drivers' Championship Award | 2026 Repco Supercars Championship",
-   "channel": "Supercars",
-   "kind": "recent",
-   "date": "2026-12-02T06:00:11Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/y8lS1buXntQ/mqdefault.jpg",
    "trusted": true,
    "embed": true
   }
