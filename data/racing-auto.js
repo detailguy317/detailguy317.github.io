@@ -1,6 +1,6 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-05T16:00+00:00",
+ "updated": "2026-12-05T16:30+00:00",
  "slots": [
   {
    "type": "video",
@@ -9,8 +9,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "45",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=b4c",
+   "viewers": "41",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=b53",
    "trusted": true,
    "embed": true
   },
@@ -47,45 +47,9 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "45",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=b4c",
+   "viewers": "41",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=b53",
    "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "juJz-lt-tF4",
-   "title": "Drag Drive Repeat News presented by Summit Racing for 12/5/2026 - PRI 2026 Prep",
-   "channel": "DragDriveRepeat",
-   "kind": "live",
-   "date": "2026-12-05T15:07:15Z",
-   "viewers": "26",
-   "thumb": "https://i.ytimg.com/vi/juJz-lt-tF4/mqdefault.jpg?v=6b1425ca",
-   "trusted": false,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "FmmboxNqIHM",
-   "title": "Drag Drive Repeat News presented by Summit Racing for 12/5/2026 - PRI 2026 Prep",
-   "channel": "815 LSx Swaps",
-   "kind": "live",
-   "date": "2026-12-05T15:07:14Z",
-   "viewers": "3",
-   "thumb": "https://i.ytimg.com/vi/FmmboxNqIHM/mqdefault.jpg?v=6b1425cb",
-   "trusted": false,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "GqiOHIBod6g",
-   "title": "Drag Drive Repeat News presented by Summit Racing for 12/5/2026 - PRI 2026 Prep",
-   "channel": "Narxoleptic Customs",
-   "kind": "live",
-   "date": "2026-12-05T15:07:15Z",
-   "viewers": "1",
-   "thumb": "https://i.ytimg.com/vi/GqiOHIBod6g/mqdefault.jpg?v=6b1425ca",
-   "trusted": false,
    "embed": true
   },
   {
@@ -95,7 +59,7 @@ window.DG_RACING_AUTO = {
    "channel": "Mopar Bro",
    "kind": "live",
    "date": "2026-11-15T23:36:50Z",
-   "viewers": "1",
+   "viewers": null,
    "thumb": "https://i.ytimg.com/vi/eesYd1DlpvE/mqdefault.jpg?v=6afa41bc",
    "trusted": false,
    "embed": true
@@ -109,45 +73,9 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "45",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=b4c",
+   "viewers": "41",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=b53",
    "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "juJz-lt-tF4",
-   "title": "Drag Drive Repeat News presented by Summit Racing for 12/5/2026 - PRI 2026 Prep",
-   "channel": "DragDriveRepeat",
-   "kind": "live",
-   "date": "2026-12-05T15:07:15Z",
-   "viewers": "26",
-   "thumb": "https://i.ytimg.com/vi/juJz-lt-tF4/mqdefault.jpg?v=6b1425ca",
-   "trusted": false,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "FmmboxNqIHM",
-   "title": "Drag Drive Repeat News presented by Summit Racing for 12/5/2026 - PRI 2026 Prep",
-   "channel": "815 LSx Swaps",
-   "kind": "live",
-   "date": "2026-12-05T15:07:14Z",
-   "viewers": "3",
-   "thumb": "https://i.ytimg.com/vi/FmmboxNqIHM/mqdefault.jpg?v=6b1425cb",
-   "trusted": false,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "GqiOHIBod6g",
-   "title": "Drag Drive Repeat News presented by Summit Racing for 12/5/2026 - PRI 2026 Prep",
-   "channel": "Narxoleptic Customs",
-   "kind": "live",
-   "date": "2026-12-05T15:07:15Z",
-   "viewers": "1",
-   "thumb": "https://i.ytimg.com/vi/GqiOHIBod6g/mqdefault.jpg?v=6b1425ca",
-   "trusted": false,
    "embed": true
   },
   {
@@ -157,7 +85,7 @@ window.DG_RACING_AUTO = {
    "channel": "Mopar Bro",
    "kind": "live",
    "date": "2026-11-15T23:36:50Z",
-   "viewers": "1",
+   "viewers": null,
    "thumb": "https://i.ytimg.com/vi/eesYd1DlpvE/mqdefault.jpg?v=6afa41bc",
    "trusted": false,
    "embed": true
@@ -205,7 +133,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "104",
+   "viewers": "129",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
@@ -375,18 +303,6 @@ window.DG_RACING_AUTO = {
    "date": "2026-12-04T21:30:24Z",
    "viewers": null,
    "thumb": "https://i.ytimg.com/vi/Dw6Q0iWhjms/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "Sxt6cYkW0w8",
-   "title": "Carson Hocevar Gives Cleetus McFarland Last-Minute Advice At Eibach Gateway Dirt Nationals",
-   "channel": "FloRacing",
-   "kind": "recent",
-   "date": "2026-12-04T21:15:24Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/Sxt6cYkW0w8/mqdefault.jpg",
    "trusted": true,
    "embed": true
   },
@@ -581,6 +497,54 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/489Fqmb3n30/mqdefault.jpg",
    "trusted": true,
    "embed": true
+  },
+  {
+   "type": "video",
+   "id": "aIct-JakkIk",
+   "title": "The Championship pendulum swung dramatically last weekend 👀 #RepcSC #Supercars",
+   "channel": "Supercars",
+   "kind": "recent",
+   "date": "2026-12-03T07:30:34Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/aIct-JakkIk/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "s3d6UhhmkpI",
+   "title": "牧野任祐に祝福の嵐!! チャンピオンだけが見られる景色  ウイニングラン オンボード映像 STANLEY HRC PRELUDE GT",
+   "channel": "SUPER GT Official Channel",
+   "kind": "recent",
+   "date": "2026-12-03T03:00:00Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/s3d6UhhmkpI/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "F5PBNNSkXVY",
+   "title": "Do NASCAR Drivers REALLY Know Their Competition?",
+   "channel": "NASCAR",
+   "kind": "recent",
+   "date": "2026-12-02T22:09:21Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/F5PBNNSkXVY/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "d8bZVUwqBIo",
+   "title": "cooper flagg, welcome to nascar",
+   "channel": "NASCAR",
+   "kind": "recent",
+   "date": "2026-12-02T22:00:08Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/d8bZVUwqBIo/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
   }
  ],
  "reel": [
@@ -595,7 +559,7 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/ys_o9q_swa8/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 2091826
+   "views": 2096750
   },
   {
    "type": "video",
@@ -608,7 +572,7 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/lgO-lYHe2Oc/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 1647282
+   "views": 1648817
   },
   {
    "type": "video",
@@ -621,7 +585,7 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/AKPTv_wZepY/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 826443
+   "views": 827485
   },
   {
    "type": "video",
@@ -634,7 +598,7 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/9UCklJGdvxc/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 653402
+   "views": 655137
   },
   {
    "type": "video",
@@ -647,7 +611,7 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/LjZesf_XlFg/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 553388
+   "views": 553453
   },
   {
    "type": "video",
@@ -660,7 +624,7 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/s3l5PoEnotA/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 546774
+   "views": 547216
   },
   {
    "type": "video",
@@ -673,7 +637,7 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/7UQZagV0TVk/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 534092
+   "views": 534283
   },
   {
    "type": "video",
@@ -686,7 +650,7 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/uo7kW6MY7IU/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 381393
+   "views": 381429
   },
   {
    "type": "video",
@@ -699,7 +663,7 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/nwKQc9eLdII/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 300361
+   "views": 334048
   },
   {
    "type": "video",
@@ -712,7 +676,7 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/8vuhYERNz6s/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 293027
+   "views": 293110
   },
   {
    "type": "video",
@@ -725,7 +689,7 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/SrjHq0NwtPA/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 132488
+   "views": 132536
   },
   {
    "type": "video",
@@ -738,7 +702,7 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/Kck98BkbNMo/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 117156
+   "views": 117349
   },
   {
    "type": "video",
@@ -751,7 +715,7 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/W7VE6CyayRc/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 70723
+   "views": 70728
   },
   {
    "type": "video",
@@ -764,7 +728,7 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/XQik0crDeSQ/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 64208
+   "views": 64268
   },
   {
    "type": "video",
@@ -777,7 +741,7 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/0LjMyEys340/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 35126
+   "views": 35220
   },
   {
    "type": "video",
@@ -790,7 +754,7 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/wxfBR3cesis/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 1459087
+   "views": 1461420
   },
   {
    "type": "video",
@@ -803,7 +767,7 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/ZWIT-nf0n9A/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 491048
+   "views": 491087
   },
   {
    "type": "video",
@@ -816,7 +780,7 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/31e7EOvEBU4/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 627549
+   "views": 634547
   },
   {
    "type": "video",
@@ -829,7 +793,7 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/9Bw8W_LuGYc/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 443277
+   "views": 443796
   },
   {
    "type": "video",
@@ -842,7 +806,7 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/RZx0wH9tTRc/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 511713
+   "views": 512053
   },
   {
    "type": "video",
@@ -855,7 +819,7 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/WxZo8KzXyXs/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 533560
+   "views": 533646
   },
   {
    "type": "video",
@@ -868,20 +832,20 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/SgNlZa0mgX4/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 227584
+   "views": 227611
   },
   {
    "type": "video",
-   "id": "PK0oY6H_W18",
-   "title": "Dale Earnhardt Jr. Takes on The CARS Tour at Newport Speedway 10/2/26 | Highlights",
+   "id": "jlYQAGHjg3E",
+   "title": "Craziest Race of the Year | Lucas Oil North/South 100 at Florence Speedway 8/8/26 | Highlights",
    "channel": "FloRacing",
    "kind": "reel",
-   "date": "2026-10-03T14:42:51Z",
+   "date": "2026-08-09T04:43:33Z",
    "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/PK0oY6H_W18/mqdefault.jpg",
+   "thumb": "https://i.ytimg.com/vi/jlYQAGHjg3E/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 174200
+   "views": 160155
   },
   {
    "type": "video",
@@ -894,7 +858,7 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/eFf-MlHak6E/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 262726
+   "views": 262992
   },
   {
    "type": "video",
@@ -907,7 +871,7 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/iSJu_6wSELU/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 130656
+   "views": 130876
   },
   {
    "type": "video",
@@ -920,7 +884,7 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/b0hPiakCUHI/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 93684
+   "views": 93931
   },
   {
    "type": "video",
@@ -933,7 +897,7 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/uzA35UfOyxY/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 58276
+   "views": 58284
   },
   {
    "type": "video",
@@ -946,7 +910,7 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/pQUF9vbcZcQ/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 58820
+   "views": 58846
   },
   {
    "type": "video",
@@ -959,7 +923,7 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/-j6neuJiokg/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 34470
+   "views": 34480
   },
   {
    "type": "video",
@@ -972,8 +936,8 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/_LxhNkPpR8o/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 578295
+   "views": 580659
   }
  ],
- "reel_at": "2026-12-04T20:30+00:00"
+ "reel_at": "2026-12-05T16:30+00:00"
 };
