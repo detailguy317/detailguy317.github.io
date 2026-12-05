@@ -1,6 +1,6 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-05T21:00+00:00",
+ "updated": "2026-12-05T21:30+00:00",
  "slots": [
   {
    "type": "video",
@@ -9,7 +9,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "live",
    "date": "2026-12-05T19:59:13Z",
-   "viewers": "5997",
+   "viewers": "10036",
    "thumb": "https://i.ytimg.com/vi/l9HVbdDXbPc/mqdefault.jpg?v=6b0ddbf3",
    "trusted": true,
    "embed": true
@@ -21,7 +21,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "live",
    "date": "2026-12-05T20:21:27Z",
-   "viewers": "1313",
+   "viewers": "1918",
    "thumb": "https://i.ytimg.com/vi/SZDzVWZkOSw/mqdefault.jpg?v=6b0ddccc",
    "trusted": true,
    "embed": true
@@ -33,8 +33,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "31",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=b88",
+   "viewers": "32",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=b8e",
    "trusted": true,
    "embed": true
   }
@@ -47,7 +47,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "live",
    "date": "2026-12-05T19:59:13Z",
-   "viewers": "5997",
+   "viewers": "10036",
    "thumb": "https://i.ytimg.com/vi/l9HVbdDXbPc/mqdefault.jpg?v=6b0ddbf3",
    "trusted": true,
    "embed": true
@@ -59,7 +59,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "live",
    "date": "2026-12-05T20:21:27Z",
-   "viewers": "1313",
+   "viewers": "1918",
    "thumb": "https://i.ytimg.com/vi/SZDzVWZkOSw/mqdefault.jpg?v=6b0ddccc",
    "trusted": true,
    "embed": true
@@ -71,8 +71,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "31",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=b88",
+   "viewers": "32",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=b8e",
    "trusted": true,
    "embed": true
   },
@@ -95,8 +95,8 @@ window.DG_RACING_AUTO = {
    "channel": "876 Streets",
    "kind": "live",
    "date": "2026-12-05T16:44:48Z",
-   "viewers": "1009",
-   "thumb": "https://i.ytimg.com/vi/FipnIbgwqdA/mqdefault.jpg?v=33",
+   "viewers": "1000",
+   "thumb": "https://i.ytimg.com/vi/FipnIbgwqdA/mqdefault.jpg?v=39",
    "trusted": false,
    "embed": true
   },
@@ -107,7 +107,7 @@ window.DG_RACING_AUTO = {
    "channel": "Barry the Bald Eagle",
    "kind": "live",
    "date": "2026-12-05T19:19:13Z",
-   "viewers": "4",
+   "viewers": "5",
    "thumb": "https://i.ytimg.com/vi/w15cfpxeqcE/mqdefault.jpg?v=6b146399",
    "trusted": false,
    "embed": true
@@ -133,7 +133,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "live",
    "date": "2026-12-05T19:59:13Z",
-   "viewers": "5997",
+   "viewers": "10036",
    "thumb": "https://i.ytimg.com/vi/l9HVbdDXbPc/mqdefault.jpg?v=6b0ddbf3",
    "trusted": true,
    "embed": true
@@ -145,7 +145,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "live",
    "date": "2026-12-05T20:21:27Z",
-   "viewers": "1313",
+   "viewers": "1918",
    "thumb": "https://i.ytimg.com/vi/SZDzVWZkOSw/mqdefault.jpg?v=6b0ddccc",
    "trusted": true,
    "embed": true
@@ -157,8 +157,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "31",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=b88",
+   "viewers": "32",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=b8e",
    "trusted": true,
    "embed": true
   },
@@ -181,8 +181,8 @@ window.DG_RACING_AUTO = {
    "channel": "876 Streets",
    "kind": "live",
    "date": "2026-12-05T16:44:48Z",
-   "viewers": "1009",
-   "thumb": "https://i.ytimg.com/vi/FipnIbgwqdA/mqdefault.jpg?v=33",
+   "viewers": "1000",
+   "thumb": "https://i.ytimg.com/vi/FipnIbgwqdA/mqdefault.jpg?v=39",
    "trusted": false,
    "embed": true
   },
@@ -193,7 +193,7 @@ window.DG_RACING_AUTO = {
    "channel": "Barry the Bald Eagle",
    "kind": "live",
    "date": "2026-12-05T19:19:13Z",
-   "viewers": "4",
+   "viewers": "5",
    "thumb": "https://i.ytimg.com/vi/w15cfpxeqcE/mqdefault.jpg?v=6b146399",
    "trusted": false,
    "embed": true
@@ -253,8 +253,20 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "104",
+   "viewers": "107",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "2i3oYXGR4lQ",
+   "title": "It's like racing in the winter 🤣 #GatewayDirt | December 3-5 | Live on FloRacing 📺",
+   "channel": "FloRacing",
+   "kind": "recent",
+   "date": "2026-12-05T21:00:42Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/2i3oYXGR4lQ/mqdefault.jpg",
    "trusted": true,
    "embed": true
   },
@@ -291,18 +303,6 @@ window.DG_RACING_AUTO = {
    "date": "2026-12-05T18:16:41Z",
    "viewers": null,
    "thumb": "https://i.ytimg.com/vi/vv3gCHV6JmM/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "uXiu77nT7ZY",
-   "title": "NAPA Auto Parts NHRA Midwest Nationals Full Broadcast",
-   "channel": "NHRA",
-   "kind": "recent",
-   "date": "2026-12-05T18:00:09Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/uXiu77nT7ZY/mqdefault.jpg",
    "trusted": true,
    "embed": true
   },
@@ -500,18 +500,6 @@ window.DG_RACING_AUTO = {
   },
   {
    "type": "video",
-   "id": "J_tRh4EMwLU",
-   "title": "David Reynolds may have a career in stand-up comedy after racing 🤣#RepcoSC #Supercars",
-   "channel": "Supercars",
-   "kind": "recent",
-   "date": "2026-12-04T06:30:19Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/J_tRh4EMwLU/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
    "id": "-oJ8VGMh8Zw",
    "title": "INDYCAR Drivers Don't Hold Back About Each Other 🤣",
    "channel": "NTT INDYCAR SERIES",
@@ -596,13 +584,25 @@ window.DG_RACING_AUTO = {
   },
   {
    "type": "video",
-   "id": "aIct-JakkIk",
-   "title": "The Championship pendulum swung dramatically last weekend 👀 #RepcSC #Supercars",
-   "channel": "Supercars",
+   "id": "s3d6UhhmkpI",
+   "title": "牧野任祐に祝福の嵐!! チャンピオンだけが見られる景色  ウイニングラン オンボード映像 STANLEY HRC PRELUDE GT",
+   "channel": "SUPER GT Official Channel",
    "kind": "recent",
-   "date": "2026-12-03T07:30:34Z",
+   "date": "2026-12-03T03:00:00Z",
    "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/aIct-JakkIk/mqdefault.jpg",
+   "thumb": "https://i.ytimg.com/vi/s3d6UhhmkpI/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "F5PBNNSkXVY",
+   "title": "Do NASCAR Drivers REALLY Know Their Competition?",
+   "channel": "NASCAR",
+   "kind": "recent",
+   "date": "2026-12-02T22:09:21Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/F5PBNNSkXVY/mqdefault.jpg",
    "trusted": true,
    "embed": true
   }
