@@ -1,6 +1,6 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-05T02:30+00:00",
+ "updated": "2026-12-05T03:00+00:00",
  "slots": [
   {
    "type": "video",
@@ -9,8 +9,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "32",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=aaa",
+   "viewers": "28",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=ab0",
    "trusted": true,
    "embed": true
   },
@@ -47,8 +47,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "32",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=aaa",
+   "viewers": "28",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=ab0",
    "trusted": true,
    "embed": true
   },
@@ -59,8 +59,8 @@ window.DG_RACING_AUTO = {
    "channel": "Dwight Kovich",
    "kind": "live",
    "date": "2026-12-05T01:06:53Z",
-   "viewers": "18",
-   "thumb": "https://i.ytimg.com/vi/5zmE0DtKsr4/mqdefault.jpg?v=11",
+   "viewers": "24",
+   "thumb": "https://i.ytimg.com/vi/5zmE0DtKsr4/mqdefault.jpg?v=17",
    "trusted": false,
    "embed": true
   },
@@ -78,25 +78,25 @@ window.DG_RACING_AUTO = {
   },
   {
    "type": "video",
-   "id": "eesYd1DlpvE",
-   "title": "Drag Racing — Muscle Cars, Imports & Exotics | Drag Strips",
-   "channel": "Mopar Bro",
-   "kind": "live",
-   "date": "2026-11-15T23:36:50Z",
-   "viewers": "1",
-   "thumb": "https://i.ytimg.com/vi/eesYd1DlpvE/mqdefault.jpg?v=6afa41bc",
-   "trusted": false,
-   "embed": true
-  },
-  {
-   "type": "video",
    "id": "H8pKXEpZDnQ",
    "title": "Drag Racing ShootOUT | BeamNG.drive",
    "channel": "Dwight Kovich",
    "kind": "live",
    "date": "2026-12-05T01:06:53Z",
+   "viewers": "1",
+   "thumb": "https://i.ytimg.com/vi/H8pKXEpZDnQ/mqdefault.jpg?v=16",
+   "trusted": false,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "eesYd1DlpvE",
+   "title": "Drag Racing — Muscle Cars, Imports & Exotics | Drag Strips",
+   "channel": "Mopar Bro",
+   "kind": "live",
+   "date": "2026-11-15T23:36:50Z",
    "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/H8pKXEpZDnQ/mqdefault.jpg?v=10",
+   "thumb": "https://i.ytimg.com/vi/eesYd1DlpvE/mqdefault.jpg?v=6afa41bc",
    "trusted": false,
    "embed": true
   }
@@ -109,8 +109,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "32",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=aaa",
+   "viewers": "28",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=ab0",
    "trusted": true,
    "embed": true
   },
@@ -121,8 +121,8 @@ window.DG_RACING_AUTO = {
    "channel": "Dwight Kovich",
    "kind": "live",
    "date": "2026-12-05T01:06:53Z",
-   "viewers": "18",
-   "thumb": "https://i.ytimg.com/vi/5zmE0DtKsr4/mqdefault.jpg?v=11",
+   "viewers": "24",
+   "thumb": "https://i.ytimg.com/vi/5zmE0DtKsr4/mqdefault.jpg?v=17",
    "trusted": false,
    "embed": true
   },
@@ -140,25 +140,25 @@ window.DG_RACING_AUTO = {
   },
   {
    "type": "video",
-   "id": "eesYd1DlpvE",
-   "title": "Drag Racing — Muscle Cars, Imports & Exotics | Drag Strips",
-   "channel": "Mopar Bro",
-   "kind": "live",
-   "date": "2026-11-15T23:36:50Z",
-   "viewers": "1",
-   "thumb": "https://i.ytimg.com/vi/eesYd1DlpvE/mqdefault.jpg?v=6afa41bc",
-   "trusted": false,
-   "embed": true
-  },
-  {
-   "type": "video",
    "id": "H8pKXEpZDnQ",
    "title": "Drag Racing ShootOUT | BeamNG.drive",
    "channel": "Dwight Kovich",
    "kind": "live",
    "date": "2026-12-05T01:06:53Z",
+   "viewers": "1",
+   "thumb": "https://i.ytimg.com/vi/H8pKXEpZDnQ/mqdefault.jpg?v=16",
+   "trusted": false,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "eesYd1DlpvE",
+   "title": "Drag Racing — Muscle Cars, Imports & Exotics | Drag Strips",
+   "channel": "Mopar Bro",
+   "kind": "live",
+   "date": "2026-11-15T23:36:50Z",
    "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/H8pKXEpZDnQ/mqdefault.jpg?v=10",
+   "thumb": "https://i.ytimg.com/vi/eesYd1DlpvE/mqdefault.jpg?v=6afa41bc",
    "trusted": false,
    "embed": true
   },
@@ -205,7 +205,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "192",
+   "viewers": "247",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
