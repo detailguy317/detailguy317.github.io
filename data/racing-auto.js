@@ -1,6 +1,6 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-05T07:57+00:00",
+ "updated": "2026-12-05T08:30+00:00",
  "slots": [
   {
    "type": "video",
@@ -9,8 +9,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "22",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=aea",
+   "viewers": "51",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=af0",
    "trusted": true,
    "embed": true
   },
@@ -47,8 +47,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "22",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=aea",
+   "viewers": "51",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=af0",
    "trusted": true,
    "embed": true
   },
@@ -73,8 +73,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "22",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=aea",
+   "viewers": "51",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=af0",
    "trusted": true,
    "embed": true
   },
@@ -133,8 +133,20 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "47",
+   "viewers": "54",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "F3hI3CwGbsI",
+   "title": "Red carpet by night, race track by day 😮‍💨🔥",
+   "channel": "MotoGP",
+   "kind": "recent",
+   "date": "2026-12-05T08:00:39Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/F3hI3CwGbsI/mqdefault.jpg",
    "trusted": true,
    "embed": true
   },
@@ -531,18 +543,6 @@ window.DG_RACING_AUTO = {
    "date": "2026-12-02T15:14:45Z",
    "viewers": null,
    "thumb": "https://i.ytimg.com/vi/Ho6sXjjO-lA/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "6XMQpnTV56k",
-   "title": "Breaking down #MotoGP’s new era in five key points 👀🏍️",
-   "channel": "MotoGP",
-   "kind": "recent",
-   "date": "2026-12-02T14:00:11Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/6XMQpnTV56k/mqdefault.jpg",
    "trusted": true,
    "embed": true
   }
