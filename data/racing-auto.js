@@ -1,6 +1,6 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-05T15:00+00:00",
+ "updated": "2026-12-05T15:30+00:00",
  "slots": [
   {
    "type": "video",
@@ -9,8 +9,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "40",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=b3f",
+   "viewers": "32",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=b45",
    "trusted": true,
    "embed": true
   },
@@ -47,9 +47,45 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "40",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=b3f",
+   "viewers": "32",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=b45",
    "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "juJz-lt-tF4",
+   "title": "Drag Drive Repeat News presented by Summit Racing for 12/5/2026 - PRI 2026 Prep",
+   "channel": "DragDriveRepeat",
+   "kind": "live",
+   "date": "2026-12-05T15:07:15Z",
+   "viewers": "20",
+   "thumb": "https://i.ytimg.com/vi/juJz-lt-tF4/mqdefault.jpg?v=6b1425ca",
+   "trusted": false,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "GqiOHIBod6g",
+   "title": "Drag Drive Repeat News presented by Summit Racing for 12/5/2026 - PRI 2026 Prep",
+   "channel": "Narxoleptic Customs",
+   "kind": "live",
+   "date": "2026-12-05T15:07:15Z",
+   "viewers": "2",
+   "thumb": "https://i.ytimg.com/vi/GqiOHIBod6g/mqdefault.jpg?v=6b1425ca",
+   "trusted": false,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "FmmboxNqIHM",
+   "title": "Drag Drive Repeat News presented by Summit Racing for 12/5/2026 - PRI 2026 Prep",
+   "channel": "815 LSx Swaps",
+   "kind": "live",
+   "date": "2026-12-05T15:07:14Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/FmmboxNqIHM/mqdefault.jpg?v=6b1425cb",
+   "trusted": false,
    "embed": true
   },
   {
@@ -73,9 +109,45 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "40",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=b3f",
+   "viewers": "32",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=b45",
    "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "juJz-lt-tF4",
+   "title": "Drag Drive Repeat News presented by Summit Racing for 12/5/2026 - PRI 2026 Prep",
+   "channel": "DragDriveRepeat",
+   "kind": "live",
+   "date": "2026-12-05T15:07:15Z",
+   "viewers": "20",
+   "thumb": "https://i.ytimg.com/vi/juJz-lt-tF4/mqdefault.jpg?v=6b1425ca",
+   "trusted": false,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "GqiOHIBod6g",
+   "title": "Drag Drive Repeat News presented by Summit Racing for 12/5/2026 - PRI 2026 Prep",
+   "channel": "Narxoleptic Customs",
+   "kind": "live",
+   "date": "2026-12-05T15:07:15Z",
+   "viewers": "2",
+   "thumb": "https://i.ytimg.com/vi/GqiOHIBod6g/mqdefault.jpg?v=6b1425ca",
+   "trusted": false,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "FmmboxNqIHM",
+   "title": "Drag Drive Repeat News presented by Summit Racing for 12/5/2026 - PRI 2026 Prep",
+   "channel": "815 LSx Swaps",
+   "kind": "live",
+   "date": "2026-12-05T15:07:14Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/FmmboxNqIHM/mqdefault.jpg?v=6b1425cb",
+   "trusted": false,
    "embed": true
   },
   {
@@ -133,7 +205,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "69",
+   "viewers": "81",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
@@ -507,42 +579,6 @@ window.DG_RACING_AUTO = {
    "date": "2026-12-03T10:00:05Z",
    "viewers": null,
    "thumb": "https://i.ytimg.com/vi/489Fqmb3n30/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "aIct-JakkIk",
-   "title": "The Championship pendulum swung dramatically last weekend 👀 #RepcSC #Supercars",
-   "channel": "Supercars",
-   "kind": "recent",
-   "date": "2026-12-03T07:30:34Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/aIct-JakkIk/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "s3d6UhhmkpI",
-   "title": "牧野任祐に祝福の嵐!! チャンピオンだけが見られる景色  ウイニングラン オンボード映像 STANLEY HRC PRELUDE GT",
-   "channel": "SUPER GT Official Channel",
-   "kind": "recent",
-   "date": "2026-12-03T03:00:00Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/s3d6UhhmkpI/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "F5PBNNSkXVY",
-   "title": "Do NASCAR Drivers REALLY Know Their Competition?",
-   "channel": "NASCAR",
-   "kind": "recent",
-   "date": "2026-12-02T22:09:21Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/F5PBNNSkXVY/mqdefault.jpg",
    "trusted": true,
    "embed": true
   }
