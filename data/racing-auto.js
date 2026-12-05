@@ -1,6 +1,6 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-05T22:30+00:00",
+ "updated": "2026-12-05T23:00+00:00",
  "slots": [
   {
    "type": "video",
@@ -9,7 +9,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "live",
    "date": "2026-12-05T20:21:27Z",
-   "viewers": "3595",
+   "viewers": "2878",
    "thumb": "https://i.ytimg.com/vi/SZDzVWZkOSw/mqdefault.jpg?v=6b0ddccc",
    "trusted": true,
    "embed": true
@@ -22,7 +22,7 @@ window.DG_RACING_AUTO = {
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
    "viewers": "34",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=b9a",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=ba0",
    "trusted": true,
    "embed": true
   },
@@ -47,7 +47,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "live",
    "date": "2026-12-05T20:21:27Z",
-   "viewers": "3595",
+   "viewers": "2878",
    "thumb": "https://i.ytimg.com/vi/SZDzVWZkOSw/mqdefault.jpg?v=6b0ddccc",
    "trusted": true,
    "embed": true
@@ -60,7 +60,7 @@ window.DG_RACING_AUTO = {
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
    "viewers": "34",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=b9a",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=ba0",
    "trusted": true,
    "embed": true
   },
@@ -74,30 +74,6 @@ window.DG_RACING_AUTO = {
    "viewers": null,
    "thumb": "https://i.ytimg.com/vi/zhutxXaG1Io/mqdefault.jpg",
    "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "FipnIbgwqdA",
-   "title": "🔴 LIVE Valvoline Drag Rivals CDRC Finals in Jamaica - Saturday",
-   "channel": "876 Streets",
-   "kind": "live",
-   "date": "2026-12-05T16:44:48Z",
-   "viewers": "1077",
-   "thumb": "https://i.ytimg.com/vi/FipnIbgwqdA/mqdefault.jpg?v=45",
-   "trusted": false,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "w15cfpxeqcE",
-   "title": "No Prep Racing LIVE! 🏁 Street Car Shootout & A-Team Racing at Ohio Valley Dragway",
-   "channel": "Barry the Bald Eagle",
-   "kind": "live",
-   "date": "2026-12-05T19:19:13Z",
-   "viewers": "6",
-   "thumb": "https://i.ytimg.com/vi/w15cfpxeqcE/mqdefault.jpg?v=6b146399",
-   "trusted": false,
    "embed": true
   },
   {
@@ -121,7 +97,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "live",
    "date": "2026-12-05T20:21:27Z",
-   "viewers": "3595",
+   "viewers": "2878",
    "thumb": "https://i.ytimg.com/vi/SZDzVWZkOSw/mqdefault.jpg?v=6b0ddccc",
    "trusted": true,
    "embed": true
@@ -134,7 +110,7 @@ window.DG_RACING_AUTO = {
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
    "viewers": "34",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=b9a",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=ba0",
    "trusted": true,
    "embed": true
   },
@@ -148,30 +124,6 @@ window.DG_RACING_AUTO = {
    "viewers": null,
    "thumb": "https://i.ytimg.com/vi/zhutxXaG1Io/mqdefault.jpg",
    "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "FipnIbgwqdA",
-   "title": "🔴 LIVE Valvoline Drag Rivals CDRC Finals in Jamaica - Saturday",
-   "channel": "876 Streets",
-   "kind": "live",
-   "date": "2026-12-05T16:44:48Z",
-   "viewers": "1077",
-   "thumb": "https://i.ytimg.com/vi/FipnIbgwqdA/mqdefault.jpg?v=45",
-   "trusted": false,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "w15cfpxeqcE",
-   "title": "No Prep Racing LIVE! 🏁 Street Car Shootout & A-Team Racing at Ohio Valley Dragway",
-   "channel": "Barry the Bald Eagle",
-   "kind": "live",
-   "date": "2026-12-05T19:19:13Z",
-   "viewers": "6",
-   "thumb": "https://i.ytimg.com/vi/w15cfpxeqcE/mqdefault.jpg?v=6b146399",
-   "trusted": false,
    "embed": true
   },
   {
@@ -229,8 +181,20 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "187",
+   "viewers": "134",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "C-uahk-g0oA",
+   "title": "Tyler Peterson shares what it's been like to become the newest \"Dome Darling.\"#GatewayDirt",
+   "channel": "FloRacing",
+   "kind": "recent",
+   "date": "2026-12-05T22:31:35Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/C-uahk-g0oA/mqdefault.jpg",
    "trusted": true,
    "embed": true
   },
@@ -428,18 +392,6 @@ window.DG_RACING_AUTO = {
   },
   {
    "type": "video",
-   "id": "2sx8IKkx-Go",
-   "title": "Dodge Sno-Brawl Celebrity Race | Snowball Derby at Five Flags Speedway 12/4/26 | Highlights",
-   "channel": "FloRacing",
-   "kind": "recent",
-   "date": "2026-12-05T03:01:11Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/2sx8IKkx-Go/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
    "id": "cjlbh1M4PD8",
    "title": "This is what makes the #Indy500 so special 🏆",
    "channel": "NTT INDYCAR SERIES",
@@ -591,6 +543,30 @@ window.DG_RACING_AUTO = {
    "date": "2026-12-03T07:30:34Z",
    "viewers": null,
    "thumb": "https://i.ytimg.com/vi/aIct-JakkIk/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "s3d6UhhmkpI",
+   "title": "牧野任祐に祝福の嵐!! チャンピオンだけが見られる景色  ウイニングラン オンボード映像 STANLEY HRC PRELUDE GT",
+   "channel": "SUPER GT Official Channel",
+   "kind": "recent",
+   "date": "2026-12-03T03:00:00Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/s3d6UhhmkpI/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "F5PBNNSkXVY",
+   "title": "Do NASCAR Drivers REALLY Know Their Competition?",
+   "channel": "NASCAR",
+   "kind": "recent",
+   "date": "2026-12-02T22:09:21Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/F5PBNNSkXVY/mqdefault.jpg",
    "trusted": true,
    "embed": true
   }
