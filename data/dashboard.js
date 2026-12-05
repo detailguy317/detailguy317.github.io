@@ -9,7 +9,7 @@ window.DG_DASH = {
    "v": 91.63,
    "chg": -1.41
   },
-  "crude_at": "2026-12-05T14:01Z",
+  "crude_at": "2026-12-05T15:01Z",
   "gas": {
    "v": 3.505,
    "prev": 3.642,
@@ -22,12 +22,12 @@ window.DG_DASH = {
   }
  },
  "newsletter": {
-  "url": "https://themarketmechanics.beehiiv.com/p/ford-floored-it-m-rquez-parks-it-and-wall-street-rebounds-5-6",
-  "title": "Ford floored it, Márquez parks it, and Wall Street rebounds 5.6%",
-  "image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/dab49bc2-ba90-45d7-a1f4-6cac7f9af2df/Hypercar_Unveiled__Market_Mechanics_Weekly.png?t=1795830593",
-  "desc": "Vol. 1 · No. 38 · Saturday, November 28, 2026",
-  "date": "2026-11-28",
-  "issue": 38
+  "url": "https://themarketmechanics.beehiiv.com/p/nj-tells-russian-diesel-fuhgeddaboudit-charger-back-in-cup-and-stocks-to-pull-all-nighters",
+  "title": "NJ tells Russian diesel \"fuhgeddaboudit,\"  Charger back in Cup, and Stocks to pull All Nighters!",
+  "image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/95d56ce7-d336-4af7-a15b-70343b9940ae/Winter_Market_Mechanics_Cover.webp?t=1796449963",
+  "desc": "Vol. 1 · No. 39 · Saturday, December 5, 2026",
+  "date": "2026-12-05",
+  "issue": 39
  },
- "updated": "2026-12-05T14:01+00:00"
+ "updated": "2026-12-05T15:01+00:00"
 };
