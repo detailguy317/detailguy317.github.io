@@ -1,6 +1,6 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-05T16:30+00:00",
+ "updated": "2026-12-05T17:00+00:00",
  "slots": [
   {
    "type": "video",
@@ -9,8 +9,20 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "41",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=b53",
+   "viewers": "37",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=b58",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "zhutxXaG1Io",
+   "title": "Full Race | 24 Hours of Le Mans 2016 | FIA WEC",
+   "channel": "FIA World Endurance Championship",
+   "kind": "live",
+   "date": "2026-12-05T17:00:07Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/zhutxXaG1Io/mqdefault.jpg",
    "trusted": true,
    "embed": true
   },
@@ -25,18 +37,6 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/E5c61ldTaCE/mqdefault.jpg",
    "trusted": true,
    "embed": true
-  },
-  {
-   "type": "video",
-   "id": "uXiu77nT7ZY",
-   "title": "NAPA Auto Parts NHRA Midwest Nationals Full Broadcast",
-   "channel": "NHRA",
-   "kind": "upcoming",
-   "date": "2026-12-05T18:00:00Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/uXiu77nT7ZY/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
   }
  ],
  "live": [
@@ -47,8 +47,20 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "41",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=b53",
+   "viewers": "37",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=b58",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "zhutxXaG1Io",
+   "title": "Full Race | 24 Hours of Le Mans 2016 | FIA WEC",
+   "channel": "FIA World Endurance Championship",
+   "kind": "live",
+   "date": "2026-12-05T17:00:07Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/zhutxXaG1Io/mqdefault.jpg",
    "trusted": true,
    "embed": true
   },
@@ -73,8 +85,20 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "41",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=b53",
+   "viewers": "37",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=b58",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "zhutxXaG1Io",
+   "title": "Full Race | 24 Hours of Le Mans 2016 | FIA WEC",
+   "channel": "FIA World Endurance Championship",
+   "kind": "live",
+   "date": "2026-12-05T17:00:07Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/zhutxXaG1Io/mqdefault.jpg",
    "trusted": true,
    "embed": true
   },
@@ -116,24 +140,12 @@ window.DG_RACING_AUTO = {
   },
   {
    "type": "video",
-   "id": "zhutxXaG1Io",
-   "title": "Full Race | 24 Hours of Le Mans 2016 | FIA WEC",
-   "channel": "FIA World Endurance Championship",
-   "kind": "upcoming",
-   "date": "2026-12-05T17:00:00Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/zhutxXaG1Io/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
    "id": "YA1ruaeoZZY",
    "title": "LIVE NOW: FloRacing 24/7",
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "129",
+   "viewers": "159",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
