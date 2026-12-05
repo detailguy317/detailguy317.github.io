@@ -1,6 +1,6 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-05T17:30+00:00",
+ "updated": "2026-12-05T18:00+00:00",
  "slots": [
   {
    "type": "video",
@@ -10,7 +10,19 @@ window.DG_RACING_AUTO = {
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
    "viewers": "34",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=b5e",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=b64",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "uXiu77nT7ZY",
+   "title": "NAPA Auto Parts NHRA Midwest Nationals Full Broadcast",
+   "channel": "NHRA",
+   "kind": "live",
+   "date": "2026-12-05T18:00:09Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/uXiu77nT7ZY/mqdefault.jpg",
    "trusted": true,
    "embed": true
   },
@@ -25,18 +37,6 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/zhutxXaG1Io/mqdefault.jpg",
    "trusted": true,
    "embed": true
-  },
-  {
-   "type": "video",
-   "id": "E5c61ldTaCE",
-   "title": "WRC More Than Machine S3 E1: The Fog of War | Rallye Monte-Carlo",
-   "channel": "FIA World Rally Championship",
-   "kind": "upcoming",
-   "date": "2026-12-06T10:00:00Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/E5c61ldTaCE/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
   }
  ],
  "live": [
@@ -48,7 +48,19 @@ window.DG_RACING_AUTO = {
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
    "viewers": "34",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=b5e",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=b64",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "uXiu77nT7ZY",
+   "title": "NAPA Auto Parts NHRA Midwest Nationals Full Broadcast",
+   "channel": "NHRA",
+   "kind": "live",
+   "date": "2026-12-05T18:00:09Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/uXiu77nT7ZY/mqdefault.jpg",
    "trusted": true,
    "embed": true
   },
@@ -86,7 +98,19 @@ window.DG_RACING_AUTO = {
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
    "viewers": "34",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=b5e",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=b64",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "uXiu77nT7ZY",
+   "title": "NAPA Auto Parts NHRA Midwest Nationals Full Broadcast",
+   "channel": "NHRA",
+   "kind": "live",
+   "date": "2026-12-05T18:00:09Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/uXiu77nT7ZY/mqdefault.jpg",
    "trusted": true,
    "embed": true
   },
@@ -123,18 +147,6 @@ window.DG_RACING_AUTO = {
    "date": "2026-12-06T10:00:00Z",
    "viewers": null,
    "thumb": "https://i.ytimg.com/vi/E5c61ldTaCE/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "uXiu77nT7ZY",
-   "title": "NAPA Auto Parts NHRA Midwest Nationals Full Broadcast",
-   "channel": "NHRA",
-   "kind": "upcoming",
-   "date": "2026-12-05T18:00:00Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/uXiu77nT7ZY/mqdefault.jpg",
    "trusted": true,
    "embed": true
   },
