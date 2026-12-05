@@ -1,6 +1,6 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-05T20:30+00:00",
+ "updated": "2026-12-05T21:00+00:00",
  "slots": [
   {
    "type": "video",
@@ -9,8 +9,20 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "live",
    "date": "2026-12-05T19:59:13Z",
-   "viewers": "3620",
+   "viewers": "5997",
    "thumb": "https://i.ytimg.com/vi/l9HVbdDXbPc/mqdefault.jpg?v=6b0ddbf3",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "SZDzVWZkOSw",
+   "title": "LIVE FULL RACE: Snowball Derby at Five Flags Speedway - Snowflake 125",
+   "channel": "FloRacing",
+   "kind": "live",
+   "date": "2026-12-05T20:21:27Z",
+   "viewers": "1313",
+   "thumb": "https://i.ytimg.com/vi/SZDzVWZkOSw/mqdefault.jpg?v=6b0ddccc",
    "trusted": true,
    "embed": true
   },
@@ -21,20 +33,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "34",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=b82",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "zhutxXaG1Io",
-   "title": "Full Race | 24 Hours of Le Mans 2016 | FIA WEC",
-   "channel": "FIA World Endurance Championship",
-   "kind": "live",
-   "date": "2026-12-05T17:00:07Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/zhutxXaG1Io/mqdefault.jpg",
+   "viewers": "31",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=b88",
    "trusted": true,
    "embed": true
   }
@@ -47,8 +47,20 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "live",
    "date": "2026-12-05T19:59:13Z",
-   "viewers": "3620",
+   "viewers": "5997",
    "thumb": "https://i.ytimg.com/vi/l9HVbdDXbPc/mqdefault.jpg?v=6b0ddbf3",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "SZDzVWZkOSw",
+   "title": "LIVE FULL RACE: Snowball Derby at Five Flags Speedway - Snowflake 125",
+   "channel": "FloRacing",
+   "kind": "live",
+   "date": "2026-12-05T20:21:27Z",
+   "viewers": "1313",
+   "thumb": "https://i.ytimg.com/vi/SZDzVWZkOSw/mqdefault.jpg?v=6b0ddccc",
    "trusted": true,
    "embed": true
   },
@@ -59,8 +71,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "34",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=b82",
+   "viewers": "31",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=b88",
    "trusted": true,
    "embed": true
   },
@@ -83,8 +95,8 @@ window.DG_RACING_AUTO = {
    "channel": "876 Streets",
    "kind": "live",
    "date": "2026-12-05T16:44:48Z",
-   "viewers": "991",
-   "thumb": "https://i.ytimg.com/vi/FipnIbgwqdA/mqdefault.jpg?v=2d",
+   "viewers": "1009",
+   "thumb": "https://i.ytimg.com/vi/FipnIbgwqdA/mqdefault.jpg?v=33",
    "trusted": false,
    "embed": true
   },
@@ -95,7 +107,7 @@ window.DG_RACING_AUTO = {
    "channel": "Barry the Bald Eagle",
    "kind": "live",
    "date": "2026-12-05T19:19:13Z",
-   "viewers": "5",
+   "viewers": "4",
    "thumb": "https://i.ytimg.com/vi/w15cfpxeqcE/mqdefault.jpg?v=6b146399",
    "trusted": false,
    "embed": true
@@ -121,8 +133,20 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "live",
    "date": "2026-12-05T19:59:13Z",
-   "viewers": "3620",
+   "viewers": "5997",
    "thumb": "https://i.ytimg.com/vi/l9HVbdDXbPc/mqdefault.jpg?v=6b0ddbf3",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "SZDzVWZkOSw",
+   "title": "LIVE FULL RACE: Snowball Derby at Five Flags Speedway - Snowflake 125",
+   "channel": "FloRacing",
+   "kind": "live",
+   "date": "2026-12-05T20:21:27Z",
+   "viewers": "1313",
+   "thumb": "https://i.ytimg.com/vi/SZDzVWZkOSw/mqdefault.jpg?v=6b0ddccc",
    "trusted": true,
    "embed": true
   },
@@ -133,8 +157,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "34",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=b82",
+   "viewers": "31",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=b88",
    "trusted": true,
    "embed": true
   },
@@ -157,8 +181,8 @@ window.DG_RACING_AUTO = {
    "channel": "876 Streets",
    "kind": "live",
    "date": "2026-12-05T16:44:48Z",
-   "viewers": "991",
-   "thumb": "https://i.ytimg.com/vi/FipnIbgwqdA/mqdefault.jpg?v=2d",
+   "viewers": "1009",
+   "thumb": "https://i.ytimg.com/vi/FipnIbgwqdA/mqdefault.jpg?v=33",
    "trusted": false,
    "embed": true
   },
@@ -169,7 +193,7 @@ window.DG_RACING_AUTO = {
    "channel": "Barry the Bald Eagle",
    "kind": "live",
    "date": "2026-12-05T19:19:13Z",
-   "viewers": "5",
+   "viewers": "4",
    "thumb": "https://i.ytimg.com/vi/w15cfpxeqcE/mqdefault.jpg?v=6b146399",
    "trusted": false,
    "embed": true
@@ -229,7 +253,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "124",
+   "viewers": "104",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
@@ -411,18 +435,6 @@ window.DG_RACING_AUTO = {
    "date": "2026-12-05T03:01:11Z",
    "viewers": null,
    "thumb": "https://i.ytimg.com/vi/2sx8IKkx-Go/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "Gx-oKhkOu84",
-   "title": "Snowball Derby Qualifying | Super Late Models at Five Flags Speedway 12/4/26 | Highlights",
-   "channel": "FloRacing",
-   "kind": "recent",
-   "date": "2026-12-05T01:51:20Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/Gx-oKhkOu84/mqdefault.jpg",
    "trusted": true,
    "embed": true
   },
