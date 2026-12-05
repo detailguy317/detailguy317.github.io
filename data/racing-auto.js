@@ -1,6 +1,6 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-05T18:00+00:00",
+ "updated": "2026-12-05T18:30+00:00",
  "slots": [
   {
    "type": "video",
@@ -9,8 +9,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "34",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=b64",
+   "viewers": "33",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=b6a",
    "trusted": true,
    "embed": true
   },
@@ -47,8 +47,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "34",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=b64",
+   "viewers": "33",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=b6a",
    "trusted": true,
    "embed": true
   },
@@ -74,6 +74,18 @@ window.DG_RACING_AUTO = {
    "viewers": null,
    "thumb": "https://i.ytimg.com/vi/zhutxXaG1Io/mqdefault.jpg",
    "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "FipnIbgwqdA",
+   "title": "🔴 LIVE Valvoline Drag Rivals CDRC Finals in Jamaica - Saturday",
+   "channel": "876 Streets",
+   "kind": "live",
+   "date": "2026-12-05T16:44:48Z",
+   "viewers": "866",
+   "thumb": "https://i.ytimg.com/vi/FipnIbgwqdA/mqdefault.jpg?v=15",
+   "trusted": false,
    "embed": true
   },
   {
@@ -97,8 +109,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "34",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=b64",
+   "viewers": "33",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=b6a",
    "trusted": true,
    "embed": true
   },
@@ -128,6 +140,18 @@ window.DG_RACING_AUTO = {
   },
   {
    "type": "video",
+   "id": "FipnIbgwqdA",
+   "title": "🔴 LIVE Valvoline Drag Rivals CDRC Finals in Jamaica - Saturday",
+   "channel": "876 Streets",
+   "kind": "live",
+   "date": "2026-12-05T16:44:48Z",
+   "viewers": "866",
+   "thumb": "https://i.ytimg.com/vi/FipnIbgwqdA/mqdefault.jpg?v=15",
+   "trusted": false,
+   "embed": true
+  },
+  {
+   "type": "video",
    "id": "eesYd1DlpvE",
    "title": "Drag Racing — Muscle Cars, Imports & Exotics | Drag Strips",
    "channel": "Mopar Bro",
@@ -136,6 +160,18 @@ window.DG_RACING_AUTO = {
    "viewers": null,
    "thumb": "https://i.ytimg.com/vi/eesYd1DlpvE/mqdefault.jpg?v=6afa41bc",
    "trusted": false,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "VmjnhD2PnSE",
+   "title": "LIVE PREVIEW: Snowbird Outlaw Nationals at Bradenton Motorsports Park - Sunday",
+   "channel": "FloRacing",
+   "kind": "upcoming",
+   "date": "2026-12-06T17:30:00Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/VmjnhD2PnSE/mqdefault.jpg?v=6b138d5c",
+   "trusted": true,
    "embed": true
   },
   {
@@ -157,10 +193,34 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "144",
+   "viewers": "131",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
+  },
+  {
+   "type": "video",
+   "id": "vv3gCHV6JmM",
+   "title": "One Lap, One Beer: Brandon Sheppard at the 2026 Eibach Gateway Dirt Nationals",
+   "channel": "FloRacing",
+   "kind": "recent",
+   "date": "2026-12-05T18:16:41Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/vv3gCHV6JmM/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "7blP3njKjfM",
+   "title": "Drivers React To Qualifying | 2026 Abu Dhabi Grand Prix",
+   "channel": "FORMULA 1",
+   "kind": "recent",
+   "date": "2026-12-05T17:53:51Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/7blP3njKjfM/mqdefault.jpg",
+   "trusted": true,
+   "embed": false
   },
   {
    "type": "video",
@@ -308,30 +368,6 @@ window.DG_RACING_AUTO = {
   },
   {
    "type": "video",
-   "id": "Y8l83nY-png",
-   "title": "Former #NFL quarterback Jay Cutler talks about racing in tonight's Dodge Sno-Brawl. #SnowballDerby",
-   "channel": "FloRacing",
-   "kind": "recent",
-   "date": "2026-12-04T22:57:56Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/Y8l83nY-png/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "lOivTwZ_cpI",
-   "title": "Rampage Jackson talks about strapping into a race car for tonight's Dodge Sno-Brawl. #SnowballDerby",
-   "channel": "FloRacing",
-   "kind": "recent",
-   "date": "2026-12-04T22:48:35Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/lOivTwZ_cpI/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
    "id": "cjlbh1M4PD8",
    "title": "This is what makes the #Indy500 so special 🏆",
    "channel": "NTT INDYCAR SERIES",
@@ -401,18 +437,6 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/lH26N9WOJYE/mqdefault.jpg",
    "trusted": true,
    "embed": true
-  },
-  {
-   "type": "video",
-   "id": "1l_DHESJufo",
-   "title": "FP1 Highlights | 2026 Abu Dhabi Grand Prix",
-   "channel": "FORMULA 1",
-   "kind": "recent",
-   "date": "2026-12-04T12:04:25Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/1l_DHESJufo/mqdefault.jpg",
-   "trusted": true,
-   "embed": false
   },
   {
    "type": "video",
@@ -555,18 +579,6 @@ window.DG_RACING_AUTO = {
    "date": "2026-12-02T22:09:21Z",
    "viewers": null,
    "thumb": "https://i.ytimg.com/vi/F5PBNNSkXVY/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "d8bZVUwqBIo",
-   "title": "cooper flagg, welcome to nascar",
-   "channel": "NASCAR",
-   "kind": "recent",
-   "date": "2026-12-02T22:00:08Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/d8bZVUwqBIo/mqdefault.jpg",
    "trusted": true,
    "embed": true
   }
