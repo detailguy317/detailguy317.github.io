@@ -1,7 +1,19 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-05T20:00+00:00",
+ "updated": "2026-12-05T20:30+00:00",
  "slots": [
+  {
+   "type": "video",
+   "id": "l9HVbdDXbPc",
+   "title": "LIVE PREVIEW: Eibach Gateway Dirt Nationals - Saturday",
+   "channel": "FloRacing",
+   "kind": "live",
+   "date": "2026-12-05T19:59:13Z",
+   "viewers": "3620",
+   "thumb": "https://i.ytimg.com/vi/l9HVbdDXbPc/mqdefault.jpg?v=6b0ddbf3",
+   "trusted": true,
+   "embed": true
+  },
   {
    "type": "video",
    "id": "1vaOnc8XbQU",
@@ -10,7 +22,7 @@ window.DG_RACING_AUTO = {
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
    "viewers": "34",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=b7c",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=b82",
    "trusted": true,
    "embed": true
   },
@@ -25,21 +37,21 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/zhutxXaG1Io/mqdefault.jpg",
    "trusted": true,
    "embed": true
-  },
-  {
-   "type": "video",
-   "id": "VmjnhD2PnSE",
-   "title": "LIVE PREVIEW: Snowbird Outlaw Nationals at Bradenton Motorsports Park - Sunday",
-   "channel": "FloRacing",
-   "kind": "upcoming",
-   "date": "2026-12-06T17:30:00Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/VmjnhD2PnSE/mqdefault.jpg?v=6b138d5c",
-   "trusted": true,
-   "embed": true
   }
  ],
  "live": [
+  {
+   "type": "video",
+   "id": "l9HVbdDXbPc",
+   "title": "LIVE PREVIEW: Eibach Gateway Dirt Nationals - Saturday",
+   "channel": "FloRacing",
+   "kind": "live",
+   "date": "2026-12-05T19:59:13Z",
+   "viewers": "3620",
+   "thumb": "https://i.ytimg.com/vi/l9HVbdDXbPc/mqdefault.jpg?v=6b0ddbf3",
+   "trusted": true,
+   "embed": true
+  },
   {
    "type": "video",
    "id": "1vaOnc8XbQU",
@@ -48,7 +60,7 @@ window.DG_RACING_AUTO = {
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
    "viewers": "34",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=b7c",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=b82",
    "trusted": true,
    "embed": true
   },
@@ -71,8 +83,8 @@ window.DG_RACING_AUTO = {
    "channel": "876 Streets",
    "kind": "live",
    "date": "2026-12-05T16:44:48Z",
-   "viewers": "1016",
-   "thumb": "https://i.ytimg.com/vi/FipnIbgwqdA/mqdefault.jpg?v=27",
+   "viewers": "991",
+   "thumb": "https://i.ytimg.com/vi/FipnIbgwqdA/mqdefault.jpg?v=2d",
    "trusted": false,
    "embed": true
   },
@@ -83,7 +95,7 @@ window.DG_RACING_AUTO = {
    "channel": "Barry the Bald Eagle",
    "kind": "live",
    "date": "2026-12-05T19:19:13Z",
-   "viewers": "4",
+   "viewers": "5",
    "thumb": "https://i.ytimg.com/vi/w15cfpxeqcE/mqdefault.jpg?v=6b146399",
    "trusted": false,
    "embed": true
@@ -104,13 +116,25 @@ window.DG_RACING_AUTO = {
  "found": [
   {
    "type": "video",
+   "id": "l9HVbdDXbPc",
+   "title": "LIVE PREVIEW: Eibach Gateway Dirt Nationals - Saturday",
+   "channel": "FloRacing",
+   "kind": "live",
+   "date": "2026-12-05T19:59:13Z",
+   "viewers": "3620",
+   "thumb": "https://i.ytimg.com/vi/l9HVbdDXbPc/mqdefault.jpg?v=6b0ddbf3",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
    "id": "1vaOnc8XbQU",
    "title": "More Than Machine Seasons 1 and 2",
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
    "viewers": "34",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=b7c",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=b82",
    "trusted": true,
    "embed": true
   },
@@ -133,8 +157,8 @@ window.DG_RACING_AUTO = {
    "channel": "876 Streets",
    "kind": "live",
    "date": "2026-12-05T16:44:48Z",
-   "viewers": "1016",
-   "thumb": "https://i.ytimg.com/vi/FipnIbgwqdA/mqdefault.jpg?v=27",
+   "viewers": "991",
+   "thumb": "https://i.ytimg.com/vi/FipnIbgwqdA/mqdefault.jpg?v=2d",
    "trusted": false,
    "embed": true
   },
@@ -145,7 +169,7 @@ window.DG_RACING_AUTO = {
    "channel": "Barry the Bald Eagle",
    "kind": "live",
    "date": "2026-12-05T19:19:13Z",
-   "viewers": "4",
+   "viewers": "5",
    "thumb": "https://i.ytimg.com/vi/w15cfpxeqcE/mqdefault.jpg?v=6b146399",
    "trusted": false,
    "embed": true
@@ -205,7 +229,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "144",
+   "viewers": "124",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
@@ -399,18 +423,6 @@ window.DG_RACING_AUTO = {
    "date": "2026-12-05T01:51:20Z",
    "viewers": null,
    "thumb": "https://i.ytimg.com/vi/Gx-oKhkOu84/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "prE6nbu2AUQ",
-   "title": "The Dome Erupts After Wild Clash At Gateway Dirt Nationals",
-   "channel": "FloRacing",
-   "kind": "recent",
-   "date": "2026-12-05T01:18:47Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/prE6nbu2AUQ/mqdefault.jpg",
    "trusted": true,
    "embed": true
   },
