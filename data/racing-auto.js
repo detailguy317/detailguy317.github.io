@@ -1,6 +1,6 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-05T03:30+00:00",
+ "updated": "2026-12-05T04:00+00:00",
  "slots": [
   {
    "type": "video",
@@ -9,8 +9,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "25",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=ab6",
+   "viewers": "22",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=abb",
    "trusted": true,
    "embed": true
   },
@@ -47,45 +47,9 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "25",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=ab6",
+   "viewers": "22",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=abb",
    "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "5zmE0DtKsr4",
-   "title": "Drag Racing ShootOUT | BeamNG.drive (Portrait)",
-   "channel": "Dwight Kovich",
-   "kind": "live",
-   "date": "2026-12-05T01:06:53Z",
-   "viewers": "28",
-   "thumb": "https://i.ytimg.com/vi/5zmE0DtKsr4/mqdefault.jpg?v=1d",
-   "trusted": false,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "N0H7UqmoVq4",
-   "title": "FREE 4 ALL Drag Racing 🏁 Pleiades 🏁 giggles 💜 #SecondLife",
-   "channel": "Layla Anis",
-   "kind": "live",
-   "date": "2026-12-05T02:14:51Z",
-   "viewers": "2",
-   "thumb": "https://i.ytimg.com/vi/N0H7UqmoVq4/mqdefault.jpg?v=6b137391",
-   "trusted": false,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "H8pKXEpZDnQ",
-   "title": "Drag Racing ShootOUT | BeamNG.drive",
-   "channel": "Dwight Kovich",
-   "kind": "live",
-   "date": "2026-12-05T01:06:53Z",
-   "viewers": "1",
-   "thumb": "https://i.ytimg.com/vi/H8pKXEpZDnQ/mqdefault.jpg?v=1c",
-   "trusted": false,
    "embed": true
   },
   {
@@ -109,45 +73,9 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "25",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=ab6",
+   "viewers": "22",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=abb",
    "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "5zmE0DtKsr4",
-   "title": "Drag Racing ShootOUT | BeamNG.drive (Portrait)",
-   "channel": "Dwight Kovich",
-   "kind": "live",
-   "date": "2026-12-05T01:06:53Z",
-   "viewers": "28",
-   "thumb": "https://i.ytimg.com/vi/5zmE0DtKsr4/mqdefault.jpg?v=1d",
-   "trusted": false,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "N0H7UqmoVq4",
-   "title": "FREE 4 ALL Drag Racing 🏁 Pleiades 🏁 giggles 💜 #SecondLife",
-   "channel": "Layla Anis",
-   "kind": "live",
-   "date": "2026-12-05T02:14:51Z",
-   "viewers": "2",
-   "thumb": "https://i.ytimg.com/vi/N0H7UqmoVq4/mqdefault.jpg?v=6b137391",
-   "trusted": false,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "H8pKXEpZDnQ",
-   "title": "Drag Racing ShootOUT | BeamNG.drive",
-   "channel": "Dwight Kovich",
-   "kind": "live",
-   "date": "2026-12-05T01:06:53Z",
-   "viewers": "1",
-   "thumb": "https://i.ytimg.com/vi/H8pKXEpZDnQ/mqdefault.jpg?v=1c",
-   "trusted": false,
    "embed": true
   },
   {
@@ -205,8 +133,20 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "231",
+   "viewers": "152",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "vGNxp-Rnse8",
+   "title": "Friday Night Late Models | Eibach Gateway Dirt Nationals 12/4/26 | Highlights",
+   "channel": "FloRacing",
+   "kind": "recent",
+   "date": "2026-12-05T03:24:17Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/vGNxp-Rnse8/mqdefault.jpg",
    "trusted": true,
    "embed": true
   },
@@ -327,18 +267,6 @@ window.DG_RACING_AUTO = {
    "date": "2026-12-04T19:39:36Z",
    "viewers": null,
    "thumb": "https://i.ytimg.com/vi/ixZgh4yWzq8/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "ofOqFpP9QPA",
-   "title": "One Lap, One Beer: Jason Feger at the 2026 Eibach Gateway Dirt Nationals",
-   "channel": "FloRacing",
-   "kind": "recent",
-   "date": "2026-12-04T19:00:29Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/ofOqFpP9QPA/mqdefault.jpg",
    "trusted": true,
    "embed": true
   },
@@ -579,6 +507,42 @@ window.DG_RACING_AUTO = {
    "date": "2026-12-02T22:00:08Z",
    "viewers": null,
    "thumb": "https://i.ytimg.com/vi/d8bZVUwqBIo/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "ZAgTiCTYmuc",
+   "title": "Who knew they could be so passionate over a movie about toys 😭 #indycar #racing #movies #toystory",
+   "channel": "NTT INDYCAR SERIES",
+   "kind": "recent",
+   "date": "2026-12-02T20:51:22Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/ZAgTiCTYmuc/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "Ho6sXjjO-lA",
+   "title": "Aprilia Make History Again: 2026 MotoGP Constructors' Champions 🏆 | 2026 Valencia GP",
+   "channel": "MotoGP",
+   "kind": "recent",
+   "date": "2026-12-02T15:14:45Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/Ho6sXjjO-lA/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "6XMQpnTV56k",
+   "title": "Breaking down #MotoGP’s new era in five key points 👀🏍️",
+   "channel": "MotoGP",
+   "kind": "recent",
+   "date": "2026-12-02T14:00:11Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/6XMQpnTV56k/mqdefault.jpg",
    "trusted": true,
    "embed": true
   }
