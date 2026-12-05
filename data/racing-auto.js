@@ -1,19 +1,7 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-04T23:30+00:00",
+ "updated": "2026-12-05T00:00+00:00",
  "slots": [
-  {
-   "type": "video",
-   "id": "89EKyYE-_ks",
-   "title": "LIVE PREVIEW: Eibach Gateway Dirt Nationals - Friday",
-   "channel": "FloRacing",
-   "kind": "live",
-   "date": "2026-12-04T20:02:23Z",
-   "viewers": "17755",
-   "thumb": "https://i.ytimg.com/vi/89EKyYE-_ks/mqdefault.jpg?v=6b0ddbb0",
-   "trusted": true,
-   "embed": true
-  },
   {
    "type": "video",
    "id": "CmTHxp2kO6Q",
@@ -21,7 +9,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "live",
    "date": "2026-12-04T15:11:07Z",
-   "viewers": "4153",
+   "viewers": "4692",
    "thumb": "https://i.ytimg.com/vi/CmTHxp2kO6Q/mqdefault.jpg?v=6b0dde47",
    "trusted": true,
    "embed": true
@@ -33,8 +21,20 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "19",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=a86",
+   "viewers": "28",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=a8c",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "E5c61ldTaCE",
+   "title": "WRC More Than Machine S3 E1: The Fog of War | Rallye Monte-Carlo",
+   "channel": "FIA World Rally Championship",
+   "kind": "upcoming",
+   "date": "2026-12-06T10:00:00Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/E5c61ldTaCE/mqdefault.jpg",
    "trusted": true,
    "embed": true
   }
@@ -42,24 +42,12 @@ window.DG_RACING_AUTO = {
  "live": [
   {
    "type": "video",
-   "id": "89EKyYE-_ks",
-   "title": "LIVE PREVIEW: Eibach Gateway Dirt Nationals - Friday",
-   "channel": "FloRacing",
-   "kind": "live",
-   "date": "2026-12-04T20:02:23Z",
-   "viewers": "17755",
-   "thumb": "https://i.ytimg.com/vi/89EKyYE-_ks/mqdefault.jpg?v=6b0ddbb0",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
    "id": "CmTHxp2kO6Q",
    "title": "LIVE FULL SHOW: Snowbird Outlaw Nationals at Bradenton Motorsports Park - Friday",
    "channel": "FloRacing",
    "kind": "live",
    "date": "2026-12-04T15:11:07Z",
-   "viewers": "4153",
+   "viewers": "4692",
    "thumb": "https://i.ytimg.com/vi/CmTHxp2kO6Q/mqdefault.jpg?v=6b0dde47",
    "trusted": true,
    "embed": true
@@ -71,8 +59,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "19",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=a86",
+   "viewers": "28",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=a8c",
    "trusted": true,
    "embed": true
   },
@@ -92,24 +80,12 @@ window.DG_RACING_AUTO = {
  "found": [
   {
    "type": "video",
-   "id": "89EKyYE-_ks",
-   "title": "LIVE PREVIEW: Eibach Gateway Dirt Nationals - Friday",
-   "channel": "FloRacing",
-   "kind": "live",
-   "date": "2026-12-04T20:02:23Z",
-   "viewers": "17755",
-   "thumb": "https://i.ytimg.com/vi/89EKyYE-_ks/mqdefault.jpg?v=6b0ddbb0",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
    "id": "CmTHxp2kO6Q",
    "title": "LIVE FULL SHOW: Snowbird Outlaw Nationals at Bradenton Motorsports Park - Friday",
    "channel": "FloRacing",
    "kind": "live",
    "date": "2026-12-04T15:11:07Z",
-   "viewers": "4153",
+   "viewers": "4692",
    "thumb": "https://i.ytimg.com/vi/CmTHxp2kO6Q/mqdefault.jpg?v=6b0dde47",
    "trusted": true,
    "embed": true
@@ -121,8 +97,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "19",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=a86",
+   "viewers": "28",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=a8c",
    "trusted": true,
    "embed": true
   },
@@ -181,7 +157,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "127",
+   "viewers": "274",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
@@ -243,6 +219,18 @@ window.DG_RACING_AUTO = {
    "date": "2026-12-04T20:41:51Z",
    "viewers": null,
    "thumb": "https://i.ytimg.com/vi/cjlbh1M4PD8/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "89EKyYE-_ks",
+   "title": "LIVE PREVIEW: Eibach Gateway Dirt Nationals - Friday",
+   "channel": "FloRacing",
+   "kind": "recent",
+   "date": "2026-12-04T20:02:23Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/89EKyYE-_ks/mqdefault.jpg",
    "trusted": true,
    "embed": true
   },
