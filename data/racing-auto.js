@@ -1,6 +1,6 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-05T04:00+00:00",
+ "updated": "2026-12-05T04:30+00:00",
  "slots": [
   {
    "type": "video",
@@ -10,7 +10,7 @@ window.DG_RACING_AUTO = {
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
    "viewers": "22",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=abb",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=ac1",
    "trusted": true,
    "embed": true
   },
@@ -48,7 +48,7 @@ window.DG_RACING_AUTO = {
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
    "viewers": "22",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=abb",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=ac1",
    "trusted": true,
    "embed": true
   },
@@ -74,7 +74,7 @@ window.DG_RACING_AUTO = {
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
    "viewers": "22",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=abb",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=ac1",
    "trusted": true,
    "embed": true
   },
@@ -133,8 +133,20 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "152",
+   "viewers": "120",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "OlADBQSWNlY",
+   "title": "Friday Modified Feature | Eibach Gateway Dirt Nationals 12/4/26 | Highlights",
+   "channel": "FloRacing",
+   "kind": "recent",
+   "date": "2026-12-05T03:51:54Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/OlADBQSWNlY/mqdefault.jpg",
    "trusted": true,
    "embed": true
   },
@@ -255,18 +267,6 @@ window.DG_RACING_AUTO = {
    "date": "2026-12-04T20:02:23Z",
    "viewers": null,
    "thumb": "https://i.ytimg.com/vi/89EKyYE-_ks/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "ixZgh4yWzq8",
-   "title": "🗣️ Sheppy likes what he saw last night as its his turn to race tonight at #GatewayDirt 😤",
-   "channel": "FloRacing",
-   "kind": "recent",
-   "date": "2026-12-04T19:39:36Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/ixZgh4yWzq8/mqdefault.jpg",
    "trusted": true,
    "embed": true
   },
