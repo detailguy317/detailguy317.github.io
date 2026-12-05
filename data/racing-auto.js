@@ -1,19 +1,7 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-05T22:00+00:00",
+ "updated": "2026-12-05T22:30+00:00",
  "slots": [
-  {
-   "type": "video",
-   "id": "l9HVbdDXbPc",
-   "title": "LIVE PREVIEW: Eibach Gateway Dirt Nationals - Saturday",
-   "channel": "FloRacing",
-   "kind": "live",
-   "date": "2026-12-05T19:59:13Z",
-   "viewers": "10983",
-   "thumb": "https://i.ytimg.com/vi/l9HVbdDXbPc/mqdefault.jpg?v=6b0ddbf3",
-   "trusted": true,
-   "embed": true
-  },
   {
    "type": "video",
    "id": "SZDzVWZkOSw",
@@ -21,7 +9,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "live",
    "date": "2026-12-05T20:21:27Z",
-   "viewers": "2565",
+   "viewers": "3595",
    "thumb": "https://i.ytimg.com/vi/SZDzVWZkOSw/mqdefault.jpg?v=6b0ddccc",
    "trusted": true,
    "embed": true
@@ -33,8 +21,20 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "33",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=b94",
+   "viewers": "34",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=b9a",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "zhutxXaG1Io",
+   "title": "Full Race | 24 Hours of Le Mans 2016 | FIA WEC",
+   "channel": "FIA World Endurance Championship",
+   "kind": "live",
+   "date": "2026-12-05T17:00:07Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/zhutxXaG1Io/mqdefault.jpg",
    "trusted": true,
    "embed": true
   }
@@ -42,24 +42,12 @@ window.DG_RACING_AUTO = {
  "live": [
   {
    "type": "video",
-   "id": "l9HVbdDXbPc",
-   "title": "LIVE PREVIEW: Eibach Gateway Dirt Nationals - Saturday",
-   "channel": "FloRacing",
-   "kind": "live",
-   "date": "2026-12-05T19:59:13Z",
-   "viewers": "10983",
-   "thumb": "https://i.ytimg.com/vi/l9HVbdDXbPc/mqdefault.jpg?v=6b0ddbf3",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
    "id": "SZDzVWZkOSw",
    "title": "LIVE FULL RACE: Snowball Derby at Five Flags Speedway - Snowflake 125",
    "channel": "FloRacing",
    "kind": "live",
    "date": "2026-12-05T20:21:27Z",
-   "viewers": "2565",
+   "viewers": "3595",
    "thumb": "https://i.ytimg.com/vi/SZDzVWZkOSw/mqdefault.jpg?v=6b0ddccc",
    "trusted": true,
    "embed": true
@@ -71,8 +59,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "33",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=b94",
+   "viewers": "34",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=b9a",
    "trusted": true,
    "embed": true
   },
@@ -95,8 +83,8 @@ window.DG_RACING_AUTO = {
    "channel": "876 Streets",
    "kind": "live",
    "date": "2026-12-05T16:44:48Z",
-   "viewers": "916",
-   "thumb": "https://i.ytimg.com/vi/FipnIbgwqdA/mqdefault.jpg?v=3f",
+   "viewers": "1077",
+   "thumb": "https://i.ytimg.com/vi/FipnIbgwqdA/mqdefault.jpg?v=45",
    "trusted": false,
    "embed": true
   },
@@ -107,7 +95,7 @@ window.DG_RACING_AUTO = {
    "channel": "Barry the Bald Eagle",
    "kind": "live",
    "date": "2026-12-05T19:19:13Z",
-   "viewers": "3",
+   "viewers": "6",
    "thumb": "https://i.ytimg.com/vi/w15cfpxeqcE/mqdefault.jpg?v=6b146399",
    "trusted": false,
    "embed": true
@@ -128,24 +116,12 @@ window.DG_RACING_AUTO = {
  "found": [
   {
    "type": "video",
-   "id": "l9HVbdDXbPc",
-   "title": "LIVE PREVIEW: Eibach Gateway Dirt Nationals - Saturday",
-   "channel": "FloRacing",
-   "kind": "live",
-   "date": "2026-12-05T19:59:13Z",
-   "viewers": "10983",
-   "thumb": "https://i.ytimg.com/vi/l9HVbdDXbPc/mqdefault.jpg?v=6b0ddbf3",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
    "id": "SZDzVWZkOSw",
    "title": "LIVE FULL RACE: Snowball Derby at Five Flags Speedway - Snowflake 125",
    "channel": "FloRacing",
    "kind": "live",
    "date": "2026-12-05T20:21:27Z",
-   "viewers": "2565",
+   "viewers": "3595",
    "thumb": "https://i.ytimg.com/vi/SZDzVWZkOSw/mqdefault.jpg?v=6b0ddccc",
    "trusted": true,
    "embed": true
@@ -157,8 +133,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "33",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=b94",
+   "viewers": "34",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=b9a",
    "trusted": true,
    "embed": true
   },
@@ -181,8 +157,8 @@ window.DG_RACING_AUTO = {
    "channel": "876 Streets",
    "kind": "live",
    "date": "2026-12-05T16:44:48Z",
-   "viewers": "916",
-   "thumb": "https://i.ytimg.com/vi/FipnIbgwqdA/mqdefault.jpg?v=3f",
+   "viewers": "1077",
+   "thumb": "https://i.ytimg.com/vi/FipnIbgwqdA/mqdefault.jpg?v=45",
    "trusted": false,
    "embed": true
   },
@@ -193,7 +169,7 @@ window.DG_RACING_AUTO = {
    "channel": "Barry the Bald Eagle",
    "kind": "live",
    "date": "2026-12-05T19:19:13Z",
-   "viewers": "3",
+   "viewers": "6",
    "thumb": "https://i.ytimg.com/vi/w15cfpxeqcE/mqdefault.jpg?v=6b146399",
    "trusted": false,
    "embed": true
@@ -253,7 +229,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "135",
+   "viewers": "187",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
@@ -267,6 +243,18 @@ window.DG_RACING_AUTO = {
    "date": "2026-12-05T21:00:42Z",
    "viewers": null,
    "thumb": "https://i.ytimg.com/vi/2i3oYXGR4lQ/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "l9HVbdDXbPc",
+   "title": "LIVE PREVIEW: Eibach Gateway Dirt Nationals - Saturday",
+   "channel": "FloRacing",
+   "kind": "recent",
+   "date": "2026-12-05T19:59:13Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/l9HVbdDXbPc/mqdefault.jpg",
    "trusted": true,
    "embed": true
   },
