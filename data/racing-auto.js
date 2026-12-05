@@ -1,6 +1,6 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-05T13:00+00:00",
+ "updated": "2026-12-05T13:30+00:00",
  "slots": [
   {
    "type": "video",
@@ -9,8 +9,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "34",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=b28",
+   "viewers": "35",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=b2e",
    "trusted": true,
    "embed": true
   },
@@ -47,21 +47,9 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "34",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=b28",
+   "viewers": "35",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=b2e",
    "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "CRMYLwgjJVQ",
-   "title": "Hilux Racing Mania 2026 - Race 3 | Race day 1",
-   "channel": "Hilux Racing Mania",
-   "kind": "live",
-   "date": "2026-12-05T10:21:11Z",
-   "viewers": "2025",
-   "thumb": "https://i.ytimg.com/vi/CRMYLwgjJVQ/mqdefault.jpg?v=6b12e2c2",
-   "trusted": false,
    "embed": true
   },
   {
@@ -85,21 +73,9 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "34",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=b28",
+   "viewers": "35",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=b2e",
    "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "CRMYLwgjJVQ",
-   "title": "Hilux Racing Mania 2026 - Race 3 | Race day 1",
-   "channel": "Hilux Racing Mania",
-   "kind": "live",
-   "date": "2026-12-05T10:21:11Z",
-   "viewers": "2025",
-   "thumb": "https://i.ytimg.com/vi/CRMYLwgjJVQ/mqdefault.jpg?v=6b12e2c2",
-   "trusted": false,
    "embed": true
   },
   {
@@ -157,8 +133,20 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "18",
+   "viewers": "34",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "z0l7Q6CLqWI",
+   "title": "From P16 to the Podium in 50°C Imola Heat! | DTM 2022 Imola Race 1 Highlights",
+   "channel": "DTM",
+   "kind": "recent",
+   "date": "2026-12-05T13:00:01Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/z0l7Q6CLqWI/mqdefault.jpg",
    "trusted": true,
    "embed": true
   },
