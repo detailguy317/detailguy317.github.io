@@ -1,6 +1,6 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-05T12:00+00:00",
+ "updated": "2026-12-05T12:30+00:00",
  "slots": [
   {
    "type": "video",
@@ -9,8 +9,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "36",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=b1b",
+   "viewers": "37",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=b21",
    "trusted": true,
    "embed": true
   },
@@ -47,9 +47,21 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "36",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=b1b",
+   "viewers": "37",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=b21",
    "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "CRMYLwgjJVQ",
+   "title": "Hilux Racing Mania 2026 - Race 3 | Race day 1",
+   "channel": "Hilux Racing Mania",
+   "kind": "live",
+   "date": "2026-12-05T10:21:11Z",
+   "viewers": "1737",
+   "thumb": "https://i.ytimg.com/vi/CRMYLwgjJVQ/mqdefault.jpg?v=6b12e2c2",
+   "trusted": false,
    "embed": true
   },
   {
@@ -73,9 +85,21 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "36",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=b1b",
+   "viewers": "37",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=b21",
    "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "CRMYLwgjJVQ",
+   "title": "Hilux Racing Mania 2026 - Race 3 | Race day 1",
+   "channel": "Hilux Racing Mania",
+   "kind": "live",
+   "date": "2026-12-05T10:21:11Z",
+   "viewers": "1737",
+   "thumb": "https://i.ytimg.com/vi/CRMYLwgjJVQ/mqdefault.jpg?v=6b12e2c2",
+   "trusted": false,
    "embed": true
   },
   {
@@ -133,7 +157,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "30",
+   "viewers": "19",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
@@ -531,18 +555,6 @@ window.DG_RACING_AUTO = {
    "date": "2026-12-02T22:00:08Z",
    "viewers": null,
    "thumb": "https://i.ytimg.com/vi/d8bZVUwqBIo/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "ZAgTiCTYmuc",
-   "title": "Who knew they could be so passionate over a movie about toys 😭 #indycar #racing #movies #toystory",
-   "channel": "NTT INDYCAR SERIES",
-   "kind": "recent",
-   "date": "2026-12-02T20:51:22Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/ZAgTiCTYmuc/mqdefault.jpg",
    "trusted": true,
    "embed": true
   }
