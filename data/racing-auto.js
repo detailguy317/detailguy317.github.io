@@ -1,6 +1,6 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-05T19:30+00:00",
+ "updated": "2026-12-05T20:00+00:00",
  "slots": [
   {
    "type": "video",
@@ -9,8 +9,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "38",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=b76",
+   "viewers": "34",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=b7c",
    "trusted": true,
    "embed": true
   },
@@ -47,8 +47,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "38",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=b76",
+   "viewers": "34",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=b7c",
    "trusted": true,
    "embed": true
   },
@@ -71,8 +71,8 @@ window.DG_RACING_AUTO = {
    "channel": "876 Streets",
    "kind": "live",
    "date": "2026-12-05T16:44:48Z",
-   "viewers": "1056",
-   "thumb": "https://i.ytimg.com/vi/FipnIbgwqdA/mqdefault.jpg?v=21",
+   "viewers": "1016",
+   "thumb": "https://i.ytimg.com/vi/FipnIbgwqdA/mqdefault.jpg?v=27",
    "trusted": false,
    "embed": true
   },
@@ -83,7 +83,7 @@ window.DG_RACING_AUTO = {
    "channel": "Barry the Bald Eagle",
    "kind": "live",
    "date": "2026-12-05T19:19:13Z",
-   "viewers": "2",
+   "viewers": "4",
    "thumb": "https://i.ytimg.com/vi/w15cfpxeqcE/mqdefault.jpg?v=6b146399",
    "trusted": false,
    "embed": true
@@ -109,8 +109,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "38",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=b76",
+   "viewers": "34",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=b7c",
    "trusted": true,
    "embed": true
   },
@@ -133,8 +133,8 @@ window.DG_RACING_AUTO = {
    "channel": "876 Streets",
    "kind": "live",
    "date": "2026-12-05T16:44:48Z",
-   "viewers": "1056",
-   "thumb": "https://i.ytimg.com/vi/FipnIbgwqdA/mqdefault.jpg?v=21",
+   "viewers": "1016",
+   "thumb": "https://i.ytimg.com/vi/FipnIbgwqdA/mqdefault.jpg?v=27",
    "trusted": false,
    "embed": true
   },
@@ -145,7 +145,7 @@ window.DG_RACING_AUTO = {
    "channel": "Barry the Bald Eagle",
    "kind": "live",
    "date": "2026-12-05T19:19:13Z",
-   "viewers": "2",
+   "viewers": "4",
    "thumb": "https://i.ytimg.com/vi/w15cfpxeqcE/mqdefault.jpg?v=6b146399",
    "trusted": false,
    "embed": true
@@ -176,6 +176,18 @@ window.DG_RACING_AUTO = {
   },
   {
    "type": "video",
+   "id": "_vniLdReqTU",
+   "title": "LIVE: Abu Dhabi Grand Prix Build-Up & Drivers' Parade",
+   "channel": "FORMULA 1",
+   "kind": "upcoming",
+   "date": "2026-12-06T11:00:00Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/_vniLdReqTU/mqdefault.jpg?v=6b146611",
+   "trusted": true,
+   "embed": false
+  },
+  {
+   "type": "video",
    "id": "E5c61ldTaCE",
    "title": "WRC More Than Machine S3 E1: The Fog of War | Rallye Monte-Carlo",
    "channel": "FIA World Rally Championship",
@@ -193,7 +205,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "150",
+   "viewers": "144",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
@@ -437,18 +449,6 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/YfaIluepVEs/mqdefault.jpg",
    "trusted": true,
    "embed": true
-  },
-  {
-   "type": "video",
-   "id": "8uRld8sRagY",
-   "title": "FP2 Highlights | 2026 Abu Dhabi Grand Prix",
-   "channel": "FORMULA 1",
-   "kind": "recent",
-   "date": "2026-12-04T15:26:49Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/8uRld8sRagY/mqdefault.jpg",
-   "trusted": true,
-   "embed": false
   },
   {
    "type": "video",
