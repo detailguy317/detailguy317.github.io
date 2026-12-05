@@ -1,6 +1,6 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-05T03:00+00:00",
+ "updated": "2026-12-05T03:30+00:00",
  "slots": [
   {
    "type": "video",
@@ -9,8 +9,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "28",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=ab0",
+   "viewers": "25",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=ab6",
    "trusted": true,
    "embed": true
   },
@@ -47,8 +47,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "28",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=ab0",
+   "viewers": "25",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=ab6",
    "trusted": true,
    "embed": true
   },
@@ -59,8 +59,8 @@ window.DG_RACING_AUTO = {
    "channel": "Dwight Kovich",
    "kind": "live",
    "date": "2026-12-05T01:06:53Z",
-   "viewers": "24",
-   "thumb": "https://i.ytimg.com/vi/5zmE0DtKsr4/mqdefault.jpg?v=17",
+   "viewers": "28",
+   "thumb": "https://i.ytimg.com/vi/5zmE0DtKsr4/mqdefault.jpg?v=1d",
    "trusted": false,
    "embed": true
   },
@@ -84,7 +84,7 @@ window.DG_RACING_AUTO = {
    "kind": "live",
    "date": "2026-12-05T01:06:53Z",
    "viewers": "1",
-   "thumb": "https://i.ytimg.com/vi/H8pKXEpZDnQ/mqdefault.jpg?v=16",
+   "thumb": "https://i.ytimg.com/vi/H8pKXEpZDnQ/mqdefault.jpg?v=1c",
    "trusted": false,
    "embed": true
   },
@@ -109,8 +109,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "28",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=ab0",
+   "viewers": "25",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=ab6",
    "trusted": true,
    "embed": true
   },
@@ -121,8 +121,8 @@ window.DG_RACING_AUTO = {
    "channel": "Dwight Kovich",
    "kind": "live",
    "date": "2026-12-05T01:06:53Z",
-   "viewers": "24",
-   "thumb": "https://i.ytimg.com/vi/5zmE0DtKsr4/mqdefault.jpg?v=17",
+   "viewers": "28",
+   "thumb": "https://i.ytimg.com/vi/5zmE0DtKsr4/mqdefault.jpg?v=1d",
    "trusted": false,
    "embed": true
   },
@@ -146,7 +146,7 @@ window.DG_RACING_AUTO = {
    "kind": "live",
    "date": "2026-12-05T01:06:53Z",
    "viewers": "1",
-   "thumb": "https://i.ytimg.com/vi/H8pKXEpZDnQ/mqdefault.jpg?v=16",
+   "thumb": "https://i.ytimg.com/vi/H8pKXEpZDnQ/mqdefault.jpg?v=1c",
    "trusted": false,
    "embed": true
   },
@@ -205,8 +205,20 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "247",
+   "viewers": "231",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "2sx8IKkx-Go",
+   "title": "Dodge Sno-Brawl Celebrity Race | Snowball Derby at Five Flags Speedway 12/4/26 | Highlights",
+   "channel": "FloRacing",
+   "kind": "recent",
+   "date": "2026-12-05T03:01:11Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/2sx8IKkx-Go/mqdefault.jpg",
    "trusted": true,
    "embed": true
   },
@@ -327,18 +339,6 @@ window.DG_RACING_AUTO = {
    "date": "2026-12-04T19:00:29Z",
    "viewers": null,
    "thumb": "https://i.ytimg.com/vi/ofOqFpP9QPA/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "tXUbK5fS0_o",
-   "title": "Tyler Carpenter details what went wrong on Thursday and his chances to make the Gateway finale 🤠",
-   "channel": "FloRacing",
-   "kind": "recent",
-   "date": "2026-12-04T18:15:49Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/tXUbK5fS0_o/mqdefault.jpg",
    "trusted": true,
    "embed": true
   },
