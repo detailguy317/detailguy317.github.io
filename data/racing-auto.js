@@ -1,6 +1,6 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-05T01:00+00:00",
+ "updated": "2026-12-05T01:30+00:00",
  "slots": [
   {
    "type": "video",
@@ -9,7 +9,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "live",
    "date": "2026-12-04T15:11:07Z",
-   "viewers": "5414",
+   "viewers": "6036",
    "thumb": "https://i.ytimg.com/vi/CmTHxp2kO6Q/mqdefault.jpg?v=6b0dde47",
    "trusted": true,
    "embed": true
@@ -21,8 +21,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "32",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=a98",
+   "viewers": "37",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=a9e",
    "trusted": true,
    "embed": true
   },
@@ -47,7 +47,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "live",
    "date": "2026-12-04T15:11:07Z",
-   "viewers": "5414",
+   "viewers": "6036",
    "thumb": "https://i.ytimg.com/vi/CmTHxp2kO6Q/mqdefault.jpg?v=6b0dde47",
    "trusted": true,
    "embed": true
@@ -59,9 +59,33 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "32",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=a98",
+   "viewers": "37",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=a9e",
    "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "5zmE0DtKsr4",
+   "title": "Drag Racing ShootOUT | BeamNG.drive (Portrait)",
+   "channel": "Dwight Kovich",
+   "kind": "live",
+   "date": "2026-12-05T01:06:53Z",
+   "viewers": "18",
+   "thumb": "https://i.ytimg.com/vi/5zmE0DtKsr4/mqdefault.jpg?v=5",
+   "trusted": false,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "H8pKXEpZDnQ",
+   "title": "Drag Racing ShootOUT | BeamNG.drive",
+   "channel": "Dwight Kovich",
+   "kind": "live",
+   "date": "2026-12-05T01:06:53Z",
+   "viewers": "1",
+   "thumb": "https://i.ytimg.com/vi/H8pKXEpZDnQ/mqdefault.jpg?v=4",
+   "trusted": false,
    "embed": true
   },
   {
@@ -85,7 +109,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "live",
    "date": "2026-12-04T15:11:07Z",
-   "viewers": "5414",
+   "viewers": "6036",
    "thumb": "https://i.ytimg.com/vi/CmTHxp2kO6Q/mqdefault.jpg?v=6b0dde47",
    "trusted": true,
    "embed": true
@@ -97,9 +121,33 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "32",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=a98",
+   "viewers": "37",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=a9e",
    "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "5zmE0DtKsr4",
+   "title": "Drag Racing ShootOUT | BeamNG.drive (Portrait)",
+   "channel": "Dwight Kovich",
+   "kind": "live",
+   "date": "2026-12-05T01:06:53Z",
+   "viewers": "18",
+   "thumb": "https://i.ytimg.com/vi/5zmE0DtKsr4/mqdefault.jpg?v=5",
+   "trusted": false,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "H8pKXEpZDnQ",
+   "title": "Drag Racing ShootOUT | BeamNG.drive",
+   "channel": "Dwight Kovich",
+   "kind": "live",
+   "date": "2026-12-05T01:06:53Z",
+   "viewers": "1",
+   "thumb": "https://i.ytimg.com/vi/H8pKXEpZDnQ/mqdefault.jpg?v=4",
+   "trusted": false,
    "embed": true
   },
   {
@@ -157,8 +205,20 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "317",
+   "viewers": "293",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "prE6nbu2AUQ",
+   "title": "The Dome Erupts After Wild Clash At Gateway Dirt Nationals",
+   "channel": "FloRacing",
+   "kind": "recent",
+   "date": "2026-12-05T01:18:47Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/prE6nbu2AUQ/mqdefault.jpg",
    "trusted": true,
    "embed": true
   },
@@ -344,18 +404,6 @@ window.DG_RACING_AUTO = {
   },
   {
    "type": "video",
-   "id": "5VN1VymPTW8",
-   "title": "Hear from Bobby Pierce after a big win Thursday at the Eibach #GatewayDirt Nationals 🎤",
-   "channel": "FloRacing",
-   "kind": "recent",
-   "date": "2026-12-04T07:21:44Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/5VN1VymPTW8/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
    "id": "J_tRh4EMwLU",
    "title": "David Reynolds may have a career in stand-up comedy after racing 🤣#RepcoSC #Supercars",
    "channel": "Supercars",
@@ -531,30 +579,6 @@ window.DG_RACING_AUTO = {
    "date": "2026-12-02T20:51:22Z",
    "viewers": null,
    "thumb": "https://i.ytimg.com/vi/ZAgTiCTYmuc/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "Ho6sXjjO-lA",
-   "title": "Aprilia Make History Again: 2026 MotoGP Constructors' Champions 🏆 | 2026 Valencia GP",
-   "channel": "MotoGP",
-   "kind": "recent",
-   "date": "2026-12-02T15:14:45Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/Ho6sXjjO-lA/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "6XMQpnTV56k",
-   "title": "Breaking down #MotoGP’s new era in five key points 👀🏍️",
-   "channel": "MotoGP",
-   "kind": "recent",
-   "date": "2026-12-02T14:00:11Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/6XMQpnTV56k/mqdefault.jpg",
    "trusted": true,
    "embed": true
   }
