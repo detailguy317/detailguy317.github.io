@@ -1,6 +1,6 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-05T19:00+00:00",
+ "updated": "2026-12-05T19:30+00:00",
  "slots": [
   {
    "type": "video",
@@ -9,20 +9,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "36",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=b70",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "uXiu77nT7ZY",
-   "title": "NAPA Auto Parts NHRA Midwest Nationals Full Broadcast",
-   "channel": "NHRA",
-   "kind": "live",
-   "date": "2026-12-05T18:00:09Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/uXiu77nT7ZY/mqdefault.jpg",
+   "viewers": "38",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=b76",
    "trusted": true,
    "embed": true
   },
@@ -37,6 +25,18 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/zhutxXaG1Io/mqdefault.jpg",
    "trusted": true,
    "embed": true
+  },
+  {
+   "type": "video",
+   "id": "VmjnhD2PnSE",
+   "title": "LIVE PREVIEW: Snowbird Outlaw Nationals at Bradenton Motorsports Park - Sunday",
+   "channel": "FloRacing",
+   "kind": "upcoming",
+   "date": "2026-12-06T17:30:00Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/VmjnhD2PnSE/mqdefault.jpg?v=6b138d5c",
+   "trusted": true,
+   "embed": true
   }
  ],
  "live": [
@@ -47,20 +47,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "36",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=b70",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "uXiu77nT7ZY",
-   "title": "NAPA Auto Parts NHRA Midwest Nationals Full Broadcast",
-   "channel": "NHRA",
-   "kind": "live",
-   "date": "2026-12-05T18:00:09Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/uXiu77nT7ZY/mqdefault.jpg",
+   "viewers": "38",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=b76",
    "trusted": true,
    "embed": true
   },
@@ -83,8 +71,20 @@ window.DG_RACING_AUTO = {
    "channel": "876 Streets",
    "kind": "live",
    "date": "2026-12-05T16:44:48Z",
-   "viewers": "853",
-   "thumb": "https://i.ytimg.com/vi/FipnIbgwqdA/mqdefault.jpg?v=1b",
+   "viewers": "1056",
+   "thumb": "https://i.ytimg.com/vi/FipnIbgwqdA/mqdefault.jpg?v=21",
+   "trusted": false,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "w15cfpxeqcE",
+   "title": "No Prep Racing LIVE! 🏁 Street Car Shootout & A-Team Racing at Ohio Valley Dragway",
+   "channel": "Barry the Bald Eagle",
+   "kind": "live",
+   "date": "2026-12-05T19:19:13Z",
+   "viewers": "2",
+   "thumb": "https://i.ytimg.com/vi/w15cfpxeqcE/mqdefault.jpg?v=6b146399",
    "trusted": false,
    "embed": true
   },
@@ -109,20 +109,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "36",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=b70",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "uXiu77nT7ZY",
-   "title": "NAPA Auto Parts NHRA Midwest Nationals Full Broadcast",
-   "channel": "NHRA",
-   "kind": "live",
-   "date": "2026-12-05T18:00:09Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/uXiu77nT7ZY/mqdefault.jpg",
+   "viewers": "38",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=b76",
    "trusted": true,
    "embed": true
   },
@@ -145,8 +133,20 @@ window.DG_RACING_AUTO = {
    "channel": "876 Streets",
    "kind": "live",
    "date": "2026-12-05T16:44:48Z",
-   "viewers": "853",
-   "thumb": "https://i.ytimg.com/vi/FipnIbgwqdA/mqdefault.jpg?v=1b",
+   "viewers": "1056",
+   "thumb": "https://i.ytimg.com/vi/FipnIbgwqdA/mqdefault.jpg?v=21",
+   "trusted": false,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "w15cfpxeqcE",
+   "title": "No Prep Racing LIVE! 🏁 Street Car Shootout & A-Team Racing at Ohio Valley Dragway",
+   "channel": "Barry the Bald Eagle",
+   "kind": "live",
+   "date": "2026-12-05T19:19:13Z",
+   "viewers": "2",
+   "thumb": "https://i.ytimg.com/vi/w15cfpxeqcE/mqdefault.jpg?v=6b146399",
    "trusted": false,
    "embed": true
   },
@@ -193,8 +193,20 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "147",
+   "viewers": "150",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "kbZBXh-ZDDs",
+   "title": "👋 😂 Ricky Thornton Jr. saw himself on the big screen and said hi during Friday's #GatewayDirt win",
+   "channel": "FloRacing",
+   "kind": "recent",
+   "date": "2026-12-05T19:19:07Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/kbZBXh-ZDDs/mqdefault.jpg",
    "trusted": true,
    "embed": true
   },
@@ -219,6 +231,18 @@ window.DG_RACING_AUTO = {
    "date": "2026-12-05T18:16:41Z",
    "viewers": null,
    "thumb": "https://i.ytimg.com/vi/vv3gCHV6JmM/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "uXiu77nT7ZY",
+   "title": "NAPA Auto Parts NHRA Midwest Nationals Full Broadcast",
+   "channel": "NHRA",
+   "kind": "recent",
+   "date": "2026-12-05T18:00:09Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/uXiu77nT7ZY/mqdefault.jpg",
    "trusted": true,
    "embed": true
   },
@@ -392,18 +416,6 @@ window.DG_RACING_AUTO = {
   },
   {
    "type": "video",
-   "id": "89EKyYE-_ks",
-   "title": "LIVE PREVIEW: Eibach Gateway Dirt Nationals - Friday",
-   "channel": "FloRacing",
-   "kind": "recent",
-   "date": "2026-12-04T20:02:23Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/89EKyYE-_ks/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
    "id": "hhaY9jBFkWI",
    "title": "The BIGGEST Technical Updates Of The 2026 Season! | F1 TV Tech Talk",
    "channel": "FORMULA 1",
@@ -567,18 +579,6 @@ window.DG_RACING_AUTO = {
    "date": "2026-12-03T07:30:34Z",
    "viewers": null,
    "thumb": "https://i.ytimg.com/vi/aIct-JakkIk/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "s3d6UhhmkpI",
-   "title": "牧野任祐に祝福の嵐!! チャンピオンだけが見られる景色  ウイニングラン オンボード映像 STANLEY HRC PRELUDE GT",
-   "channel": "SUPER GT Official Channel",
-   "kind": "recent",
-   "date": "2026-12-03T03:00:00Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/s3d6UhhmkpI/mqdefault.jpg",
    "trusted": true,
    "embed": true
   }
