@@ -1,6 +1,6 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-05T17:00+00:00",
+ "updated": "2026-12-05T17:17+00:00",
  "slots": [
   {
    "type": "video",
@@ -9,8 +9,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "37",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=b58",
+   "viewers": "31",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=b5b",
    "trusted": true,
    "embed": true
   },
@@ -47,8 +47,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "37",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=b58",
+   "viewers": "31",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=b5b",
    "trusted": true,
    "embed": true
   },
@@ -85,8 +85,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "37",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=b58",
+   "viewers": "31",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=b5b",
    "trusted": true,
    "embed": true
   },
@@ -147,6 +147,18 @@ window.DG_RACING_AUTO = {
    "date": "2025-10-14T14:49:37Z",
    "viewers": "159",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "YTcDmw6iBMI",
+   "title": "🗣 Hear from RTJ after a Friday prelim win at the Eibach Gateway Dirt Nationals",
+   "channel": "FloRacing",
+   "kind": "recent",
+   "date": "2026-12-05T17:00:28Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/YTcDmw6iBMI/mqdefault.jpg",
    "trusted": true,
    "embed": true
   },
@@ -303,18 +315,6 @@ window.DG_RACING_AUTO = {
    "date": "2026-12-04T22:48:35Z",
    "viewers": null,
    "thumb": "https://i.ytimg.com/vi/lOivTwZ_cpI/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "Dw6Q0iWhjms",
-   "title": "Tyler Erb is hoping his new dad strength and senses help him tackle Friday night at #GatewayDirt",
-   "channel": "FloRacing",
-   "kind": "recent",
-   "date": "2026-12-04T21:30:24Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/Dw6Q0iWhjms/mqdefault.jpg",
    "trusted": true,
    "embed": true
   },
