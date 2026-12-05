@@ -1,19 +1,7 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-05T01:30+00:00",
+ "updated": "2026-12-05T02:00+00:00",
  "slots": [
-  {
-   "type": "video",
-   "id": "CmTHxp2kO6Q",
-   "title": "LIVE FULL SHOW: Snowbird Outlaw Nationals at Bradenton Motorsports Park - Friday",
-   "channel": "FloRacing",
-   "kind": "live",
-   "date": "2026-12-04T15:11:07Z",
-   "viewers": "6036",
-   "thumb": "https://i.ytimg.com/vi/CmTHxp2kO6Q/mqdefault.jpg?v=6b0dde47",
-   "trusted": true,
-   "embed": true
-  },
   {
    "type": "video",
    "id": "1vaOnc8XbQU",
@@ -21,8 +9,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "37",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=a9e",
+   "viewers": "35",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=aa4",
    "trusted": true,
    "embed": true
   },
@@ -37,21 +25,21 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/E5c61ldTaCE/mqdefault.jpg",
    "trusted": true,
    "embed": true
+  },
+  {
+   "type": "video",
+   "id": "uXiu77nT7ZY",
+   "title": "NAPA Auto Parts NHRA Midwest Nationals Full Broadcast",
+   "channel": "NHRA",
+   "kind": "upcoming",
+   "date": "2026-12-05T18:00:00Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/uXiu77nT7ZY/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
   }
  ],
  "live": [
-  {
-   "type": "video",
-   "id": "CmTHxp2kO6Q",
-   "title": "LIVE FULL SHOW: Snowbird Outlaw Nationals at Bradenton Motorsports Park - Friday",
-   "channel": "FloRacing",
-   "kind": "live",
-   "date": "2026-12-04T15:11:07Z",
-   "viewers": "6036",
-   "thumb": "https://i.ytimg.com/vi/CmTHxp2kO6Q/mqdefault.jpg?v=6b0dde47",
-   "trusted": true,
-   "embed": true
-  },
   {
    "type": "video",
    "id": "1vaOnc8XbQU",
@@ -59,8 +47,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "37",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=a9e",
+   "viewers": "35",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=aa4",
    "trusted": true,
    "embed": true
   },
@@ -71,8 +59,8 @@ window.DG_RACING_AUTO = {
    "channel": "Dwight Kovich",
    "kind": "live",
    "date": "2026-12-05T01:06:53Z",
-   "viewers": "18",
-   "thumb": "https://i.ytimg.com/vi/5zmE0DtKsr4/mqdefault.jpg?v=5",
+   "viewers": "14",
+   "thumb": "https://i.ytimg.com/vi/5zmE0DtKsr4/mqdefault.jpg?v=b",
    "trusted": false,
    "embed": true
   },
@@ -84,7 +72,7 @@ window.DG_RACING_AUTO = {
    "kind": "live",
    "date": "2026-12-05T01:06:53Z",
    "viewers": "1",
-   "thumb": "https://i.ytimg.com/vi/H8pKXEpZDnQ/mqdefault.jpg?v=4",
+   "thumb": "https://i.ytimg.com/vi/H8pKXEpZDnQ/mqdefault.jpg?v=a",
    "trusted": false,
    "embed": true
   },
@@ -104,25 +92,13 @@ window.DG_RACING_AUTO = {
  "found": [
   {
    "type": "video",
-   "id": "CmTHxp2kO6Q",
-   "title": "LIVE FULL SHOW: Snowbird Outlaw Nationals at Bradenton Motorsports Park - Friday",
-   "channel": "FloRacing",
-   "kind": "live",
-   "date": "2026-12-04T15:11:07Z",
-   "viewers": "6036",
-   "thumb": "https://i.ytimg.com/vi/CmTHxp2kO6Q/mqdefault.jpg?v=6b0dde47",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
    "id": "1vaOnc8XbQU",
    "title": "More Than Machine Seasons 1 and 2",
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "37",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=a9e",
+   "viewers": "35",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=aa4",
    "trusted": true,
    "embed": true
   },
@@ -133,8 +109,8 @@ window.DG_RACING_AUTO = {
    "channel": "Dwight Kovich",
    "kind": "live",
    "date": "2026-12-05T01:06:53Z",
-   "viewers": "18",
-   "thumb": "https://i.ytimg.com/vi/5zmE0DtKsr4/mqdefault.jpg?v=5",
+   "viewers": "14",
+   "thumb": "https://i.ytimg.com/vi/5zmE0DtKsr4/mqdefault.jpg?v=b",
    "trusted": false,
    "embed": true
   },
@@ -146,7 +122,7 @@ window.DG_RACING_AUTO = {
    "kind": "live",
    "date": "2026-12-05T01:06:53Z",
    "viewers": "1",
-   "thumb": "https://i.ytimg.com/vi/H8pKXEpZDnQ/mqdefault.jpg?v=4",
+   "thumb": "https://i.ytimg.com/vi/H8pKXEpZDnQ/mqdefault.jpg?v=a",
    "trusted": false,
    "embed": true
   },
@@ -205,8 +181,20 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "293",
+   "viewers": "219",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "Gx-oKhkOu84",
+   "title": "Snowball Derby Qualifying | Super Late Models at Five Flags Speedway 12/4/26 | Highlights",
+   "channel": "FloRacing",
+   "kind": "recent",
+   "date": "2026-12-05T01:51:20Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/Gx-oKhkOu84/mqdefault.jpg",
    "trusted": true,
    "embed": true
   },
