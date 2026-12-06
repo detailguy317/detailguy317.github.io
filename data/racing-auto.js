@@ -1,6 +1,6 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-06T16:30+00:00",
+ "updated": "2026-12-06T17:00+00:00",
  "slots": [
   {
    "type": "video",
@@ -9,20 +9,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "19",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=c70",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "zhutxXaG1Io",
-   "title": "Full Race | 24 Hours of Le Mans 2016 | FIA WEC",
-   "channel": "FIA World Endurance Championship",
-   "kind": "live",
-   "date": "2026-12-05T17:00:07Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/zhutxXaG1Io/mqdefault.jpg",
+   "viewers": "24",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=c77",
    "trusted": true,
    "embed": true
   },
@@ -33,8 +21,20 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "61",
+   "viewers": "82",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "9APEPJOmLz4",
+   "title": "From The Inside: Marc Marquez's last weekend in MotoGP 🔚",
+   "channel": "MotoGP",
+   "kind": "recent",
+   "date": "2026-12-06T15:00:08Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/9APEPJOmLz4/mqdefault.jpg",
    "trusted": true,
    "embed": true
   }
@@ -47,20 +47,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "19",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=c70",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "zhutxXaG1Io",
-   "title": "Full Race | 24 Hours of Le Mans 2016 | FIA WEC",
-   "channel": "FIA World Endurance Championship",
-   "kind": "live",
-   "date": "2026-12-05T17:00:07Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/zhutxXaG1Io/mqdefault.jpg",
+   "viewers": "24",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=c77",
    "trusted": true,
    "embed": true
   },
@@ -71,7 +59,7 @@ window.DG_RACING_AUTO = {
    "channel": "876 Streets",
    "kind": "live",
    "date": "2026-12-06T14:58:50Z",
-   "viewers": "1450",
+   "viewers": "1443",
    "thumb": "https://i.ytimg.com/vi/N3tu-wPflkk/mqdefault.jpg?v=6b15631b",
    "trusted": false,
    "embed": true
@@ -97,20 +85,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "19",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=c70",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "zhutxXaG1Io",
-   "title": "Full Race | 24 Hours of Le Mans 2016 | FIA WEC",
-   "channel": "FIA World Endurance Championship",
-   "kind": "live",
-   "date": "2026-12-05T17:00:07Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/zhutxXaG1Io/mqdefault.jpg",
+   "viewers": "24",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=c77",
    "trusted": true,
    "embed": true
   },
@@ -121,7 +97,7 @@ window.DG_RACING_AUTO = {
    "channel": "876 Streets",
    "kind": "live",
    "date": "2026-12-06T14:58:50Z",
-   "viewers": "1450",
+   "viewers": "1443",
    "thumb": "https://i.ytimg.com/vi/N3tu-wPflkk/mqdefault.jpg?v=6b15631b",
    "trusted": false,
    "embed": true
@@ -145,7 +121,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "61",
+   "viewers": "82",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
@@ -428,15 +404,15 @@ window.DG_RACING_AUTO = {
   },
   {
    "type": "video",
-   "id": "slwwnfLeQyM",
-   "title": "Qualifying Highlights | 2026 Abu Dhabi Grand Prix",
-   "channel": "FORMULA 1",
+   "id": "zhutxXaG1Io",
+   "title": "Full Race | 24 Hours of Le Mans 2016 | FIA WEC",
+   "channel": "FIA World Endurance Championship",
    "kind": "recent",
-   "date": "2026-12-05T15:44:26Z",
+   "date": "2026-12-05T17:00:07Z",
    "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/slwwnfLeQyM/mqdefault.jpg",
+   "thumb": "https://i.ytimg.com/vi/zhutxXaG1Io/mqdefault.jpg",
    "trusted": true,
-   "embed": false
+   "embed": true
   },
   {
    "type": "video",
@@ -567,6 +543,18 @@ window.DG_RACING_AUTO = {
    "date": "2026-12-03T17:00:12Z",
    "viewers": null,
    "thumb": "https://i.ytimg.com/vi/3-Mr6UgrEZ4/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "QWXMrwk6Q6g",
+   "title": "Which Off-Roader is the Best Do-It-All Truck?",
+   "channel": "MotorTrend Channel",
+   "kind": "recent",
+   "date": "2026-12-03T15:00:34Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/QWXMrwk6Q6g/mqdefault.jpg",
    "trusted": true,
    "embed": true
   }
