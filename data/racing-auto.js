@@ -1,6 +1,6 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-06T03:00+00:00",
+ "updated": "2026-12-06T03:30+00:00",
  "slots": [
   {
    "type": "video",
@@ -9,8 +9,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "34",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=bcf",
+   "viewers": "41",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=bd5",
    "trusted": true,
    "embed": true
   },
@@ -47,8 +47,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "34",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=bcf",
+   "viewers": "41",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=bd5",
    "trusted": true,
    "embed": true
   },
@@ -62,18 +62,6 @@ window.DG_RACING_AUTO = {
    "viewers": null,
    "thumb": "https://i.ytimg.com/vi/zhutxXaG1Io/mqdefault.jpg",
    "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "FnrsmgfXsJc",
-   "title": "🔴 LIVE Valvoline Drag Rivals CDRC Finals - Night Race",
-   "channel": "876 Streets",
-   "kind": "live",
-   "date": "2026-12-06T00:20:45Z",
-   "viewers": "640",
-   "thumb": "https://i.ytimg.com/vi/FnrsmgfXsJc/mqdefault.jpg?v=20",
-   "trusted": false,
    "embed": true
   },
   {
@@ -97,8 +85,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "34",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=bcf",
+   "viewers": "41",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=bd5",
    "trusted": true,
    "embed": true
   },
@@ -112,18 +100,6 @@ window.DG_RACING_AUTO = {
    "viewers": null,
    "thumb": "https://i.ytimg.com/vi/zhutxXaG1Io/mqdefault.jpg",
    "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "FnrsmgfXsJc",
-   "title": "🔴 LIVE Valvoline Drag Rivals CDRC Finals - Night Race",
-   "channel": "876 Streets",
-   "kind": "live",
-   "date": "2026-12-06T00:20:45Z",
-   "viewers": "640",
-   "thumb": "https://i.ytimg.com/vi/FnrsmgfXsJc/mqdefault.jpg?v=20",
-   "trusted": false,
    "embed": true
   },
   {
@@ -181,7 +157,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "270",
+   "viewers": "196",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
@@ -231,6 +207,18 @@ window.DG_RACING_AUTO = {
    "date": "2026-12-05T21:00:42Z",
    "viewers": null,
    "thumb": "https://i.ytimg.com/vi/2i3oYXGR4lQ/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "SZDzVWZkOSw",
+   "title": "LIVE FULL RACE: Snowball Derby at Five Flags Speedway - Snowflake 125",
+   "channel": "FloRacing",
+   "kind": "recent",
+   "date": "2026-12-05T20:21:27Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/SZDzVWZkOSw/mqdefault.jpg",
    "trusted": true,
    "embed": true
   },
