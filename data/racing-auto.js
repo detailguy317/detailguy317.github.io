@@ -1,6 +1,6 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-06T01:00+00:00",
+ "updated": "2026-12-06T01:30+00:00",
  "slots": [
   {
    "type": "video",
@@ -9,7 +9,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "live",
    "date": "2026-12-05T20:21:27Z",
-   "viewers": "5578",
+   "viewers": "6733",
    "thumb": "https://i.ytimg.com/vi/SZDzVWZkOSw/mqdefault.jpg?v=6b0ddccc",
    "trusted": true,
    "embed": true
@@ -21,8 +21,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "36",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=bb8",
+   "viewers": "34",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=bbd",
    "trusted": true,
    "embed": true
   },
@@ -47,7 +47,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "live",
    "date": "2026-12-05T20:21:27Z",
-   "viewers": "5578",
+   "viewers": "6733",
    "thumb": "https://i.ytimg.com/vi/SZDzVWZkOSw/mqdefault.jpg?v=6b0ddccc",
    "trusted": true,
    "embed": true
@@ -59,8 +59,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "36",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=bb8",
+   "viewers": "34",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=bbd",
    "trusted": true,
    "embed": true
   },
@@ -97,7 +97,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "live",
    "date": "2026-12-05T20:21:27Z",
-   "viewers": "5578",
+   "viewers": "6733",
    "thumb": "https://i.ytimg.com/vi/SZDzVWZkOSw/mqdefault.jpg?v=6b0ddccc",
    "trusted": true,
    "embed": true
@@ -109,8 +109,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "36",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=bb8",
+   "viewers": "34",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=bbd",
    "trusted": true,
    "embed": true
   },
@@ -181,8 +181,20 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "365",
+   "viewers": "306",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "PC4fuymN_8w",
+   "title": "Ryan Montgomery Throws Steering Wheel at Eibach Gateway Dirt Nationals",
+   "channel": "FloRacing",
+   "kind": "recent",
+   "date": "2026-12-06T00:51:32Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/PC4fuymN_8w/mqdefault.jpg",
    "trusted": true,
    "embed": true
   },
@@ -375,18 +387,6 @@ window.DG_RACING_AUTO = {
    "date": "2026-12-05T03:51:54Z",
    "viewers": null,
    "thumb": "https://i.ytimg.com/vi/OlADBQSWNlY/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "vGNxp-Rnse8",
-   "title": "Friday Night Late Models | Eibach Gateway Dirt Nationals 12/4/26 | Highlights",
-   "channel": "FloRacing",
-   "kind": "recent",
-   "date": "2026-12-05T03:24:17Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/vGNxp-Rnse8/mqdefault.jpg",
    "trusted": true,
    "embed": true
   },
