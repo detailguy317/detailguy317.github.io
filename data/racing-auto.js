@@ -1,6 +1,6 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-06T13:30+00:00",
+ "updated": "2026-12-06T13:37+00:00",
  "slots": [
   {
    "type": "video",
@@ -9,8 +9,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "28",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=c4d",
+   "viewers": "24",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=c4f",
    "trusted": true,
    "embed": true
   },
@@ -33,7 +33,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "29",
+   "viewers": "24",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
@@ -47,8 +47,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "28",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=c4d",
+   "viewers": "24",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=c4f",
    "trusted": true,
    "embed": true
   },
@@ -62,18 +62,6 @@ window.DG_RACING_AUTO = {
    "viewers": null,
    "thumb": "https://i.ytimg.com/vi/zhutxXaG1Io/mqdefault.jpg",
    "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "kGiCFIyQxoY",
-   "title": "IRL🇹🇭Unseen Thailand🏎️Souped Up Grand Prix 2026 Live Drag Racing! แข่งเรือพาย !xmascard [eng/ไทย]",
-   "channel": "justketh",
-   "kind": "live",
-   "date": "2026-12-06T07:01:22Z",
-   "viewers": "120",
-   "thumb": "https://i.ytimg.com/vi/kGiCFIyQxoY/mqdefault.jpg?v=4f",
-   "trusted": false,
    "embed": true
   },
   {
@@ -97,8 +85,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "28",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=c4d",
+   "viewers": "24",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=c4f",
    "trusted": true,
    "embed": true
   },
@@ -112,18 +100,6 @@ window.DG_RACING_AUTO = {
    "viewers": null,
    "thumb": "https://i.ytimg.com/vi/zhutxXaG1Io/mqdefault.jpg",
    "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "kGiCFIyQxoY",
-   "title": "IRL🇹🇭Unseen Thailand🏎️Souped Up Grand Prix 2026 Live Drag Racing! แข่งเรือพาย !xmascard [eng/ไทย]",
-   "channel": "justketh",
-   "kind": "live",
-   "date": "2026-12-06T07:01:22Z",
-   "viewers": "120",
-   "thumb": "https://i.ytimg.com/vi/kGiCFIyQxoY/mqdefault.jpg?v=4f",
-   "trusted": false,
    "embed": true
   },
   {
@@ -145,7 +121,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "29",
+   "viewers": "24",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
@@ -567,6 +543,18 @@ window.DG_RACING_AUTO = {
    "date": "2026-12-03T15:00:34Z",
    "viewers": null,
    "thumb": "https://i.ytimg.com/vi/QWXMrwk6Q6g/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "jv6VnT-IdX0",
+   "title": "Porsche vs. Ferrari! Clean move by Bastian Buus 🔥 #dtm #racing #shorts",
+   "channel": "DTM",
+   "kind": "recent",
+   "date": "2026-12-03T15:00:05Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/jv6VnT-IdX0/mqdefault.jpg",
    "trusted": true,
    "embed": true
   }
