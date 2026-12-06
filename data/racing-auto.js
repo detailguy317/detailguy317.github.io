@@ -1,6 +1,6 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-06T11:00+00:00",
+ "updated": "2026-12-06T11:30+00:00",
  "slots": [
   {
    "type": "video",
@@ -9,8 +9,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "31",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=c2f",
+   "viewers": "27",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=c35",
    "trusted": true,
    "embed": true
   },
@@ -33,7 +33,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "32",
+   "viewers": "29",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
@@ -42,25 +42,13 @@ window.DG_RACING_AUTO = {
  "live": [
   {
    "type": "video",
-   "id": "_vniLdReqTU",
-   "title": "LIVE: Abu Dhabi Grand Prix Build-Up & Drivers' Parade",
-   "channel": "FORMULA 1",
-   "kind": "live",
-   "date": "2026-12-06T10:53:14Z",
-   "viewers": "15169",
-   "thumb": "https://i.ytimg.com/vi/_vniLdReqTU/mqdefault.jpg?v=6b146611",
-   "trusted": true,
-   "embed": false
-  },
-  {
-   "type": "video",
    "id": "1vaOnc8XbQU",
    "title": "More Than Machine Seasons 1 and 2",
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "31",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=c2f",
+   "viewers": "27",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=c35",
    "trusted": true,
    "embed": true
   },
@@ -74,6 +62,18 @@ window.DG_RACING_AUTO = {
    "viewers": null,
    "thumb": "https://i.ytimg.com/vi/zhutxXaG1Io/mqdefault.jpg",
    "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "kGiCFIyQxoY",
+   "title": "IRL🇹🇭Unseen Thailand🏎️Souped Up Grand Prix 2026 Live Drag Racing! แข่งเรือพาย !xmascard [eng/ไทย]",
+   "channel": "justketh",
+   "kind": "live",
+   "date": "2026-12-06T07:01:22Z",
+   "viewers": "125",
+   "thumb": "https://i.ytimg.com/vi/kGiCFIyQxoY/mqdefault.jpg?v=35",
+   "trusted": false,
    "embed": true
   },
   {
@@ -92,25 +92,13 @@ window.DG_RACING_AUTO = {
  "found": [
   {
    "type": "video",
-   "id": "_vniLdReqTU",
-   "title": "LIVE: Abu Dhabi Grand Prix Build-Up & Drivers' Parade",
-   "channel": "FORMULA 1",
-   "kind": "live",
-   "date": "2026-12-06T10:53:14Z",
-   "viewers": "15169",
-   "thumb": "https://i.ytimg.com/vi/_vniLdReqTU/mqdefault.jpg?v=6b146611",
-   "trusted": true,
-   "embed": false
-  },
-  {
-   "type": "video",
    "id": "1vaOnc8XbQU",
    "title": "More Than Machine Seasons 1 and 2",
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "31",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=c2f",
+   "viewers": "27",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=c35",
    "trusted": true,
    "embed": true
   },
@@ -128,6 +116,18 @@ window.DG_RACING_AUTO = {
   },
   {
    "type": "video",
+   "id": "kGiCFIyQxoY",
+   "title": "IRL🇹🇭Unseen Thailand🏎️Souped Up Grand Prix 2026 Live Drag Racing! แข่งเรือพาย !xmascard [eng/ไทย]",
+   "channel": "justketh",
+   "kind": "live",
+   "date": "2026-12-06T07:01:22Z",
+   "viewers": "125",
+   "thumb": "https://i.ytimg.com/vi/kGiCFIyQxoY/mqdefault.jpg?v=35",
+   "trusted": false,
+   "embed": true
+  },
+  {
+   "type": "video",
    "id": "eesYd1DlpvE",
    "title": "Drag Racing — Muscle Cars, Imports & Exotics | Drag Strips",
    "channel": "Mopar Bro",
@@ -140,15 +140,51 @@ window.DG_RACING_AUTO = {
   },
   {
    "type": "video",
+   "id": "z7fVLYCN3fc",
+   "title": "LIVE: Abu Dhabi Grand Prix Post-Race Show",
+   "channel": "FORMULA 1",
+   "kind": "upcoming",
+   "date": "2026-12-06T15:30:00Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/z7fVLYCN3fc/mqdefault.jpg?v=6b1544a3",
+   "trusted": true,
+   "embed": false
+  },
+  {
+   "type": "video",
    "id": "YA1ruaeoZZY",
    "title": "LIVE NOW: FloRacing 24/7",
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "32",
+   "viewers": "29",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
+  },
+  {
+   "type": "video",
+   "id": "IFhQ0le5asM",
+   "title": "Door-to-door madness! Van der Linde vs. Gounon 😤 #DTM #racing #shorts",
+   "channel": "DTM",
+   "kind": "recent",
+   "date": "2026-12-06T11:00:01Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/IFhQ0le5asM/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "_vniLdReqTU",
+   "title": "LIVE: Abu Dhabi Grand Prix Build-Up & Drivers' Parade",
+   "channel": "FORMULA 1",
+   "kind": "recent",
+   "date": "2026-12-06T10:53:14Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/_vniLdReqTU/mqdefault.jpg",
+   "trusted": true,
+   "embed": false
   },
   {
    "type": "video",
@@ -531,42 +567,6 @@ window.DG_RACING_AUTO = {
    "date": "2026-12-03T15:00:05Z",
    "viewers": null,
    "thumb": "https://i.ytimg.com/vi/jv6VnT-IdX0/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "Dfp9cUmT7WI",
-   "title": "Our Valencia GP was a whole PARTY 🤩🎉🪩",
-   "channel": "MotoGP",
-   "kind": "recent",
-   "date": "2026-12-03T11:02:26Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/Dfp9cUmT7WI/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "489Fqmb3n30",
-   "title": "UNSEEN: The chequered flag falls for the last time for Marc Marquez 🥺 | 2026 Valencia GP",
-   "channel": "MotoGP",
-   "kind": "recent",
-   "date": "2026-12-03T10:00:05Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/489Fqmb3n30/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "aIct-JakkIk",
-   "title": "The Championship pendulum swung dramatically last weekend 👀 #RepcSC #Supercars",
-   "channel": "Supercars",
-   "kind": "recent",
-   "date": "2026-12-03T07:30:34Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/aIct-JakkIk/mqdefault.jpg",
    "trusted": true,
    "embed": true
   }
