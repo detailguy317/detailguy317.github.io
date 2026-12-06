@@ -1,6 +1,6 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-06T04:00+00:00",
+ "updated": "2026-12-06T04:30+00:00",
  "slots": [
   {
    "type": "video",
@@ -9,8 +9,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "48",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=bdb",
+   "viewers": "47",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=be1",
    "trusted": true,
    "embed": true
   },
@@ -28,13 +28,13 @@ window.DG_RACING_AUTO = {
   },
   {
    "type": "video",
-   "id": "VmjnhD2PnSE",
-   "title": "LIVE PREVIEW: Snowbird Outlaw Nationals at Bradenton Motorsports Park - Sunday",
-   "channel": "FloRacing",
+   "id": "E5c61ldTaCE",
+   "title": "WRC More Than Machine S3 E1: The Fog of War | Rallye Monte-Carlo",
+   "channel": "FIA World Rally Championship",
    "kind": "upcoming",
-   "date": "2026-12-06T17:30:00Z",
+   "date": "2026-12-06T10:00:00Z",
    "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/VmjnhD2PnSE/mqdefault.jpg?v=6b138d5c",
+   "thumb": "https://i.ytimg.com/vi/E5c61ldTaCE/mqdefault.jpg",
    "trusted": true,
    "embed": true
   }
@@ -47,8 +47,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "48",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=bdb",
+   "viewers": "47",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=be1",
    "trusted": true,
    "embed": true
   },
@@ -85,8 +85,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "48",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=bdb",
+   "viewers": "47",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=be1",
    "trusted": true,
    "embed": true
   },
@@ -112,18 +112,6 @@ window.DG_RACING_AUTO = {
    "viewers": null,
    "thumb": "https://i.ytimg.com/vi/eesYd1DlpvE/mqdefault.jpg?v=6afa41bc",
    "trusted": false,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "VmjnhD2PnSE",
-   "title": "LIVE PREVIEW: Snowbird Outlaw Nationals at Bradenton Motorsports Park - Sunday",
-   "channel": "FloRacing",
-   "kind": "upcoming",
-   "date": "2026-12-06T17:30:00Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/VmjnhD2PnSE/mqdefault.jpg?v=6b138d5c",
-   "trusted": true,
    "embed": true
   },
   {
@@ -157,8 +145,20 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "177",
+   "viewers": "139",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "BYbLlrHg0Fs",
+   "title": "$75,000-to-Win Late Model Finale | Eibach Gateway Dirt Nationals 12/5/26 | Highlights",
+   "channel": "FloRacing",
+   "kind": "recent",
+   "date": "2026-12-06T04:11:07Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/BYbLlrHg0Fs/mqdefault.jpg",
    "trusted": true,
    "embed": true
   },
