@@ -1,7 +1,19 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-06T17:00+00:00",
+ "updated": "2026-12-06T17:30+00:00",
  "slots": [
+  {
+   "type": "video",
+   "id": "7QRaiCNoYSs",
+   "title": "LIVE PREVIEW: Snowball Derby at Five Flags Speedway - Sunday",
+   "channel": "FloRacing",
+   "kind": "live",
+   "date": "2026-12-06T16:58:24Z",
+   "viewers": "946",
+   "thumb": "https://i.ytimg.com/vi/7QRaiCNoYSs/mqdefault.jpg?v=6b0ddd2b",
+   "trusted": true,
+   "embed": true
+  },
   {
    "type": "video",
    "id": "1vaOnc8XbQU",
@@ -9,8 +21,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "24",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=c77",
+   "viewers": "27",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=c7c",
    "trusted": true,
    "embed": true
   },
@@ -21,20 +33,8 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "82",
+   "viewers": "104",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "9APEPJOmLz4",
-   "title": "From The Inside: Marc Marquez's last weekend in MotoGP 🔚",
-   "channel": "MotoGP",
-   "kind": "recent",
-   "date": "2026-12-06T15:00:08Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/9APEPJOmLz4/mqdefault.jpg",
    "trusted": true,
    "embed": true
   }
@@ -42,13 +42,25 @@ window.DG_RACING_AUTO = {
  "live": [
   {
    "type": "video",
+   "id": "7QRaiCNoYSs",
+   "title": "LIVE PREVIEW: Snowball Derby at Five Flags Speedway - Sunday",
+   "channel": "FloRacing",
+   "kind": "live",
+   "date": "2026-12-06T16:58:24Z",
+   "viewers": "946",
+   "thumb": "https://i.ytimg.com/vi/7QRaiCNoYSs/mqdefault.jpg?v=6b0ddd2b",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
    "id": "1vaOnc8XbQU",
    "title": "More Than Machine Seasons 1 and 2",
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "24",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=c77",
+   "viewers": "27",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=c7c",
    "trusted": true,
    "embed": true
   },
@@ -59,7 +71,7 @@ window.DG_RACING_AUTO = {
    "channel": "876 Streets",
    "kind": "live",
    "date": "2026-12-06T14:58:50Z",
-   "viewers": "1443",
+   "viewers": "1404",
    "thumb": "https://i.ytimg.com/vi/N3tu-wPflkk/mqdefault.jpg?v=6b15631b",
    "trusted": false,
    "embed": true
@@ -80,13 +92,25 @@ window.DG_RACING_AUTO = {
  "found": [
   {
    "type": "video",
+   "id": "7QRaiCNoYSs",
+   "title": "LIVE PREVIEW: Snowball Derby at Five Flags Speedway - Sunday",
+   "channel": "FloRacing",
+   "kind": "live",
+   "date": "2026-12-06T16:58:24Z",
+   "viewers": "946",
+   "thumb": "https://i.ytimg.com/vi/7QRaiCNoYSs/mqdefault.jpg?v=6b0ddd2b",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
    "id": "1vaOnc8XbQU",
    "title": "More Than Machine Seasons 1 and 2",
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "24",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=c77",
+   "viewers": "27",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=c7c",
    "trusted": true,
    "embed": true
   },
@@ -97,7 +121,7 @@ window.DG_RACING_AUTO = {
    "channel": "876 Streets",
    "kind": "live",
    "date": "2026-12-06T14:58:50Z",
-   "viewers": "1443",
+   "viewers": "1404",
    "thumb": "https://i.ytimg.com/vi/N3tu-wPflkk/mqdefault.jpg?v=6b15631b",
    "trusted": false,
    "embed": true
@@ -121,7 +145,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "82",
+   "viewers": "104",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
@@ -389,18 +413,6 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/7blP3njKjfM/mqdefault.jpg",
    "trusted": true,
    "embed": false
-  },
-  {
-   "type": "video",
-   "id": "YTcDmw6iBMI",
-   "title": "🗣 Hear from RTJ after a Friday prelim win at the Eibach Gateway Dirt Nationals",
-   "channel": "FloRacing",
-   "kind": "recent",
-   "date": "2026-12-05T17:00:28Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/YTcDmw6iBMI/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
   },
   {
    "type": "video",
