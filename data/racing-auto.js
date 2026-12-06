@@ -1,6 +1,6 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-06T02:00+00:00",
+ "updated": "2026-12-06T02:30+00:00",
  "slots": [
   {
    "type": "video",
@@ -9,7 +9,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "live",
    "date": "2026-12-05T20:21:27Z",
-   "viewers": "6656",
+   "viewers": "7563",
    "thumb": "https://i.ytimg.com/vi/SZDzVWZkOSw/mqdefault.jpg?v=6b0ddccc",
    "trusted": true,
    "embed": true
@@ -21,8 +21,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "37",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=bc3",
+   "viewers": "39",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=bc9",
    "trusted": true,
    "embed": true
   },
@@ -47,7 +47,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "live",
    "date": "2026-12-05T20:21:27Z",
-   "viewers": "6656",
+   "viewers": "7563",
    "thumb": "https://i.ytimg.com/vi/SZDzVWZkOSw/mqdefault.jpg?v=6b0ddccc",
    "trusted": true,
    "embed": true
@@ -59,8 +59,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "37",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=bc3",
+   "viewers": "39",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=bc9",
    "trusted": true,
    "embed": true
   },
@@ -83,8 +83,8 @@ window.DG_RACING_AUTO = {
    "channel": "876 Streets",
    "kind": "live",
    "date": "2026-12-06T00:20:45Z",
-   "viewers": "844",
-   "thumb": "https://i.ytimg.com/vi/FnrsmgfXsJc/mqdefault.jpg?v=14",
+   "viewers": "770",
+   "thumb": "https://i.ytimg.com/vi/FnrsmgfXsJc/mqdefault.jpg?v=1a",
    "trusted": false,
    "embed": true
   },
@@ -95,7 +95,7 @@ window.DG_RACING_AUTO = {
    "channel": "Mopar Bro",
    "kind": "live",
    "date": "2026-11-15T23:36:50Z",
-   "viewers": "1",
+   "viewers": null,
    "thumb": "https://i.ytimg.com/vi/eesYd1DlpvE/mqdefault.jpg?v=6afa41bc",
    "trusted": false,
    "embed": true
@@ -109,7 +109,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "live",
    "date": "2026-12-05T20:21:27Z",
-   "viewers": "6656",
+   "viewers": "7563",
    "thumb": "https://i.ytimg.com/vi/SZDzVWZkOSw/mqdefault.jpg?v=6b0ddccc",
    "trusted": true,
    "embed": true
@@ -121,8 +121,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "37",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=bc3",
+   "viewers": "39",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=bc9",
    "trusted": true,
    "embed": true
   },
@@ -145,8 +145,8 @@ window.DG_RACING_AUTO = {
    "channel": "876 Streets",
    "kind": "live",
    "date": "2026-12-06T00:20:45Z",
-   "viewers": "844",
-   "thumb": "https://i.ytimg.com/vi/FnrsmgfXsJc/mqdefault.jpg?v=14",
+   "viewers": "770",
+   "thumb": "https://i.ytimg.com/vi/FnrsmgfXsJc/mqdefault.jpg?v=1a",
    "trusted": false,
    "embed": true
   },
@@ -157,7 +157,7 @@ window.DG_RACING_AUTO = {
    "channel": "Mopar Bro",
    "kind": "live",
    "date": "2026-11-15T23:36:50Z",
-   "viewers": "1",
+   "viewers": null,
    "thumb": "https://i.ytimg.com/vi/eesYd1DlpvE/mqdefault.jpg?v=6afa41bc",
    "trusted": false,
    "embed": true
@@ -205,7 +205,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "335",
+   "viewers": "527",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
