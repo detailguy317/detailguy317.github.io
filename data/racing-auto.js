@@ -1,6 +1,6 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-06T10:30+00:00",
+ "updated": "2026-12-06T11:00+00:00",
  "slots": [
   {
    "type": "video",
@@ -9,20 +9,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "35",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=c29",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "E5c61ldTaCE",
-   "title": "WRC More Than Machine S3 E1: The Fog of War | Rallye Monte-Carlo",
-   "channel": "FIA World Rally Championship",
-   "kind": "live",
-   "date": "2026-12-06T10:00:07Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/E5c61ldTaCE/mqdefault.jpg",
+   "viewers": "31",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=c2f",
    "trusted": true,
    "embed": true
   },
@@ -37,9 +25,33 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/zhutxXaG1Io/mqdefault.jpg",
    "trusted": true,
    "embed": true
+  },
+  {
+   "type": "video",
+   "id": "YA1ruaeoZZY",
+   "title": "LIVE NOW: FloRacing 24/7",
+   "channel": "FloRacing",
+   "kind": "loop",
+   "date": "2025-10-14T14:49:37Z",
+   "viewers": "32",
+   "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
+   "trusted": true,
+   "embed": true
   }
  ],
  "live": [
+  {
+   "type": "video",
+   "id": "_vniLdReqTU",
+   "title": "LIVE: Abu Dhabi Grand Prix Build-Up & Drivers' Parade",
+   "channel": "FORMULA 1",
+   "kind": "live",
+   "date": "2026-12-06T10:53:14Z",
+   "viewers": "15169",
+   "thumb": "https://i.ytimg.com/vi/_vniLdReqTU/mqdefault.jpg?v=6b146611",
+   "trusted": true,
+   "embed": false
+  },
   {
    "type": "video",
    "id": "1vaOnc8XbQU",
@@ -47,20 +59,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "35",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=c29",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "E5c61ldTaCE",
-   "title": "WRC More Than Machine S3 E1: The Fog of War | Rallye Monte-Carlo",
-   "channel": "FIA World Rally Championship",
-   "kind": "live",
-   "date": "2026-12-06T10:00:07Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/E5c61ldTaCE/mqdefault.jpg",
+   "viewers": "31",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=c2f",
    "trusted": true,
    "embed": true
   },
@@ -92,25 +92,25 @@ window.DG_RACING_AUTO = {
  "found": [
   {
    "type": "video",
+   "id": "_vniLdReqTU",
+   "title": "LIVE: Abu Dhabi Grand Prix Build-Up & Drivers' Parade",
+   "channel": "FORMULA 1",
+   "kind": "live",
+   "date": "2026-12-06T10:53:14Z",
+   "viewers": "15169",
+   "thumb": "https://i.ytimg.com/vi/_vniLdReqTU/mqdefault.jpg?v=6b146611",
+   "trusted": true,
+   "embed": false
+  },
+  {
+   "type": "video",
    "id": "1vaOnc8XbQU",
    "title": "More Than Machine Seasons 1 and 2",
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "35",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=c29",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "E5c61ldTaCE",
-   "title": "WRC More Than Machine S3 E1: The Fog of War | Rallye Monte-Carlo",
-   "channel": "FIA World Rally Championship",
-   "kind": "live",
-   "date": "2026-12-06T10:00:07Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/E5c61ldTaCE/mqdefault.jpg",
+   "viewers": "31",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=c2f",
    "trusted": true,
    "embed": true
   },
@@ -140,18 +140,6 @@ window.DG_RACING_AUTO = {
   },
   {
    "type": "video",
-   "id": "_vniLdReqTU",
-   "title": "LIVE: Abu Dhabi Grand Prix Build-Up & Drivers' Parade",
-   "channel": "FORMULA 1",
-   "kind": "upcoming",
-   "date": "2026-12-06T10:55:00Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/_vniLdReqTU/mqdefault.jpg?v=6b146611",
-   "trusted": true,
-   "embed": false
-  },
-  {
-   "type": "video",
    "id": "YA1ruaeoZZY",
    "title": "LIVE NOW: FloRacing 24/7",
    "channel": "FloRacing",
@@ -159,6 +147,18 @@ window.DG_RACING_AUTO = {
    "date": "2025-10-14T14:49:37Z",
    "viewers": "32",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "E5c61ldTaCE",
+   "title": "WRC More Than Machine S3 E1: The Fog of War | Rallye Monte-Carlo",
+   "channel": "FIA World Rally Championship",
+   "kind": "recent",
+   "date": "2026-12-06T10:00:07Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/E5c61ldTaCE/mqdefault.jpg",
    "trusted": true,
    "embed": true
   },
