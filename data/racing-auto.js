@@ -1,6 +1,6 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-06T13:37+00:00",
+ "updated": "2026-12-06T14:00+00:00",
  "slots": [
   {
    "type": "video",
@@ -9,8 +9,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "24",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=c4f",
+   "viewers": "31",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=c52",
    "trusted": true,
    "embed": true
   },
@@ -33,7 +33,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "24",
+   "viewers": "27",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
@@ -47,8 +47,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "24",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=c4f",
+   "viewers": "31",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=c52",
    "trusted": true,
    "embed": true
   },
@@ -62,6 +62,18 @@ window.DG_RACING_AUTO = {
    "viewers": null,
    "thumb": "https://i.ytimg.com/vi/zhutxXaG1Io/mqdefault.jpg",
    "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "izs06DMiUHw",
+   "title": "2026 World Racing League @ COTA - US Endurance Championship - Sunday 7-Hour Finale LIVE",
+   "channel": "World Racing League",
+   "kind": "live",
+   "date": "2026-12-06T13:47:33Z",
+   "viewers": "174",
+   "thumb": "https://i.ytimg.com/vi/izs06DMiUHw/mqdefault.jpg?v=6b0f2cb6",
+   "trusted": false,
    "embed": true
   },
   {
@@ -85,8 +97,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "24",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=c4f",
+   "viewers": "31",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=c52",
    "trusted": true,
    "embed": true
   },
@@ -100,6 +112,18 @@ window.DG_RACING_AUTO = {
    "viewers": null,
    "thumb": "https://i.ytimg.com/vi/zhutxXaG1Io/mqdefault.jpg",
    "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "izs06DMiUHw",
+   "title": "2026 World Racing League @ COTA - US Endurance Championship - Sunday 7-Hour Finale LIVE",
+   "channel": "World Racing League",
+   "kind": "live",
+   "date": "2026-12-06T13:47:33Z",
+   "viewers": "174",
+   "thumb": "https://i.ytimg.com/vi/izs06DMiUHw/mqdefault.jpg?v=6b0f2cb6",
+   "trusted": false,
    "embed": true
   },
   {
@@ -121,7 +145,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "24",
+   "viewers": "27",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
@@ -543,18 +567,6 @@ window.DG_RACING_AUTO = {
    "date": "2026-12-03T15:00:34Z",
    "viewers": null,
    "thumb": "https://i.ytimg.com/vi/QWXMrwk6Q6g/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "jv6VnT-IdX0",
-   "title": "Porsche vs. Ferrari! Clean move by Bastian Buus 🔥 #dtm #racing #shorts",
-   "channel": "DTM",
-   "kind": "recent",
-   "date": "2026-12-03T15:00:05Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/jv6VnT-IdX0/mqdefault.jpg",
    "trusted": true,
    "embed": true
   }
