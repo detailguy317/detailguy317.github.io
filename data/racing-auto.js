@@ -1,6 +1,6 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-06T01:30+00:00",
+ "updated": "2026-12-06T01:45+00:00",
  "slots": [
   {
    "type": "video",
@@ -9,7 +9,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "live",
    "date": "2026-12-05T20:21:27Z",
-   "viewers": "6733",
+   "viewers": "6708",
    "thumb": "https://i.ytimg.com/vi/SZDzVWZkOSw/mqdefault.jpg?v=6b0ddccc",
    "trusted": true,
    "embed": true
@@ -21,8 +21,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "34",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=bbd",
+   "viewers": "35",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=bc0",
    "trusted": true,
    "embed": true
   },
@@ -47,7 +47,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "live",
    "date": "2026-12-05T20:21:27Z",
-   "viewers": "6733",
+   "viewers": "6708",
    "thumb": "https://i.ytimg.com/vi/SZDzVWZkOSw/mqdefault.jpg?v=6b0ddccc",
    "trusted": true,
    "embed": true
@@ -59,8 +59,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "34",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=bbd",
+   "viewers": "35",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=bc0",
    "trusted": true,
    "embed": true
   },
@@ -74,6 +74,18 @@ window.DG_RACING_AUTO = {
    "viewers": null,
    "thumb": "https://i.ytimg.com/vi/zhutxXaG1Io/mqdefault.jpg",
    "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "FnrsmgfXsJc",
+   "title": "🔴 LIVE Valvoline Drag Rivals CDRC Finals - Night Race",
+   "channel": "876 Streets",
+   "kind": "live",
+   "date": "2026-12-06T00:20:45Z",
+   "viewers": "855",
+   "thumb": "https://i.ytimg.com/vi/FnrsmgfXsJc/mqdefault.jpg?v=11",
+   "trusted": false,
    "embed": true
   },
   {
@@ -97,7 +109,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "live",
    "date": "2026-12-05T20:21:27Z",
-   "viewers": "6733",
+   "viewers": "6708",
    "thumb": "https://i.ytimg.com/vi/SZDzVWZkOSw/mqdefault.jpg?v=6b0ddccc",
    "trusted": true,
    "embed": true
@@ -109,8 +121,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "34",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=bbd",
+   "viewers": "35",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=bc0",
    "trusted": true,
    "embed": true
   },
@@ -124,6 +136,18 @@ window.DG_RACING_AUTO = {
    "viewers": null,
    "thumb": "https://i.ytimg.com/vi/zhutxXaG1Io/mqdefault.jpg",
    "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "FnrsmgfXsJc",
+   "title": "🔴 LIVE Valvoline Drag Rivals CDRC Finals - Night Race",
+   "channel": "876 Streets",
+   "kind": "live",
+   "date": "2026-12-06T00:20:45Z",
+   "viewers": "855",
+   "thumb": "https://i.ytimg.com/vi/FnrsmgfXsJc/mqdefault.jpg?v=11",
+   "trusted": false,
    "embed": true
   },
   {
@@ -181,7 +205,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "306",
+   "viewers": "393",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
@@ -555,18 +579,6 @@ window.DG_RACING_AUTO = {
    "date": "2026-12-03T03:00:00Z",
    "viewers": null,
    "thumb": "https://i.ytimg.com/vi/s3d6UhhmkpI/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "F5PBNNSkXVY",
-   "title": "Do NASCAR Drivers REALLY Know Their Competition?",
-   "channel": "NASCAR",
-   "kind": "recent",
-   "date": "2026-12-02T22:09:21Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/F5PBNNSkXVY/mqdefault.jpg",
    "trusted": true,
    "embed": true
   }
