@@ -1,19 +1,7 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-06T02:30+00:00",
+ "updated": "2026-12-06T03:00+00:00",
  "slots": [
-  {
-   "type": "video",
-   "id": "SZDzVWZkOSw",
-   "title": "LIVE FULL RACE: Snowball Derby at Five Flags Speedway - Snowflake 125",
-   "channel": "FloRacing",
-   "kind": "live",
-   "date": "2026-12-05T20:21:27Z",
-   "viewers": "7563",
-   "thumb": "https://i.ytimg.com/vi/SZDzVWZkOSw/mqdefault.jpg?v=6b0ddccc",
-   "trusted": true,
-   "embed": true
-  },
   {
    "type": "video",
    "id": "1vaOnc8XbQU",
@@ -21,8 +9,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "39",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=bc9",
+   "viewers": "34",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=bcf",
    "trusted": true,
    "embed": true
   },
@@ -37,21 +25,21 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/zhutxXaG1Io/mqdefault.jpg",
    "trusted": true,
    "embed": true
+  },
+  {
+   "type": "video",
+   "id": "VmjnhD2PnSE",
+   "title": "LIVE PREVIEW: Snowbird Outlaw Nationals at Bradenton Motorsports Park - Sunday",
+   "channel": "FloRacing",
+   "kind": "upcoming",
+   "date": "2026-12-06T17:30:00Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/VmjnhD2PnSE/mqdefault.jpg?v=6b138d5c",
+   "trusted": true,
+   "embed": true
   }
  ],
  "live": [
-  {
-   "type": "video",
-   "id": "SZDzVWZkOSw",
-   "title": "LIVE FULL RACE: Snowball Derby at Five Flags Speedway - Snowflake 125",
-   "channel": "FloRacing",
-   "kind": "live",
-   "date": "2026-12-05T20:21:27Z",
-   "viewers": "7563",
-   "thumb": "https://i.ytimg.com/vi/SZDzVWZkOSw/mqdefault.jpg?v=6b0ddccc",
-   "trusted": true,
-   "embed": true
-  },
   {
    "type": "video",
    "id": "1vaOnc8XbQU",
@@ -59,8 +47,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "39",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=bc9",
+   "viewers": "34",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=bcf",
    "trusted": true,
    "embed": true
   },
@@ -83,8 +71,8 @@ window.DG_RACING_AUTO = {
    "channel": "876 Streets",
    "kind": "live",
    "date": "2026-12-06T00:20:45Z",
-   "viewers": "770",
-   "thumb": "https://i.ytimg.com/vi/FnrsmgfXsJc/mqdefault.jpg?v=1a",
+   "viewers": "640",
+   "thumb": "https://i.ytimg.com/vi/FnrsmgfXsJc/mqdefault.jpg?v=20",
    "trusted": false,
    "embed": true
   },
@@ -104,25 +92,13 @@ window.DG_RACING_AUTO = {
  "found": [
   {
    "type": "video",
-   "id": "SZDzVWZkOSw",
-   "title": "LIVE FULL RACE: Snowball Derby at Five Flags Speedway - Snowflake 125",
-   "channel": "FloRacing",
-   "kind": "live",
-   "date": "2026-12-05T20:21:27Z",
-   "viewers": "7563",
-   "thumb": "https://i.ytimg.com/vi/SZDzVWZkOSw/mqdefault.jpg?v=6b0ddccc",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
    "id": "1vaOnc8XbQU",
    "title": "More Than Machine Seasons 1 and 2",
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "39",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=bc9",
+   "viewers": "34",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=bcf",
    "trusted": true,
    "embed": true
   },
@@ -145,8 +121,8 @@ window.DG_RACING_AUTO = {
    "channel": "876 Streets",
    "kind": "live",
    "date": "2026-12-06T00:20:45Z",
-   "viewers": "770",
-   "thumb": "https://i.ytimg.com/vi/FnrsmgfXsJc/mqdefault.jpg?v=1a",
+   "viewers": "640",
+   "thumb": "https://i.ytimg.com/vi/FnrsmgfXsJc/mqdefault.jpg?v=20",
    "trusted": false,
    "embed": true
   },
@@ -205,8 +181,20 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "527",
+   "viewers": "270",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "uf-Hyqid2aA",
+   "title": "Snowflake 125 | Pro Late Models at Five Flags Speedway 12/5/26 | Highlights",
+   "channel": "FloRacing",
+   "kind": "recent",
+   "date": "2026-12-06T02:58:33Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/uf-Hyqid2aA/mqdefault.jpg",
    "trusted": true,
    "embed": true
   },
@@ -404,18 +392,6 @@ window.DG_RACING_AUTO = {
   },
   {
    "type": "video",
-   "id": "OlADBQSWNlY",
-   "title": "Friday Modified Feature | Eibach Gateway Dirt Nationals 12/4/26 | Highlights",
-   "channel": "FloRacing",
-   "kind": "recent",
-   "date": "2026-12-05T03:51:54Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/OlADBQSWNlY/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
    "id": "cjlbh1M4PD8",
    "title": "This is what makes the #Indy500 so special 🏆",
    "channel": "NTT INDYCAR SERIES",
@@ -579,6 +555,18 @@ window.DG_RACING_AUTO = {
    "date": "2026-12-03T03:00:00Z",
    "viewers": null,
    "thumb": "https://i.ytimg.com/vi/s3d6UhhmkpI/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "F5PBNNSkXVY",
+   "title": "Do NASCAR Drivers REALLY Know Their Competition?",
+   "channel": "NASCAR",
+   "kind": "recent",
+   "date": "2026-12-02T22:09:21Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/F5PBNNSkXVY/mqdefault.jpg",
    "trusted": true,
    "embed": true
   }
