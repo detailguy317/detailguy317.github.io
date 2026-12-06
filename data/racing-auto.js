@@ -1,6 +1,6 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-06T23:00+00:00",
+ "updated": "2026-12-06T23:30+00:00",
  "slots": [
   {
    "type": "video",
@@ -9,8 +9,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "15",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=cbe",
+   "viewers": "13",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=cc4",
    "trusted": true,
    "embed": true
   },
@@ -21,7 +21,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "86",
+   "viewers": "63",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
@@ -47,8 +47,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "15",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=cbe",
+   "viewers": "13",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=cc4",
    "trusted": true,
    "embed": true
   },
@@ -59,7 +59,7 @@ window.DG_RACING_AUTO = {
    "channel": "876 Streets",
    "kind": "live",
    "date": "2026-12-06T14:58:50Z",
-   "viewers": "2132",
+   "viewers": "868",
    "thumb": "https://i.ytimg.com/vi/N3tu-wPflkk/mqdefault.jpg?v=6b15631b",
    "trusted": false,
    "embed": true
@@ -71,7 +71,7 @@ window.DG_RACING_AUTO = {
    "channel": "Munir Rahma",
    "kind": "live",
    "date": "2026-12-06T19:37:07Z",
-   "viewers": "4",
+   "viewers": "7",
    "thumb": "https://i.ytimg.com/vi/LHRdHgkodi0/mqdefault.jpg?v=6b15b43f",
    "trusted": false,
    "embed": true
@@ -109,8 +109,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "15",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=cbe",
+   "viewers": "13",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=cc4",
    "trusted": true,
    "embed": true
   },
@@ -121,7 +121,7 @@ window.DG_RACING_AUTO = {
    "channel": "876 Streets",
    "kind": "live",
    "date": "2026-12-06T14:58:50Z",
-   "viewers": "2132",
+   "viewers": "868",
    "thumb": "https://i.ytimg.com/vi/N3tu-wPflkk/mqdefault.jpg?v=6b15631b",
    "trusted": false,
    "embed": true
@@ -133,7 +133,7 @@ window.DG_RACING_AUTO = {
    "channel": "Munir Rahma",
    "kind": "live",
    "date": "2026-12-06T19:37:07Z",
-   "viewers": "4",
+   "viewers": "7",
    "thumb": "https://i.ytimg.com/vi/LHRdHgkodi0/mqdefault.jpg?v=6b15b43f",
    "trusted": false,
    "embed": true
@@ -169,7 +169,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "86",
+   "viewers": "63",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
