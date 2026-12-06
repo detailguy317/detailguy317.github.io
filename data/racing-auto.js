@@ -1,6 +1,6 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-06T20:00+00:00",
+ "updated": "2026-12-06T20:30+00:00",
  "slots": [
   {
    "type": "video",
@@ -9,8 +9,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "18",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=c9a",
+   "viewers": "14",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=ca0",
    "trusted": true,
    "embed": true
   },
@@ -21,7 +21,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "141",
+   "viewers": "146",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
@@ -47,8 +47,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "18",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=c9a",
+   "viewers": "14",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=ca0",
    "trusted": true,
    "embed": true
   },
@@ -59,7 +59,7 @@ window.DG_RACING_AUTO = {
    "channel": "876 Streets",
    "kind": "live",
    "date": "2026-12-06T14:58:50Z",
-   "viewers": "2113",
+   "viewers": "2390",
    "thumb": "https://i.ytimg.com/vi/N3tu-wPflkk/mqdefault.jpg?v=6b15631b",
    "trusted": false,
    "embed": true
@@ -85,8 +85,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "18",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=c9a",
+   "viewers": "14",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=ca0",
    "trusted": true,
    "embed": true
   },
@@ -97,7 +97,7 @@ window.DG_RACING_AUTO = {
    "channel": "876 Streets",
    "kind": "live",
    "date": "2026-12-06T14:58:50Z",
-   "viewers": "2113",
+   "viewers": "2390",
    "thumb": "https://i.ytimg.com/vi/N3tu-wPflkk/mqdefault.jpg?v=6b15631b",
    "trusted": false,
    "embed": true
@@ -121,10 +121,22 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "141",
+   "viewers": "146",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
+  },
+  {
+   "type": "video",
+   "id": "hYlaEcJ0bPg",
+   "title": "Albon Clocks The Fastest Pit Stop! 💨 | 2026 Abu Dhabi Grand Prix | DHL",
+   "channel": "FORMULA 1",
+   "kind": "recent",
+   "date": "2026-12-06T20:04:37Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/hYlaEcJ0bPg/mqdefault.jpg",
+   "trusted": true,
+   "embed": false
   },
   {
    "type": "video",
@@ -353,18 +365,6 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/kbZBXh-ZDDs/mqdefault.jpg",
    "trusted": true,
    "embed": true
-  },
-  {
-   "type": "video",
-   "id": "gyPX2bBwQQU",
-   "title": "Isack Hadjar's Maiden F1 Pole Lap! | 2026 Abu Dhabi Grand Prix | Pirelli",
-   "channel": "FORMULA 1",
-   "kind": "recent",
-   "date": "2026-12-05T18:48:47Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/gyPX2bBwQQU/mqdefault.jpg",
-   "trusted": true,
-   "embed": false
   },
   {
    "type": "video",
