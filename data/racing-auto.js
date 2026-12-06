@@ -1,6 +1,6 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-06T22:30+00:00",
+ "updated": "2026-12-06T22:49+00:00",
  "slots": [
   {
    "type": "video",
@@ -9,8 +9,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "15",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=cb8",
+   "viewers": "18",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=cbb",
    "trusted": true,
    "embed": true
   },
@@ -21,20 +21,20 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "115",
+   "viewers": "95",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
   },
   {
    "type": "video",
-   "id": "9APEPJOmLz4",
-   "title": "From The Inside: Marc Marquez's last weekend in MotoGP 🔚",
-   "channel": "MotoGP",
+   "id": "PFlPYPxvICs",
+   "title": "59th Snowball Derby | Super Late Models at Five Flags Speedway 12/6/26 | Highlights",
+   "channel": "FloRacing",
    "kind": "recent",
-   "date": "2026-12-06T15:00:08Z",
+   "date": "2026-12-06T22:25:20Z",
    "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/9APEPJOmLz4/mqdefault.jpg",
+   "thumb": "https://i.ytimg.com/vi/PFlPYPxvICs/mqdefault.jpg",
    "trusted": true,
    "embed": true
   }
@@ -47,8 +47,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "15",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=cb8",
+   "viewers": "18",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=cbb",
    "trusted": true,
    "embed": true
   },
@@ -59,7 +59,7 @@ window.DG_RACING_AUTO = {
    "channel": "876 Streets",
    "kind": "live",
    "date": "2026-12-06T14:58:50Z",
-   "viewers": "2228",
+   "viewers": "2215",
    "thumb": "https://i.ytimg.com/vi/N3tu-wPflkk/mqdefault.jpg?v=6b15631b",
    "trusted": false,
    "embed": true
@@ -73,6 +73,18 @@ window.DG_RACING_AUTO = {
    "date": "2026-12-06T19:37:07Z",
    "viewers": "7",
    "thumb": "https://i.ytimg.com/vi/LHRdHgkodi0/mqdefault.jpg?v=6b15b43f",
+   "trusted": false,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "v9NKTzwJUUg",
+   "title": "GTA6 gang raids and drag racing with lucia",
+   "channel": "Hunter Keltch",
+   "kind": "live",
+   "date": "2026-12-06T22:43:08Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/v9NKTzwJUUg/mqdefault.jpg?v=1",
    "trusted": false,
    "embed": true
   },
@@ -97,8 +109,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "15",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=cb8",
+   "viewers": "18",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=cbb",
    "trusted": true,
    "embed": true
   },
@@ -109,7 +121,7 @@ window.DG_RACING_AUTO = {
    "channel": "876 Streets",
    "kind": "live",
    "date": "2026-12-06T14:58:50Z",
-   "viewers": "2228",
+   "viewers": "2215",
    "thumb": "https://i.ytimg.com/vi/N3tu-wPflkk/mqdefault.jpg?v=6b15631b",
    "trusted": false,
    "embed": true
@@ -123,6 +135,18 @@ window.DG_RACING_AUTO = {
    "date": "2026-12-06T19:37:07Z",
    "viewers": "7",
    "thumb": "https://i.ytimg.com/vi/LHRdHgkodi0/mqdefault.jpg?v=6b15b43f",
+   "trusted": false,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "v9NKTzwJUUg",
+   "title": "GTA6 gang raids and drag racing with lucia",
+   "channel": "Hunter Keltch",
+   "kind": "live",
+   "date": "2026-12-06T22:43:08Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/v9NKTzwJUUg/mqdefault.jpg?v=1",
    "trusted": false,
    "embed": true
   },
@@ -145,8 +169,20 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "115",
+   "viewers": "95",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "PFlPYPxvICs",
+   "title": "59th Snowball Derby | Super Late Models at Five Flags Speedway 12/6/26 | Highlights",
+   "channel": "FloRacing",
+   "kind": "recent",
+   "date": "2026-12-06T22:25:20Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/PFlPYPxvICs/mqdefault.jpg",
    "trusted": true,
    "embed": true
   },
@@ -543,30 +579,6 @@ window.DG_RACING_AUTO = {
    "date": "2026-12-03T21:04:53Z",
    "viewers": null,
    "thumb": "https://i.ytimg.com/vi/-oJ8VGMh8Zw/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "bh4pTm-QANU",
-   "title": "Marc Marquez's first and last Grand Prix 🔚",
-   "channel": "MotoGP",
-   "kind": "recent",
-   "date": "2026-12-03T18:00:10Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/bh4pTm-QANU/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "3-Mr6UgrEZ4",
-   "title": "2006 Valencia GP | MotoGP™ Full Race",
-   "channel": "MotoGP",
-   "kind": "recent",
-   "date": "2026-12-03T17:00:12Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/3-Mr6UgrEZ4/mqdefault.jpg",
    "trusted": true,
    "embed": true
   }
