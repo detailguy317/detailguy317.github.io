@@ -1,6 +1,6 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-06T16:00+00:00",
+ "updated": "2026-12-06T16:30+00:00",
  "slots": [
   {
    "type": "video",
@@ -9,8 +9,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "20",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=c6a",
+   "viewers": "19",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=c70",
    "trusted": true,
    "embed": true
   },
@@ -33,7 +33,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "46",
+   "viewers": "61",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
@@ -42,25 +42,13 @@ window.DG_RACING_AUTO = {
  "live": [
   {
    "type": "video",
-   "id": "z7fVLYCN3fc",
-   "title": "LIVE: Abu Dhabi Grand Prix Post-Race Show",
-   "channel": "FORMULA 1",
-   "kind": "live",
-   "date": "2026-12-06T15:00:15Z",
-   "viewers": "13609",
-   "thumb": "https://i.ytimg.com/vi/z7fVLYCN3fc/mqdefault.jpg?v=6b1544a3",
-   "trusted": true,
-   "embed": false
-  },
-  {
-   "type": "video",
    "id": "1vaOnc8XbQU",
    "title": "More Than Machine Seasons 1 and 2",
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "20",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=c6a",
+   "viewers": "19",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=c70",
    "trusted": true,
    "embed": true
   },
@@ -74,6 +62,18 @@ window.DG_RACING_AUTO = {
    "viewers": null,
    "thumb": "https://i.ytimg.com/vi/zhutxXaG1Io/mqdefault.jpg",
    "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "N3tu-wPflkk",
+   "title": "🔴 LIVE Valvoline Drag Rivals CDRC Finals in Jamaica - Sunday",
+   "channel": "876 Streets",
+   "kind": "live",
+   "date": "2026-12-06T14:58:50Z",
+   "viewers": "1450",
+   "thumb": "https://i.ytimg.com/vi/N3tu-wPflkk/mqdefault.jpg?v=6b15631b",
+   "trusted": false,
    "embed": true
   },
   {
@@ -92,25 +92,13 @@ window.DG_RACING_AUTO = {
  "found": [
   {
    "type": "video",
-   "id": "z7fVLYCN3fc",
-   "title": "LIVE: Abu Dhabi Grand Prix Post-Race Show",
-   "channel": "FORMULA 1",
-   "kind": "live",
-   "date": "2026-12-06T15:00:15Z",
-   "viewers": "13609",
-   "thumb": "https://i.ytimg.com/vi/z7fVLYCN3fc/mqdefault.jpg?v=6b1544a3",
-   "trusted": true,
-   "embed": false
-  },
-  {
-   "type": "video",
    "id": "1vaOnc8XbQU",
    "title": "More Than Machine Seasons 1 and 2",
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "20",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=c6a",
+   "viewers": "19",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=c70",
    "trusted": true,
    "embed": true
   },
@@ -124,6 +112,18 @@ window.DG_RACING_AUTO = {
    "viewers": null,
    "thumb": "https://i.ytimg.com/vi/zhutxXaG1Io/mqdefault.jpg",
    "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "N3tu-wPflkk",
+   "title": "🔴 LIVE Valvoline Drag Rivals CDRC Finals in Jamaica - Sunday",
+   "channel": "876 Streets",
+   "kind": "live",
+   "date": "2026-12-06T14:58:50Z",
+   "viewers": "1450",
+   "thumb": "https://i.ytimg.com/vi/N3tu-wPflkk/mqdefault.jpg?v=6b15631b",
+   "trusted": false,
    "embed": true
   },
   {
@@ -145,7 +145,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "46",
+   "viewers": "61",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
@@ -159,6 +159,18 @@ window.DG_RACING_AUTO = {
    "date": "2026-12-06T15:27:19Z",
    "viewers": null,
    "thumb": "https://i.ytimg.com/vi/gYVEQWkpIMA/mqdefault.jpg",
+   "trusted": true,
+   "embed": false
+  },
+  {
+   "type": "video",
+   "id": "z7fVLYCN3fc",
+   "title": "LIVE: Abu Dhabi Grand Prix Post-Race Show",
+   "channel": "FORMULA 1",
+   "kind": "recent",
+   "date": "2026-12-06T15:00:15Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/z7fVLYCN3fc/mqdefault.jpg",
    "trusted": true,
    "embed": false
   },
@@ -555,18 +567,6 @@ window.DG_RACING_AUTO = {
    "date": "2026-12-03T17:00:12Z",
    "viewers": null,
    "thumb": "https://i.ytimg.com/vi/3-Mr6UgrEZ4/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "QWXMrwk6Q6g",
-   "title": "Which Off-Roader is the Best Do-It-All Truck?",
-   "channel": "MotorTrend Channel",
-   "kind": "recent",
-   "date": "2026-12-03T15:00:34Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/QWXMrwk6Q6g/mqdefault.jpg",
    "trusted": true,
    "embed": true
   }
