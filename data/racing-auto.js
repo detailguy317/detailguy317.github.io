@@ -1,6 +1,6 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-06T19:30+00:00",
+ "updated": "2026-12-06T20:00+00:00",
  "slots": [
   {
    "type": "video",
@@ -10,7 +10,7 @@ window.DG_RACING_AUTO = {
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
    "viewers": "18",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=c94",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=c9a",
    "trusted": true,
    "embed": true
   },
@@ -21,7 +21,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "140",
+   "viewers": "141",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
@@ -48,7 +48,7 @@ window.DG_RACING_AUTO = {
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
    "viewers": "18",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=c94",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=c9a",
    "trusted": true,
    "embed": true
   },
@@ -59,7 +59,7 @@ window.DG_RACING_AUTO = {
    "channel": "876 Streets",
    "kind": "live",
    "date": "2026-12-06T14:58:50Z",
-   "viewers": "2076",
+   "viewers": "2113",
    "thumb": "https://i.ytimg.com/vi/N3tu-wPflkk/mqdefault.jpg?v=6b15631b",
    "trusted": false,
    "embed": true
@@ -86,7 +86,7 @@ window.DG_RACING_AUTO = {
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
    "viewers": "18",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=c94",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=c9a",
    "trusted": true,
    "embed": true
   },
@@ -97,7 +97,7 @@ window.DG_RACING_AUTO = {
    "channel": "876 Streets",
    "kind": "live",
    "date": "2026-12-06T14:58:50Z",
-   "viewers": "2076",
+   "viewers": "2113",
    "thumb": "https://i.ytimg.com/vi/N3tu-wPflkk/mqdefault.jpg?v=6b15631b",
    "trusted": false,
    "embed": true
@@ -121,7 +121,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "140",
+   "viewers": "141",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
