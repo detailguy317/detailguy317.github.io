@@ -1,6 +1,6 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-06T15:00+00:00",
+ "updated": "2026-12-06T15:30+00:00",
  "slots": [
   {
    "type": "video",
@@ -10,7 +10,7 @@ window.DG_RACING_AUTO = {
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
    "viewers": "23",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=c5e",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=c64",
    "trusted": true,
    "embed": true
   },
@@ -33,7 +33,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "55",
+   "viewers": "30",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
@@ -42,13 +42,25 @@ window.DG_RACING_AUTO = {
  "live": [
   {
    "type": "video",
+   "id": "z7fVLYCN3fc",
+   "title": "LIVE: Abu Dhabi Grand Prix Post-Race Show",
+   "channel": "FORMULA 1",
+   "kind": "live",
+   "date": "2026-12-06T15:00:15Z",
+   "viewers": "20402",
+   "thumb": "https://i.ytimg.com/vi/z7fVLYCN3fc/mqdefault.jpg?v=6b1544a3",
+   "trusted": true,
+   "embed": false
+  },
+  {
+   "type": "video",
    "id": "1vaOnc8XbQU",
    "title": "More Than Machine Seasons 1 and 2",
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
    "viewers": "23",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=c5e",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=c64",
    "trusted": true,
    "embed": true
   },
@@ -80,13 +92,25 @@ window.DG_RACING_AUTO = {
  "found": [
   {
    "type": "video",
+   "id": "z7fVLYCN3fc",
+   "title": "LIVE: Abu Dhabi Grand Prix Post-Race Show",
+   "channel": "FORMULA 1",
+   "kind": "live",
+   "date": "2026-12-06T15:00:15Z",
+   "viewers": "20402",
+   "thumb": "https://i.ytimg.com/vi/z7fVLYCN3fc/mqdefault.jpg?v=6b1544a3",
+   "trusted": true,
+   "embed": false
+  },
+  {
+   "type": "video",
    "id": "1vaOnc8XbQU",
    "title": "More Than Machine Seasons 1 and 2",
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
    "viewers": "23",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=c5e",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=c64",
    "trusted": true,
    "embed": true
   },
@@ -121,8 +145,20 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "55",
+   "viewers": "30",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "9APEPJOmLz4",
+   "title": "From The Inside: Marc Marquez's last weekend in MotoGP 🔚",
+   "channel": "MotoGP",
+   "kind": "recent",
+   "date": "2026-12-06T15:00:08Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/9APEPJOmLz4/mqdefault.jpg",
    "trusted": true,
    "embed": true
   },
@@ -392,18 +428,6 @@ window.DG_RACING_AUTO = {
   },
   {
    "type": "video",
-   "id": "VZ2URRpmYt8",
-   "title": "FP3 Highlights | 2026 Abu Dhabi Grand Prix",
-   "channel": "FORMULA 1",
-   "kind": "recent",
-   "date": "2026-12-05T13:17:45Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/VZ2URRpmYt8/mqdefault.jpg",
-   "trusted": true,
-   "embed": false
-  },
-  {
-   "type": "video",
    "id": "z0l7Q6CLqWI",
    "title": "From P16 to the Podium in 50°C Imola Heat! | DTM 2022 Imola Race 1 Highlights",
    "channel": "DTM",
@@ -543,18 +567,6 @@ window.DG_RACING_AUTO = {
    "date": "2026-12-03T15:00:34Z",
    "viewers": null,
    "thumb": "https://i.ytimg.com/vi/QWXMrwk6Q6g/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "jv6VnT-IdX0",
-   "title": "Porsche vs. Ferrari! Clean move by Bastian Buus 🔥 #dtm #racing #shorts",
-   "channel": "DTM",
-   "kind": "recent",
-   "date": "2026-12-03T15:00:05Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/jv6VnT-IdX0/mqdefault.jpg",
    "trusted": true,
    "embed": true
   }
