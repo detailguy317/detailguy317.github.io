@@ -1,6 +1,6 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-06T13:00+00:00",
+ "updated": "2026-12-06T13:30+00:00",
  "slots": [
   {
    "type": "video",
@@ -10,7 +10,7 @@ window.DG_RACING_AUTO = {
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
    "viewers": "28",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=c47",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=c4d",
    "trusted": true,
    "embed": true
   },
@@ -33,7 +33,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "26",
+   "viewers": "29",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
@@ -48,7 +48,7 @@ window.DG_RACING_AUTO = {
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
    "viewers": "28",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=c47",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=c4d",
    "trusted": true,
    "embed": true
   },
@@ -71,8 +71,8 @@ window.DG_RACING_AUTO = {
    "channel": "justketh",
    "kind": "live",
    "date": "2026-12-06T07:01:22Z",
-   "viewers": "122",
-   "thumb": "https://i.ytimg.com/vi/kGiCFIyQxoY/mqdefault.jpg?v=49",
+   "viewers": "120",
+   "thumb": "https://i.ytimg.com/vi/kGiCFIyQxoY/mqdefault.jpg?v=4f",
    "trusted": false,
    "embed": true
   },
@@ -98,7 +98,7 @@ window.DG_RACING_AUTO = {
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
    "viewers": "28",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=c47",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=c4d",
    "trusted": true,
    "embed": true
   },
@@ -121,8 +121,8 @@ window.DG_RACING_AUTO = {
    "channel": "justketh",
    "kind": "live",
    "date": "2026-12-06T07:01:22Z",
-   "viewers": "122",
-   "thumb": "https://i.ytimg.com/vi/kGiCFIyQxoY/mqdefault.jpg?v=49",
+   "viewers": "120",
+   "thumb": "https://i.ytimg.com/vi/kGiCFIyQxoY/mqdefault.jpg?v=4f",
    "trusted": false,
    "embed": true
   },
@@ -140,25 +140,37 @@ window.DG_RACING_AUTO = {
   },
   {
    "type": "video",
-   "id": "z7fVLYCN3fc",
-   "title": "LIVE: Abu Dhabi Grand Prix Post-Race Show",
-   "channel": "FORMULA 1",
-   "kind": "upcoming",
-   "date": "2026-12-06T15:30:00Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/z7fVLYCN3fc/mqdefault.jpg?v=6b1544a3",
-   "trusted": true,
-   "embed": false
-  },
-  {
-   "type": "video",
    "id": "YA1ruaeoZZY",
    "title": "LIVE NOW: FloRacing 24/7",
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "26",
+   "viewers": "29",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "UWM8WvtjiYU",
+   "title": "F2 Feature Race Highlights | 2026 Abu Dhabi Grand Prix",
+   "channel": "FORMULA 1",
+   "kind": "recent",
+   "date": "2026-12-06T13:10:56Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/UWM8WvtjiYU/mqdefault.jpg",
+   "trusted": true,
+   "embed": false
+  },
+  {
+   "type": "video",
+   "id": "KNJtuY1iCes",
+   "title": "33-Lap Sprint in the Italian Heat! | DTM 2022 Imola – Race 2 Highlights",
+   "channel": "DTM",
+   "kind": "recent",
+   "date": "2026-12-06T13:00:27Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/KNJtuY1iCes/mqdefault.jpg",
    "trusted": true,
    "embed": true
   },
@@ -555,18 +567,6 @@ window.DG_RACING_AUTO = {
    "date": "2026-12-03T15:00:34Z",
    "viewers": null,
    "thumb": "https://i.ytimg.com/vi/QWXMrwk6Q6g/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "jv6VnT-IdX0",
-   "title": "Porsche vs. Ferrari! Clean move by Bastian Buus 🔥 #dtm #racing #shorts",
-   "channel": "DTM",
-   "kind": "recent",
-   "date": "2026-12-03T15:00:05Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/jv6VnT-IdX0/mqdefault.jpg",
    "trusted": true,
    "embed": true
   }
