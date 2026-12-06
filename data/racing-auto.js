@@ -1,6 +1,6 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-06T15:30+00:00",
+ "updated": "2026-12-06T16:00+00:00",
  "slots": [
   {
    "type": "video",
@@ -9,8 +9,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "23",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=c64",
+   "viewers": "20",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=c6a",
    "trusted": true,
    "embed": true
   },
@@ -33,7 +33,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "30",
+   "viewers": "46",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
@@ -47,7 +47,7 @@ window.DG_RACING_AUTO = {
    "channel": "FORMULA 1",
    "kind": "live",
    "date": "2026-12-06T15:00:15Z",
-   "viewers": "20402",
+   "viewers": "13609",
    "thumb": "https://i.ytimg.com/vi/z7fVLYCN3fc/mqdefault.jpg?v=6b1544a3",
    "trusted": true,
    "embed": false
@@ -59,8 +59,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "23",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=c64",
+   "viewers": "20",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=c6a",
    "trusted": true,
    "embed": true
   },
@@ -97,7 +97,7 @@ window.DG_RACING_AUTO = {
    "channel": "FORMULA 1",
    "kind": "live",
    "date": "2026-12-06T15:00:15Z",
-   "viewers": "20402",
+   "viewers": "13609",
    "thumb": "https://i.ytimg.com/vi/z7fVLYCN3fc/mqdefault.jpg?v=6b1544a3",
    "trusted": true,
    "embed": false
@@ -109,8 +109,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "23",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=c64",
+   "viewers": "20",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=c6a",
    "trusted": true,
    "embed": true
   },
@@ -145,10 +145,22 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "30",
+   "viewers": "46",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
+  },
+  {
+   "type": "video",
+   "id": "gYVEQWkpIMA",
+   "title": "Race Highlights | 2026 Abu Dhabi Grand Prix",
+   "channel": "FORMULA 1",
+   "kind": "recent",
+   "date": "2026-12-06T15:27:19Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/gYVEQWkpIMA/mqdefault.jpg",
+   "trusted": true,
+   "embed": false
   },
   {
    "type": "video",
@@ -411,18 +423,6 @@ window.DG_RACING_AUTO = {
    "date": "2026-12-05T15:44:26Z",
    "viewers": null,
    "thumb": "https://i.ytimg.com/vi/slwwnfLeQyM/mqdefault.jpg",
-   "trusted": true,
-   "embed": false
-  },
-  {
-   "type": "video",
-   "id": "ONgesYrBVX4",
-   "title": "F2 Sprint Race Highlights | 2026 Abu Dhabi Grand Prix",
-   "channel": "FORMULA 1",
-   "kind": "recent",
-   "date": "2026-12-05T15:36:56Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/ONgesYrBVX4/mqdefault.jpg",
    "trusted": true,
    "embed": false
   },
