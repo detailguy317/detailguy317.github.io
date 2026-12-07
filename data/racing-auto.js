@@ -1,6 +1,6 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-07T19:00+00:00",
+ "updated": "2026-12-07T19:33+00:00",
  "slots": [
   {
    "type": "video",
@@ -9,32 +9,32 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "16",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=db4",
+   "viewers": "15",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=dba",
    "trusted": true,
    "embed": true
   },
   {
    "type": "video",
-   "id": "2i8RWo8ZB2c",
-   "title": "FULL RACE: Modifieds Night 1 | Eibach Gateway Dirt Nationals 12/3/2026",
+   "id": "1UvC-zkw_s8",
+   "title": "FULL RACE: Modifieds Night 2 | Eibach Gateway Dirt Nationals 12/4/2026",
    "channel": "FloRacing",
    "kind": "upcoming",
-   "date": "2026-12-08T01:00:00Z",
+   "date": "2026-12-09T01:00:00Z",
    "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/2i8RWo8ZB2c/mqdefault.jpg",
+   "thumb": "https://i.ytimg.com/vi/1UvC-zkw_s8/mqdefault.jpg",
    "trusted": true,
    "embed": true
   },
   {
    "type": "video",
-   "id": "FG9IyvcjaFE",
-   "title": "FULL RACE: Night 1 Prelim | Late Models at Gateway Dirt Nationals | Sweet Mfg. Race of the Week",
+   "id": "W4MTtUZmYog",
+   "title": "FULL RACE: Late Models Night 2 | Eibach Gateway Dirt Nationals 12/4/2026",
    "channel": "FloRacing",
    "kind": "upcoming",
-   "date": "2026-12-08T00:00:00Z",
+   "date": "2026-12-09T00:00:00Z",
    "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/FG9IyvcjaFE/mqdefault.jpg",
+   "thumb": "https://i.ytimg.com/vi/W4MTtUZmYog/mqdefault.jpg",
    "trusted": true,
    "embed": true
   }
@@ -47,8 +47,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "16",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=db4",
+   "viewers": "15",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=dba",
    "trusted": true,
    "embed": true
   },
@@ -73,8 +73,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "16",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=db4",
+   "viewers": "15",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=dba",
    "trusted": true,
    "embed": true
   },
@@ -88,6 +88,30 @@ window.DG_RACING_AUTO = {
    "viewers": null,
    "thumb": "https://i.ytimg.com/vi/eesYd1DlpvE/mqdefault.jpg?v=6afa41bc",
    "trusted": false,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "1UvC-zkw_s8",
+   "title": "FULL RACE: Modifieds Night 2 | Eibach Gateway Dirt Nationals 12/4/2026",
+   "channel": "FloRacing",
+   "kind": "upcoming",
+   "date": "2026-12-09T01:00:00Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/1UvC-zkw_s8/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "W4MTtUZmYog",
+   "title": "FULL RACE: Late Models Night 2 | Eibach Gateway Dirt Nationals 12/4/2026",
+   "channel": "FloRacing",
+   "kind": "upcoming",
+   "date": "2026-12-09T00:00:00Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/W4MTtUZmYog/mqdefault.jpg",
+   "trusted": true,
    "embed": true
   },
   {
@@ -121,7 +145,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "27",
+   "viewers": "37",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
@@ -404,54 +428,6 @@ window.DG_RACING_AUTO = {
   },
   {
    "type": "video",
-   "id": "uf-Hyqid2aA",
-   "title": "Snowflake 125 | Pro Late Models at Five Flags Speedway 12/5/26 | Highlights",
-   "channel": "FloRacing",
-   "kind": "recent",
-   "date": "2026-12-06T02:58:33Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/uf-Hyqid2aA/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "PC4fuymN_8w",
-   "title": "Ryan Montgomery Throws Steering Wheel at Eibach Gateway Dirt Nationals",
-   "channel": "FloRacing",
-   "kind": "recent",
-   "date": "2026-12-06T00:51:32Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/PC4fuymN_8w/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "C-uahk-g0oA",
-   "title": "Tyler Peterson shares what it's been like to become the newest \"Dome Darling.\"#GatewayDirt",
-   "channel": "FloRacing",
-   "kind": "recent",
-   "date": "2026-12-05T22:31:35Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/C-uahk-g0oA/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "SZDzVWZkOSw",
-   "title": "LIVE FULL RACE: Snowball Derby at Five Flags Speedway - Snowflake 125",
-   "channel": "FloRacing",
-   "kind": "recent",
-   "date": "2026-12-05T20:21:27Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/SZDzVWZkOSw/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
    "id": "uXiu77nT7ZY",
    "title": "NAPA Auto Parts NHRA Midwest Nationals Full Broadcast",
    "channel": "NHRA",
@@ -543,6 +519,30 @@ window.DG_RACING_AUTO = {
    "date": "2026-12-04T15:00:00Z",
    "viewers": null,
    "thumb": "https://i.ytimg.com/vi/lH26N9WOJYE/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "4WN90BKygII",
+   "title": "POV: You got a front-row seat to the MotoGP Awards 👀",
+   "channel": "MotoGP",
+   "kind": "recent",
+   "date": "2026-12-04T12:00:26Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/4WN90BKygII/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "J_tRh4EMwLU",
+   "title": "David Reynolds may have a career in stand-up comedy after racing 🤣#RepcoSC #Supercars",
+   "channel": "Supercars",
+   "kind": "recent",
+   "date": "2026-12-04T06:30:19Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/J_tRh4EMwLU/mqdefault.jpg",
    "trusted": true,
    "embed": true
   }
