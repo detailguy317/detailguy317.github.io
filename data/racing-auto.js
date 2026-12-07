@@ -1,6 +1,6 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-07T01:00+00:00",
+ "updated": "2026-12-07T01:30+00:00",
  "slots": [
   {
    "type": "video",
@@ -9,8 +9,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "11",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=cd6",
+   "viewers": "16",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=cdc",
    "trusted": true,
    "embed": true
   },
@@ -21,20 +21,20 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "57",
+   "viewers": "43",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
   },
   {
    "type": "video",
-   "id": "PFlPYPxvICs",
-   "title": "59th Snowball Derby | Super Late Models at Five Flags Speedway 12/6/26 | Highlights",
+   "id": "rmHZsjS99Nc",
+   "title": "Outlaw Pro Mod Eliminations | Snowbird Outlaw Nationals | Drag Racing Highlights 12/6/26",
    "channel": "FloRacing",
    "kind": "recent",
-   "date": "2026-12-06T22:25:20Z",
+   "date": "2026-12-07T01:15:35Z",
    "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/PFlPYPxvICs/mqdefault.jpg",
+   "thumb": "https://i.ytimg.com/vi/rmHZsjS99Nc/mqdefault.jpg",
    "trusted": true,
    "embed": true
   }
@@ -47,8 +47,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "11",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=cd6",
+   "viewers": "16",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=cdc",
    "trusted": true,
    "embed": true
   },
@@ -59,7 +59,7 @@ window.DG_RACING_AUTO = {
    "channel": "Munir Rahma",
    "kind": "live",
    "date": "2026-12-06T19:37:07Z",
-   "viewers": "24",
+   "viewers": "16",
    "thumb": "https://i.ytimg.com/vi/LHRdHgkodi0/mqdefault.jpg?v=6b15b43f",
    "trusted": false,
    "embed": true
@@ -85,8 +85,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "11",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=cd6",
+   "viewers": "16",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=cdc",
    "trusted": true,
    "embed": true
   },
@@ -97,7 +97,7 @@ window.DG_RACING_AUTO = {
    "channel": "Munir Rahma",
    "kind": "live",
    "date": "2026-12-06T19:37:07Z",
-   "viewers": "24",
+   "viewers": "16",
    "thumb": "https://i.ytimg.com/vi/LHRdHgkodi0/mqdefault.jpg?v=6b15b43f",
    "trusted": false,
    "embed": true
@@ -121,8 +121,20 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "57",
+   "viewers": "43",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "rmHZsjS99Nc",
+   "title": "Outlaw Pro Mod Eliminations | Snowbird Outlaw Nationals | Drag Racing Highlights 12/6/26",
+   "channel": "FloRacing",
+   "kind": "recent",
+   "date": "2026-12-07T01:15:35Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/rmHZsjS99Nc/mqdefault.jpg",
    "trusted": true,
    "embed": true
   },
@@ -387,18 +399,6 @@ window.DG_RACING_AUTO = {
    "date": "2026-12-05T19:19:07Z",
    "viewers": null,
    "thumb": "https://i.ytimg.com/vi/kbZBXh-ZDDs/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "vv3gCHV6JmM",
-   "title": "One Lap, One Beer: Brandon Sheppard at the 2026 Eibach Gateway Dirt Nationals",
-   "channel": "FloRacing",
-   "kind": "recent",
-   "date": "2026-12-05T18:16:41Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/vv3gCHV6JmM/mqdefault.jpg",
    "trusted": true,
    "embed": true
   },
