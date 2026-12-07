@@ -1,6 +1,6 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-07T18:30+00:00",
+ "updated": "2026-12-07T19:00+00:00",
  "slots": [
   {
    "type": "video",
@@ -9,32 +9,32 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "15",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=dae",
+   "viewers": "16",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=db4",
    "trusted": true,
    "embed": true
   },
   {
    "type": "video",
-   "id": "YA1ruaeoZZY",
-   "title": "LIVE NOW: FloRacing 24/7",
+   "id": "2i8RWo8ZB2c",
+   "title": "FULL RACE: Modifieds Night 1 | Eibach Gateway Dirt Nationals 12/3/2026",
    "channel": "FloRacing",
-   "kind": "loop",
-   "date": "2025-10-14T14:49:37Z",
-   "viewers": "28",
-   "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
+   "kind": "upcoming",
+   "date": "2026-12-08T01:00:00Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/2i8RWo8ZB2c/mqdefault.jpg",
    "trusted": true,
    "embed": true
   },
   {
    "type": "video",
-   "id": "by41CZBkXt4",
-   "title": "New offseason adventure for Conor Daly 🤣 #INDYCAR #NFL #racing #broadcast",
-   "channel": "NTT INDYCAR SERIES",
-   "kind": "recent",
-   "date": "2026-12-07T17:00:56Z",
+   "id": "FG9IyvcjaFE",
+   "title": "FULL RACE: Night 1 Prelim | Late Models at Gateway Dirt Nationals | Sweet Mfg. Race of the Week",
+   "channel": "FloRacing",
+   "kind": "upcoming",
+   "date": "2026-12-08T00:00:00Z",
    "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/by41CZBkXt4/mqdefault.jpg",
+   "thumb": "https://i.ytimg.com/vi/FG9IyvcjaFE/mqdefault.jpg",
    "trusted": true,
    "embed": true
   }
@@ -47,8 +47,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "15",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=dae",
+   "viewers": "16",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=db4",
    "trusted": true,
    "embed": true
   },
@@ -73,8 +73,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "15",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=dae",
+   "viewers": "16",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=db4",
    "trusted": true,
    "embed": true
   },
@@ -92,12 +92,36 @@ window.DG_RACING_AUTO = {
   },
   {
    "type": "video",
+   "id": "2i8RWo8ZB2c",
+   "title": "FULL RACE: Modifieds Night 1 | Eibach Gateway Dirt Nationals 12/3/2026",
+   "channel": "FloRacing",
+   "kind": "upcoming",
+   "date": "2026-12-08T01:00:00Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/2i8RWo8ZB2c/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "FG9IyvcjaFE",
+   "title": "FULL RACE: Night 1 Prelim | Late Models at Gateway Dirt Nationals | Sweet Mfg. Race of the Week",
+   "channel": "FloRacing",
+   "kind": "upcoming",
+   "date": "2026-12-08T00:00:00Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/FG9IyvcjaFE/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
    "id": "YA1ruaeoZZY",
    "title": "LIVE NOW: FloRacing 24/7",
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "28",
+   "viewers": "27",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
@@ -416,18 +440,6 @@ window.DG_RACING_AUTO = {
   },
   {
    "type": "video",
-   "id": "2i3oYXGR4lQ",
-   "title": "It's like racing in the winter 🤣 #GatewayDirt | December 3-5 | Live on FloRacing 📺",
-   "channel": "FloRacing",
-   "kind": "recent",
-   "date": "2026-12-05T21:00:42Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/2i3oYXGR4lQ/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
    "id": "SZDzVWZkOSw",
    "title": "LIVE FULL RACE: Snowball Derby at Five Flags Speedway - Snowflake 125",
    "channel": "FloRacing",
@@ -435,18 +447,6 @@ window.DG_RACING_AUTO = {
    "date": "2026-12-05T20:21:27Z",
    "viewers": null,
    "thumb": "https://i.ytimg.com/vi/SZDzVWZkOSw/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "l9HVbdDXbPc",
-   "title": "LIVE PREVIEW: Eibach Gateway Dirt Nationals - Saturday",
-   "channel": "FloRacing",
-   "kind": "recent",
-   "date": "2026-12-05T19:59:13Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/l9HVbdDXbPc/mqdefault.jpg",
    "trusted": true,
    "embed": true
   },
