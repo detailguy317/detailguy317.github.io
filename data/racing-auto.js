@@ -1,6 +1,6 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-07T14:00+00:00",
+ "updated": "2026-12-07T14:30+00:00",
  "slots": [
   {
    "type": "video",
@@ -9,8 +9,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "16",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=d76",
+   "viewers": "19",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=d7c",
    "trusted": true,
    "embed": true
   },
@@ -21,7 +21,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "20",
+   "viewers": "25",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
@@ -47,8 +47,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "16",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=d76",
+   "viewers": "19",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=d7c",
    "trusted": true,
    "embed": true
   },
@@ -59,7 +59,7 @@ window.DG_RACING_AUTO = {
    "channel": "Mopar Bro",
    "kind": "live",
    "date": "2026-11-15T23:36:50Z",
-   "viewers": "2",
+   "viewers": "1",
    "thumb": "https://i.ytimg.com/vi/eesYd1DlpvE/mqdefault.jpg?v=6afa41bc",
    "trusted": false,
    "embed": true
@@ -73,8 +73,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "16",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=d76",
+   "viewers": "19",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=d7c",
    "trusted": true,
    "embed": true
   },
@@ -85,7 +85,7 @@ window.DG_RACING_AUTO = {
    "channel": "Mopar Bro",
    "kind": "live",
    "date": "2026-11-15T23:36:50Z",
-   "viewers": "2",
+   "viewers": "1",
    "thumb": "https://i.ytimg.com/vi/eesYd1DlpvE/mqdefault.jpg?v=6afa41bc",
    "trusted": false,
    "embed": true
@@ -97,7 +97,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "20",
+   "viewers": "25",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
@@ -392,18 +392,6 @@ window.DG_RACING_AUTO = {
   },
   {
    "type": "video",
-   "id": "kbZBXh-ZDDs",
-   "title": "👋 😂 Ricky Thornton Jr. saw himself on the big screen and said hi during Friday's #GatewayDirt win",
-   "channel": "FloRacing",
-   "kind": "recent",
-   "date": "2026-12-05T19:19:07Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/kbZBXh-ZDDs/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
    "id": "uXiu77nT7ZY",
    "title": "NAPA Auto Parts NHRA Midwest Nationals Full Broadcast",
    "channel": "NHRA",
@@ -543,6 +531,18 @@ window.DG_RACING_AUTO = {
    "date": "2026-12-03T18:00:10Z",
    "viewers": null,
    "thumb": "https://i.ytimg.com/vi/bh4pTm-QANU/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "3-Mr6UgrEZ4",
+   "title": "2006 Valencia GP | MotoGP™ Full Race",
+   "channel": "MotoGP",
+   "kind": "recent",
+   "date": "2026-12-03T17:00:12Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/3-Mr6UgrEZ4/mqdefault.jpg",
    "trusted": true,
    "embed": true
   }
