@@ -1,6 +1,6 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-07T03:30+00:00",
+ "updated": "2026-12-07T04:00+00:00",
  "slots": [
   {
    "type": "video",
@@ -9,8 +9,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "14",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=cf4",
+   "viewers": "11",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=cfa",
    "trusted": true,
    "embed": true
   },
@@ -21,7 +21,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "45",
+   "viewers": "40",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
@@ -47,21 +47,9 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "14",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=cf4",
+   "viewers": "11",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=cfa",
    "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "7v6ptr8f9oI",
-   "title": "Monster Mash 🏁 Drag Racing 🏁 giggles 💜 #SecondLife",
-   "channel": "Layla Anis",
-   "kind": "live",
-   "date": "2026-12-07T02:38:11Z",
-   "viewers": "2",
-   "thumb": "https://i.ytimg.com/vi/7v6ptr8f9oI/mqdefault.jpg?v=6b161c0b",
-   "trusted": false,
    "embed": true
   },
   {
@@ -72,7 +60,7 @@ window.DG_RACING_AUTO = {
    "kind": "live",
    "date": "2026-12-07T02:25:50Z",
    "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/VjX4hwfDUtU/mqdefault.jpg?v=d",
+   "thumb": "https://i.ytimg.com/vi/VjX4hwfDUtU/mqdefault.jpg?v=13",
    "trusted": false,
    "embed": true
   },
@@ -97,21 +85,9 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "14",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=cf4",
+   "viewers": "11",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=cfa",
    "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "7v6ptr8f9oI",
-   "title": "Monster Mash 🏁 Drag Racing 🏁 giggles 💜 #SecondLife",
-   "channel": "Layla Anis",
-   "kind": "live",
-   "date": "2026-12-07T02:38:11Z",
-   "viewers": "2",
-   "thumb": "https://i.ytimg.com/vi/7v6ptr8f9oI/mqdefault.jpg?v=6b161c0b",
-   "trusted": false,
    "embed": true
   },
   {
@@ -122,7 +98,7 @@ window.DG_RACING_AUTO = {
    "kind": "live",
    "date": "2026-12-07T02:25:50Z",
    "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/VjX4hwfDUtU/mqdefault.jpg?v=d",
+   "thumb": "https://i.ytimg.com/vi/VjX4hwfDUtU/mqdefault.jpg?v=13",
    "trusted": false,
    "embed": true
   },
@@ -145,7 +121,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "45",
+   "viewers": "40",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
@@ -567,6 +543,18 @@ window.DG_RACING_AUTO = {
    "date": "2026-12-03T21:04:53Z",
    "viewers": null,
    "thumb": "https://i.ytimg.com/vi/-oJ8VGMh8Zw/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "bh4pTm-QANU",
+   "title": "Marc Marquez's first and last Grand Prix 🔚",
+   "channel": "MotoGP",
+   "kind": "recent",
+   "date": "2026-12-03T18:00:10Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/bh4pTm-QANU/mqdefault.jpg",
    "trusted": true,
    "embed": true
   }
