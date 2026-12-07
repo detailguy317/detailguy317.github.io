@@ -1,6 +1,6 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-07T00:30+00:00",
+ "updated": "2026-12-07T01:00+00:00",
  "slots": [
   {
    "type": "video",
@@ -9,8 +9,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "9",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=cd0",
+   "viewers": "11",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=cd6",
    "trusted": true,
    "embed": true
   },
@@ -21,7 +21,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "46",
+   "viewers": "57",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
@@ -47,8 +47,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "9",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=cd0",
+   "viewers": "11",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=cd6",
    "trusted": true,
    "embed": true
   },
@@ -59,20 +59,8 @@ window.DG_RACING_AUTO = {
    "channel": "Munir Rahma",
    "kind": "live",
    "date": "2026-12-06T19:37:07Z",
-   "viewers": "30",
+   "viewers": "24",
    "thumb": "https://i.ytimg.com/vi/LHRdHgkodi0/mqdefault.jpg?v=6b15b43f",
-   "trusted": false,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "v9NKTzwJUUg",
-   "title": "GTA6 gang raids and drag racing with lucia",
-   "channel": "Hunter Keltch",
-   "kind": "live",
-   "date": "2026-12-06T22:43:08Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/v9NKTzwJUUg/mqdefault.jpg?v=6b15e6a7",
    "trusted": false,
    "embed": true
   },
@@ -97,8 +85,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "9",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=cd0",
+   "viewers": "11",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=cd6",
    "trusted": true,
    "embed": true
   },
@@ -109,20 +97,8 @@ window.DG_RACING_AUTO = {
    "channel": "Munir Rahma",
    "kind": "live",
    "date": "2026-12-06T19:37:07Z",
-   "viewers": "30",
+   "viewers": "24",
    "thumb": "https://i.ytimg.com/vi/LHRdHgkodi0/mqdefault.jpg?v=6b15b43f",
-   "trusted": false,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "v9NKTzwJUUg",
-   "title": "GTA6 gang raids and drag racing with lucia",
-   "channel": "Hunter Keltch",
-   "kind": "live",
-   "date": "2026-12-06T22:43:08Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/v9NKTzwJUUg/mqdefault.jpg?v=6b15e6a7",
    "trusted": false,
    "embed": true
   },
@@ -145,7 +121,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "46",
+   "viewers": "57",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
@@ -567,6 +543,18 @@ window.DG_RACING_AUTO = {
    "date": "2026-12-03T18:00:10Z",
    "viewers": null,
    "thumb": "https://i.ytimg.com/vi/bh4pTm-QANU/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "3-Mr6UgrEZ4",
+   "title": "2006 Valencia GP | MotoGP™ Full Race",
+   "channel": "MotoGP",
+   "kind": "recent",
+   "date": "2026-12-03T17:00:12Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/3-Mr6UgrEZ4/mqdefault.jpg",
    "trusted": true,
    "embed": true
   }
