@@ -1,6 +1,6 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-07T15:00+00:00",
+ "updated": "2026-12-07T15:30+00:00",
  "slots": [
   {
    "type": "video",
@@ -9,8 +9,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "15",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=d82",
+   "viewers": "16",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=d88",
    "trusted": true,
    "embed": true
   },
@@ -21,20 +21,20 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "29",
+   "viewers": "28",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
   },
   {
    "type": "video",
-   "id": "jw4jw6fkSiQ",
-   "title": "How Pedders Suspensions manage Supercars and Rallycars | 2026 Repco Supercars Championship",
-   "channel": "Supercars",
+   "id": "iLtQKCbGKOE",
+   "title": "One of the best battles we've seen this year! 👀 #DTM #racing #shorts",
+   "channel": "DTM",
    "kind": "recent",
-   "date": "2026-12-07T05:00:14Z",
+   "date": "2026-12-07T15:00:35Z",
    "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/jw4jw6fkSiQ/mqdefault.jpg",
+   "thumb": "https://i.ytimg.com/vi/iLtQKCbGKOE/mqdefault.jpg",
    "trusted": true,
    "embed": true
   }
@@ -47,8 +47,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "15",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=d82",
+   "viewers": "16",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=d88",
    "trusted": true,
    "embed": true
   },
@@ -73,8 +73,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "15",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=d82",
+   "viewers": "16",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=d88",
    "trusted": true,
    "embed": true
   },
@@ -97,10 +97,46 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "29",
+   "viewers": "28",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
+  },
+  {
+   "type": "video",
+   "id": "iLtQKCbGKOE",
+   "title": "One of the best battles we've seen this year! 👀 #DTM #racing #shorts",
+   "channel": "DTM",
+   "kind": "recent",
+   "date": "2026-12-07T15:00:35Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/iLtQKCbGKOE/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "7HFSpMPBZAo",
+   "title": "MotoGP Lucky Fan at Austria, Malaysia and Valencia!",
+   "channel": "MotoGP",
+   "kind": "recent",
+   "date": "2026-12-07T15:00:19Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/7HFSpMPBZAo/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "AZ_fHCThJtE",
+   "title": "Radio Rewind | 2026 Abu Dhabi Grand Prix | Lenovo",
+   "channel": "FORMULA 1",
+   "kind": "recent",
+   "date": "2026-12-07T15:00:07Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/AZ_fHCThJtE/mqdefault.jpg",
+   "trusted": true,
+   "embed": false
   },
   {
    "type": "video",
@@ -507,42 +543,6 @@ window.DG_RACING_AUTO = {
    "date": "2026-12-04T06:30:19Z",
    "viewers": null,
    "thumb": "https://i.ytimg.com/vi/J_tRh4EMwLU/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "-oJ8VGMh8Zw",
-   "title": "INDYCAR Drivers Don't Hold Back About Each Other 🤣",
-   "channel": "NTT INDYCAR SERIES",
-   "kind": "recent",
-   "date": "2026-12-03T21:04:53Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/-oJ8VGMh8Zw/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "bh4pTm-QANU",
-   "title": "Marc Marquez's first and last Grand Prix 🔚",
-   "channel": "MotoGP",
-   "kind": "recent",
-   "date": "2026-12-03T18:00:10Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/bh4pTm-QANU/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "3-Mr6UgrEZ4",
-   "title": "2006 Valencia GP | MotoGP™ Full Race",
-   "channel": "MotoGP",
-   "kind": "recent",
-   "date": "2026-12-03T17:00:12Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/3-Mr6UgrEZ4/mqdefault.jpg",
    "trusted": true,
    "embed": true
   }
