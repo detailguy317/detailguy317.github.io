@@ -1,6 +1,6 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-07T18:00+00:00",
+ "updated": "2026-12-07T18:30+00:00",
  "slots": [
   {
    "type": "video",
@@ -9,8 +9,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "14",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=da8",
+   "viewers": "15",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=dae",
    "trusted": true,
    "embed": true
   },
@@ -21,7 +21,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "24",
+   "viewers": "28",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
@@ -47,8 +47,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "14",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=da8",
+   "viewers": "15",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=dae",
    "trusted": true,
    "embed": true
   },
@@ -73,8 +73,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "14",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=da8",
+   "viewers": "15",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=dae",
    "trusted": true,
    "embed": true
   },
@@ -97,10 +97,22 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "24",
+   "viewers": "28",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
+  },
+  {
+   "type": "video",
+   "id": "_95aLN4dezE",
+   "title": "GP On 'Relentless' Verstappen | Abu Dhabi GP Review | F1 Nation Podcast",
+   "channel": "FORMULA 1",
+   "kind": "recent",
+   "date": "2026-12-07T18:00:16Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/_95aLN4dezE/mqdefault.jpg",
+   "trusted": true,
+   "embed": false
   },
   {
    "type": "video",
@@ -317,18 +329,6 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/IFhQ0le5asM/mqdefault.jpg",
    "trusted": true,
    "embed": true
-  },
-  {
-   "type": "video",
-   "id": "_vniLdReqTU",
-   "title": "LIVE: Abu Dhabi Grand Prix Build-Up & Drivers' Parade",
-   "channel": "FORMULA 1",
-   "kind": "recent",
-   "date": "2026-12-06T10:53:14Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/_vniLdReqTU/mqdefault.jpg",
-   "trusted": true,
-   "embed": false
   },
   {
    "type": "video",
