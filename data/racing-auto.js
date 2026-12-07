@@ -1,6 +1,6 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-07T20:00+00:00",
+ "updated": "2026-12-07T20:30+00:00",
  "slots": [
   {
    "type": "video",
@@ -9,8 +9,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "16",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=dc0",
+   "viewers": "17",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=dc6",
    "trusted": true,
    "embed": true
   },
@@ -47,8 +47,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "16",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=dc0",
+   "viewers": "17",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=dc6",
    "trusted": true,
    "embed": true
   },
@@ -73,8 +73,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "16",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=dc0",
+   "viewers": "17",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=dc6",
    "trusted": true,
    "embed": true
   },
@@ -145,8 +145,32 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "36",
+   "viewers": "29",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "VdViTbQ2XY8",
+   "title": "the nascar powerball the chase returns in 2027! stay up to speed by downloading the powerball app 💸",
+   "channel": "NASCAR",
+   "kind": "recent",
+   "date": "2026-12-07T20:00:21Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/VdViTbQ2XY8/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "6tk_INs7M3M",
+   "title": "Which Off-Roader is the Best Do-It-All Truck?",
+   "channel": "MotorTrend Channel",
+   "kind": "recent",
+   "date": "2026-12-07T20:00:07Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/6tk_INs7M3M/mqdefault.jpg",
    "trusted": true,
    "embed": true
   },
@@ -519,30 +543,6 @@ window.DG_RACING_AUTO = {
    "date": "2026-12-04T12:00:26Z",
    "viewers": null,
    "thumb": "https://i.ytimg.com/vi/4WN90BKygII/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "J_tRh4EMwLU",
-   "title": "David Reynolds may have a career in stand-up comedy after racing 🤣#RepcoSC #Supercars",
-   "channel": "Supercars",
-   "kind": "recent",
-   "date": "2026-12-04T06:30:19Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/J_tRh4EMwLU/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "-oJ8VGMh8Zw",
-   "title": "INDYCAR Drivers Don't Hold Back About Each Other 🤣",
-   "channel": "NTT INDYCAR SERIES",
-   "kind": "recent",
-   "date": "2026-12-03T21:04:53Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/-oJ8VGMh8Zw/mqdefault.jpg",
    "trusted": true,
    "embed": true
   }
