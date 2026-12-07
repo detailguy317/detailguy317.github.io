@@ -1,6 +1,6 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-07T06:00+00:00",
+ "updated": "2026-12-07T06:30+00:00",
  "slots": [
   {
    "type": "video",
@@ -9,8 +9,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "14",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=d13",
+   "viewers": "10",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=d19",
    "trusted": true,
    "embed": true
   },
@@ -47,8 +47,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "14",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=d13",
+   "viewers": "10",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=d19",
    "trusted": true,
    "embed": true
   },
@@ -59,7 +59,7 @@ window.DG_RACING_AUTO = {
    "channel": "The Kings World 🌍 (MrTopOffJking)",
    "kind": "live",
    "date": "2026-12-07T05:07:43Z",
-   "viewers": "58",
+   "viewers": "28",
    "thumb": "https://i.ytimg.com/vi/T7pawTn_uH0/mqdefault.jpg?v=6b163b4d",
    "trusted": false,
    "embed": true
@@ -85,8 +85,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "14",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=d13",
+   "viewers": "10",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=d19",
    "trusted": true,
    "embed": true
   },
@@ -97,7 +97,7 @@ window.DG_RACING_AUTO = {
    "channel": "The Kings World 🌍 (MrTopOffJking)",
    "kind": "live",
    "date": "2026-12-07T05:07:43Z",
-   "viewers": "58",
+   "viewers": "28",
    "thumb": "https://i.ytimg.com/vi/T7pawTn_uH0/mqdefault.jpg?v=6b163b4d",
    "trusted": false,
    "embed": true
