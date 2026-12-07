@@ -1,6 +1,6 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-07T02:30+00:00",
+ "updated": "2026-12-07T03:00+00:00",
  "slots": [
   {
    "type": "video",
@@ -9,8 +9,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "14",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=ce8",
+   "viewers": "15",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=cee",
    "trusted": true,
    "embed": true
   },
@@ -47,9 +47,21 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "14",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=ce8",
+   "viewers": "15",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=cee",
    "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "7v6ptr8f9oI",
+   "title": "Monster Mash 🏁 Drag Racing 🏁 giggles 💜 #SecondLife",
+   "channel": "Layla Anis",
+   "kind": "live",
+   "date": "2026-12-07T02:38:11Z",
+   "viewers": "1",
+   "thumb": "https://i.ytimg.com/vi/7v6ptr8f9oI/mqdefault.jpg?v=6b161c0b",
+   "trusted": false,
    "embed": true
   },
   {
@@ -59,8 +71,8 @@ window.DG_RACING_AUTO = {
    "channel": "CoolHandsLuke",
    "kind": "live",
    "date": "2026-12-07T02:25:50Z",
-   "viewers": "5",
-   "thumb": "https://i.ytimg.com/vi/VjX4hwfDUtU/mqdefault.jpg?v=1",
+   "viewers": "1",
+   "thumb": "https://i.ytimg.com/vi/VjX4hwfDUtU/mqdefault.jpg?v=7",
    "trusted": false,
    "embed": true
   },
@@ -85,9 +97,21 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "14",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=ce8",
+   "viewers": "15",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=cee",
    "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "7v6ptr8f9oI",
+   "title": "Monster Mash 🏁 Drag Racing 🏁 giggles 💜 #SecondLife",
+   "channel": "Layla Anis",
+   "kind": "live",
+   "date": "2026-12-07T02:38:11Z",
+   "viewers": "1",
+   "thumb": "https://i.ytimg.com/vi/7v6ptr8f9oI/mqdefault.jpg?v=6b161c0b",
+   "trusted": false,
    "embed": true
   },
   {
@@ -97,8 +121,8 @@ window.DG_RACING_AUTO = {
    "channel": "CoolHandsLuke",
    "kind": "live",
    "date": "2026-12-07T02:25:50Z",
-   "viewers": "5",
-   "thumb": "https://i.ytimg.com/vi/VjX4hwfDUtU/mqdefault.jpg?v=1",
+   "viewers": "1",
+   "thumb": "https://i.ytimg.com/vi/VjX4hwfDUtU/mqdefault.jpg?v=7",
    "trusted": false,
    "embed": true
   },
@@ -543,18 +567,6 @@ window.DG_RACING_AUTO = {
    "date": "2026-12-03T18:00:10Z",
    "viewers": null,
    "thumb": "https://i.ytimg.com/vi/bh4pTm-QANU/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "3-Mr6UgrEZ4",
-   "title": "2006 Valencia GP | MotoGP™ Full Race",
-   "channel": "MotoGP",
-   "kind": "recent",
-   "date": "2026-12-03T17:00:12Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/3-Mr6UgrEZ4/mqdefault.jpg",
    "trusted": true,
    "embed": true
   }
