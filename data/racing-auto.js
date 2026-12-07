@@ -1,6 +1,6 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-07T05:00+00:00",
+ "updated": "2026-12-07T05:30+00:00",
  "slots": [
   {
    "type": "video",
@@ -9,8 +9,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "12",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=d07",
+   "viewers": "11",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=d0d",
    "trusted": true,
    "embed": true
   },
@@ -28,13 +28,13 @@ window.DG_RACING_AUTO = {
   },
   {
    "type": "video",
-   "id": "reyiCrCwBjA",
-   "title": "王者 au 坪井の前に 塚越 広大 が立ちはだかる!! Astemo HRC PRELUDE GT vs au TOM'S GR Supra",
-   "channel": "SUPER GT Official Channel",
+   "id": "jw4jw6fkSiQ",
+   "title": "How Pedders Suspensions manage Supercars and Rallycars | 2026 Repco Supercars Championship",
+   "channel": "Supercars",
    "kind": "recent",
-   "date": "2026-12-07T03:00:24Z",
+   "date": "2026-12-07T05:00:14Z",
    "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/reyiCrCwBjA/mqdefault.jpg",
+   "thumb": "https://i.ytimg.com/vi/jw4jw6fkSiQ/mqdefault.jpg",
    "trusted": true,
    "embed": true
   }
@@ -47,9 +47,21 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "12",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=d07",
+   "viewers": "11",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=d0d",
    "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "T7pawTn_uH0",
+   "title": "DRAG🚦RACING 🏎️🏍️ TX 🤘🏿STYLE ‼️LIVE ‼️IN THA GUT📍🗣️ SUNDAY FUNDAY TNT GRUDGE‼️MUST L👀K👍🏿🔔SUB 12-6-26",
+   "channel": "The Kings World 🌍 (MrTopOffJking)",
+   "kind": "live",
+   "date": "2026-12-07T05:07:43Z",
+   "viewers": "15",
+   "thumb": "https://i.ytimg.com/vi/T7pawTn_uH0/mqdefault.jpg?v=6b163b4d",
+   "trusted": false,
    "embed": true
   },
   {
@@ -73,9 +85,21 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "12",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=d07",
+   "viewers": "11",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=d0d",
    "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "T7pawTn_uH0",
+   "title": "DRAG🚦RACING 🏎️🏍️ TX 🤘🏿STYLE ‼️LIVE ‼️IN THA GUT📍🗣️ SUNDAY FUNDAY TNT GRUDGE‼️MUST L👀K👍🏿🔔SUB 12-6-26",
+   "channel": "The Kings World 🌍 (MrTopOffJking)",
+   "kind": "live",
+   "date": "2026-12-07T05:07:43Z",
+   "viewers": "15",
+   "thumb": "https://i.ytimg.com/vi/T7pawTn_uH0/mqdefault.jpg?v=6b163b4d",
+   "trusted": false,
    "embed": true
   },
   {
@@ -99,6 +123,18 @@ window.DG_RACING_AUTO = {
    "date": "2025-10-14T14:49:37Z",
    "viewers": "29",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "jw4jw6fkSiQ",
+   "title": "How Pedders Suspensions manage Supercars and Rallycars | 2026 Repco Supercars Championship",
+   "channel": "Supercars",
+   "kind": "recent",
+   "date": "2026-12-07T05:00:14Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/jw4jw6fkSiQ/mqdefault.jpg",
    "trusted": true,
    "embed": true
   },
@@ -519,30 +555,6 @@ window.DG_RACING_AUTO = {
    "date": "2026-12-03T21:04:53Z",
    "viewers": null,
    "thumb": "https://i.ytimg.com/vi/-oJ8VGMh8Zw/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "bh4pTm-QANU",
-   "title": "Marc Marquez's first and last Grand Prix 🔚",
-   "channel": "MotoGP",
-   "kind": "recent",
-   "date": "2026-12-03T18:00:10Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/bh4pTm-QANU/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "3-Mr6UgrEZ4",
-   "title": "2006 Valencia GP | MotoGP™ Full Race",
-   "channel": "MotoGP",
-   "kind": "recent",
-   "date": "2026-12-03T17:00:12Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/3-Mr6UgrEZ4/mqdefault.jpg",
    "trusted": true,
    "embed": true
   }
