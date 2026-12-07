@@ -1,6 +1,6 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-07T22:00+00:00",
+ "updated": "2026-12-07T22:30+00:00",
  "slots": [
   {
    "type": "video",
@@ -9,8 +9,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "16",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=dd8",
+   "viewers": "18",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=dde",
    "trusted": true,
    "embed": true
   },
@@ -47,9 +47,21 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "16",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=dd8",
+   "viewers": "18",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=dde",
    "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "PJlb6oelU3E",
+   "title": "Hay nieve :v ❄️ | Drag Racing Street",
+   "channel": "XplosioN  DRS",
+   "kind": "live",
+   "date": "2026-12-07T22:29:09Z",
+   "viewers": "3",
+   "thumb": "https://i.ytimg.com/vi/PJlb6oelU3E/mqdefault.jpg?v=6b17330d",
+   "trusted": false,
    "embed": true
   },
   {
@@ -73,9 +85,21 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "16",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=dd8",
+   "viewers": "18",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=dde",
    "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "PJlb6oelU3E",
+   "title": "Hay nieve :v ❄️ | Drag Racing Street",
+   "channel": "XplosioN  DRS",
+   "kind": "live",
+   "date": "2026-12-07T22:29:09Z",
+   "viewers": "3",
+   "thumb": "https://i.ytimg.com/vi/PJlb6oelU3E/mqdefault.jpg?v=6b17330d",
+   "trusted": false,
    "embed": true
   },
   {
@@ -145,7 +169,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "27",
+   "viewers": "34",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
@@ -531,18 +555,6 @@ window.DG_RACING_AUTO = {
    "date": "2026-12-04T15:00:00Z",
    "viewers": null,
    "thumb": "https://i.ytimg.com/vi/lH26N9WOJYE/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "4WN90BKygII",
-   "title": "POV: You got a front-row seat to the MotoGP Awards 👀",
-   "channel": "MotoGP",
-   "kind": "recent",
-   "date": "2026-12-04T12:00:26Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/4WN90BKygII/mqdefault.jpg",
    "trusted": true,
    "embed": true
   }
