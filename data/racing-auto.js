@@ -1,6 +1,6 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-08T02:12+00:00",
+ "updated": "2026-12-08T02:30+00:00",
  "slots": [
   {
    "type": "video",
@@ -10,7 +10,7 @@ window.DG_RACING_AUTO = {
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
    "viewers": "16",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=e0a",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=e0e",
    "trusted": true,
    "embed": true
   },
@@ -48,20 +48,8 @@ window.DG_RACING_AUTO = {
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
    "viewers": "16",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=e0a",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=e0e",
    "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "Lj_V44h0mUo",
-   "title": "Mountain Motor Pro Stock with Johnny Pluchino on Drag Racing LIVE!",
-   "channel": "Drag Racing LIVE",
-   "kind": "live",
-   "date": "2026-12-08T01:00:37Z",
-   "viewers": "13",
-   "thumb": "https://i.ytimg.com/vi/Lj_V44h0mUo/mqdefault.jpg?v=e",
-   "trusted": false,
    "embed": true
   },
   {
@@ -71,7 +59,7 @@ window.DG_RACING_AUTO = {
    "channel": "Layla Anis",
    "kind": "live",
    "date": "2026-12-08T02:11:08Z",
-   "viewers": "1",
+   "viewers": "3",
    "thumb": "https://i.ytimg.com/vi/7_UanVW96LY/mqdefault.jpg?v=6b176733",
    "trusted": false,
    "embed": true
@@ -98,20 +86,8 @@ window.DG_RACING_AUTO = {
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
    "viewers": "16",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=e0a",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=e0e",
    "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "Lj_V44h0mUo",
-   "title": "Mountain Motor Pro Stock with Johnny Pluchino on Drag Racing LIVE!",
-   "channel": "Drag Racing LIVE",
-   "kind": "live",
-   "date": "2026-12-08T01:00:37Z",
-   "viewers": "13",
-   "thumb": "https://i.ytimg.com/vi/Lj_V44h0mUo/mqdefault.jpg?v=e",
-   "trusted": false,
    "embed": true
   },
   {
@@ -121,7 +97,7 @@ window.DG_RACING_AUTO = {
    "channel": "Layla Anis",
    "kind": "live",
    "date": "2026-12-08T02:11:08Z",
-   "viewers": "1",
+   "viewers": "3",
    "thumb": "https://i.ytimg.com/vi/7_UanVW96LY/mqdefault.jpg?v=6b176733",
    "trusted": false,
    "embed": true
@@ -169,7 +145,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "57",
+   "viewers": "63",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
@@ -567,6 +543,18 @@ window.DG_RACING_AUTO = {
    "date": "2026-12-04T17:00:37Z",
    "viewers": null,
    "thumb": "https://i.ytimg.com/vi/YfaIluepVEs/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "lH26N9WOJYE",
+   "title": "Maro Engel sends it on Ricardo Feller! 🚀 #DTM #racing #shorts",
+   "channel": "DTM",
+   "kind": "recent",
+   "date": "2026-12-04T15:00:00Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/lH26N9WOJYE/mqdefault.jpg",
    "trusted": true,
    "embed": true
   }
