@@ -1,6 +1,6 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-08T11:30+00:00",
+ "updated": "2026-12-08T12:00+00:00",
  "slots": [
   {
    "type": "video",
@@ -9,8 +9,20 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "9",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=e7b",
+   "viewers": "13",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=e80",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "9H2VRcF00c4",
+   "title": "FULL RACE: Super Late Models Finale | Eibach Gateway Dirt Nationals 12/5/2026",
+   "channel": "FloRacing",
+   "kind": "upcoming",
+   "date": "2026-12-10T00:00:00Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/9H2VRcF00c4/mqdefault.jpg",
    "trusted": true,
    "embed": true
   },
@@ -25,18 +37,6 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/1UvC-zkw_s8/mqdefault.jpg",
    "trusted": true,
    "embed": true
-  },
-  {
-   "type": "video",
-   "id": "W4MTtUZmYog",
-   "title": "FULL RACE: Late Models Night 2 | Eibach Gateway Dirt Nationals 12/4/2026",
-   "channel": "FloRacing",
-   "kind": "upcoming",
-   "date": "2026-12-09T00:00:00Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/W4MTtUZmYog/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
   }
  ],
  "live": [
@@ -47,8 +47,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "9",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=e7b",
+   "viewers": "13",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=e80",
    "trusted": true,
    "embed": true
   },
@@ -73,8 +73,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "9",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=e7b",
+   "viewers": "13",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=e80",
    "trusted": true,
    "embed": true
   },
@@ -88,6 +88,18 @@ window.DG_RACING_AUTO = {
    "viewers": null,
    "thumb": "https://i.ytimg.com/vi/eesYd1DlpvE/mqdefault.jpg?v=6afa41bc",
    "trusted": false,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "9H2VRcF00c4",
+   "title": "FULL RACE: Super Late Models Finale | Eibach Gateway Dirt Nationals 12/5/2026",
+   "channel": "FloRacing",
+   "kind": "upcoming",
+   "date": "2026-12-10T00:00:00Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/9H2VRcF00c4/mqdefault.jpg",
+   "trusted": true,
    "embed": true
   },
   {
@@ -121,7 +133,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "16",
+   "viewers": "15",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
@@ -531,18 +543,6 @@ window.DG_RACING_AUTO = {
    "date": "2026-12-04T15:00:00Z",
    "viewers": null,
    "thumb": "https://i.ytimg.com/vi/lH26N9WOJYE/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "4WN90BKygII",
-   "title": "POV: You got a front-row seat to the MotoGP Awards 👀",
-   "channel": "MotoGP",
-   "kind": "recent",
-   "date": "2026-12-04T12:00:26Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/4WN90BKygII/mqdefault.jpg",
    "trusted": true,
    "embed": true
   }
