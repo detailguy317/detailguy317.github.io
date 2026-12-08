@@ -1,6 +1,6 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-08T00:30+00:00",
+ "updated": "2026-12-08T01:00+00:00",
  "slots": [
   {
    "type": "video",
@@ -9,8 +9,20 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "12",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=df6",
+   "viewers": "14",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=dfc",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "2i8RWo8ZB2c",
+   "title": "FULL RACE: Modifieds Night 1 | Eibach Gateway Dirt Nationals 12/3/2026",
+   "channel": "FloRacing",
+   "kind": "live",
+   "date": "2026-12-08T01:00:08Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/2i8RWo8ZB2c/mqdefault.jpg",
    "trusted": true,
    "embed": true
   },
@@ -25,18 +37,6 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/1UvC-zkw_s8/mqdefault.jpg",
    "trusted": true,
    "embed": true
-  },
-  {
-   "type": "video",
-   "id": "W4MTtUZmYog",
-   "title": "FULL RACE: Late Models Night 2 | Eibach Gateway Dirt Nationals 12/4/2026",
-   "channel": "FloRacing",
-   "kind": "upcoming",
-   "date": "2026-12-09T00:00:00Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/W4MTtUZmYog/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
   }
  ],
  "live": [
@@ -47,20 +47,32 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "12",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=df6",
+   "viewers": "14",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=dfc",
    "trusted": true,
    "embed": true
   },
   {
    "type": "video",
-   "id": "PJlb6oelU3E",
-   "title": "Hay nieve :v ❄️ | Drag Racing Street",
-   "channel": "XplosioN  DRS",
+   "id": "2i8RWo8ZB2c",
+   "title": "FULL RACE: Modifieds Night 1 | Eibach Gateway Dirt Nationals 12/3/2026",
+   "channel": "FloRacing",
    "kind": "live",
-   "date": "2026-12-07T22:29:09Z",
-   "viewers": "4",
-   "thumb": "https://i.ytimg.com/vi/PJlb6oelU3E/mqdefault.jpg?v=6b17330d",
+   "date": "2026-12-08T01:00:08Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/2i8RWo8ZB2c/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "Lj_V44h0mUo",
+   "title": "Mountain Motor Pro Stock with Johnny Pluchino on Drag Racing LIVE!",
+   "channel": "Drag Racing LIVE",
+   "kind": "live",
+   "date": "2026-12-08T01:00:37Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/Lj_V44h0mUo/mqdefault.jpg",
    "trusted": false,
    "embed": true
   },
@@ -85,20 +97,32 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "12",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=df6",
+   "viewers": "14",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=dfc",
    "trusted": true,
    "embed": true
   },
   {
    "type": "video",
-   "id": "PJlb6oelU3E",
-   "title": "Hay nieve :v ❄️ | Drag Racing Street",
-   "channel": "XplosioN  DRS",
+   "id": "2i8RWo8ZB2c",
+   "title": "FULL RACE: Modifieds Night 1 | Eibach Gateway Dirt Nationals 12/3/2026",
+   "channel": "FloRacing",
    "kind": "live",
-   "date": "2026-12-07T22:29:09Z",
-   "viewers": "4",
-   "thumb": "https://i.ytimg.com/vi/PJlb6oelU3E/mqdefault.jpg?v=6b17330d",
+   "date": "2026-12-08T01:00:08Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/2i8RWo8ZB2c/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "Lj_V44h0mUo",
+   "title": "Mountain Motor Pro Stock with Johnny Pluchino on Drag Racing LIVE!",
+   "channel": "Drag Racing LIVE",
+   "kind": "live",
+   "date": "2026-12-08T01:00:37Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/Lj_V44h0mUo/mqdefault.jpg",
    "trusted": false,
    "embed": true
   },
@@ -140,24 +164,12 @@ window.DG_RACING_AUTO = {
   },
   {
    "type": "video",
-   "id": "2i8RWo8ZB2c",
-   "title": "FULL RACE: Modifieds Night 1 | Eibach Gateway Dirt Nationals 12/3/2026",
-   "channel": "FloRacing",
-   "kind": "upcoming",
-   "date": "2026-12-08T01:00:00Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/2i8RWo8ZB2c/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
    "id": "YA1ruaeoZZY",
    "title": "LIVE NOW: FloRacing 24/7",
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "45",
+   "viewers": "42",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
