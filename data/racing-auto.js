@@ -1,6 +1,6 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-08T22:30+00:00",
+ "updated": "2026-12-08T23:00+00:00",
  "slots": [
   {
    "type": "video",
@@ -10,7 +10,7 @@ window.DG_RACING_AUTO = {
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
    "viewers": "13",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=f02",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=f08",
    "trusted": true,
    "embed": true
   },
@@ -48,8 +48,20 @@ window.DG_RACING_AUTO = {
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
    "viewers": "13",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=f02",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=f08",
    "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "nT8NWPguEv4",
+   "title": "Power Hour #294 - PRI Preview & 2027 Schedule Outlook | Drag Racing",
+   "channel": "CompetitionPlusTV",
+   "kind": "live",
+   "date": "2026-12-08T22:31:11Z",
+   "viewers": "27",
+   "thumb": "https://i.ytimg.com/vi/nT8NWPguEv4/mqdefault.jpg?v=6b185523",
+   "trusted": false,
    "embed": true
   },
   {
@@ -74,8 +86,20 @@ window.DG_RACING_AUTO = {
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
    "viewers": "13",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=f02",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=f08",
    "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "nT8NWPguEv4",
+   "title": "Power Hour #294 - PRI Preview & 2027 Schedule Outlook | Drag Racing",
+   "channel": "CompetitionPlusTV",
+   "kind": "live",
+   "date": "2026-12-08T22:31:11Z",
+   "viewers": "27",
+   "thumb": "https://i.ytimg.com/vi/nT8NWPguEv4/mqdefault.jpg?v=6b185523",
+   "trusted": false,
    "embed": true
   },
   {
@@ -145,7 +169,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "55",
+   "viewers": "52",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
@@ -531,18 +555,6 @@ window.DG_RACING_AUTO = {
    "date": "2026-12-06T06:00:04Z",
    "viewers": null,
    "thumb": "https://i.ytimg.com/vi/cgVTlQg9sFA/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "6_5ZywuHNwg",
-   "title": "Saturday Modified Finale | Eibach Gateway Dirt Nationals 12/5/26 | Highlights",
-   "channel": "FloRacing",
-   "kind": "recent",
-   "date": "2026-12-06T05:08:55Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/6_5ZywuHNwg/mqdefault.jpg",
    "trusted": true,
    "embed": true
   }
