@@ -1,6 +1,6 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-08T20:00+00:00",
+ "updated": "2026-12-08T20:30+00:00",
  "slots": [
   {
    "type": "video",
@@ -10,7 +10,7 @@ window.DG_RACING_AUTO = {
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
    "viewers": "21",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=ee4",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=eea",
    "trusted": true,
    "embed": true
   },
@@ -48,7 +48,7 @@ window.DG_RACING_AUTO = {
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
    "viewers": "21",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=ee4",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=eea",
    "trusted": true,
    "embed": true
   },
@@ -74,7 +74,7 @@ window.DG_RACING_AUTO = {
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
    "viewers": "21",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=ee4",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=eea",
    "trusted": true,
    "embed": true
   },
@@ -145,8 +145,32 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "40",
+   "viewers": "35",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "lcx4OJsn7Ms",
+   "title": "The bp Ultimate Cooldown Room produced some absolute gold this season 🤣 #RepcoSC #Supercars",
+   "channel": "Supercars",
+   "kind": "recent",
+   "date": "2026-12-08T20:00:32Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/lcx4OJsn7Ms/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "CMjDw-u5QaE",
+   "title": "A world-class talent leaves his mark 🏆#RepcoSC #Supercars",
+   "channel": "Supercars",
+   "kind": "recent",
+   "date": "2026-12-08T20:00:02Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/CMjDw-u5QaE/mqdefault.jpg",
    "trusted": true,
    "embed": true
   },
@@ -519,30 +543,6 @@ window.DG_RACING_AUTO = {
    "date": "2026-12-06T05:08:55Z",
    "viewers": null,
    "thumb": "https://i.ytimg.com/vi/6_5ZywuHNwg/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "uXiu77nT7ZY",
-   "title": "NAPA Auto Parts NHRA Midwest Nationals Full Broadcast",
-   "channel": "NHRA",
-   "kind": "recent",
-   "date": "2026-12-05T18:00:09Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/uXiu77nT7ZY/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "zhutxXaG1Io",
-   "title": "Full Race | 24 Hours of Le Mans 2016 | FIA WEC",
-   "channel": "FIA World Endurance Championship",
-   "kind": "recent",
-   "date": "2026-12-05T17:00:07Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/zhutxXaG1Io/mqdefault.jpg",
    "trusted": true,
    "embed": true
   }
