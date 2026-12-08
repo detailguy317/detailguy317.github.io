@@ -1,6 +1,6 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-08T15:00+00:00",
+ "updated": "2026-12-08T15:30+00:00",
  "slots": [
   {
    "type": "video",
@@ -9,8 +9,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "19",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=ea5",
+   "viewers": "16",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=eac",
    "trusted": true,
    "embed": true
   },
@@ -47,8 +47,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "19",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=ea5",
+   "viewers": "16",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=eac",
    "trusted": true,
    "embed": true
   },
@@ -73,8 +73,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "19",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=ea5",
+   "viewers": "16",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=eac",
    "trusted": true,
    "embed": true
   },
@@ -145,8 +145,44 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "24",
+   "viewers": "22",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "tanMSD59hc8",
+   "title": "Top 10 Onboards | 2026 Abu Dhabi Grand Prix | Qatar Airways",
+   "channel": "FORMULA 1",
+   "kind": "recent",
+   "date": "2026-12-08T15:00:39Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/tanMSD59hc8/mqdefault.jpg",
+   "trusted": true,
+   "embed": false
+  },
+  {
+   "type": "video",
+   "id": "SCwwD6CFTnQ",
+   "title": "HIGHLIGHTS | Sub-1:40 Pole Pace & Sunday Showdown | DTM 2022 Imola",
+   "channel": "DTM",
+   "kind": "recent",
+   "date": "2026-12-08T15:00:28Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/SCwwD6CFTnQ/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "3013C2D_HP0",
+   "title": "Last lap action at the Sachsenring! 🏎️💨 #DTM #racing #shorts",
+   "channel": "DTM",
+   "kind": "recent",
+   "date": "2026-12-08T15:00:03Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/3013C2D_HP0/mqdefault.jpg",
    "trusted": true,
    "embed": true
   },
@@ -404,18 +440,6 @@ window.DG_RACING_AUTO = {
   },
   {
    "type": "video",
-   "id": "UWM8WvtjiYU",
-   "title": "F2 Feature Race Highlights | 2026 Abu Dhabi Grand Prix",
-   "channel": "FORMULA 1",
-   "kind": "recent",
-   "date": "2026-12-06T13:10:56Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/UWM8WvtjiYU/mqdefault.jpg",
-   "trusted": true,
-   "embed": false
-  },
-  {
-   "type": "video",
    "id": "KNJtuY1iCes",
    "title": "33-Lap Sprint in the Italian Heat! | DTM 2022 Imola – Race 2 Highlights",
    "channel": "DTM",
@@ -519,30 +543,6 @@ window.DG_RACING_AUTO = {
    "date": "2026-12-05T11:00:21Z",
    "viewers": null,
    "thumb": "https://i.ytimg.com/vi/oGjTP8pYjO0/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "F3hI3CwGbsI",
-   "title": "Red carpet by night, race track by day 😮‍💨🔥",
-   "channel": "MotoGP",
-   "kind": "recent",
-   "date": "2026-12-05T08:00:39Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/F3hI3CwGbsI/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "cjlbh1M4PD8",
-   "title": "This is what makes the #Indy500 so special 🏆",
-   "channel": "NTT INDYCAR SERIES",
-   "kind": "recent",
-   "date": "2026-12-04T20:41:51Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/cjlbh1M4PD8/mqdefault.jpg",
    "trusted": true,
    "embed": true
   }
