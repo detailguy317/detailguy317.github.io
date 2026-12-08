@@ -1,6 +1,6 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-08T17:00+00:00",
+ "updated": "2026-12-08T17:30+00:00",
  "slots": [
   {
    "type": "video",
@@ -9,8 +9,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "15",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=ebf",
+   "viewers": "16",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=ec6",
    "trusted": true,
    "embed": true
   },
@@ -47,8 +47,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "15",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=ebf",
+   "viewers": "16",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=ec6",
    "trusted": true,
    "embed": true
   },
@@ -73,8 +73,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "15",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=ebf",
+   "viewers": "16",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=ec6",
    "trusted": true,
    "embed": true
   },
@@ -145,8 +145,32 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "36",
+   "viewers": "42",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "pKSyljVtdgY",
+   "title": "Porsche vs Audi in an INCREDIBLE Battle for the Lead! | 6 Hours of Mexico 2016 | FIA WEC",
+   "channel": "FIA World Endurance Championship",
+   "kind": "recent",
+   "date": "2026-12-08T17:00:29Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/pKSyljVtdgY/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "DrxRhFg_M0k",
+   "title": "\"The Fastest I've Ever Experienced\" | Drivers React To The New Formula E Race Car",
+   "channel": "Formula E",
+   "kind": "recent",
+   "date": "2026-12-08T16:52:35Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/DrxRhFg_M0k/mqdefault.jpg",
    "trusted": true,
    "embed": true
   },
@@ -519,30 +543,6 @@ window.DG_RACING_AUTO = {
    "date": "2026-12-05T17:00:07Z",
    "viewers": null,
    "thumb": "https://i.ytimg.com/vi/zhutxXaG1Io/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "z0l7Q6CLqWI",
-   "title": "From P16 to the Podium in 50°C Imola Heat! | DTM 2022 Imola Race 1 Highlights",
-   "channel": "DTM",
-   "kind": "recent",
-   "date": "2026-12-05T13:00:01Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/z0l7Q6CLqWI/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "oGjTP8pYjO0",
-   "title": "Champions colliding! ⚔️ Maro Engel vs Marco Wittmann #DTM #racing #shorts",
-   "channel": "DTM",
-   "kind": "recent",
-   "date": "2026-12-05T11:00:21Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/oGjTP8pYjO0/mqdefault.jpg",
    "trusted": true,
    "embed": true
   }
