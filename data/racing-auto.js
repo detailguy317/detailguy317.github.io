@@ -1,6 +1,6 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-08T18:30+00:00",
+ "updated": "2026-12-08T19:00+00:00",
  "slots": [
   {
    "type": "video",
@@ -9,8 +9,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "16",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=ed2",
+   "viewers": "15",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=ed8",
    "trusted": true,
    "embed": true
   },
@@ -47,8 +47,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "16",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=ed2",
+   "viewers": "15",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=ed8",
    "trusted": true,
    "embed": true
   },
@@ -73,8 +73,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "16",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=ed2",
+   "viewers": "15",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=ed8",
    "trusted": true,
    "embed": true
   },
@@ -145,10 +145,22 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "40",
+   "viewers": "37",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
+  },
+  {
+   "type": "video",
+   "id": "h_ftejhIp1M",
+   "title": "Behind Max Verstappen's Overtaking MASTERCLASS In Abu Dhabi | F1 TV's Palmer's Analysis",
+   "channel": "FORMULA 1",
+   "kind": "recent",
+   "date": "2026-12-08T18:30:32Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/h_ftejhIp1M/mqdefault.jpg",
+   "trusted": true,
+   "embed": false
   },
   {
    "type": "video",
@@ -423,18 +435,6 @@ window.DG_RACING_AUTO = {
    "date": "2026-12-06T18:51:18Z",
    "viewers": null,
    "thumb": "https://i.ytimg.com/vi/LRkncdPXkcw/mqdefault.jpg",
-   "trusted": true,
-   "embed": false
-  },
-  {
-   "type": "video",
-   "id": "gYVEQWkpIMA",
-   "title": "Race Highlights | 2026 Abu Dhabi Grand Prix",
-   "channel": "FORMULA 1",
-   "kind": "recent",
-   "date": "2026-12-06T15:27:19Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/gYVEQWkpIMA/mqdefault.jpg",
    "trusted": true,
    "embed": false
   },
