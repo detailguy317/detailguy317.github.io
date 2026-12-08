@@ -1,6 +1,6 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-08T12:00+00:00",
+ "updated": "2026-12-08T12:30+00:00",
  "slots": [
   {
    "type": "video",
@@ -9,8 +9,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "13",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=e80",
+   "viewers": "14",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=e87",
    "trusted": true,
    "embed": true
   },
@@ -47,8 +47,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "13",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=e80",
+   "viewers": "14",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=e87",
    "trusted": true,
    "embed": true
   },
@@ -73,8 +73,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "13",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=e80",
+   "viewers": "14",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=e87",
    "trusted": true,
    "embed": true
   },
@@ -135,6 +135,18 @@ window.DG_RACING_AUTO = {
    "date": "2025-10-14T14:49:37Z",
    "viewers": "15",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "eyPpMszhyS4",
+   "title": "The Run Home: Grand Final carnage, 2026 Supercars season review | Episode 17",
+   "channel": "Supercars",
+   "kind": "recent",
+   "date": "2026-12-08T12:02:32Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/eyPpMszhyS4/mqdefault.jpg",
    "trusted": true,
    "embed": true
   },
@@ -531,18 +543,6 @@ window.DG_RACING_AUTO = {
    "date": "2026-12-04T17:00:37Z",
    "viewers": null,
    "thumb": "https://i.ytimg.com/vi/YfaIluepVEs/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "lH26N9WOJYE",
-   "title": "Maro Engel sends it on Ricardo Feller! 🚀 #DTM #racing #shorts",
-   "channel": "DTM",
-   "kind": "recent",
-   "date": "2026-12-04T15:00:00Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/lH26N9WOJYE/mqdefault.jpg",
    "trusted": true,
    "embed": true
   }
