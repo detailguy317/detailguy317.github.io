@@ -1,6 +1,6 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-08T00:00+00:00",
+ "updated": "2026-12-08T00:30+00:00",
  "slots": [
   {
    "type": "video",
@@ -9,20 +9,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "13",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=df0",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "FG9IyvcjaFE",
-   "title": "FULL RACE: Night 1 Prelim | Late Models at Gateway Dirt Nationals | Sweet Mfg. Race of the Week",
-   "channel": "FloRacing",
-   "kind": "live",
-   "date": "2026-12-08T00:00:10Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/FG9IyvcjaFE/mqdefault.jpg",
+   "viewers": "12",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=df6",
    "trusted": true,
    "embed": true
   },
@@ -37,6 +25,18 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/1UvC-zkw_s8/mqdefault.jpg",
    "trusted": true,
    "embed": true
+  },
+  {
+   "type": "video",
+   "id": "W4MTtUZmYog",
+   "title": "FULL RACE: Late Models Night 2 | Eibach Gateway Dirt Nationals 12/4/2026",
+   "channel": "FloRacing",
+   "kind": "upcoming",
+   "date": "2026-12-09T00:00:00Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/W4MTtUZmYog/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
   }
  ],
  "live": [
@@ -47,20 +47,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "13",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=df0",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "FG9IyvcjaFE",
-   "title": "FULL RACE: Night 1 Prelim | Late Models at Gateway Dirt Nationals | Sweet Mfg. Race of the Week",
-   "channel": "FloRacing",
-   "kind": "live",
-   "date": "2026-12-08T00:00:10Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/FG9IyvcjaFE/mqdefault.jpg",
+   "viewers": "12",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=df6",
    "trusted": true,
    "embed": true
   },
@@ -71,7 +59,7 @@ window.DG_RACING_AUTO = {
    "channel": "XplosioN  DRS",
    "kind": "live",
    "date": "2026-12-07T22:29:09Z",
-   "viewers": "3",
+   "viewers": "4",
    "thumb": "https://i.ytimg.com/vi/PJlb6oelU3E/mqdefault.jpg?v=6b17330d",
    "trusted": false,
    "embed": true
@@ -97,20 +85,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "13",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=df0",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "FG9IyvcjaFE",
-   "title": "FULL RACE: Night 1 Prelim | Late Models at Gateway Dirt Nationals | Sweet Mfg. Race of the Week",
-   "channel": "FloRacing",
-   "kind": "live",
-   "date": "2026-12-08T00:00:10Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/FG9IyvcjaFE/mqdefault.jpg",
+   "viewers": "12",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=df6",
    "trusted": true,
    "embed": true
   },
@@ -121,7 +97,7 @@ window.DG_RACING_AUTO = {
    "channel": "XplosioN  DRS",
    "kind": "live",
    "date": "2026-12-07T22:29:09Z",
-   "viewers": "3",
+   "viewers": "4",
    "thumb": "https://i.ytimg.com/vi/PJlb6oelU3E/mqdefault.jpg?v=6b17330d",
    "trusted": false,
    "embed": true
@@ -181,8 +157,20 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "39",
+   "viewers": "45",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "FG9IyvcjaFE",
+   "title": "FULL RACE: Night 1 Prelim | Late Models at Gateway Dirt Nationals | Sweet Mfg. Race of the Week",
+   "channel": "FloRacing",
+   "kind": "recent",
+   "date": "2026-12-08T00:00:10Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/FG9IyvcjaFE/mqdefault.jpg",
    "trusted": true,
    "embed": true
   },
