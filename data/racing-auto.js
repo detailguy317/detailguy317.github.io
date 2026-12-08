@@ -1,6 +1,6 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-08T12:30+00:00",
+ "updated": "2026-12-08T13:00+00:00",
  "slots": [
   {
    "type": "video",
@@ -9,8 +9,20 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "14",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=e87",
+   "viewers": "18",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=e8e",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "68f6cLJ8VDg",
+   "title": "FULL RACE: Modifieds Finale | Eibach Gateway Dirt Nationals 12/5/2026",
+   "channel": "FloRacing",
+   "kind": "upcoming",
+   "date": "2026-12-10T01:00:00Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/68f6cLJ8VDg/mqdefault.jpg",
    "trusted": true,
    "embed": true
   },
@@ -25,18 +37,6 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/9H2VRcF00c4/mqdefault.jpg",
    "trusted": true,
    "embed": true
-  },
-  {
-   "type": "video",
-   "id": "1UvC-zkw_s8",
-   "title": "FULL RACE: Modifieds Night 2 | Eibach Gateway Dirt Nationals 12/4/2026",
-   "channel": "FloRacing",
-   "kind": "upcoming",
-   "date": "2026-12-09T01:00:00Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/1UvC-zkw_s8/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
   }
  ],
  "live": [
@@ -47,8 +47,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "14",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=e87",
+   "viewers": "18",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=e8e",
    "trusted": true,
    "embed": true
   },
@@ -73,8 +73,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "14",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=e87",
+   "viewers": "18",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=e8e",
    "trusted": true,
    "embed": true
   },
@@ -88,6 +88,18 @@ window.DG_RACING_AUTO = {
    "viewers": null,
    "thumb": "https://i.ytimg.com/vi/eesYd1DlpvE/mqdefault.jpg?v=6afa41bc",
    "trusted": false,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "68f6cLJ8VDg",
+   "title": "FULL RACE: Modifieds Finale | Eibach Gateway Dirt Nationals 12/5/2026",
+   "channel": "FloRacing",
+   "kind": "upcoming",
+   "date": "2026-12-10T01:00:00Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/68f6cLJ8VDg/mqdefault.jpg",
+   "trusted": true,
    "embed": true
   },
   {
@@ -133,7 +145,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "15",
+   "viewers": "20",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
@@ -531,18 +543,6 @@ window.DG_RACING_AUTO = {
    "date": "2026-12-04T20:41:51Z",
    "viewers": null,
    "thumb": "https://i.ytimg.com/vi/cjlbh1M4PD8/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "YfaIluepVEs",
-   "title": "Best Overtakes of the Season | FIA WEC",
-   "channel": "FIA World Endurance Championship",
-   "kind": "recent",
-   "date": "2026-12-04T17:00:37Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/YfaIluepVEs/mqdefault.jpg",
    "trusted": true,
    "embed": true
   }
