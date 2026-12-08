@@ -1,6 +1,6 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-08T05:00+00:00",
+ "updated": "2026-12-08T05:30+00:00",
  "slots": [
   {
    "type": "video",
@@ -9,8 +9,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "10",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=e2d",
+   "viewers": "9",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=e33",
    "trusted": true,
    "embed": true
   },
@@ -47,21 +47,9 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "10",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=e2d",
+   "viewers": "9",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=e33",
    "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "lKcFYF-fet8",
-   "title": "BeamNG.drive |How to not go drag racing",
-   "channel": "JaMatrix",
-   "kind": "live",
-   "date": "2026-12-08T04:47:56Z",
-   "viewers": "2",
-   "thumb": "https://i.ytimg.com/vi/lKcFYF-fet8/mqdefault.jpg?v=2",
-   "trusted": false,
    "embed": true
   },
   {
@@ -85,21 +73,9 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "10",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=e2d",
+   "viewers": "9",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=e33",
    "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "lKcFYF-fet8",
-   "title": "BeamNG.drive |How to not go drag racing",
-   "channel": "JaMatrix",
-   "kind": "live",
-   "date": "2026-12-08T04:47:56Z",
-   "viewers": "2",
-   "thumb": "https://i.ytimg.com/vi/lKcFYF-fet8/mqdefault.jpg?v=2",
-   "trusted": false,
    "embed": true
   },
   {
@@ -555,6 +531,18 @@ window.DG_RACING_AUTO = {
    "date": "2026-12-04T15:00:00Z",
    "viewers": null,
    "thumb": "https://i.ytimg.com/vi/lH26N9WOJYE/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "4WN90BKygII",
+   "title": "POV: You got a front-row seat to the MotoGP Awards 👀",
+   "channel": "MotoGP",
+   "kind": "recent",
+   "date": "2026-12-04T12:00:26Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/4WN90BKygII/mqdefault.jpg",
    "trusted": true,
    "embed": true
   }
