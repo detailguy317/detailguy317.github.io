@@ -1,6 +1,6 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-09T15:00+00:00",
+ "updated": "2026-12-09T15:30+00:00",
  "slots": [
   {
    "type": "video",
@@ -10,7 +10,7 @@ window.DG_RACING_AUTO = {
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
    "viewers": "21",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=fc8",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=fce",
    "trusted": true,
    "embed": true
   },
@@ -48,7 +48,7 @@ window.DG_RACING_AUTO = {
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
    "viewers": "21",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=fc8",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=fce",
    "trusted": true,
    "embed": true
   },
@@ -74,7 +74,7 @@ window.DG_RACING_AUTO = {
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
    "viewers": "21",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=fc8",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=fce",
    "trusted": true,
    "embed": true
   },
@@ -133,8 +133,20 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "25",
+   "viewers": "27",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "BDlExtUeZ70",
+   "title": "Title rivals going wheel-to-wheel! Preining vs. Engel 👑 #DTM #racing #shorts",
+   "channel": "DTM",
+   "kind": "recent",
+   "date": "2026-12-09T15:00:29Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/BDlExtUeZ70/mqdefault.jpg",
    "trusted": true,
    "embed": true
   },
@@ -533,18 +545,6 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/LRkncdPXkcw/mqdefault.jpg",
    "trusted": true,
    "embed": false
-  },
-  {
-   "type": "video",
-   "id": "9APEPJOmLz4",
-   "title": "From The Inside: Marc Marquez's last weekend in MotoGP 🔚",
-   "channel": "MotoGP",
-   "kind": "recent",
-   "date": "2026-12-06T15:00:08Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/9APEPJOmLz4/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
   }
  ],
  "reel": [
