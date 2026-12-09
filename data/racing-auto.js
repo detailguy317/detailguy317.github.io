@@ -1,6 +1,6 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-09T06:00+00:00",
+ "updated": "2026-12-09T06:30+00:00",
  "slots": [
   {
    "type": "video",
@@ -9,8 +9,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "8",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=f5b",
+   "viewers": "7",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=f61",
    "trusted": true,
    "embed": true
   },
@@ -21,20 +21,20 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "35",
+   "viewers": "42",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
   },
   {
    "type": "video",
-   "id": "VdViTbQ2XY8",
-   "title": "the nascar powerball the chase returns in 2027! stay up to speed by downloading the powerball app 💸",
-   "channel": "NASCAR",
+   "id": "E5c61ldTaCE",
+   "title": "WRC More Than Machine S3 E1: The Fog of War | Rallye Monte-Carlo",
+   "channel": "FIA World Rally Championship",
    "kind": "recent",
-   "date": "2026-12-07T20:00:21Z",
+   "date": "2026-12-06T10:00:07Z",
    "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/VdViTbQ2XY8/mqdefault.jpg",
+   "thumb": "https://i.ytimg.com/vi/E5c61ldTaCE/mqdefault.jpg",
    "trusted": true,
    "embed": true
   }
@@ -47,8 +47,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "8",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=f5b",
+   "viewers": "7",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=f61",
    "trusted": true,
    "embed": true
   },
@@ -73,8 +73,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "8",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=f5b",
+   "viewers": "7",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=f61",
    "trusted": true,
    "embed": true
   },
@@ -97,7 +97,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "35",
+   "viewers": "42",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
@@ -128,18 +128,6 @@ window.DG_RACING_AUTO = {
   },
   {
    "type": "video",
-   "id": "VdViTbQ2XY8",
-   "title": "the nascar powerball the chase returns in 2027! stay up to speed by downloading the powerball app 💸",
-   "channel": "NASCAR",
-   "kind": "recent",
-   "date": "2026-12-07T20:00:21Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/VdViTbQ2XY8/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
    "id": "_95aLN4dezE",
    "title": "GP On 'Relentless' Verstappen | Abu Dhabi GP Review | F1 Nation Podcast",
    "channel": "FORMULA 1",
@@ -149,18 +137,6 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/_95aLN4dezE/mqdefault.jpg",
    "trusted": true,
    "embed": false
-  },
-  {
-   "type": "video",
-   "id": "by41CZBkXt4",
-   "title": "New offseason adventure for Conor Daly 🤣 #INDYCAR #NFL #racing #broadcast",
-   "channel": "NTT INDYCAR SERIES",
-   "kind": "recent",
-   "date": "2026-12-07T17:00:56Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/by41CZBkXt4/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
   },
   {
    "type": "video",
@@ -243,18 +219,6 @@ window.DG_RACING_AUTO = {
    "date": "2026-12-06T10:00:07Z",
    "viewers": null,
    "thumb": "https://i.ytimg.com/vi/E5c61ldTaCE/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "cjlbh1M4PD8",
-   "title": "This is what makes the #Indy500 so special 🏆",
-   "channel": "NTT INDYCAR SERIES",
-   "kind": "recent",
-   "date": "2026-12-04T20:41:51Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/cjlbh1M4PD8/mqdefault.jpg",
    "trusted": true,
    "embed": true
   }
