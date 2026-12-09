@@ -1,6 +1,6 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-09T13:00+00:00",
+ "updated": "2026-12-09T13:30+00:00",
  "slots": [
   {
    "type": "video",
@@ -9,8 +9,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "14",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=faf",
+   "viewers": "13",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=fb5",
    "trusted": true,
    "embed": true
   },
@@ -47,8 +47,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "14",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=faf",
+   "viewers": "13",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=fb5",
    "trusted": true,
    "embed": true
   },
@@ -73,8 +73,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "14",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=faf",
+   "viewers": "13",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=fb5",
    "trusted": true,
    "embed": true
   },
@@ -133,8 +133,20 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "16",
+   "viewers": "17",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "p_Tdufqjp2k",
+   "title": "Five Trucks. One Trophy. Which Earned MotorTrend’s 2027 Truck of the Year?",
+   "channel": "MotorTrend Channel",
+   "kind": "recent",
+   "date": "2026-12-09T13:00:39Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/p_Tdufqjp2k/mqdefault.jpg",
    "trusted": true,
    "embed": true
   },
@@ -531,18 +543,6 @@ window.DG_RACING_AUTO = {
    "date": "2026-12-06T15:00:08Z",
    "viewers": null,
    "thumb": "https://i.ytimg.com/vi/9APEPJOmLz4/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "KNJtuY1iCes",
-   "title": "33-Lap Sprint in the Italian Heat! | DTM 2022 Imola – Race 2 Highlights",
-   "channel": "DTM",
-   "kind": "recent",
-   "date": "2026-12-06T13:00:27Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/KNJtuY1iCes/mqdefault.jpg",
    "trusted": true,
    "embed": true
   }
