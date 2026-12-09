@@ -1,6 +1,6 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-08T23:30+00:00",
+ "updated": "2026-12-09T00:00+00:00",
  "slots": [
   {
    "type": "video",
@@ -9,8 +9,20 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "13",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=f0e",
+   "viewers": "11",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=f15",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "W4MTtUZmYog",
+   "title": "FULL RACE: Late Models Night 2 | Eibach Gateway Dirt Nationals 12/4/2026",
+   "channel": "FloRacing",
+   "kind": "live",
+   "date": "2026-12-09T00:00:08Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/W4MTtUZmYog/mqdefault.jpg",
    "trusted": true,
    "embed": true
   },
@@ -25,18 +37,6 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/68f6cLJ8VDg/mqdefault.jpg",
    "trusted": true,
    "embed": true
-  },
-  {
-   "type": "video",
-   "id": "9H2VRcF00c4",
-   "title": "FULL RACE: Super Late Models Finale | Eibach Gateway Dirt Nationals 12/5/2026",
-   "channel": "FloRacing",
-   "kind": "upcoming",
-   "date": "2026-12-10T00:00:00Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/9H2VRcF00c4/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
   }
  ],
  "live": [
@@ -47,21 +47,21 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "13",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=f0e",
+   "viewers": "11",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=f15",
    "trusted": true,
    "embed": true
   },
   {
    "type": "video",
-   "id": "nT8NWPguEv4",
-   "title": "Power Hour #294 - PRI Preview & 2027 Schedule Outlook | Drag Racing",
-   "channel": "CompetitionPlusTV",
+   "id": "W4MTtUZmYog",
+   "title": "FULL RACE: Late Models Night 2 | Eibach Gateway Dirt Nationals 12/4/2026",
+   "channel": "FloRacing",
    "kind": "live",
-   "date": "2026-12-08T22:31:11Z",
-   "viewers": "22",
-   "thumb": "https://i.ytimg.com/vi/nT8NWPguEv4/mqdefault.jpg?v=6b185523",
-   "trusted": false,
+   "date": "2026-12-09T00:00:08Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/W4MTtUZmYog/mqdefault.jpg",
+   "trusted": true,
    "embed": true
   },
   {
@@ -85,21 +85,21 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "13",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=f0e",
+   "viewers": "11",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=f15",
    "trusted": true,
    "embed": true
   },
   {
    "type": "video",
-   "id": "nT8NWPguEv4",
-   "title": "Power Hour #294 - PRI Preview & 2027 Schedule Outlook | Drag Racing",
-   "channel": "CompetitionPlusTV",
+   "id": "W4MTtUZmYog",
+   "title": "FULL RACE: Late Models Night 2 | Eibach Gateway Dirt Nationals 12/4/2026",
+   "channel": "FloRacing",
    "kind": "live",
-   "date": "2026-12-08T22:31:11Z",
-   "viewers": "22",
-   "thumb": "https://i.ytimg.com/vi/nT8NWPguEv4/mqdefault.jpg?v=6b185523",
-   "trusted": false,
+   "date": "2026-12-09T00:00:08Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/W4MTtUZmYog/mqdefault.jpg",
+   "trusted": true,
    "embed": true
   },
   {
@@ -152,24 +152,12 @@ window.DG_RACING_AUTO = {
   },
   {
    "type": "video",
-   "id": "W4MTtUZmYog",
-   "title": "FULL RACE: Late Models Night 2 | Eibach Gateway Dirt Nationals 12/4/2026",
-   "channel": "FloRacing",
-   "kind": "upcoming",
-   "date": "2026-12-09T00:00:00Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/W4MTtUZmYog/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
    "id": "YA1ruaeoZZY",
    "title": "LIVE NOW: FloRacing 24/7",
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "53",
+   "viewers": "40",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
@@ -555,6 +543,18 @@ window.DG_RACING_AUTO = {
    "date": "2026-12-06T06:00:04Z",
    "viewers": null,
    "thumb": "https://i.ytimg.com/vi/cgVTlQg9sFA/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "uXiu77nT7ZY",
+   "title": "NAPA Auto Parts NHRA Midwest Nationals Full Broadcast",
+   "channel": "NHRA",
+   "kind": "recent",
+   "date": "2026-12-05T18:00:09Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/uXiu77nT7ZY/mqdefault.jpg",
    "trusted": true,
    "embed": true
   }
