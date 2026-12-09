@@ -1,6 +1,6 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-09T01:30+00:00",
+ "updated": "2026-12-09T01:54+00:00",
  "slots": [
   {
    "type": "video",
@@ -9,8 +9,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "14",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=f27",
+   "viewers": "12",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=f2c",
    "trusted": true,
    "embed": true
   },
@@ -47,8 +47,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "14",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=f27",
+   "viewers": "12",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=f2c",
    "trusted": true,
    "embed": true
   },
@@ -73,8 +73,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "14",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=f27",
+   "viewers": "12",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=f2c",
    "trusted": true,
    "embed": true
   },
@@ -121,8 +121,20 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "44",
+   "viewers": "55",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "xUvE5xPT7Eg",
+   "title": "Broc Feeney signs NASCAR deal, goes full-time in 2028 | Repco Supercars Championship",
+   "channel": "Supercars",
+   "kind": "recent",
+   "date": "2026-12-09T01:50:49Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/xUvE5xPT7Eg/mqdefault.jpg",
    "trusted": true,
    "embed": true
   },
@@ -531,18 +543,6 @@ window.DG_RACING_AUTO = {
    "date": "2026-12-06T06:00:04Z",
    "viewers": null,
    "thumb": "https://i.ytimg.com/vi/cgVTlQg9sFA/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "uXiu77nT7ZY",
-   "title": "NAPA Auto Parts NHRA Midwest Nationals Full Broadcast",
-   "channel": "NHRA",
-   "kind": "recent",
-   "date": "2026-12-05T18:00:09Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/uXiu77nT7ZY/mqdefault.jpg",
    "trusted": true,
    "embed": true
   }
