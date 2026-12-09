@@ -1,6 +1,6 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-09T11:30+00:00",
+ "updated": "2026-12-09T12:00+00:00",
  "slots": [
   {
    "type": "video",
@@ -9,8 +9,20 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "12",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=f9d",
+   "viewers": "13",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=fa3",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "pz9RlTokrzI",
+   "title": "FULL RACE: 59th Snowball Derby at Five Flags Speedway 12/6/2026",
+   "channel": "FloRacing",
+   "kind": "upcoming",
+   "date": "2026-12-11T00:00:00Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/pz9RlTokrzI/mqdefault.jpg",
    "trusted": true,
    "embed": true
   },
@@ -25,18 +37,6 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/68f6cLJ8VDg/mqdefault.jpg",
    "trusted": true,
    "embed": true
-  },
-  {
-   "type": "video",
-   "id": "9H2VRcF00c4",
-   "title": "FULL RACE: Super Late Models Finale | Eibach Gateway Dirt Nationals 12/5/2026",
-   "channel": "FloRacing",
-   "kind": "upcoming",
-   "date": "2026-12-10T00:00:00Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/9H2VRcF00c4/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
   }
  ],
  "live": [
@@ -47,8 +47,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "12",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=f9d",
+   "viewers": "13",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=fa3",
    "trusted": true,
    "embed": true
   },
@@ -73,8 +73,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "12",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=f9d",
+   "viewers": "13",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=fa3",
    "trusted": true,
    "embed": true
   },
@@ -88,6 +88,18 @@ window.DG_RACING_AUTO = {
    "viewers": null,
    "thumb": "https://i.ytimg.com/vi/eesYd1DlpvE/mqdefault.jpg?v=6afa41bc",
    "trusted": false,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "pz9RlTokrzI",
+   "title": "FULL RACE: 59th Snowball Derby at Five Flags Speedway 12/6/2026",
+   "channel": "FloRacing",
+   "kind": "upcoming",
+   "date": "2026-12-11T00:00:00Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/pz9RlTokrzI/mqdefault.jpg",
+   "trusted": true,
    "embed": true
   },
   {
@@ -121,7 +133,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "15",
+   "viewers": "13",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
@@ -531,18 +543,6 @@ window.DG_RACING_AUTO = {
    "date": "2026-12-06T13:00:27Z",
    "viewers": null,
    "thumb": "https://i.ytimg.com/vi/KNJtuY1iCes/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "IFhQ0le5asM",
-   "title": "Door-to-door madness! Van der Linde vs. Gounon 😤 #DTM #racing #shorts",
-   "channel": "DTM",
-   "kind": "recent",
-   "date": "2026-12-06T11:00:01Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/IFhQ0le5asM/mqdefault.jpg",
    "trusted": true,
    "embed": true
   }
