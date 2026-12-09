@@ -1,6 +1,6 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-09T20:30+00:00",
+ "updated": "2026-12-09T21:00+00:00",
  "slots": [
   {
    "type": "video",
@@ -9,8 +9,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "11",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=100b",
+   "viewers": "13",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=1011",
    "trusted": true,
    "embed": true
   },
@@ -47,8 +47,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "11",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=100b",
+   "viewers": "13",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=1011",
    "trusted": true,
    "embed": true
   },
@@ -73,8 +73,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "11",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=100b",
+   "viewers": "13",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=1011",
    "trusted": true,
    "embed": true
   },
@@ -133,8 +133,20 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "46",
+   "viewers": "37",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "JnjNVjaRzag",
+   "title": "Dale Earnhardt Jr. Becomes A High Limit Racing Sprint Car Team Owner",
+   "channel": "FloRacing",
+   "kind": "recent",
+   "date": "2026-12-09T20:17:34Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/JnjNVjaRzag/mqdefault.jpg",
    "trusted": true,
    "embed": true
   },
@@ -533,18 +545,6 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/PFlPYPxvICs/mqdefault.jpg",
    "trusted": true,
    "embed": true
-  },
-  {
-   "type": "video",
-   "id": "JC1NPJ8rGKI",
-   "title": "Max Verstappen's Fastest Lap | 2026 Abu Dhabi Grand Prix | DHL",
-   "channel": "FORMULA 1",
-   "kind": "recent",
-   "date": "2026-12-06T20:27:25Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/JC1NPJ8rGKI/mqdefault.jpg",
-   "trusted": true,
-   "embed": false
   }
  ],
  "reel": [
