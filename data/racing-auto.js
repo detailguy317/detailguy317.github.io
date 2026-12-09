@@ -1,6 +1,6 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-09T00:00+00:00",
+ "updated": "2026-12-09T00:30+00:00",
  "slots": [
   {
    "type": "video",
@@ -10,19 +10,7 @@ window.DG_RACING_AUTO = {
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
    "viewers": "11",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=f15",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "W4MTtUZmYog",
-   "title": "FULL RACE: Late Models Night 2 | Eibach Gateway Dirt Nationals 12/4/2026",
-   "channel": "FloRacing",
-   "kind": "live",
-   "date": "2026-12-09T00:00:08Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/W4MTtUZmYog/mqdefault.jpg",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=f1b",
    "trusted": true,
    "embed": true
   },
@@ -37,6 +25,18 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/68f6cLJ8VDg/mqdefault.jpg",
    "trusted": true,
    "embed": true
+  },
+  {
+   "type": "video",
+   "id": "9H2VRcF00c4",
+   "title": "FULL RACE: Super Late Models Finale | Eibach Gateway Dirt Nationals 12/5/2026",
+   "channel": "FloRacing",
+   "kind": "upcoming",
+   "date": "2026-12-10T00:00:00Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/9H2VRcF00c4/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
   }
  ],
  "live": [
@@ -48,19 +48,7 @@ window.DG_RACING_AUTO = {
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
    "viewers": "11",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=f15",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "W4MTtUZmYog",
-   "title": "FULL RACE: Late Models Night 2 | Eibach Gateway Dirt Nationals 12/4/2026",
-   "channel": "FloRacing",
-   "kind": "live",
-   "date": "2026-12-09T00:00:08Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/W4MTtUZmYog/mqdefault.jpg",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=f1b",
    "trusted": true,
    "embed": true
   },
@@ -71,7 +59,7 @@ window.DG_RACING_AUTO = {
    "channel": "Mopar Bro",
    "kind": "live",
    "date": "2026-11-15T23:36:50Z",
-   "viewers": "1",
+   "viewers": null,
    "thumb": "https://i.ytimg.com/vi/eesYd1DlpvE/mqdefault.jpg?v=6afa41bc",
    "trusted": false,
    "embed": true
@@ -86,19 +74,7 @@ window.DG_RACING_AUTO = {
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
    "viewers": "11",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=f15",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "W4MTtUZmYog",
-   "title": "FULL RACE: Late Models Night 2 | Eibach Gateway Dirt Nationals 12/4/2026",
-   "channel": "FloRacing",
-   "kind": "live",
-   "date": "2026-12-09T00:00:08Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/W4MTtUZmYog/mqdefault.jpg",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=f1b",
    "trusted": true,
    "embed": true
   },
@@ -109,7 +85,7 @@ window.DG_RACING_AUTO = {
    "channel": "Mopar Bro",
    "kind": "live",
    "date": "2026-11-15T23:36:50Z",
-   "viewers": "1",
+   "viewers": null,
    "thumb": "https://i.ytimg.com/vi/eesYd1DlpvE/mqdefault.jpg?v=6afa41bc",
    "trusted": false,
    "embed": true
@@ -157,8 +133,20 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "40",
+   "viewers": "30",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "W4MTtUZmYog",
+   "title": "FULL RACE: Late Models Night 2 | Eibach Gateway Dirt Nationals 12/4/2026",
+   "channel": "FloRacing",
+   "kind": "recent",
+   "date": "2026-12-09T00:00:08Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/W4MTtUZmYog/mqdefault.jpg",
    "trusted": true,
    "embed": true
   },
@@ -571,7 +559,7 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/ys_o9q_swa8/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 2112743
+   "views": 2117776
   },
   {
    "type": "video",
@@ -584,7 +572,7 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/lgO-lYHe2Oc/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 1652629
+   "views": 1653972
   },
   {
    "type": "video",
@@ -597,7 +585,7 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/AKPTv_wZepY/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 830435
+   "views": 831184
   },
   {
    "type": "video",
@@ -610,7 +598,7 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/9UCklJGdvxc/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 659166
+   "views": 660447
   },
   {
    "type": "video",
@@ -623,7 +611,7 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/LjZesf_XlFg/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 553703
+   "views": 553774
   },
   {
    "type": "video",
@@ -636,7 +624,7 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/s3l5PoEnotA/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 548498
+   "views": 548871
   },
   {
    "type": "video",
@@ -649,7 +637,7 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/7UQZagV0TVk/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 534717
+   "views": 534889
   },
   {
    "type": "video",
@@ -662,7 +650,7 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/uo7kW6MY7IU/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 381517
+   "views": 381543
   },
   {
    "type": "video",
@@ -675,7 +663,7 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/nwKQc9eLdII/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 351349
+   "views": 352612
   },
   {
    "type": "video",
@@ -688,7 +676,7 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/8vuhYERNz6s/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 293395
+   "views": 293470
   },
   {
    "type": "video",
@@ -701,7 +689,7 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/SrjHq0NwtPA/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 132781
+   "views": 132852
   },
   {
    "type": "video",
@@ -714,7 +702,7 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/Kck98BkbNMo/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 117897
+   "views": 118122
   },
   {
    "type": "video",
@@ -727,7 +715,7 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/W7VE6CyayRc/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 70749
+   "views": 70754
   },
   {
    "type": "video",
@@ -740,7 +728,7 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/XQik0crDeSQ/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 64438
+   "views": 64485
   },
   {
    "type": "video",
@@ -753,7 +741,7 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/0LjMyEys340/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 35415
+   "views": 35481
   },
   {
    "type": "video",
@@ -766,7 +754,7 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/wxfBR3cesis/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 1470481
+   "views": 1473557
   },
   {
    "type": "video",
@@ -779,7 +767,7 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/ZWIT-nf0n9A/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 491261
+   "views": 491320
   },
   {
    "type": "video",
@@ -792,7 +780,7 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/31e7EOvEBU4/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 647386
+   "views": 650158
   },
   {
    "type": "video",
@@ -805,7 +793,7 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/9Bw8W_LuGYc/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 445032
+   "views": 445392
   },
   {
    "type": "video",
@@ -818,7 +806,7 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/RZx0wH9tTRc/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 512997
+   "views": 513347
   },
   {
    "type": "video",
@@ -831,7 +819,7 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/WxZo8KzXyXs/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 533935
+   "views": 534064
   },
   {
    "type": "video",
@@ -844,7 +832,7 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/SgNlZa0mgX4/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 227699
+   "views": 227711
   },
   {
    "type": "video",
@@ -857,7 +845,7 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/PLgSHjmBI4g/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 154564
+   "views": 154589
   },
   {
    "type": "video",
@@ -870,7 +858,7 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/eFf-MlHak6E/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 264114
+   "views": 264424
   },
   {
    "type": "video",
@@ -883,7 +871,7 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/iSJu_6wSELU/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 131238
+   "views": 131344
   },
   {
    "type": "video",
@@ -896,7 +884,7 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/b0hPiakCUHI/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 94926
+   "views": 95169
   },
   {
    "type": "video",
@@ -909,7 +897,7 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/uzA35UfOyxY/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 58296
+   "views": 58303
   },
   {
    "type": "video",
@@ -922,7 +910,7 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/pQUF9vbcZcQ/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 58918
+   "views": 58940
   },
   {
    "type": "video",
@@ -935,7 +923,7 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/-j6neuJiokg/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 34517
+   "views": 34520
   },
   {
    "type": "video",
@@ -948,8 +936,8 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/_LxhNkPpR8o/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 587222
+   "views": 588805
   }
  ],
- "reel_at": "2026-12-08T04:30+00:00"
+ "reel_at": "2026-12-09T00:30+00:00"
 };
