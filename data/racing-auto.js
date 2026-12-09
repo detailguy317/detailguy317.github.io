@@ -1,6 +1,6 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-09T10:30+00:00",
+ "updated": "2026-12-09T11:00+00:00",
  "slots": [
   {
    "type": "video",
@@ -9,8 +9,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "10",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=f91",
+   "viewers": "15",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=f97",
    "trusted": true,
    "embed": true
   },
@@ -47,8 +47,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "10",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=f91",
+   "viewers": "15",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=f97",
    "trusted": true,
    "embed": true
   },
@@ -73,8 +73,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "10",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=f91",
+   "viewers": "15",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=f97",
    "trusted": true,
    "embed": true
   },
@@ -123,6 +123,18 @@ window.DG_RACING_AUTO = {
    "date": "2025-10-14T14:49:37Z",
    "viewers": "19",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "E95XmFcgL6c",
+   "title": "Formula E Launches the Women's Driver Programme",
+   "channel": "Formula E",
+   "kind": "recent",
+   "date": "2026-12-09T10:23:41Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/E95XmFcgL6c/mqdefault.jpg",
    "trusted": true,
    "embed": true
   },
@@ -531,18 +543,6 @@ window.DG_RACING_AUTO = {
    "date": "2026-12-06T11:00:01Z",
    "viewers": null,
    "thumb": "https://i.ytimg.com/vi/IFhQ0le5asM/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "E5c61ldTaCE",
-   "title": "WRC More Than Machine S3 E1: The Fog of War | Rallye Monte-Carlo",
-   "channel": "FIA World Rally Championship",
-   "kind": "recent",
-   "date": "2026-12-06T10:00:07Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/E5c61ldTaCE/mqdefault.jpg",
    "trusted": true,
    "embed": true
   }
