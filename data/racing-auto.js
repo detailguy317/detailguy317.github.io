@@ -1,6 +1,6 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-09T19:00+00:00",
+ "updated": "2026-12-09T19:30+00:00",
  "slots": [
   {
    "type": "video",
@@ -10,7 +10,7 @@ window.DG_RACING_AUTO = {
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
    "viewers": "14",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=ff8",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=ffe",
    "trusted": true,
    "embed": true
   },
@@ -48,7 +48,7 @@ window.DG_RACING_AUTO = {
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
    "viewers": "14",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=ff8",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=ffe",
    "trusted": true,
    "embed": true
   },
@@ -74,7 +74,7 @@ window.DG_RACING_AUTO = {
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
    "viewers": "14",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=ff8",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=ffe",
    "trusted": true,
    "embed": true
   },
@@ -133,10 +133,22 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "37",
+   "viewers": "33",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
+  },
+  {
+   "type": "video",
+   "id": "eDNx6UaAM0Q",
+   "title": "Chasing The Dream | 2026 Abu Dhabi Grand Prix | F2 Behind The Scenes",
+   "channel": "FORMULA 1",
+   "kind": "recent",
+   "date": "2026-12-09T19:00:22Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/eDNx6UaAM0Q/mqdefault.jpg",
+   "trusted": true,
+   "embed": false
   },
   {
    "type": "video",
@@ -531,18 +543,6 @@ window.DG_RACING_AUTO = {
    "date": "2026-12-06T20:27:25Z",
    "viewers": null,
    "thumb": "https://i.ytimg.com/vi/JC1NPJ8rGKI/mqdefault.jpg",
-   "trusted": true,
-   "embed": false
-  },
-  {
-   "type": "video",
-   "id": "hYlaEcJ0bPg",
-   "title": "Albon Clocks The Fastest Pit Stop! 💨 | 2026 Abu Dhabi Grand Prix | DHL",
-   "channel": "FORMULA 1",
-   "kind": "recent",
-   "date": "2026-12-06T20:04:37Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/hYlaEcJ0bPg/mqdefault.jpg",
    "trusted": true,
    "embed": false
   }
