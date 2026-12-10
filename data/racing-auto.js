@@ -1,16 +1,16 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-10T14:30+00:00",
+ "updated": "2026-12-10T15:00+00:00",
  "slots": [
   {
    "type": "video",
-   "id": "ERdargWeLyA",
+   "id": "mMfsj12HfLc",
    "title": "PRI - DAY 1",
    "channel": "NHRA",
    "kind": "live",
-   "date": "2026-12-10T14:26:31Z",
-   "viewers": "52",
-   "thumb": "https://i.ytimg.com/vi/ERdargWeLyA/mqdefault.jpg",
+   "date": "2026-12-10T14:35:10Z",
+   "viewers": "92",
+   "thumb": "https://i.ytimg.com/vi/mMfsj12HfLc/mqdefault.jpg?v=5",
    "trusted": true,
    "embed": true
   },
@@ -21,7 +21,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "live",
    "date": "2026-12-10T14:13:42Z",
-   "viewers": "38",
+   "viewers": "66",
    "thumb": "https://i.ytimg.com/vi/H6FX5_j1lNs/mqdefault.jpg?v=6b1ab3b3",
    "trusted": true,
    "embed": true
@@ -33,8 +33,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "13",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=10e8",
+   "viewers": "8",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=10ed",
    "trusted": true,
    "embed": true
   }
@@ -42,13 +42,13 @@ window.DG_RACING_AUTO = {
  "live": [
   {
    "type": "video",
-   "id": "ERdargWeLyA",
+   "id": "mMfsj12HfLc",
    "title": "PRI - DAY 1",
    "channel": "NHRA",
    "kind": "live",
-   "date": "2026-12-10T14:26:31Z",
-   "viewers": "52",
-   "thumb": "https://i.ytimg.com/vi/ERdargWeLyA/mqdefault.jpg",
+   "date": "2026-12-10T14:35:10Z",
+   "viewers": "92",
+   "thumb": "https://i.ytimg.com/vi/mMfsj12HfLc/mqdefault.jpg?v=5",
    "trusted": true,
    "embed": true
   },
@@ -59,7 +59,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "live",
    "date": "2026-12-10T14:13:42Z",
-   "viewers": "38",
+   "viewers": "66",
    "thumb": "https://i.ytimg.com/vi/H6FX5_j1lNs/mqdefault.jpg?v=6b1ab3b3",
    "trusted": true,
    "embed": true
@@ -71,9 +71,21 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "13",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=10e8",
+   "viewers": "8",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=10ed",
    "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "cojNq6hRNyc",
+   "title": "🔴 LIVE: Oversight – Stopping Dangerous Teen Takeovers, Car Meetups, and Drag Racing",
+   "channel": "New York City Council",
+   "kind": "live",
+   "date": "2026-12-10T14:40:55Z",
+   "viewers": "9",
+   "thumb": "https://i.ytimg.com/vi/cojNq6hRNyc/mqdefault.jpg?v=6b1abe84",
+   "trusted": false,
    "embed": true
   },
   {
@@ -92,13 +104,13 @@ window.DG_RACING_AUTO = {
  "found": [
   {
    "type": "video",
-   "id": "ERdargWeLyA",
+   "id": "mMfsj12HfLc",
    "title": "PRI - DAY 1",
    "channel": "NHRA",
    "kind": "live",
-   "date": "2026-12-10T14:26:31Z",
-   "viewers": "52",
-   "thumb": "https://i.ytimg.com/vi/ERdargWeLyA/mqdefault.jpg",
+   "date": "2026-12-10T14:35:10Z",
+   "viewers": "92",
+   "thumb": "https://i.ytimg.com/vi/mMfsj12HfLc/mqdefault.jpg?v=5",
    "trusted": true,
    "embed": true
   },
@@ -109,7 +121,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "live",
    "date": "2026-12-10T14:13:42Z",
-   "viewers": "38",
+   "viewers": "66",
    "thumb": "https://i.ytimg.com/vi/H6FX5_j1lNs/mqdefault.jpg?v=6b1ab3b3",
    "trusted": true,
    "embed": true
@@ -121,9 +133,21 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "13",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=10e8",
+   "viewers": "8",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=10ed",
    "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "cojNq6hRNyc",
+   "title": "🔴 LIVE: Oversight – Stopping Dangerous Teen Takeovers, Car Meetups, and Drag Racing",
+   "channel": "New York City Council",
+   "kind": "live",
+   "date": "2026-12-10T14:40:55Z",
+   "viewers": "9",
+   "thumb": "https://i.ytimg.com/vi/cojNq6hRNyc/mqdefault.jpg?v=6b1abe84",
+   "trusted": false,
    "embed": true
   },
   {
@@ -157,7 +181,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "18",
+   "viewers": "21",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
@@ -557,18 +581,6 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/7HFSpMPBZAo/mqdefault.jpg",
    "trusted": true,
    "embed": true
-  },
-  {
-   "type": "video",
-   "id": "AZ_fHCThJtE",
-   "title": "Radio Rewind | 2026 Abu Dhabi Grand Prix | Lenovo",
-   "channel": "FORMULA 1",
-   "kind": "recent",
-   "date": "2026-12-07T15:00:07Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/AZ_fHCThJtE/mqdefault.jpg",
-   "trusted": true,
-   "embed": false
   }
  ],
  "reel": [
