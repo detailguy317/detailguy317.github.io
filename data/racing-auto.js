@@ -1,16 +1,28 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-10T14:00+00:00",
+ "updated": "2026-12-10T14:30+00:00",
  "slots": [
   {
    "type": "video",
-   "id": "_Xfya4KFmWM",
+   "id": "ERdargWeLyA",
    "title": "PRI - DAY 1",
    "channel": "NHRA",
    "kind": "live",
-   "date": "2026-12-10T13:54:33Z",
-   "viewers": "31",
-   "thumb": "https://i.ytimg.com/vi/_Xfya4KFmWM/mqdefault.jpg?v=1",
+   "date": "2026-12-10T14:26:31Z",
+   "viewers": "52",
+   "thumb": "https://i.ytimg.com/vi/ERdargWeLyA/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "H6FX5_j1lNs",
+   "title": "LIVE: PRI Conference - Thursday",
+   "channel": "FloRacing",
+   "kind": "live",
+   "date": "2026-12-10T14:13:42Z",
+   "viewers": "38",
+   "thumb": "https://i.ytimg.com/vi/H6FX5_j1lNs/mqdefault.jpg?v=6b1ab3b3",
    "trusted": true,
    "embed": true
   },
@@ -21,20 +33,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "15",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=10e0",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "pz9RlTokrzI",
-   "title": "FULL RACE: 59th Snowball Derby at Five Flags Speedway 12/6/2026",
-   "channel": "FloRacing",
-   "kind": "upcoming",
-   "date": "2026-12-11T00:00:00Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/pz9RlTokrzI/mqdefault.jpg",
+   "viewers": "13",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=10e8",
    "trusted": true,
    "embed": true
   }
@@ -42,13 +42,25 @@ window.DG_RACING_AUTO = {
  "live": [
   {
    "type": "video",
-   "id": "_Xfya4KFmWM",
+   "id": "ERdargWeLyA",
    "title": "PRI - DAY 1",
    "channel": "NHRA",
    "kind": "live",
-   "date": "2026-12-10T13:54:33Z",
-   "viewers": "31",
-   "thumb": "https://i.ytimg.com/vi/_Xfya4KFmWM/mqdefault.jpg?v=1",
+   "date": "2026-12-10T14:26:31Z",
+   "viewers": "52",
+   "thumb": "https://i.ytimg.com/vi/ERdargWeLyA/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "H6FX5_j1lNs",
+   "title": "LIVE: PRI Conference - Thursday",
+   "channel": "FloRacing",
+   "kind": "live",
+   "date": "2026-12-10T14:13:42Z",
+   "viewers": "38",
+   "thumb": "https://i.ytimg.com/vi/H6FX5_j1lNs/mqdefault.jpg?v=6b1ab3b3",
    "trusted": true,
    "embed": true
   },
@@ -59,8 +71,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "15",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=10e0",
+   "viewers": "13",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=10e8",
    "trusted": true,
    "embed": true
   },
@@ -80,13 +92,25 @@ window.DG_RACING_AUTO = {
  "found": [
   {
    "type": "video",
-   "id": "_Xfya4KFmWM",
+   "id": "ERdargWeLyA",
    "title": "PRI - DAY 1",
    "channel": "NHRA",
    "kind": "live",
-   "date": "2026-12-10T13:54:33Z",
-   "viewers": "31",
-   "thumb": "https://i.ytimg.com/vi/_Xfya4KFmWM/mqdefault.jpg?v=1",
+   "date": "2026-12-10T14:26:31Z",
+   "viewers": "52",
+   "thumb": "https://i.ytimg.com/vi/ERdargWeLyA/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "H6FX5_j1lNs",
+   "title": "LIVE: PRI Conference - Thursday",
+   "channel": "FloRacing",
+   "kind": "live",
+   "date": "2026-12-10T14:13:42Z",
+   "viewers": "38",
+   "thumb": "https://i.ytimg.com/vi/H6FX5_j1lNs/mqdefault.jpg?v=6b1ab3b3",
    "trusted": true,
    "embed": true
   },
@@ -97,8 +121,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "15",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=10e0",
+   "viewers": "13",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=10e8",
    "trusted": true,
    "embed": true
   },
@@ -133,7 +157,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "16",
+   "viewers": "18",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
@@ -545,18 +569,6 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/AZ_fHCThJtE/mqdefault.jpg",
    "trusted": true,
    "embed": false
-  },
-  {
-   "type": "video",
-   "id": "jw4jw6fkSiQ",
-   "title": "How Pedders Suspensions manage Supercars and Rallycars | 2026 Repco Supercars Championship",
-   "channel": "Supercars",
-   "kind": "recent",
-   "date": "2026-12-07T05:00:14Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/jw4jw6fkSiQ/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
   }
  ],
  "reel": [
