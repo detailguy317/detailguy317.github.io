@@ -1,6 +1,6 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-10T15:00+00:00",
+ "updated": "2026-12-10T15:30+00:00",
  "slots": [
   {
    "type": "video",
@@ -9,8 +9,8 @@ window.DG_RACING_AUTO = {
    "channel": "NHRA",
    "kind": "live",
    "date": "2026-12-10T14:35:10Z",
-   "viewers": "92",
-   "thumb": "https://i.ytimg.com/vi/mMfsj12HfLc/mqdefault.jpg?v=5",
+   "viewers": "158",
+   "thumb": "https://i.ytimg.com/vi/mMfsj12HfLc/mqdefault.jpg?v=b",
    "trusted": true,
    "embed": true
   },
@@ -21,7 +21,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "live",
    "date": "2026-12-10T14:13:42Z",
-   "viewers": "66",
+   "viewers": "57",
    "thumb": "https://i.ytimg.com/vi/H6FX5_j1lNs/mqdefault.jpg?v=6b1ab3b3",
    "trusted": true,
    "embed": true
@@ -33,8 +33,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "8",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=10ed",
+   "viewers": "10",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=10f3",
    "trusted": true,
    "embed": true
   }
@@ -47,8 +47,8 @@ window.DG_RACING_AUTO = {
    "channel": "NHRA",
    "kind": "live",
    "date": "2026-12-10T14:35:10Z",
-   "viewers": "92",
-   "thumb": "https://i.ytimg.com/vi/mMfsj12HfLc/mqdefault.jpg?v=5",
+   "viewers": "158",
+   "thumb": "https://i.ytimg.com/vi/mMfsj12HfLc/mqdefault.jpg?v=b",
    "trusted": true,
    "embed": true
   },
@@ -59,7 +59,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "live",
    "date": "2026-12-10T14:13:42Z",
-   "viewers": "66",
+   "viewers": "57",
    "thumb": "https://i.ytimg.com/vi/H6FX5_j1lNs/mqdefault.jpg?v=6b1ab3b3",
    "trusted": true,
    "embed": true
@@ -71,8 +71,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "8",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=10ed",
+   "viewers": "10",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=10f3",
    "trusted": true,
    "embed": true
   },
@@ -83,7 +83,7 @@ window.DG_RACING_AUTO = {
    "channel": "New York City Council",
    "kind": "live",
    "date": "2026-12-10T14:40:55Z",
-   "viewers": "9",
+   "viewers": "22",
    "thumb": "https://i.ytimg.com/vi/cojNq6hRNyc/mqdefault.jpg?v=6b1abe84",
    "trusted": false,
    "embed": true
@@ -109,8 +109,8 @@ window.DG_RACING_AUTO = {
    "channel": "NHRA",
    "kind": "live",
    "date": "2026-12-10T14:35:10Z",
-   "viewers": "92",
-   "thumb": "https://i.ytimg.com/vi/mMfsj12HfLc/mqdefault.jpg?v=5",
+   "viewers": "158",
+   "thumb": "https://i.ytimg.com/vi/mMfsj12HfLc/mqdefault.jpg?v=b",
    "trusted": true,
    "embed": true
   },
@@ -121,7 +121,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "live",
    "date": "2026-12-10T14:13:42Z",
-   "viewers": "66",
+   "viewers": "57",
    "thumb": "https://i.ytimg.com/vi/H6FX5_j1lNs/mqdefault.jpg?v=6b1ab3b3",
    "trusted": true,
    "embed": true
@@ -133,8 +133,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "8",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=10ed",
+   "viewers": "10",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=10f3",
    "trusted": true,
    "embed": true
   },
@@ -145,7 +145,7 @@ window.DG_RACING_AUTO = {
    "channel": "New York City Council",
    "kind": "live",
    "date": "2026-12-10T14:40:55Z",
-   "viewers": "9",
+   "viewers": "22",
    "thumb": "https://i.ytimg.com/vi/cojNq6hRNyc/mqdefault.jpg?v=6b1abe84",
    "trusted": false,
    "embed": true
@@ -181,8 +181,32 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "21",
+   "viewers": "20",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "FWvrW9F8p2Q",
+   "title": "Heavyweight DTM battle! Van der Linde vs. Engel ⚡️ #DTM #racing #shorts",
+   "channel": "DTM",
+   "kind": "recent",
+   "date": "2026-12-10T15:00:20Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/FWvrW9F8p2Q/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "TnPjHv5dg8M",
+   "title": "A Familiar Name Returns to INDYCAR",
+   "channel": "NTT INDYCAR SERIES",
+   "kind": "recent",
+   "date": "2026-12-10T15:00:13Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/TnPjHv5dg8M/mqdefault.jpg",
    "trusted": true,
    "embed": true
   },
@@ -557,30 +581,6 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/oZuhCQAJiVQ/mqdefault.jpg",
    "trusted": true,
    "embed": false
-  },
-  {
-   "type": "video",
-   "id": "iLtQKCbGKOE",
-   "title": "One of the best battles we've seen this year! 👀 #DTM #racing #shorts",
-   "channel": "DTM",
-   "kind": "recent",
-   "date": "2026-12-07T15:00:35Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/iLtQKCbGKOE/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "7HFSpMPBZAo",
-   "title": "MotoGP Lucky Fan at Austria, Malaysia and Valencia!",
-   "channel": "MotoGP",
-   "kind": "recent",
-   "date": "2026-12-07T15:00:19Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/7HFSpMPBZAo/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
   }
  ],
  "reel": [
