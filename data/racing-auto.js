@@ -1,6 +1,6 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-10T18:00+00:00",
+ "updated": "2026-12-10T18:30+00:00",
  "slots": [
   {
    "type": "video",
@@ -9,8 +9,8 @@ window.DG_RACING_AUTO = {
    "channel": "NHRA",
    "kind": "live",
    "date": "2026-12-10T14:35:10Z",
-   "viewers": "256",
-   "thumb": "https://i.ytimg.com/vi/mMfsj12HfLc/mqdefault.jpg?v=2c",
+   "viewers": "265",
+   "thumb": "https://i.ytimg.com/vi/mMfsj12HfLc/mqdefault.jpg?v=31",
    "trusted": true,
    "embed": true
   },
@@ -21,7 +21,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "live",
    "date": "2026-12-10T14:13:42Z",
-   "viewers": "44",
+   "viewers": "47",
    "thumb": "https://i.ytimg.com/vi/H6FX5_j1lNs/mqdefault.jpg?v=6b1ab3b3",
    "trusted": true,
    "embed": true
@@ -33,8 +33,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "13",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=1112",
+   "viewers": "10",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=1118",
    "trusted": true,
    "embed": true
   }
@@ -47,8 +47,8 @@ window.DG_RACING_AUTO = {
    "channel": "NHRA",
    "kind": "live",
    "date": "2026-12-10T14:35:10Z",
-   "viewers": "256",
-   "thumb": "https://i.ytimg.com/vi/mMfsj12HfLc/mqdefault.jpg?v=2c",
+   "viewers": "265",
+   "thumb": "https://i.ytimg.com/vi/mMfsj12HfLc/mqdefault.jpg?v=31",
    "trusted": true,
    "embed": true
   },
@@ -59,7 +59,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "live",
    "date": "2026-12-10T14:13:42Z",
-   "viewers": "44",
+   "viewers": "47",
    "thumb": "https://i.ytimg.com/vi/H6FX5_j1lNs/mqdefault.jpg?v=6b1ab3b3",
    "trusted": true,
    "embed": true
@@ -71,8 +71,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "13",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=1112",
+   "viewers": "10",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=1118",
    "trusted": true,
    "embed": true
   },
@@ -83,7 +83,7 @@ window.DG_RACING_AUTO = {
    "channel": "New York City Council",
    "kind": "live",
    "date": "2026-12-10T14:40:55Z",
-   "viewers": "19",
+   "viewers": "10",
    "thumb": "https://i.ytimg.com/vi/cojNq6hRNyc/mqdefault.jpg?v=6b1abe84",
    "trusted": false,
    "embed": true
@@ -109,8 +109,8 @@ window.DG_RACING_AUTO = {
    "channel": "NHRA",
    "kind": "live",
    "date": "2026-12-10T14:35:10Z",
-   "viewers": "256",
-   "thumb": "https://i.ytimg.com/vi/mMfsj12HfLc/mqdefault.jpg?v=2c",
+   "viewers": "265",
+   "thumb": "https://i.ytimg.com/vi/mMfsj12HfLc/mqdefault.jpg?v=31",
    "trusted": true,
    "embed": true
   },
@@ -121,7 +121,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "live",
    "date": "2026-12-10T14:13:42Z",
-   "viewers": "44",
+   "viewers": "47",
    "thumb": "https://i.ytimg.com/vi/H6FX5_j1lNs/mqdefault.jpg?v=6b1ab3b3",
    "trusted": true,
    "embed": true
@@ -133,8 +133,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "13",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=1112",
+   "viewers": "10",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=1118",
    "trusted": true,
    "embed": true
   },
@@ -145,7 +145,7 @@ window.DG_RACING_AUTO = {
    "channel": "New York City Council",
    "kind": "live",
    "date": "2026-12-10T14:40:55Z",
-   "viewers": "19",
+   "viewers": "10",
    "thumb": "https://i.ytimg.com/vi/cojNq6hRNyc/mqdefault.jpg?v=6b1abe84",
    "trusted": false,
    "embed": true
@@ -185,6 +185,30 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
+  },
+  {
+   "type": "video",
+   "id": "pbk5llQPX1Y",
+   "title": "Maddi Gordon and Ron Capps recap their 2026 seasons at the NHRA PRI stage",
+   "channel": "NHRA",
+   "kind": "recent",
+   "date": "2026-12-10T18:13:18Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/pbk5llQPX1Y/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "wE0eOWTJi3E",
+   "title": "How Well Did The F1 Drivers Predict The 2026 Season?!",
+   "channel": "FORMULA 1",
+   "kind": "recent",
+   "date": "2026-12-10T18:00:39Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/wE0eOWTJi3E/mqdefault.jpg",
+   "trusted": true,
+   "embed": false
   },
   {
    "type": "video",
@@ -555,30 +579,6 @@ window.DG_RACING_AUTO = {
    "date": "2026-12-07T18:00:16Z",
    "viewers": null,
    "thumb": "https://i.ytimg.com/vi/_95aLN4dezE/mqdefault.jpg",
-   "trusted": true,
-   "embed": false
-  },
-  {
-   "type": "video",
-   "id": "by41CZBkXt4",
-   "title": "New offseason adventure for Conor Daly 🤣 #INDYCAR #NFL #racing #broadcast",
-   "channel": "NTT INDYCAR SERIES",
-   "kind": "recent",
-   "date": "2026-12-07T17:00:56Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/by41CZBkXt4/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "oZuhCQAJiVQ",
-   "title": "A Sub-Two-Second Pit Stop At The Season Finale?! 🤯",
-   "channel": "FORMULA 1",
-   "kind": "recent",
-   "date": "2026-12-07T16:22:56Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/oZuhCQAJiVQ/mqdefault.jpg",
    "trusted": true,
    "embed": false
   }
