@@ -1,6 +1,6 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-10T01:00+00:00",
+ "updated": "2026-12-10T01:30+00:00",
  "slots": [
   {
    "type": "video",
@@ -10,19 +10,7 @@ window.DG_RACING_AUTO = {
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
    "viewers": "10",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=1041",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "68f6cLJ8VDg",
-   "title": "FULL RACE: Modifieds Finale | Eibach Gateway Dirt Nationals 12/5/2026",
-   "channel": "FloRacing",
-   "kind": "live",
-   "date": "2026-12-10T01:00:08Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/68f6cLJ8VDg/mqdefault.jpg",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=1047",
    "trusted": true,
    "embed": true
   },
@@ -37,6 +25,18 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/pz9RlTokrzI/mqdefault.jpg",
    "trusted": true,
    "embed": true
+  },
+  {
+   "type": "video",
+   "id": "YA1ruaeoZZY",
+   "title": "LIVE NOW: FloRacing 24/7",
+   "channel": "FloRacing",
+   "kind": "loop",
+   "date": "2025-10-14T14:49:37Z",
+   "viewers": "66",
+   "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
+   "trusted": true,
+   "embed": true
   }
  ],
  "live": [
@@ -48,32 +48,8 @@ window.DG_RACING_AUTO = {
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
    "viewers": "10",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=1041",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=1047",
    "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "68f6cLJ8VDg",
-   "title": "FULL RACE: Modifieds Finale | Eibach Gateway Dirt Nationals 12/5/2026",
-   "channel": "FloRacing",
-   "kind": "live",
-   "date": "2026-12-10T01:00:08Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/68f6cLJ8VDg/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "zMGsNId-QQg",
-   "title": "The Racing Angle - Episode 53 - Winter Blues & Racing News",
-   "channel": "The Racing Angle",
-   "kind": "live",
-   "date": "2026-12-10T00:06:34Z",
-   "viewers": "2",
-   "thumb": "https://i.ytimg.com/vi/zMGsNId-QQg/mqdefault.jpg?v=6b1985a5",
-   "trusted": false,
    "embed": true
   },
   {
@@ -98,32 +74,8 @@ window.DG_RACING_AUTO = {
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
    "viewers": "10",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=1041",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=1047",
    "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "68f6cLJ8VDg",
-   "title": "FULL RACE: Modifieds Finale | Eibach Gateway Dirt Nationals 12/5/2026",
-   "channel": "FloRacing",
-   "kind": "live",
-   "date": "2026-12-10T01:00:08Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/68f6cLJ8VDg/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "zMGsNId-QQg",
-   "title": "The Racing Angle - Episode 53 - Winter Blues & Racing News",
-   "channel": "The Racing Angle",
-   "kind": "live",
-   "date": "2026-12-10T00:06:34Z",
-   "viewers": "2",
-   "thumb": "https://i.ytimg.com/vi/zMGsNId-QQg/mqdefault.jpg?v=6b1985a5",
-   "trusted": false,
    "embed": true
   },
   {
@@ -157,8 +109,20 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "65",
+   "viewers": "66",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "68f6cLJ8VDg",
+   "title": "FULL RACE: Modifieds Finale | Eibach Gateway Dirt Nationals 12/5/2026",
+   "channel": "FloRacing",
+   "kind": "recent",
+   "date": "2026-12-10T01:00:08Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/68f6cLJ8VDg/mqdefault.jpg",
    "trusted": true,
    "embed": true
   },
@@ -567,6 +531,18 @@ window.DG_RACING_AUTO = {
    "date": "2026-12-07T05:00:14Z",
    "viewers": null,
    "thumb": "https://i.ytimg.com/vi/jw4jw6fkSiQ/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "reyiCrCwBjA",
+   "title": "王者 au 坪井の前に 塚越 広大 が立ちはだかる!! Astemo HRC PRELUDE GT vs au TOM'S GR Supra",
+   "channel": "SUPER GT Official Channel",
+   "kind": "recent",
+   "date": "2026-12-07T03:00:24Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/reyiCrCwBjA/mqdefault.jpg",
    "trusted": true,
    "embed": true
   }
