@@ -1,6 +1,6 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-10T21:30+00:00",
+ "updated": "2026-12-10T22:00+00:00",
  "slots": [
   {
    "type": "video",
@@ -9,20 +9,8 @@ window.DG_RACING_AUTO = {
    "channel": "NHRA",
    "kind": "live",
    "date": "2026-12-10T14:35:10Z",
-   "viewers": "328",
+   "viewers": "294",
    "thumb": "https://i.ytimg.com/vi/mMfsj12HfLc/mqdefault.jpg?v=6b1b0af5",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "H6FX5_j1lNs",
-   "title": "LIVE: PRI Conference - Thursday",
-   "channel": "FloRacing",
-   "kind": "live",
-   "date": "2026-12-10T14:13:42Z",
-   "viewers": "69",
-   "thumb": "https://i.ytimg.com/vi/H6FX5_j1lNs/mqdefault.jpg?v=6b1ab3b3",
    "trusted": true,
    "embed": true
   },
@@ -33,8 +21,20 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "10",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=113d",
+   "viewers": "7",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=1143",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "pz9RlTokrzI",
+   "title": "FULL RACE: 59th Snowball Derby at Five Flags Speedway 12/6/2026",
+   "channel": "FloRacing",
+   "kind": "upcoming",
+   "date": "2026-12-11T00:00:00Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/pz9RlTokrzI/mqdefault.jpg",
    "trusted": true,
    "embed": true
   }
@@ -47,20 +47,8 @@ window.DG_RACING_AUTO = {
    "channel": "NHRA",
    "kind": "live",
    "date": "2026-12-10T14:35:10Z",
-   "viewers": "328",
+   "viewers": "294",
    "thumb": "https://i.ytimg.com/vi/mMfsj12HfLc/mqdefault.jpg?v=6b1b0af5",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "H6FX5_j1lNs",
-   "title": "LIVE: PRI Conference - Thursday",
-   "channel": "FloRacing",
-   "kind": "live",
-   "date": "2026-12-10T14:13:42Z",
-   "viewers": "69",
-   "thumb": "https://i.ytimg.com/vi/H6FX5_j1lNs/mqdefault.jpg?v=6b1ab3b3",
    "trusted": true,
    "embed": true
   },
@@ -71,8 +59,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "10",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=113d",
+   "viewers": "7",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=1143",
    "trusted": true,
    "embed": true
   },
@@ -97,20 +85,8 @@ window.DG_RACING_AUTO = {
    "channel": "NHRA",
    "kind": "live",
    "date": "2026-12-10T14:35:10Z",
-   "viewers": "328",
+   "viewers": "294",
    "thumb": "https://i.ytimg.com/vi/mMfsj12HfLc/mqdefault.jpg?v=6b1b0af5",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "H6FX5_j1lNs",
-   "title": "LIVE: PRI Conference - Thursday",
-   "channel": "FloRacing",
-   "kind": "live",
-   "date": "2026-12-10T14:13:42Z",
-   "viewers": "69",
-   "thumb": "https://i.ytimg.com/vi/H6FX5_j1lNs/mqdefault.jpg?v=6b1ab3b3",
    "trusted": true,
    "embed": true
   },
@@ -121,8 +97,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "10",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=113d",
+   "viewers": "7",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=1143",
    "trusted": true,
    "embed": true
   },
@@ -157,7 +133,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "23",
+   "viewers": "42",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
@@ -569,6 +545,18 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/6tk_INs7M3M/mqdefault.jpg",
    "trusted": true,
    "embed": true
+  },
+  {
+   "type": "video",
+   "id": "_95aLN4dezE",
+   "title": "GP On 'Relentless' Verstappen | Abu Dhabi GP Review | F1 Nation Podcast",
+   "channel": "FORMULA 1",
+   "kind": "recent",
+   "date": "2026-12-07T18:00:16Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/_95aLN4dezE/mqdefault.jpg",
+   "trusted": true,
+   "embed": false
   }
  ],
  "reel": [
