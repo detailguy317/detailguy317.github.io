@@ -1,6 +1,6 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-10T18:30+00:00",
+ "updated": "2026-12-10T19:00+00:00",
  "slots": [
   {
    "type": "video",
@@ -9,8 +9,8 @@ window.DG_RACING_AUTO = {
    "channel": "NHRA",
    "kind": "live",
    "date": "2026-12-10T14:35:10Z",
-   "viewers": "265",
-   "thumb": "https://i.ytimg.com/vi/mMfsj12HfLc/mqdefault.jpg?v=31",
+   "viewers": "338",
+   "thumb": "https://i.ytimg.com/vi/mMfsj12HfLc/mqdefault.jpg?v=37",
    "trusted": true,
    "embed": true
   },
@@ -21,7 +21,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "live",
    "date": "2026-12-10T14:13:42Z",
-   "viewers": "47",
+   "viewers": "38",
    "thumb": "https://i.ytimg.com/vi/H6FX5_j1lNs/mqdefault.jpg?v=6b1ab3b3",
    "trusted": true,
    "embed": true
@@ -33,8 +33,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "10",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=1118",
+   "viewers": "11",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=111e",
    "trusted": true,
    "embed": true
   }
@@ -47,8 +47,8 @@ window.DG_RACING_AUTO = {
    "channel": "NHRA",
    "kind": "live",
    "date": "2026-12-10T14:35:10Z",
-   "viewers": "265",
-   "thumb": "https://i.ytimg.com/vi/mMfsj12HfLc/mqdefault.jpg?v=31",
+   "viewers": "338",
+   "thumb": "https://i.ytimg.com/vi/mMfsj12HfLc/mqdefault.jpg?v=37",
    "trusted": true,
    "embed": true
   },
@@ -59,7 +59,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "live",
    "date": "2026-12-10T14:13:42Z",
-   "viewers": "47",
+   "viewers": "38",
    "thumb": "https://i.ytimg.com/vi/H6FX5_j1lNs/mqdefault.jpg?v=6b1ab3b3",
    "trusted": true,
    "embed": true
@@ -71,21 +71,9 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "10",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=1118",
+   "viewers": "11",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=111e",
    "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "cojNq6hRNyc",
-   "title": "🔴 LIVE: Oversight – Stopping Dangerous Teen Takeovers, Car Meetups, and Drag Racing",
-   "channel": "New York City Council",
-   "kind": "live",
-   "date": "2026-12-10T14:40:55Z",
-   "viewers": "10",
-   "thumb": "https://i.ytimg.com/vi/cojNq6hRNyc/mqdefault.jpg?v=6b1abe84",
-   "trusted": false,
    "embed": true
   },
   {
@@ -109,8 +97,8 @@ window.DG_RACING_AUTO = {
    "channel": "NHRA",
    "kind": "live",
    "date": "2026-12-10T14:35:10Z",
-   "viewers": "265",
-   "thumb": "https://i.ytimg.com/vi/mMfsj12HfLc/mqdefault.jpg?v=31",
+   "viewers": "338",
+   "thumb": "https://i.ytimg.com/vi/mMfsj12HfLc/mqdefault.jpg?v=37",
    "trusted": true,
    "embed": true
   },
@@ -121,7 +109,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "live",
    "date": "2026-12-10T14:13:42Z",
-   "viewers": "47",
+   "viewers": "38",
    "thumb": "https://i.ytimg.com/vi/H6FX5_j1lNs/mqdefault.jpg?v=6b1ab3b3",
    "trusted": true,
    "embed": true
@@ -133,21 +121,9 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "10",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=1118",
+   "viewers": "11",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=111e",
    "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "cojNq6hRNyc",
-   "title": "🔴 LIVE: Oversight – Stopping Dangerous Teen Takeovers, Car Meetups, and Drag Racing",
-   "channel": "New York City Council",
-   "kind": "live",
-   "date": "2026-12-10T14:40:55Z",
-   "viewers": "10",
-   "thumb": "https://i.ytimg.com/vi/cojNq6hRNyc/mqdefault.jpg?v=6b1abe84",
-   "trusted": false,
    "embed": true
   },
   {
@@ -181,7 +157,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "30",
+   "viewers": "29",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
@@ -581,6 +557,18 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/_95aLN4dezE/mqdefault.jpg",
    "trusted": true,
    "embed": false
+  },
+  {
+   "type": "video",
+   "id": "by41CZBkXt4",
+   "title": "New offseason adventure for Conor Daly 🤣 #INDYCAR #NFL #racing #broadcast",
+   "channel": "NTT INDYCAR SERIES",
+   "kind": "recent",
+   "date": "2026-12-07T17:00:56Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/by41CZBkXt4/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
   }
  ],
  "reel": [
