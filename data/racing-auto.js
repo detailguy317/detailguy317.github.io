@@ -1,6 +1,6 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-10T19:00+00:00",
+ "updated": "2026-12-10T19:30+00:00",
  "slots": [
   {
    "type": "video",
@@ -9,8 +9,8 @@ window.DG_RACING_AUTO = {
    "channel": "NHRA",
    "kind": "live",
    "date": "2026-12-10T14:35:10Z",
-   "viewers": "338",
-   "thumb": "https://i.ytimg.com/vi/mMfsj12HfLc/mqdefault.jpg?v=37",
+   "viewers": "289",
+   "thumb": "https://i.ytimg.com/vi/mMfsj12HfLc/mqdefault.jpg?v=3d",
    "trusted": true,
    "embed": true
   },
@@ -21,7 +21,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "live",
    "date": "2026-12-10T14:13:42Z",
-   "viewers": "38",
+   "viewers": "43",
    "thumb": "https://i.ytimg.com/vi/H6FX5_j1lNs/mqdefault.jpg?v=6b1ab3b3",
    "trusted": true,
    "embed": true
@@ -34,7 +34,7 @@ window.DG_RACING_AUTO = {
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
    "viewers": "11",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=111e",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=1124",
    "trusted": true,
    "embed": true
   }
@@ -47,8 +47,8 @@ window.DG_RACING_AUTO = {
    "channel": "NHRA",
    "kind": "live",
    "date": "2026-12-10T14:35:10Z",
-   "viewers": "338",
-   "thumb": "https://i.ytimg.com/vi/mMfsj12HfLc/mqdefault.jpg?v=37",
+   "viewers": "289",
+   "thumb": "https://i.ytimg.com/vi/mMfsj12HfLc/mqdefault.jpg?v=3d",
    "trusted": true,
    "embed": true
   },
@@ -59,7 +59,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "live",
    "date": "2026-12-10T14:13:42Z",
-   "viewers": "38",
+   "viewers": "43",
    "thumb": "https://i.ytimg.com/vi/H6FX5_j1lNs/mqdefault.jpg?v=6b1ab3b3",
    "trusted": true,
    "embed": true
@@ -72,7 +72,7 @@ window.DG_RACING_AUTO = {
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
    "viewers": "11",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=111e",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=1124",
    "trusted": true,
    "embed": true
   },
@@ -97,8 +97,8 @@ window.DG_RACING_AUTO = {
    "channel": "NHRA",
    "kind": "live",
    "date": "2026-12-10T14:35:10Z",
-   "viewers": "338",
-   "thumb": "https://i.ytimg.com/vi/mMfsj12HfLc/mqdefault.jpg?v=37",
+   "viewers": "289",
+   "thumb": "https://i.ytimg.com/vi/mMfsj12HfLc/mqdefault.jpg?v=3d",
    "trusted": true,
    "embed": true
   },
@@ -109,7 +109,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "live",
    "date": "2026-12-10T14:13:42Z",
-   "viewers": "38",
+   "viewers": "43",
    "thumb": "https://i.ytimg.com/vi/H6FX5_j1lNs/mqdefault.jpg?v=6b1ab3b3",
    "trusted": true,
    "embed": true
@@ -122,7 +122,7 @@ window.DG_RACING_AUTO = {
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
    "viewers": "11",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=111e",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=1124",
    "trusted": true,
    "embed": true
   },
@@ -157,27 +157,39 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "29",
+   "viewers": "26",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
   },
   {
    "type": "video",
-   "id": "pbk5llQPX1Y",
+   "id": "iiPZlRzS91A",
    "title": "Maddi Gordon and Ron Capps recap their 2026 seasons at the NHRA PRI stage",
    "channel": "NHRA",
    "kind": "recent",
-   "date": "2026-12-10T18:13:18Z",
+   "date": "2026-12-10T19:20:17Z",
    "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/pbk5llQPX1Y/mqdefault.jpg",
+   "thumb": "https://i.ytimg.com/vi/iiPZlRzS91A/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "U4RctXelC34",
+   "title": "Uwharrie Bank named title sponsor for 10-race NHRA Pro Mod Series in 2027",
+   "channel": "NHRA",
+   "kind": "recent",
+   "date": "2026-12-10T19:20:08Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/U4RctXelC34/mqdefault.jpg",
    "trusted": true,
    "embed": true
   },
   {
    "type": "video",
    "id": "wE0eOWTJi3E",
-   "title": "How Well Did The F1 Drivers Predict The 2026 Season?!",
+   "title": "The F1 Drivers Predicted The Season... Who Got It Right?!",
    "channel": "FORMULA 1",
    "kind": "recent",
    "date": "2026-12-10T18:00:39Z",
@@ -557,18 +569,6 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/_95aLN4dezE/mqdefault.jpg",
    "trusted": true,
    "embed": false
-  },
-  {
-   "type": "video",
-   "id": "by41CZBkXt4",
-   "title": "New offseason adventure for Conor Daly 🤣 #INDYCAR #NFL #racing #broadcast",
-   "channel": "NTT INDYCAR SERIES",
-   "kind": "recent",
-   "date": "2026-12-07T17:00:56Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/by41CZBkXt4/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
   }
  ],
  "reel": [
