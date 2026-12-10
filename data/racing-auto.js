@@ -1,6 +1,6 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-09T23:30+00:00",
+ "updated": "2026-12-10T00:00+00:00",
  "slots": [
   {
    "type": "video",
@@ -9,8 +9,20 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "10",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=102f",
+   "viewers": "13",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=1035",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "9H2VRcF00c4",
+   "title": "FULL RACE: Super Late Models Finale | Eibach Gateway Dirt Nationals 12/5/2026",
+   "channel": "FloRacing",
+   "kind": "live",
+   "date": "2026-12-10T00:00:06Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/9H2VRcF00c4/mqdefault.jpg",
    "trusted": true,
    "embed": true
   },
@@ -25,18 +37,6 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/pz9RlTokrzI/mqdefault.jpg",
    "trusted": true,
    "embed": true
-  },
-  {
-   "type": "video",
-   "id": "68f6cLJ8VDg",
-   "title": "FULL RACE: Modifieds Finale | Eibach Gateway Dirt Nationals 12/5/2026",
-   "channel": "FloRacing",
-   "kind": "upcoming",
-   "date": "2026-12-10T01:00:00Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/68f6cLJ8VDg/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
   }
  ],
  "live": [
@@ -47,8 +47,20 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "10",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=102f",
+   "viewers": "13",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=1035",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "9H2VRcF00c4",
+   "title": "FULL RACE: Super Late Models Finale | Eibach Gateway Dirt Nationals 12/5/2026",
+   "channel": "FloRacing",
+   "kind": "live",
+   "date": "2026-12-10T00:00:06Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/9H2VRcF00c4/mqdefault.jpg",
    "trusted": true,
    "embed": true
   },
@@ -73,8 +85,20 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "10",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=102f",
+   "viewers": "13",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=1035",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "9H2VRcF00c4",
+   "title": "FULL RACE: Super Late Models Finale | Eibach Gateway Dirt Nationals 12/5/2026",
+   "channel": "FloRacing",
+   "kind": "live",
+   "date": "2026-12-10T00:00:06Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/9H2VRcF00c4/mqdefault.jpg",
    "trusted": true,
    "embed": true
   },
@@ -116,24 +140,12 @@ window.DG_RACING_AUTO = {
   },
   {
    "type": "video",
-   "id": "9H2VRcF00c4",
-   "title": "FULL RACE: Super Late Models Finale | Eibach Gateway Dirt Nationals 12/5/2026",
-   "channel": "FloRacing",
-   "kind": "upcoming",
-   "date": "2026-12-10T00:00:00Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/9H2VRcF00c4/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
    "id": "YA1ruaeoZZY",
    "title": "LIVE NOW: FloRacing 24/7",
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "35",
+   "viewers": "36",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
