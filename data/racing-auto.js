@@ -1,6 +1,6 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-10T16:00+00:00",
+ "updated": "2026-12-10T16:30+00:00",
  "slots": [
   {
    "type": "video",
@@ -9,8 +9,8 @@ window.DG_RACING_AUTO = {
    "channel": "NHRA",
    "kind": "live",
    "date": "2026-12-10T14:35:10Z",
-   "viewers": "185",
-   "thumb": "https://i.ytimg.com/vi/mMfsj12HfLc/mqdefault.jpg?v=13",
+   "viewers": "211",
+   "thumb": "https://i.ytimg.com/vi/mMfsj12HfLc/mqdefault.jpg?v=18",
    "trusted": true,
    "embed": true
   },
@@ -21,7 +21,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "live",
    "date": "2026-12-10T14:13:42Z",
-   "viewers": "73",
+   "viewers": "85",
    "thumb": "https://i.ytimg.com/vi/H6FX5_j1lNs/mqdefault.jpg?v=6b1ab3b3",
    "trusted": true,
    "embed": true
@@ -33,8 +33,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "17",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=10f9",
+   "viewers": "14",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=1100",
    "trusted": true,
    "embed": true
   }
@@ -47,8 +47,8 @@ window.DG_RACING_AUTO = {
    "channel": "NHRA",
    "kind": "live",
    "date": "2026-12-10T14:35:10Z",
-   "viewers": "185",
-   "thumb": "https://i.ytimg.com/vi/mMfsj12HfLc/mqdefault.jpg?v=13",
+   "viewers": "211",
+   "thumb": "https://i.ytimg.com/vi/mMfsj12HfLc/mqdefault.jpg?v=18",
    "trusted": true,
    "embed": true
   },
@@ -59,7 +59,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "live",
    "date": "2026-12-10T14:13:42Z",
-   "viewers": "73",
+   "viewers": "85",
    "thumb": "https://i.ytimg.com/vi/H6FX5_j1lNs/mqdefault.jpg?v=6b1ab3b3",
    "trusted": true,
    "embed": true
@@ -71,8 +71,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "17",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=10f9",
+   "viewers": "14",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=1100",
    "trusted": true,
    "embed": true
   },
@@ -83,7 +83,7 @@ window.DG_RACING_AUTO = {
    "channel": "New York City Council",
    "kind": "live",
    "date": "2026-12-10T14:40:55Z",
-   "viewers": "26",
+   "viewers": "27",
    "thumb": "https://i.ytimg.com/vi/cojNq6hRNyc/mqdefault.jpg?v=6b1abe84",
    "trusted": false,
    "embed": true
@@ -109,8 +109,8 @@ window.DG_RACING_AUTO = {
    "channel": "NHRA",
    "kind": "live",
    "date": "2026-12-10T14:35:10Z",
-   "viewers": "185",
-   "thumb": "https://i.ytimg.com/vi/mMfsj12HfLc/mqdefault.jpg?v=13",
+   "viewers": "211",
+   "thumb": "https://i.ytimg.com/vi/mMfsj12HfLc/mqdefault.jpg?v=18",
    "trusted": true,
    "embed": true
   },
@@ -121,7 +121,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "live",
    "date": "2026-12-10T14:13:42Z",
-   "viewers": "73",
+   "viewers": "85",
    "thumb": "https://i.ytimg.com/vi/H6FX5_j1lNs/mqdefault.jpg?v=6b1ab3b3",
    "trusted": true,
    "embed": true
@@ -133,8 +133,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "17",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=10f9",
+   "viewers": "14",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=1100",
    "trusted": true,
    "embed": true
   },
@@ -145,7 +145,7 @@ window.DG_RACING_AUTO = {
    "channel": "New York City Council",
    "kind": "live",
    "date": "2026-12-10T14:40:55Z",
-   "viewers": "26",
+   "viewers": "27",
    "thumb": "https://i.ytimg.com/vi/cojNq6hRNyc/mqdefault.jpg?v=6b1abe84",
    "trusted": false,
    "embed": true
@@ -181,7 +181,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "19",
+   "viewers": "32",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
@@ -595,7 +595,7 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/ys_o9q_swa8/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 2122419
+   "views": 2126167
   },
   {
    "type": "video",
@@ -608,7 +608,7 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/lgO-lYHe2Oc/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 1655058
+   "views": 1660867
   },
   {
    "type": "video",
@@ -621,7 +621,7 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/AKPTv_wZepY/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 831884
+   "views": 832761
   },
   {
    "type": "video",
@@ -634,7 +634,7 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/9UCklJGdvxc/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 661529
+   "views": 662563
   },
   {
    "type": "video",
@@ -647,7 +647,7 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/LjZesf_XlFg/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 553843
+   "views": 553923
   },
   {
    "type": "video",
@@ -660,7 +660,7 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/s3l5PoEnotA/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 549247
+   "views": 549575
   },
   {
    "type": "video",
@@ -673,7 +673,7 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/7UQZagV0TVk/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 535043
+   "views": 535255
   },
   {
    "type": "video",
@@ -686,7 +686,7 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/uo7kW6MY7IU/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 381572
+   "views": 381605
   },
   {
    "type": "video",
@@ -699,7 +699,7 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/nwKQc9eLdII/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 353471
+   "views": 354013
   },
   {
    "type": "video",
@@ -712,7 +712,7 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/8vuhYERNz6s/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 293514
+   "views": 293603
   },
   {
    "type": "video",
@@ -725,7 +725,7 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/SrjHq0NwtPA/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 132912
+   "views": 132976
   },
   {
    "type": "video",
@@ -738,7 +738,7 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/Kck98BkbNMo/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 118282
+   "views": 118503
   },
   {
    "type": "video",
@@ -751,7 +751,7 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/W7VE6CyayRc/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 70758
+   "views": 70759
   },
   {
    "type": "video",
@@ -764,7 +764,7 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/XQik0crDeSQ/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 64515
+   "views": 64566
   },
   {
    "type": "video",
@@ -777,7 +777,7 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/0LjMyEys340/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 35539
+   "views": 35610
   },
   {
    "type": "video",
@@ -790,20 +790,20 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/wxfBR3cesis/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 1476048
+   "views": 1478427
   },
   {
    "type": "video",
-   "id": "ZWIT-nf0n9A",
-   "title": "NASCAR Cup Series Highlights | 2026 EchoPark Speedway",
+   "id": "c07cPE-xUxk",
+   "title": "NASCAR Cup Series Highlights | 2026 Kansas Speedway",
    "channel": "NASCAR",
    "kind": "reel",
-   "date": "2026-07-13T06:14:46Z",
+   "date": "2026-09-27T22:31:02Z",
    "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/ZWIT-nf0n9A/mqdefault.jpg",
+   "thumb": "https://i.ytimg.com/vi/c07cPE-xUxk/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 491366
+   "views": 802955
   },
   {
    "type": "video",
@@ -816,7 +816,7 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/31e7EOvEBU4/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 652686
+   "views": 655866
   },
   {
    "type": "video",
@@ -829,7 +829,7 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/9Bw8W_LuGYc/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 445674
+   "views": 445999
   },
   {
    "type": "video",
@@ -842,7 +842,7 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/RZx0wH9tTRc/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 513711
+   "views": 513990
   },
   {
    "type": "video",
@@ -855,7 +855,7 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/WxZo8KzXyXs/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 534180
+   "views": 534282
   },
   {
    "type": "video",
@@ -868,20 +868,20 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/SgNlZa0mgX4/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 227725
+   "views": 227764
   },
   {
    "type": "video",
-   "id": "PLgSHjmBI4g",
-   "title": "Cleetus McFarland Makes Super Late Model Debut | 2026 Tekton 250 Battle at Berlin Highlights",
+   "id": "BYbLlrHg0Fs",
+   "title": "$75,000-to-Win Late Model Finale | Eibach Gateway Dirt Nationals 12/5/26 | Highlights",
    "channel": "FloRacing",
    "kind": "reel",
-   "date": "2026-08-13T03:41:53Z",
+   "date": "2026-12-06T04:11:07Z",
    "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/PLgSHjmBI4g/mqdefault.jpg",
+   "thumb": "https://i.ytimg.com/vi/BYbLlrHg0Fs/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 154660
+   "views": 172393
   },
   {
    "type": "video",
@@ -894,7 +894,7 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/eFf-MlHak6E/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 264688
+   "views": 264946
   },
   {
    "type": "video",
@@ -907,7 +907,7 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/iSJu_6wSELU/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 131486
+   "views": 131714
   },
   {
    "type": "video",
@@ -920,7 +920,7 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/b0hPiakCUHI/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 95499
+   "views": 95824
   },
   {
    "type": "video",
@@ -933,7 +933,7 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/uzA35UfOyxY/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 58308
+   "views": 58311
   },
   {
    "type": "video",
@@ -946,7 +946,7 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/pQUF9vbcZcQ/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 58945
+   "views": 58955
   },
   {
    "type": "video",
@@ -959,7 +959,7 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/-j6neuJiokg/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 34524
+   "views": 34529
   },
   {
    "type": "video",
@@ -972,8 +972,8 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/_LxhNkPpR8o/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 590040
+   "views": 590957
   }
  ],
- "reel_at": "2026-12-09T20:30+00:00"
+ "reel_at": "2026-12-10T16:30+00:00"
 };
