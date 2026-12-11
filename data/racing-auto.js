@@ -1,6 +1,6 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-11T17:00+00:00",
+ "updated": "2026-12-11T17:30+00:00",
  "slots": [
   {
    "type": "video",
@@ -9,7 +9,7 @@ window.DG_RACING_AUTO = {
    "channel": "NHRA",
    "kind": "live",
    "date": "2026-12-11T13:51:57Z",
-   "viewers": "335",
+   "viewers": "327",
    "thumb": "https://i.ytimg.com/vi/anWSe-4CJP8/mqdefault.jpg?v=6b1c03aa",
    "trusted": true,
    "embed": true
@@ -21,7 +21,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "live",
    "date": "2026-12-11T14:08:54Z",
-   "viewers": "58",
+   "viewers": "37",
    "thumb": "https://i.ytimg.com/vi/yDuHXpcWyFg/mqdefault.jpg?v=6b1c0431",
    "trusted": true,
    "embed": true
@@ -33,8 +33,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "23",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=1228",
+   "viewers": "12",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=122e",
    "trusted": true,
    "embed": true
   }
@@ -47,7 +47,7 @@ window.DG_RACING_AUTO = {
    "channel": "NHRA",
    "kind": "live",
    "date": "2026-12-11T13:51:57Z",
-   "viewers": "335",
+   "viewers": "327",
    "thumb": "https://i.ytimg.com/vi/anWSe-4CJP8/mqdefault.jpg?v=6b1c03aa",
    "trusted": true,
    "embed": true
@@ -59,7 +59,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "live",
    "date": "2026-12-11T14:08:54Z",
-   "viewers": "58",
+   "viewers": "37",
    "thumb": "https://i.ytimg.com/vi/yDuHXpcWyFg/mqdefault.jpg?v=6b1c0431",
    "trusted": true,
    "embed": true
@@ -71,8 +71,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "23",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=1228",
+   "viewers": "12",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=122e",
    "trusted": true,
    "embed": true
   },
@@ -97,7 +97,7 @@ window.DG_RACING_AUTO = {
    "channel": "NHRA",
    "kind": "live",
    "date": "2026-12-11T13:51:57Z",
-   "viewers": "335",
+   "viewers": "327",
    "thumb": "https://i.ytimg.com/vi/anWSe-4CJP8/mqdefault.jpg?v=6b1c03aa",
    "trusted": true,
    "embed": true
@@ -109,7 +109,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "live",
    "date": "2026-12-11T14:08:54Z",
-   "viewers": "58",
+   "viewers": "37",
    "thumb": "https://i.ytimg.com/vi/yDuHXpcWyFg/mqdefault.jpg?v=6b1c0431",
    "trusted": true,
    "embed": true
@@ -121,8 +121,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "23",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=1228",
+   "viewers": "12",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=122e",
    "trusted": true,
    "embed": true
   },
@@ -140,25 +140,49 @@ window.DG_RACING_AUTO = {
   },
   {
    "type": "video",
+   "id": "ejrpxHl-64s",
+   "title": "🚨 Nonstop INDYCAR Racing! | Classic Full Race Marathon",
+   "channel": "NTT INDYCAR SERIES",
+   "kind": "loop",
+   "date": "2026-12-11T17:00:17Z",
+   "viewers": "181",
+   "thumb": "https://i.ytimg.com/vi/ejrpxHl-64s/mqdefault.jpg?v=6b1c1d43",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
    "id": "YA1ruaeoZZY",
    "title": "LIVE NOW: FloRacing 24/7",
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "24",
+   "viewers": "31",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
   },
   {
    "type": "video",
-   "id": "ejrpxHl-64s",
-   "title": "🚨 Nonstop INDYCAR Racing! | Classic Full Race Marathon",
+   "id": "3EwKxgkzt_w",
+   "title": "Definitely a memorable debut for Christian Lundgaard 😅 #indycar #racing",
    "channel": "NTT INDYCAR SERIES",
-   "kind": "loop",
-   "date": "2026-12-11T17:00:17Z",
-   "viewers": "12",
-   "thumb": "https://i.ytimg.com/vi/ejrpxHl-64s/mqdefault.jpg?v=6b1c1d43",
+   "kind": "recent",
+   "date": "2026-12-11T17:00:33Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/3EwKxgkzt_w/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "riaE0m4XCYg",
+   "title": "Best Team Radio Moments of the Season | FIA WEC",
+   "channel": "FIA World Endurance Championship",
+   "kind": "recent",
+   "date": "2026-12-11T17:00:08Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/riaE0m4XCYg/mqdefault.jpg",
    "trusted": true,
    "embed": true
   },
@@ -545,30 +569,6 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/pKSyljVtdgY/mqdefault.jpg",
    "trusted": true,
    "embed": true
-  },
-  {
-   "type": "video",
-   "id": "DrxRhFg_M0k",
-   "title": "\"The Fastest I've Ever Experienced\" | Drivers React To The New Formula E Race Car",
-   "channel": "Formula E",
-   "kind": "recent",
-   "date": "2026-12-08T16:52:35Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/DrxRhFg_M0k/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "tanMSD59hc8",
-   "title": "Top 10 Onboards | 2026 Abu Dhabi Grand Prix | Qatar Airways",
-   "channel": "FORMULA 1",
-   "kind": "recent",
-   "date": "2026-12-08T15:00:39Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/tanMSD59hc8/mqdefault.jpg",
-   "trusted": true,
-   "embed": false
   }
  ],
  "reel": [
