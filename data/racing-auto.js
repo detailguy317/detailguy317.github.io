@@ -1,6 +1,6 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-10T23:30+00:00",
+ "updated": "2026-12-11T00:00+00:00",
  "slots": [
   {
    "type": "video",
@@ -10,7 +10,7 @@ window.DG_RACING_AUTO = {
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
    "viewers": "6",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=1155",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=115a",
    "trusted": true,
    "embed": true
   },
@@ -19,8 +19,8 @@ window.DG_RACING_AUTO = {
    "id": "pz9RlTokrzI",
    "title": "FULL RACE: 59th Snowball Derby at Five Flags Speedway 12/6/2026",
    "channel": "FloRacing",
-   "kind": "upcoming",
-   "date": "2026-12-11T00:00:00Z",
+   "kind": "live",
+   "date": "2026-12-11T00:00:08Z",
    "viewers": null,
    "thumb": "https://i.ytimg.com/vi/pz9RlTokrzI/mqdefault.jpg",
    "trusted": true,
@@ -33,7 +33,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "44",
+   "viewers": "37",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
@@ -48,7 +48,19 @@ window.DG_RACING_AUTO = {
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
    "viewers": "6",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=1155",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=115a",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "pz9RlTokrzI",
+   "title": "FULL RACE: 59th Snowball Derby at Five Flags Speedway 12/6/2026",
+   "channel": "FloRacing",
+   "kind": "live",
+   "date": "2026-12-11T00:00:08Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/pz9RlTokrzI/mqdefault.jpg",
    "trusted": true,
    "embed": true
   },
@@ -74,7 +86,19 @@ window.DG_RACING_AUTO = {
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
    "viewers": "6",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=1155",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=115a",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "pz9RlTokrzI",
+   "title": "FULL RACE: 59th Snowball Derby at Five Flags Speedway 12/6/2026",
+   "channel": "FloRacing",
+   "kind": "live",
+   "date": "2026-12-11T00:00:08Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/pz9RlTokrzI/mqdefault.jpg",
    "trusted": true,
    "embed": true
   },
@@ -92,24 +116,12 @@ window.DG_RACING_AUTO = {
   },
   {
    "type": "video",
-   "id": "pz9RlTokrzI",
-   "title": "FULL RACE: 59th Snowball Derby at Five Flags Speedway 12/6/2026",
-   "channel": "FloRacing",
-   "kind": "upcoming",
-   "date": "2026-12-11T00:00:00Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/pz9RlTokrzI/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
    "id": "YA1ruaeoZZY",
    "title": "LIVE NOW: FloRacing 24/7",
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "44",
+   "viewers": "37",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
