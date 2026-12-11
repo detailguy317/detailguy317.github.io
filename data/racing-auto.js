@@ -1,6 +1,6 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-11T18:00+00:00",
+ "updated": "2026-12-11T18:30+00:00",
  "slots": [
   {
    "type": "video",
@@ -9,7 +9,7 @@ window.DG_RACING_AUTO = {
    "channel": "NHRA",
    "kind": "live",
    "date": "2026-12-11T13:51:57Z",
-   "viewers": "294",
+   "viewers": "305",
    "thumb": "https://i.ytimg.com/vi/anWSe-4CJP8/mqdefault.jpg?v=6b1c03aa",
    "trusted": true,
    "embed": true
@@ -21,7 +21,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "live",
    "date": "2026-12-11T14:08:54Z",
-   "viewers": "56",
+   "viewers": "48",
    "thumb": "https://i.ytimg.com/vi/yDuHXpcWyFg/mqdefault.jpg?v=6b1c0431",
    "trusted": true,
    "embed": true
@@ -33,8 +33,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "10",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=1234",
+   "viewers": "8",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=123a",
    "trusted": true,
    "embed": true
   }
@@ -47,7 +47,7 @@ window.DG_RACING_AUTO = {
    "channel": "NHRA",
    "kind": "live",
    "date": "2026-12-11T13:51:57Z",
-   "viewers": "294",
+   "viewers": "305",
    "thumb": "https://i.ytimg.com/vi/anWSe-4CJP8/mqdefault.jpg?v=6b1c03aa",
    "trusted": true,
    "embed": true
@@ -59,7 +59,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "live",
    "date": "2026-12-11T14:08:54Z",
-   "viewers": "56",
+   "viewers": "48",
    "thumb": "https://i.ytimg.com/vi/yDuHXpcWyFg/mqdefault.jpg?v=6b1c0431",
    "trusted": true,
    "embed": true
@@ -71,21 +71,9 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "10",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=1234",
+   "viewers": "8",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=123a",
    "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "pFPwjiBJ76E",
-   "title": "Drag Illustrated 30 under 30 press conference live at PRI 2026 with Our Blessed Shed",
-   "channel": "Our Blessed Shed",
-   "kind": "live",
-   "date": "2026-12-11T17:55:34Z",
-   "viewers": "17",
-   "thumb": "https://i.ytimg.com/vi/pFPwjiBJ76E/mqdefault.jpg?v=6b19901d",
-   "trusted": false,
    "embed": true
   },
   {
@@ -109,7 +97,7 @@ window.DG_RACING_AUTO = {
    "channel": "NHRA",
    "kind": "live",
    "date": "2026-12-11T13:51:57Z",
-   "viewers": "294",
+   "viewers": "305",
    "thumb": "https://i.ytimg.com/vi/anWSe-4CJP8/mqdefault.jpg?v=6b1c03aa",
    "trusted": true,
    "embed": true
@@ -121,7 +109,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "live",
    "date": "2026-12-11T14:08:54Z",
-   "viewers": "56",
+   "viewers": "48",
    "thumb": "https://i.ytimg.com/vi/yDuHXpcWyFg/mqdefault.jpg?v=6b1c0431",
    "trusted": true,
    "embed": true
@@ -133,21 +121,9 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "10",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=1234",
+   "viewers": "8",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=123a",
    "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "pFPwjiBJ76E",
-   "title": "Drag Illustrated 30 under 30 press conference live at PRI 2026 with Our Blessed Shed",
-   "channel": "Our Blessed Shed",
-   "kind": "live",
-   "date": "2026-12-11T17:55:34Z",
-   "viewers": "17",
-   "thumb": "https://i.ytimg.com/vi/pFPwjiBJ76E/mqdefault.jpg?v=6b19901d",
-   "trusted": false,
    "embed": true
   },
   {
@@ -164,12 +140,36 @@ window.DG_RACING_AUTO = {
   },
   {
    "type": "video",
+   "id": "jVLBTdbMxzs",
+   "title": "Kimi Antonelli’s Journey To F1 Champion, Animated | Narrated By Marco Antonelli",
+   "channel": "FORMULA 1",
+   "kind": "upcoming",
+   "date": "2026-12-12T17:00:00Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/jVLBTdbMxzs/mqdefault.jpg",
+   "trusted": true,
+   "embed": false
+  },
+  {
+   "type": "video",
+   "id": "8nMB5cFFooU",
+   "title": "LIVE: 2026 FIA Awards",
+   "channel": "FORMULA 1",
+   "kind": "upcoming",
+   "date": "2026-12-12T12:00:00Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/8nMB5cFFooU/mqdefault.jpg?v=6b1be82a",
+   "trusted": true,
+   "embed": false
+  },
+  {
+   "type": "video",
    "id": "ejrpxHl-64s",
    "title": "🚨 Nonstop INDYCAR Racing! | Classic Full Race Marathon",
    "channel": "NTT INDYCAR SERIES",
    "kind": "loop",
    "date": "2026-12-11T17:00:17Z",
-   "viewers": "226",
+   "viewers": "277",
    "thumb": "https://i.ytimg.com/vi/ejrpxHl-64s/mqdefault.jpg?v=6b1c1d43",
    "trusted": true,
    "embed": true
@@ -181,7 +181,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "29",
+   "viewers": "27",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
@@ -569,18 +569,6 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/CMjDw-u5QaE/mqdefault.jpg",
    "trusted": true,
    "embed": true
-  },
-  {
-   "type": "video",
-   "id": "h_ftejhIp1M",
-   "title": "Behind Max Verstappen's Overtaking MASTERCLASS In Abu Dhabi | F1 TV's Palmer's Analysis",
-   "channel": "FORMULA 1",
-   "kind": "recent",
-   "date": "2026-12-08T18:30:32Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/h_ftejhIp1M/mqdefault.jpg",
-   "trusted": true,
-   "embed": false
   }
  ],
  "reel": [
