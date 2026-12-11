@@ -1,6 +1,6 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-11T20:30+00:00",
+ "updated": "2026-12-11T21:00+00:00",
  "slots": [
   {
    "type": "video",
@@ -9,7 +9,7 @@ window.DG_RACING_AUTO = {
    "channel": "NHRA",
    "kind": "live",
    "date": "2026-12-11T13:51:57Z",
-   "viewers": "322",
+   "viewers": "345",
    "thumb": "https://i.ytimg.com/vi/anWSe-4CJP8/mqdefault.jpg?v=6b1c03aa",
    "trusted": true,
    "embed": true
@@ -22,7 +22,7 @@ window.DG_RACING_AUTO = {
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
    "viewers": "15",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=1252",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=1258",
    "trusted": true,
    "embed": true
   },
@@ -33,7 +33,7 @@ window.DG_RACING_AUTO = {
    "channel": "NTT INDYCAR SERIES",
    "kind": "loop",
    "date": "2026-12-11T17:00:17Z",
-   "viewers": "158",
+   "viewers": "193",
    "thumb": "https://i.ytimg.com/vi/ejrpxHl-64s/mqdefault.jpg?v=6b1c1d43",
    "trusted": true,
    "embed": true
@@ -47,7 +47,7 @@ window.DG_RACING_AUTO = {
    "channel": "NHRA",
    "kind": "live",
    "date": "2026-12-11T13:51:57Z",
-   "viewers": "322",
+   "viewers": "345",
    "thumb": "https://i.ytimg.com/vi/anWSe-4CJP8/mqdefault.jpg?v=6b1c03aa",
    "trusted": true,
    "embed": true
@@ -60,32 +60,8 @@ window.DG_RACING_AUTO = {
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
    "viewers": "15",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=1252",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=1258",
    "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "7KHQfhEHIVQ",
-   "title": "Drag & Drive Awards 2027 presented by Summit Racing",
-   "channel": "DragDriveRepeat",
-   "kind": "live",
-   "date": "2026-12-11T20:05:24Z",
-   "viewers": "21",
-   "thumb": "https://i.ytimg.com/vi/7KHQfhEHIVQ/mqdefault.jpg?v=5",
-   "trusted": false,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "B7g-Rbi3alg",
-   "title": "Drag & Drive Awards 2027 presented by Summit Racing",
-   "channel": "Narxoleptic Customs",
-   "kind": "live",
-   "date": "2026-12-11T20:05:25Z",
-   "viewers": "1",
-   "thumb": "https://i.ytimg.com/vi/B7g-Rbi3alg/mqdefault.jpg?v=5",
-   "trusted": false,
    "embed": true
   },
   {
@@ -109,7 +85,7 @@ window.DG_RACING_AUTO = {
    "channel": "NHRA",
    "kind": "live",
    "date": "2026-12-11T13:51:57Z",
-   "viewers": "322",
+   "viewers": "345",
    "thumb": "https://i.ytimg.com/vi/anWSe-4CJP8/mqdefault.jpg?v=6b1c03aa",
    "trusted": true,
    "embed": true
@@ -122,32 +98,8 @@ window.DG_RACING_AUTO = {
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
    "viewers": "15",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=1252",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=1258",
    "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "7KHQfhEHIVQ",
-   "title": "Drag & Drive Awards 2027 presented by Summit Racing",
-   "channel": "DragDriveRepeat",
-   "kind": "live",
-   "date": "2026-12-11T20:05:24Z",
-   "viewers": "21",
-   "thumb": "https://i.ytimg.com/vi/7KHQfhEHIVQ/mqdefault.jpg?v=5",
-   "trusted": false,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "B7g-Rbi3alg",
-   "title": "Drag & Drive Awards 2027 presented by Summit Racing",
-   "channel": "Narxoleptic Customs",
-   "kind": "live",
-   "date": "2026-12-11T20:05:25Z",
-   "viewers": "1",
-   "thumb": "https://i.ytimg.com/vi/B7g-Rbi3alg/mqdefault.jpg?v=5",
-   "trusted": false,
    "embed": true
   },
   {
@@ -193,7 +145,7 @@ window.DG_RACING_AUTO = {
    "channel": "NTT INDYCAR SERIES",
    "kind": "loop",
    "date": "2026-12-11T17:00:17Z",
-   "viewers": "158",
+   "viewers": "193",
    "thumb": "https://i.ytimg.com/vi/ejrpxHl-64s/mqdefault.jpg?v=6b1c1d43",
    "trusted": true,
    "embed": true
@@ -205,7 +157,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "33",
+   "viewers": "23",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
@@ -579,6 +531,30 @@ window.DG_RACING_AUTO = {
    "date": "2026-12-09T01:50:49Z",
    "viewers": null,
    "thumb": "https://i.ytimg.com/vi/xUvE5xPT7Eg/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "1UvC-zkw_s8",
+   "title": "FULL RACE: Modifieds Night 2 | Eibach Gateway Dirt Nationals 12/4/2026",
+   "channel": "FloRacing",
+   "kind": "recent",
+   "date": "2026-12-09T01:00:10Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/1UvC-zkw_s8/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "W4MTtUZmYog",
+   "title": "FULL RACE: Late Models Night 2 | Eibach Gateway Dirt Nationals 12/4/2026",
+   "channel": "FloRacing",
+   "kind": "recent",
+   "date": "2026-12-09T00:00:08Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/W4MTtUZmYog/mqdefault.jpg",
    "trusted": true,
    "embed": true
   }
