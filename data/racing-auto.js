@@ -1,6 +1,6 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-11T02:30+00:00",
+ "updated": "2026-12-11T03:00+00:00",
  "slots": [
   {
    "type": "video",
@@ -9,8 +9,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "11",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=1178",
+   "viewers": "12",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=117e",
    "trusted": true,
    "embed": true
   },
@@ -21,7 +21,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "35",
+   "viewers": "37",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
@@ -47,8 +47,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "11",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=1178",
+   "viewers": "12",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=117e",
    "trusted": true,
    "embed": true
   },
@@ -73,8 +73,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "11",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=1178",
+   "viewers": "12",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=117e",
    "trusted": true,
    "embed": true
   },
@@ -97,7 +97,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "35",
+   "viewers": "37",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
@@ -147,6 +147,18 @@ window.DG_RACING_AUTO = {
    "date": "2026-12-10T22:09:54Z",
    "viewers": null,
    "thumb": "https://i.ytimg.com/vi/dsoH64doLMY/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "kapjtHadxA4",
+   "title": "David Reynolds: Truly One of a Kind | 2026 Repco Supercars Championship",
+   "channel": "Supercars",
+   "kind": "recent",
+   "date": "2026-12-10T22:00:28Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/kapjtHadxA4/mqdefault.jpg",
    "trusted": true,
    "embed": true
   },
@@ -219,6 +231,18 @@ window.DG_RACING_AUTO = {
    "date": "2026-12-10T15:00:13Z",
    "viewers": null,
    "thumb": "https://i.ytimg.com/vi/TnPjHv5dg8M/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "sNtIz829JMA",
+   "title": "Supercars: Road To Glory | Season 2 | 2026 Repco Supercars Championship",
+   "channel": "Supercars",
+   "kind": "recent",
+   "date": "2026-12-10T09:00:13Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/sNtIz829JMA/mqdefault.jpg",
    "trusted": true,
    "embed": true
   },
@@ -519,30 +543,6 @@ window.DG_RACING_AUTO = {
    "date": "2026-12-08T01:00:08Z",
    "viewers": null,
    "thumb": "https://i.ytimg.com/vi/2i8RWo8ZB2c/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "FG9IyvcjaFE",
-   "title": "FULL RACE: Night 1 Prelim | Late Models at Gateway Dirt Nationals | Sweet Mfg. Race of the Week",
-   "channel": "FloRacing",
-   "kind": "recent",
-   "date": "2026-12-08T00:00:10Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/FG9IyvcjaFE/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "VdViTbQ2XY8",
-   "title": "the nascar powerball the chase returns in 2027! stay up to speed by downloading the powerball app 💸",
-   "channel": "NASCAR",
-   "kind": "recent",
-   "date": "2026-12-07T20:00:21Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/VdViTbQ2XY8/mqdefault.jpg",
    "trusted": true,
    "embed": true
   }
