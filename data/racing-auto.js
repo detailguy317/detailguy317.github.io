@@ -1,6 +1,6 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-11T19:00+00:00",
+ "updated": "2026-12-11T19:30+00:00",
  "slots": [
   {
    "type": "video",
@@ -9,7 +9,7 @@ window.DG_RACING_AUTO = {
    "channel": "NHRA",
    "kind": "live",
    "date": "2026-12-11T13:51:57Z",
-   "viewers": "322",
+   "viewers": "481",
    "thumb": "https://i.ytimg.com/vi/anWSe-4CJP8/mqdefault.jpg?v=6b1c03aa",
    "trusted": true,
    "embed": true
@@ -21,7 +21,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "live",
    "date": "2026-12-11T14:08:54Z",
-   "viewers": "50",
+   "viewers": "54",
    "thumb": "https://i.ytimg.com/vi/yDuHXpcWyFg/mqdefault.jpg?v=6b1c0431",
    "trusted": true,
    "embed": true
@@ -33,8 +33,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "8",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=1240",
+   "viewers": "13",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=1247",
    "trusted": true,
    "embed": true
   }
@@ -47,7 +47,7 @@ window.DG_RACING_AUTO = {
    "channel": "NHRA",
    "kind": "live",
    "date": "2026-12-11T13:51:57Z",
-   "viewers": "322",
+   "viewers": "481",
    "thumb": "https://i.ytimg.com/vi/anWSe-4CJP8/mqdefault.jpg?v=6b1c03aa",
    "trusted": true,
    "embed": true
@@ -59,7 +59,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "live",
    "date": "2026-12-11T14:08:54Z",
-   "viewers": "50",
+   "viewers": "54",
    "thumb": "https://i.ytimg.com/vi/yDuHXpcWyFg/mqdefault.jpg?v=6b1c0431",
    "trusted": true,
    "embed": true
@@ -71,8 +71,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "8",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=1240",
+   "viewers": "13",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=1247",
    "trusted": true,
    "embed": true
   },
@@ -97,7 +97,7 @@ window.DG_RACING_AUTO = {
    "channel": "NHRA",
    "kind": "live",
    "date": "2026-12-11T13:51:57Z",
-   "viewers": "322",
+   "viewers": "481",
    "thumb": "https://i.ytimg.com/vi/anWSe-4CJP8/mqdefault.jpg?v=6b1c03aa",
    "trusted": true,
    "embed": true
@@ -109,7 +109,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "live",
    "date": "2026-12-11T14:08:54Z",
-   "viewers": "50",
+   "viewers": "54",
    "thumb": "https://i.ytimg.com/vi/yDuHXpcWyFg/mqdefault.jpg?v=6b1c0431",
    "trusted": true,
    "embed": true
@@ -121,8 +121,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "8",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=1240",
+   "viewers": "13",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=1247",
    "trusted": true,
    "embed": true
   },
@@ -169,7 +169,7 @@ window.DG_RACING_AUTO = {
    "channel": "NTT INDYCAR SERIES",
    "kind": "loop",
    "date": "2026-12-11T17:00:17Z",
-   "viewers": "314",
+   "viewers": "295",
    "thumb": "https://i.ytimg.com/vi/ejrpxHl-64s/mqdefault.jpg?v=6b1c1d43",
    "trusted": true,
    "embed": true
@@ -181,8 +181,32 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "30",
+   "viewers": "29",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "1ceKqY1PZVQ",
+   "title": "Alles oder nichts im Titelkampf: DTM 2026 Behind the Grid | HIGHLIGHTS (Teil 2)",
+   "channel": "DTM",
+   "kind": "recent",
+   "date": "2026-12-11T19:00:39Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/1ceKqY1PZVQ/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "X1MCHg0QYsA",
+   "title": "All or Nothing: DTM 2026 Behind the Grid | HIGHLIGHTS (Part 2)",
+   "channel": "DTM",
+   "kind": "recent",
+   "date": "2026-12-11T19:00:29Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/X1MCHg0QYsA/mqdefault.jpg",
    "trusted": true,
    "embed": true
   },
@@ -543,30 +567,6 @@ window.DG_RACING_AUTO = {
    "date": "2026-12-09T01:00:10Z",
    "viewers": null,
    "thumb": "https://i.ytimg.com/vi/1UvC-zkw_s8/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "W4MTtUZmYog",
-   "title": "FULL RACE: Late Models Night 2 | Eibach Gateway Dirt Nationals 12/4/2026",
-   "channel": "FloRacing",
-   "kind": "recent",
-   "date": "2026-12-09T00:00:08Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/W4MTtUZmYog/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "lcx4OJsn7Ms",
-   "title": "The bp Ultimate Cooldown Room produced some absolute gold this season 🤣 #RepcoSC #Supercars",
-   "channel": "Supercars",
-   "kind": "recent",
-   "date": "2026-12-08T20:00:32Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/lcx4OJsn7Ms/mqdefault.jpg",
    "trusted": true,
    "embed": true
   }
