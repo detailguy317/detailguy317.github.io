@@ -1,6 +1,6 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-11T11:30+00:00",
+ "updated": "2026-12-11T12:00+00:00",
  "slots": [
   {
    "type": "video",
@@ -9,8 +9,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "15",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=11e6",
+   "viewers": "11",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=11ec",
    "trusted": true,
    "embed": true
   },
@@ -21,7 +21,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "16",
+   "viewers": "14",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
@@ -47,21 +47,9 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "15",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=11e6",
+   "viewers": "11",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=11ec",
    "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "-ifbmI_66uI",
-   "title": "drag racing",
-   "channel": "BEKPERFORMANCE ",
-   "kind": "live",
-   "date": "2026-12-11T10:16:14Z",
-   "viewers": "2",
-   "thumb": "https://i.ytimg.com/vi/-ifbmI_66uI/mqdefault.jpg?v=f",
-   "trusted": false,
    "embed": true
   },
   {
@@ -85,21 +73,9 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "15",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=11e6",
+   "viewers": "11",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=11ec",
    "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "-ifbmI_66uI",
-   "title": "drag racing",
-   "channel": "BEKPERFORMANCE ",
-   "kind": "live",
-   "date": "2026-12-11T10:16:14Z",
-   "viewers": "2",
-   "thumb": "https://i.ytimg.com/vi/-ifbmI_66uI/mqdefault.jpg?v=f",
-   "trusted": false,
    "embed": true
   },
   {
@@ -121,7 +97,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "16",
+   "viewers": "14",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
@@ -555,6 +531,18 @@ window.DG_RACING_AUTO = {
    "date": "2026-12-08T12:02:32Z",
    "viewers": null,
    "thumb": "https://i.ytimg.com/vi/eyPpMszhyS4/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "2i8RWo8ZB2c",
+   "title": "FULL RACE: Modifieds Night 1 | Eibach Gateway Dirt Nationals 12/3/2026",
+   "channel": "FloRacing",
+   "kind": "recent",
+   "date": "2026-12-08T01:00:08Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/2i8RWo8ZB2c/mqdefault.jpg",
    "trusted": true,
    "embed": true
   }
