@@ -1,6 +1,6 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-11T16:00+00:00",
+ "updated": "2026-12-11T16:30+00:00",
  "slots": [
   {
    "type": "video",
@@ -9,7 +9,7 @@ window.DG_RACING_AUTO = {
    "channel": "NHRA",
    "kind": "live",
    "date": "2026-12-11T13:51:57Z",
-   "viewers": "241",
+   "viewers": "320",
    "thumb": "https://i.ytimg.com/vi/anWSe-4CJP8/mqdefault.jpg?v=6b1c03aa",
    "trusted": true,
    "embed": true
@@ -21,7 +21,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "live",
    "date": "2026-12-11T14:08:54Z",
-   "viewers": "46",
+   "viewers": "86",
    "thumb": "https://i.ytimg.com/vi/yDuHXpcWyFg/mqdefault.jpg?v=6b1c0431",
    "trusted": true,
    "embed": true
@@ -33,8 +33,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "12",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=121b",
+   "viewers": "13",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=1222",
    "trusted": true,
    "embed": true
   }
@@ -47,7 +47,7 @@ window.DG_RACING_AUTO = {
    "channel": "NHRA",
    "kind": "live",
    "date": "2026-12-11T13:51:57Z",
-   "viewers": "241",
+   "viewers": "320",
    "thumb": "https://i.ytimg.com/vi/anWSe-4CJP8/mqdefault.jpg?v=6b1c03aa",
    "trusted": true,
    "embed": true
@@ -59,7 +59,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "live",
    "date": "2026-12-11T14:08:54Z",
-   "viewers": "46",
+   "viewers": "86",
    "thumb": "https://i.ytimg.com/vi/yDuHXpcWyFg/mqdefault.jpg?v=6b1c0431",
    "trusted": true,
    "embed": true
@@ -71,8 +71,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "12",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=121b",
+   "viewers": "13",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=1222",
    "trusted": true,
    "embed": true
   },
@@ -97,7 +97,7 @@ window.DG_RACING_AUTO = {
    "channel": "NHRA",
    "kind": "live",
    "date": "2026-12-11T13:51:57Z",
-   "viewers": "241",
+   "viewers": "320",
    "thumb": "https://i.ytimg.com/vi/anWSe-4CJP8/mqdefault.jpg?v=6b1c03aa",
    "trusted": true,
    "embed": true
@@ -109,7 +109,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "live",
    "date": "2026-12-11T14:08:54Z",
-   "viewers": "46",
+   "viewers": "86",
    "thumb": "https://i.ytimg.com/vi/yDuHXpcWyFg/mqdefault.jpg?v=6b1c0431",
    "trusted": true,
    "embed": true
@@ -121,8 +121,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "12",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=121b",
+   "viewers": "13",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=1222",
    "trusted": true,
    "embed": true
   },
@@ -140,12 +140,24 @@ window.DG_RACING_AUTO = {
   },
   {
    "type": "video",
+   "id": "ejrpxHl-64s",
+   "title": "🚨 Nonstop INDYCAR Racing! | Classic Full Race Marathon",
+   "channel": "NTT INDYCAR SERIES",
+   "kind": "upcoming",
+   "date": "2026-12-11T17:00:00Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/ejrpxHl-64s/mqdefault.jpg?v=6b1c1d43",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
    "id": "YA1ruaeoZZY",
    "title": "LIVE NOW: FloRacing 24/7",
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "24",
+   "viewers": "20",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
@@ -557,18 +569,6 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/tanMSD59hc8/mqdefault.jpg",
    "trusted": true,
    "embed": false
-  },
-  {
-   "type": "video",
-   "id": "SCwwD6CFTnQ",
-   "title": "HIGHLIGHTS | Sub-1:40 Pole Pace & Sunday Showdown | DTM 2022 Imola",
-   "channel": "DTM",
-   "kind": "recent",
-   "date": "2026-12-08T15:00:28Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/SCwwD6CFTnQ/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
   }
  ],
  "reel": [
