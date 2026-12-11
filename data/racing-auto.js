@@ -1,6 +1,6 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-11T21:00+00:00",
+ "updated": "2026-12-11T21:30+00:00",
  "slots": [
   {
    "type": "video",
@@ -9,7 +9,7 @@ window.DG_RACING_AUTO = {
    "channel": "NHRA",
    "kind": "live",
    "date": "2026-12-11T13:51:57Z",
-   "viewers": "345",
+   "viewers": "316",
    "thumb": "https://i.ytimg.com/vi/anWSe-4CJP8/mqdefault.jpg?v=6b1c03aa",
    "trusted": true,
    "embed": true
@@ -21,8 +21,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "15",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=1258",
+   "viewers": "12",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=125e",
    "trusted": true,
    "embed": true
   },
@@ -33,7 +33,7 @@ window.DG_RACING_AUTO = {
    "channel": "NTT INDYCAR SERIES",
    "kind": "loop",
    "date": "2026-12-11T17:00:17Z",
-   "viewers": "193",
+   "viewers": "219",
    "thumb": "https://i.ytimg.com/vi/ejrpxHl-64s/mqdefault.jpg?v=6b1c1d43",
    "trusted": true,
    "embed": true
@@ -47,7 +47,7 @@ window.DG_RACING_AUTO = {
    "channel": "NHRA",
    "kind": "live",
    "date": "2026-12-11T13:51:57Z",
-   "viewers": "345",
+   "viewers": "316",
    "thumb": "https://i.ytimg.com/vi/anWSe-4CJP8/mqdefault.jpg?v=6b1c03aa",
    "trusted": true,
    "embed": true
@@ -59,8 +59,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "15",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=1258",
+   "viewers": "12",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=125e",
    "trusted": true,
    "embed": true
   },
@@ -85,7 +85,7 @@ window.DG_RACING_AUTO = {
    "channel": "NHRA",
    "kind": "live",
    "date": "2026-12-11T13:51:57Z",
-   "viewers": "345",
+   "viewers": "316",
    "thumb": "https://i.ytimg.com/vi/anWSe-4CJP8/mqdefault.jpg?v=6b1c03aa",
    "trusted": true,
    "embed": true
@@ -97,8 +97,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "15",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=1258",
+   "viewers": "12",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=125e",
    "trusted": true,
    "embed": true
   },
@@ -145,7 +145,7 @@ window.DG_RACING_AUTO = {
    "channel": "NTT INDYCAR SERIES",
    "kind": "loop",
    "date": "2026-12-11T17:00:17Z",
-   "viewers": "193",
+   "viewers": "219",
    "thumb": "https://i.ytimg.com/vi/ejrpxHl-64s/mqdefault.jpg?v=6b1c1d43",
    "trusted": true,
    "embed": true
@@ -157,8 +157,20 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "23",
+   "viewers": "38",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "QG3HBhO-mYI",
+   "title": "😆 How soon could we see Tony Stewart’s son Dom get in a race car? 🏁",
+   "channel": "FloRacing",
+   "kind": "recent",
+   "date": "2026-12-11T20:55:27Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/QG3HBhO-mYI/mqdefault.jpg",
    "trusted": true,
    "embed": true
   },
@@ -543,18 +555,6 @@ window.DG_RACING_AUTO = {
    "date": "2026-12-09T01:00:10Z",
    "viewers": null,
    "thumb": "https://i.ytimg.com/vi/1UvC-zkw_s8/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "W4MTtUZmYog",
-   "title": "FULL RACE: Late Models Night 2 | Eibach Gateway Dirt Nationals 12/4/2026",
-   "channel": "FloRacing",
-   "kind": "recent",
-   "date": "2026-12-09T00:00:08Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/W4MTtUZmYog/mqdefault.jpg",
    "trusted": true,
    "embed": true
   }
