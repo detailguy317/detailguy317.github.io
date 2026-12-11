@@ -1,6 +1,6 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-11T02:00+00:00",
+ "updated": "2026-12-11T02:30+00:00",
  "slots": [
   {
    "type": "video",
@@ -9,20 +9,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "8",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=1172",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "pz9RlTokrzI",
-   "title": "FULL RACE: 59th Snowball Derby at Five Flags Speedway 12/6/2026",
-   "channel": "FloRacing",
-   "kind": "live",
-   "date": "2026-12-11T00:00:08Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/pz9RlTokrzI/mqdefault.jpg",
+   "viewers": "11",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=1178",
    "trusted": true,
    "embed": true
   },
@@ -33,8 +21,20 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "39",
+   "viewers": "35",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "arq2qRzDRz0",
+   "title": "🤔 Why is three-time #LucasDirt champion Jonathan Davenport returning to the series in 2027? 🏁",
+   "channel": "FloRacing",
+   "kind": "recent",
+   "date": "2026-12-11T01:00:29Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/arq2qRzDRz0/mqdefault.jpg",
    "trusted": true,
    "embed": true
   }
@@ -47,20 +47,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "8",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=1172",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "pz9RlTokrzI",
-   "title": "FULL RACE: 59th Snowball Derby at Five Flags Speedway 12/6/2026",
-   "channel": "FloRacing",
-   "kind": "live",
-   "date": "2026-12-11T00:00:08Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/pz9RlTokrzI/mqdefault.jpg",
+   "viewers": "11",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=1178",
    "trusted": true,
    "embed": true
   },
@@ -85,20 +73,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "8",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=1172",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "pz9RlTokrzI",
-   "title": "FULL RACE: 59th Snowball Derby at Five Flags Speedway 12/6/2026",
-   "channel": "FloRacing",
-   "kind": "live",
-   "date": "2026-12-11T00:00:08Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/pz9RlTokrzI/mqdefault.jpg",
+   "viewers": "11",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=1178",
    "trusted": true,
    "embed": true
   },
@@ -121,7 +97,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "39",
+   "viewers": "35",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
@@ -135,6 +111,18 @@ window.DG_RACING_AUTO = {
    "date": "2026-12-11T01:00:29Z",
    "viewers": null,
    "thumb": "https://i.ytimg.com/vi/arq2qRzDRz0/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "pz9RlTokrzI",
+   "title": "FULL RACE: 59th Snowball Derby at Five Flags Speedway 12/6/2026",
+   "channel": "FloRacing",
+   "kind": "recent",
+   "date": "2026-12-11T00:00:08Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/pz9RlTokrzI/mqdefault.jpg",
    "trusted": true,
    "embed": true
   },
