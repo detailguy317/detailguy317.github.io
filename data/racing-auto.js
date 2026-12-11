@@ -1,7 +1,19 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-11T13:30+00:00",
+ "updated": "2026-12-11T14:00+00:00",
  "slots": [
+  {
+   "type": "video",
+   "id": "anWSe-4CJP8",
+   "title": "PRI - DAY 2",
+   "channel": "NHRA",
+   "kind": "live",
+   "date": "2026-12-11T13:51:57Z",
+   "viewers": "73",
+   "thumb": "https://i.ytimg.com/vi/anWSe-4CJP8/mqdefault.jpg?v=6b1bfff7",
+   "trusted": true,
+   "embed": true
+  },
   {
    "type": "video",
    "id": "1vaOnc8XbQU",
@@ -9,8 +21,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "14",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=11ff",
+   "viewers": "12",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=1205",
    "trusted": true,
    "embed": true
   },
@@ -21,20 +33,8 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "15",
+   "viewers": "18",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "arq2qRzDRz0",
-   "title": "🤔 Why is three-time #LucasDirt champion Jonathan Davenport returning to the series in 2027? 🏁",
-   "channel": "FloRacing",
-   "kind": "recent",
-   "date": "2026-12-11T01:00:29Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/arq2qRzDRz0/mqdefault.jpg",
    "trusted": true,
    "embed": true
   }
@@ -42,26 +42,26 @@ window.DG_RACING_AUTO = {
  "live": [
   {
    "type": "video",
-   "id": "1vaOnc8XbQU",
-   "title": "More Than Machine Seasons 1 and 2",
-   "channel": "FIA World Rally Championship",
+   "id": "anWSe-4CJP8",
+   "title": "PRI - DAY 2",
+   "channel": "NHRA",
    "kind": "live",
-   "date": "2026-11-25T15:56:55Z",
-   "viewers": "14",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=11ff",
+   "date": "2026-12-11T13:51:57Z",
+   "viewers": "73",
+   "thumb": "https://i.ytimg.com/vi/anWSe-4CJP8/mqdefault.jpg?v=6b1bfff7",
    "trusted": true,
    "embed": true
   },
   {
    "type": "video",
-   "id": "2hfbyAczuFc",
-   "title": "🔴 LIVE: Nitro Nation Drag Racing, Car Tuning & Live Challenges! 🏎️🔥",
-   "channel": "Create Music",
+   "id": "1vaOnc8XbQU",
+   "title": "More Than Machine Seasons 1 and 2",
+   "channel": "FIA World Rally Championship",
    "kind": "live",
-   "date": "2026-12-11T13:07:59Z",
-   "viewers": "2",
-   "thumb": "https://i.ytimg.com/vi/2hfbyAczuFc/mqdefault.jpg?v=6b1bf587",
-   "trusted": false,
+   "date": "2026-11-25T15:56:55Z",
+   "viewers": "12",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=1205",
+   "trusted": true,
    "embed": true
   },
   {
@@ -80,26 +80,26 @@ window.DG_RACING_AUTO = {
  "found": [
   {
    "type": "video",
-   "id": "1vaOnc8XbQU",
-   "title": "More Than Machine Seasons 1 and 2",
-   "channel": "FIA World Rally Championship",
+   "id": "anWSe-4CJP8",
+   "title": "PRI - DAY 2",
+   "channel": "NHRA",
    "kind": "live",
-   "date": "2026-11-25T15:56:55Z",
-   "viewers": "14",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=11ff",
+   "date": "2026-12-11T13:51:57Z",
+   "viewers": "73",
+   "thumb": "https://i.ytimg.com/vi/anWSe-4CJP8/mqdefault.jpg?v=6b1bfff7",
    "trusted": true,
    "embed": true
   },
   {
    "type": "video",
-   "id": "2hfbyAczuFc",
-   "title": "🔴 LIVE: Nitro Nation Drag Racing, Car Tuning & Live Challenges! 🏎️🔥",
-   "channel": "Create Music",
+   "id": "1vaOnc8XbQU",
+   "title": "More Than Machine Seasons 1 and 2",
+   "channel": "FIA World Rally Championship",
    "kind": "live",
-   "date": "2026-12-11T13:07:59Z",
-   "viewers": "2",
-   "thumb": "https://i.ytimg.com/vi/2hfbyAczuFc/mqdefault.jpg?v=6b1bf587",
-   "trusted": false,
+   "date": "2026-11-25T15:56:55Z",
+   "viewers": "12",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=1205",
+   "trusted": true,
    "embed": true
   },
   {
@@ -121,7 +121,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "15",
+   "viewers": "18",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
