@@ -1,6 +1,6 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-11T00:00+00:00",
+ "updated": "2026-12-11T00:30+00:00",
  "slots": [
   {
    "type": "video",
@@ -9,8 +9,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "6",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=115a",
+   "viewers": "5",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=1160",
    "trusted": true,
    "embed": true
   },
@@ -33,7 +33,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "37",
+   "viewers": "38",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
@@ -47,8 +47,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "6",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=115a",
+   "viewers": "5",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=1160",
    "trusted": true,
    "embed": true
   },
@@ -62,6 +62,18 @@ window.DG_RACING_AUTO = {
    "viewers": null,
    "thumb": "https://i.ytimg.com/vi/pz9RlTokrzI/mqdefault.jpg",
    "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "glwDWRz7vzU",
+   "title": "#RPLivePodcast #drag #racing #chisme #dragracing",
+   "channel": "RPM Live Podcast",
+   "kind": "live",
+   "date": "2026-12-11T00:03:00Z",
+   "viewers": "25",
+   "thumb": "https://i.ytimg.com/vi/glwDWRz7vzU/mqdefault.jpg?v=5",
+   "trusted": false,
    "embed": true
   },
   {
@@ -85,8 +97,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "6",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=115a",
+   "viewers": "5",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=1160",
    "trusted": true,
    "embed": true
   },
@@ -100,6 +112,18 @@ window.DG_RACING_AUTO = {
    "viewers": null,
    "thumb": "https://i.ytimg.com/vi/pz9RlTokrzI/mqdefault.jpg",
    "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "glwDWRz7vzU",
+   "title": "#RPLivePodcast #drag #racing #chisme #dragracing",
+   "channel": "RPM Live Podcast",
+   "kind": "live",
+   "date": "2026-12-11T00:03:00Z",
+   "viewers": "25",
+   "thumb": "https://i.ytimg.com/vi/glwDWRz7vzU/mqdefault.jpg?v=5",
+   "trusted": false,
    "embed": true
   },
   {
@@ -121,7 +145,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "37",
+   "viewers": "38",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
@@ -543,18 +567,6 @@ window.DG_RACING_AUTO = {
    "date": "2026-12-07T20:00:21Z",
    "viewers": null,
    "thumb": "https://i.ytimg.com/vi/VdViTbQ2XY8/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "6tk_INs7M3M",
-   "title": "Which Off-Roader is the Best Do-It-All Truck?",
-   "channel": "MotorTrend Channel",
-   "kind": "recent",
-   "date": "2026-12-07T20:00:07Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/6tk_INs7M3M/mqdefault.jpg",
    "trusted": true,
    "embed": true
   }
