@@ -1,6 +1,6 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-11T14:00+00:00",
+ "updated": "2026-12-11T14:30+00:00",
  "slots": [
   {
    "type": "video",
@@ -9,8 +9,20 @@ window.DG_RACING_AUTO = {
    "channel": "NHRA",
    "kind": "live",
    "date": "2026-12-11T13:51:57Z",
-   "viewers": "73",
-   "thumb": "https://i.ytimg.com/vi/anWSe-4CJP8/mqdefault.jpg?v=6b1bfff7",
+   "viewers": "159",
+   "thumb": "https://i.ytimg.com/vi/anWSe-4CJP8/mqdefault.jpg?v=6b1c03aa",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "yDuHXpcWyFg",
+   "title": "LIVE: PRI Conference - Friday",
+   "channel": "FloRacing",
+   "kind": "live",
+   "date": "2026-12-11T14:08:54Z",
+   "viewers": "35",
+   "thumb": "https://i.ytimg.com/vi/yDuHXpcWyFg/mqdefault.jpg?v=6b1c0431",
    "trusted": true,
    "embed": true
   },
@@ -21,20 +33,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "12",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=1205",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "YA1ruaeoZZY",
-   "title": "LIVE NOW: FloRacing 24/7",
-   "channel": "FloRacing",
-   "kind": "loop",
-   "date": "2025-10-14T14:49:37Z",
-   "viewers": "18",
-   "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
+   "viewers": "9",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=120b",
    "trusted": true,
    "embed": true
   }
@@ -47,8 +47,20 @@ window.DG_RACING_AUTO = {
    "channel": "NHRA",
    "kind": "live",
    "date": "2026-12-11T13:51:57Z",
-   "viewers": "73",
-   "thumb": "https://i.ytimg.com/vi/anWSe-4CJP8/mqdefault.jpg?v=6b1bfff7",
+   "viewers": "159",
+   "thumb": "https://i.ytimg.com/vi/anWSe-4CJP8/mqdefault.jpg?v=6b1c03aa",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "yDuHXpcWyFg",
+   "title": "LIVE: PRI Conference - Friday",
+   "channel": "FloRacing",
+   "kind": "live",
+   "date": "2026-12-11T14:08:54Z",
+   "viewers": "35",
+   "thumb": "https://i.ytimg.com/vi/yDuHXpcWyFg/mqdefault.jpg?v=6b1c0431",
    "trusted": true,
    "embed": true
   },
@@ -59,8 +71,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "12",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=1205",
+   "viewers": "9",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=120b",
    "trusted": true,
    "embed": true
   },
@@ -85,8 +97,20 @@ window.DG_RACING_AUTO = {
    "channel": "NHRA",
    "kind": "live",
    "date": "2026-12-11T13:51:57Z",
-   "viewers": "73",
-   "thumb": "https://i.ytimg.com/vi/anWSe-4CJP8/mqdefault.jpg?v=6b1bfff7",
+   "viewers": "159",
+   "thumb": "https://i.ytimg.com/vi/anWSe-4CJP8/mqdefault.jpg?v=6b1c03aa",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "yDuHXpcWyFg",
+   "title": "LIVE: PRI Conference - Friday",
+   "channel": "FloRacing",
+   "kind": "live",
+   "date": "2026-12-11T14:08:54Z",
+   "viewers": "35",
+   "thumb": "https://i.ytimg.com/vi/yDuHXpcWyFg/mqdefault.jpg?v=6b1c0431",
    "trusted": true,
    "embed": true
   },
@@ -97,8 +121,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "12",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=1205",
+   "viewers": "9",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=120b",
    "trusted": true,
    "embed": true
   },
@@ -121,7 +145,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "18",
+   "viewers": "15",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
@@ -543,18 +567,6 @@ window.DG_RACING_AUTO = {
    "date": "2026-12-08T15:00:03Z",
    "viewers": null,
    "thumb": "https://i.ytimg.com/vi/3013C2D_HP0/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "eyPpMszhyS4",
-   "title": "The Run Home: Grand Final carnage, 2026 Supercars season review | Episode 17",
-   "channel": "Supercars",
-   "kind": "recent",
-   "date": "2026-12-08T12:02:32Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/eyPpMszhyS4/mqdefault.jpg",
    "trusted": true,
    "embed": true
   }
