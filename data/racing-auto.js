@@ -1,7 +1,19 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-12T13:30+00:00",
+ "updated": "2026-12-12T14:00+00:00",
  "slots": [
+  {
+   "type": "video",
+   "id": "21Q8poWnlYg",
+   "title": "PRI - DAY 3",
+   "channel": "NHRA",
+   "kind": "live",
+   "date": "2026-12-12T13:39:24Z",
+   "viewers": "63",
+   "thumb": "https://i.ytimg.com/vi/21Q8poWnlYg/mqdefault.jpg?v=6b1d4eb5",
+   "trusted": true,
+   "embed": true
+  },
   {
    "type": "video",
    "id": "1vaOnc8XbQU",
@@ -9,8 +21,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "13",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=1320",
+   "viewers": "8",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=1326",
    "trusted": true,
    "embed": true
   },
@@ -25,18 +37,6 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/cFu8A0kY_V8/mqdefault.jpg",
    "trusted": true,
    "embed": true
-  },
-  {
-   "type": "video",
-   "id": "YA1ruaeoZZY",
-   "title": "LIVE NOW: FloRacing 24/7",
-   "channel": "FloRacing",
-   "kind": "loop",
-   "date": "2025-10-14T14:49:37Z",
-   "viewers": "15",
-   "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
-   "trusted": true,
-   "embed": true
   }
  ],
  "live": [
@@ -47,10 +47,22 @@ window.DG_RACING_AUTO = {
    "channel": "FORMULA 1",
    "kind": "live",
    "date": "2026-12-12T11:59:41Z",
-   "viewers": "55980",
+   "viewers": "76961",
    "thumb": "https://i.ytimg.com/vi/8nMB5cFFooU/mqdefault.jpg?v=6b1be82a",
    "trusted": true,
    "embed": false
+  },
+  {
+   "type": "video",
+   "id": "21Q8poWnlYg",
+   "title": "PRI - DAY 3",
+   "channel": "NHRA",
+   "kind": "live",
+   "date": "2026-12-12T13:39:24Z",
+   "viewers": "63",
+   "thumb": "https://i.ytimg.com/vi/21Q8poWnlYg/mqdefault.jpg?v=6b1d4eb5",
+   "trusted": true,
+   "embed": true
   },
   {
    "type": "video",
@@ -59,8 +71,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "13",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=1320",
+   "viewers": "8",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=1326",
    "trusted": true,
    "embed": true
   },
@@ -85,10 +97,22 @@ window.DG_RACING_AUTO = {
    "channel": "FORMULA 1",
    "kind": "live",
    "date": "2026-12-12T11:59:41Z",
-   "viewers": "55980",
+   "viewers": "76961",
    "thumb": "https://i.ytimg.com/vi/8nMB5cFFooU/mqdefault.jpg?v=6b1be82a",
    "trusted": true,
    "embed": false
+  },
+  {
+   "type": "video",
+   "id": "21Q8poWnlYg",
+   "title": "PRI - DAY 3",
+   "channel": "NHRA",
+   "kind": "live",
+   "date": "2026-12-12T13:39:24Z",
+   "viewers": "63",
+   "thumb": "https://i.ytimg.com/vi/21Q8poWnlYg/mqdefault.jpg?v=6b1d4eb5",
+   "trusted": true,
+   "embed": true
   },
   {
    "type": "video",
@@ -97,8 +121,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "13",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=1320",
+   "viewers": "8",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=1326",
    "trusted": true,
    "embed": true
   },
@@ -145,7 +169,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "15",
+   "viewers": "20",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
@@ -545,18 +569,6 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/BDlExtUeZ70/mqdefault.jpg",
    "trusted": true,
    "embed": true
-  },
-  {
-   "type": "video",
-   "id": "gpgHGEl2lOA",
-   "title": "Liam Lawson: Thriving Under Pressure | F1 Beyond The Grid Podcast",
-   "channel": "FORMULA 1",
-   "kind": "recent",
-   "date": "2026-12-09T13:30:29Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/gpgHGEl2lOA/mqdefault.jpg",
-   "trusted": true,
-   "embed": false
   }
  ],
  "reel": [
