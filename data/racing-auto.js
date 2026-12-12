@@ -1,6 +1,6 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-12T18:00+00:00",
+ "updated": "2026-12-12T18:30+00:00",
  "slots": [
   {
    "type": "video",
@@ -9,7 +9,7 @@ window.DG_RACING_AUTO = {
    "channel": "NHRA",
    "kind": "live",
    "date": "2026-12-12T13:39:24Z",
-   "viewers": "216",
+   "viewers": "234",
    "thumb": "https://i.ytimg.com/vi/21Q8poWnlYg/mqdefault.jpg?v=6b1d4eb5",
    "trusted": true,
    "embed": true
@@ -21,20 +21,20 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "5",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=1355",
+   "viewers": "8",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=135b",
    "trusted": true,
    "embed": true
   },
   {
    "type": "video",
-   "id": "cFu8A0kY_V8",
-   "title": "WRC More Than Machine S3 E2: Mind Games | Rally Sweden & Safari Rally Kenya",
-   "channel": "FIA World Rally Championship",
-   "kind": "upcoming",
-   "date": "2026-12-13T10:00:00Z",
+   "id": "xAzFK23h7w8",
+   "title": "Texas NHRA FallNationals Full Broadcast",
+   "channel": "NHRA",
+   "kind": "live",
+   "date": "2026-12-12T18:00:09Z",
    "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/cFu8A0kY_V8/mqdefault.jpg",
+   "thumb": "https://i.ytimg.com/vi/xAzFK23h7w8/mqdefault.jpg",
    "trusted": true,
    "embed": true
   }
@@ -47,7 +47,7 @@ window.DG_RACING_AUTO = {
    "channel": "NHRA",
    "kind": "live",
    "date": "2026-12-12T13:39:24Z",
-   "viewers": "216",
+   "viewers": "234",
    "thumb": "https://i.ytimg.com/vi/21Q8poWnlYg/mqdefault.jpg?v=6b1d4eb5",
    "trusted": true,
    "embed": true
@@ -59,21 +59,21 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "5",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=1355",
+   "viewers": "8",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=135b",
    "trusted": true,
    "embed": true
   },
   {
    "type": "video",
-   "id": "TqoLbHP1u40",
-   "title": "ВЕЧЕРНИЙ СТРИМ Drag Racing: Уличные гонки КАТАЕМ ТУРНИРЫ",
-   "channel": "RazenYG",
+   "id": "xAzFK23h7w8",
+   "title": "Texas NHRA FallNationals Full Broadcast",
+   "channel": "NHRA",
    "kind": "live",
-   "date": "2026-12-12T15:57:23Z",
-   "viewers": "5",
-   "thumb": "https://i.ytimg.com/vi/TqoLbHP1u40/mqdefault.jpg?v=6b1d5ba2",
-   "trusted": false,
+   "date": "2026-12-12T18:00:09Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/xAzFK23h7w8/mqdefault.jpg",
+   "trusted": true,
    "embed": true
   },
   {
@@ -97,7 +97,7 @@ window.DG_RACING_AUTO = {
    "channel": "NHRA",
    "kind": "live",
    "date": "2026-12-12T13:39:24Z",
-   "viewers": "216",
+   "viewers": "234",
    "thumb": "https://i.ytimg.com/vi/21Q8poWnlYg/mqdefault.jpg?v=6b1d4eb5",
    "trusted": true,
    "embed": true
@@ -109,21 +109,21 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "5",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=1355",
+   "viewers": "8",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=135b",
    "trusted": true,
    "embed": true
   },
   {
    "type": "video",
-   "id": "TqoLbHP1u40",
-   "title": "ВЕЧЕРНИЙ СТРИМ Drag Racing: Уличные гонки КАТАЕМ ТУРНИРЫ",
-   "channel": "RazenYG",
+   "id": "xAzFK23h7w8",
+   "title": "Texas NHRA FallNationals Full Broadcast",
+   "channel": "NHRA",
    "kind": "live",
-   "date": "2026-12-12T15:57:23Z",
-   "viewers": "5",
-   "thumb": "https://i.ytimg.com/vi/TqoLbHP1u40/mqdefault.jpg?v=6b1d5ba2",
-   "trusted": false,
+   "date": "2026-12-12T18:00:09Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/xAzFK23h7w8/mqdefault.jpg",
+   "trusted": true,
    "embed": true
   },
   {
@@ -157,7 +157,7 @@ window.DG_RACING_AUTO = {
    "channel": "NTT INDYCAR SERIES",
    "kind": "loop",
    "date": "2026-12-12T16:45:17Z",
-   "viewers": "157",
+   "viewers": "150",
    "thumb": "https://i.ytimg.com/vi/3_xoBp3wM5Y/mqdefault.jpg?v=6b1d75e2",
    "trusted": true,
    "embed": true
@@ -169,7 +169,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "41",
+   "viewers": "43",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
