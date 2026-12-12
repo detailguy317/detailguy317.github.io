@@ -9,7 +9,7 @@ window.DG_DASH = {
    "v": 83.04,
    "chg": -5.82
   },
-  "crude_at": "2026-12-12T14:01Z",
+  "crude_at": "2026-12-12T15:01Z",
   "gas": {
    "v": 3.464,
    "prev": 3.505,
@@ -22,12 +22,12 @@ window.DG_DASH = {
   }
  },
  "newsletter": {
-  "url": "https://themarketmechanics.beehiiv.com/p/nj-tells-russian-diesel-fuhgeddaboudit-charger-back-in-cup-and-stocks-to-pull-all-nighters",
-  "title": "NJ tells Russian diesel \"fuhgeddaboudit,\"  Charger back in Cup, and Stocks to pull All Nighters!",
-  "image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/95d56ce7-d336-4af7-a15b-70343b9940ae/Winter_Market_Mechanics_Cover.webp?t=1796449963",
-  "desc": "Vol. 1 · No. 39 · Saturday, December 5, 2026",
-  "date": "2026-12-05",
-  "issue": 39
+  "url": "https://themarketmechanics.beehiiv.com/p/dc-almost-stalls-fed-raises-brampton-deal-hits-the-brakes",
+  "title": "DC Almost Stalls...Fed Raises...Brampton Deal Hits the Brakes",
+  "image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/ef7e9956-6438-4ef9-b3e2-9168edc0a428/Snowy_Market_Mechanics__Racing_to_2026.png?t=1797050136",
+  "desc": "Vol. 1 · No. 40 · Saturday, December 12, 2026",
+  "date": "2026-12-12",
+  "issue": 40
  },
- "updated": "2026-12-12T14:01+00:00"
+ "updated": "2026-12-12T15:01+00:00"
 };
