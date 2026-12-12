@@ -7,10 +7,18 @@ The Sunday **Garage Report** (emailed to you) always shows the next unchecked it
 
 ---
 
-## 🆕 DEC 7 - Racing HQ upgrade + robot fixes (about 10 min)
-- [ ] Unzip **DG317-dec7-racing-hq.zip** → repo page → **Add file → Upload files** → drag in `index.html`, `racing-hq.js`, `OWNER_TODO.md`, the 6 icon files (`favicon.ico`, `favicon-32.png`, `favicon-192.png`, `favicon-512.png`, `apple-touch-icon.png`, `site.webmanifest`), the `data` folder and the `scripts` folder → **Commit changes**. (No `.github` files this time - nothing to make by hand.)
-- [ ] **Actions → update-series → Run workflow** → green ✅. This teaches the schedule robot how many races each season has, which turns on the 🏆 CHAMPION and 🏁 "to go" labels.
-- [ ] **Actions → update-feeds → Run workflow** → green ✅. If the F1 line in its log says `skip F1 (Jolpica ...)`, the free F1 data service is still down - nothing to fix on our end, Racing HQ uses Wikipedia's F1 table until it's back.
+## 🆕 DEC 12 - Jr Mechanics coloring pages (about 5 min)
+- [ ] Unzip **DG317-dec12-coloring.zip** → repo page → **Add file → Upload files** → drag in `index.html`, `sitemap.xml`, `OWNER_TODO.md` and the `coloring` folder (all together) → **Commit changes**.
+- [ ] Delete the old stencil (uploads can't delete): repo → `guides` folder → `DG317-Kids-Coloring-Race-Car.pdf` → **•••** (top right) → **Delete file** → **Commit changes**.
+- [ ] Hard-refresh the site → **Jr Mechanics** → scroll to **🖍️ Coloring pages**: 8 pictures, each opens a letter-size page ready to print, plus **📚 the whole book** (all 8). The free guides list now shows "Kids Coloring Book - 8 pages" instead of the old race car page.
+- New pages later: send Claude the pictures (black-and-white line art, your own or AI-made - no cartoon characters, brands or team logos) and they get added the same way.
+
+---
+
+## ✅ DEC 7 - Racing HQ upgrade + robot fixes (about 10 min)
+- [x] Unzip **DG317-dec7-racing-hq.zip** → repo page → **Add file → Upload files** → drag in `index.html`, `racing-hq.js`, `OWNER_TODO.md`, the 6 icon files (`favicon.ico`, `favicon-32.png`, `favicon-192.png`, `favicon-512.png`, `apple-touch-icon.png`, `site.webmanifest`), the `data` folder and the `scripts` folder → **Commit changes**. (No `.github` files this time - nothing to make by hand.)
+- [x] **Actions → update-series → Run workflow** → green ✅. This teaches the schedule robot how many races each season has, which turns on the 🏆 CHAMPION and 🏁 "to go" labels.
+- [x] **Actions → update-feeds → Run workflow** → green ✅. If the F1 line in its log says `skip F1 (Jolpica ...)`, the free F1 data service is still down - nothing to fix on our end, Racing HQ uses Wikipedia's F1 table until it's back.
 - [ ] Hard-refresh detailguy317.com (Ctrl+Shift+R / pull down on phone) → **Racing HQ** and check:
   - The series row has an orange **›** arrow on the right (+ "more ›"). Tap it → slides over, a **‹** shows up on the left. Mouse wheel over the row slides it too.
   - The series buttons and the **All series** table are in the same family order. Table: no "Since" column. Series are grouped - 🏁 NASCAR (Cup → O'Reilly → Trucks → ARCA → Mexico → Canada → Euro), IndyCar, Formula, Sports cars, Touring cars, Drag, Dirt, Motorcycles, Rally, Drifting, Big rigs, Club & karting.

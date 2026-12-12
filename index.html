@@ -549,6 +549,13 @@ footer{margin-top:.5em;font-size:.72em;color:#aaa;text-align:right}
 .rcTimLinks a{color:#ff7f2a;font-size:12.5px;font-weight:600;text-decoration:none}
 #racingModal .rcSide .hq-open{width:100%!important}
 @media (max-width:900px){.rcCards{grid-template-columns:1fr}.rcSmalls{grid-template-columns:1fr}#racingModal .rcPop{position:static;transform:none;display:block;margin:0 auto 8px}#racingModal .rcPop:hover{transform:none}}
+.colorGrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px}
+.colorCard{display:flex!important;flex-direction:column!important;align-items:center;gap:6px;background:#141414!important;color:#ffe6cc!important;border:2px solid #ff6600!important;border-radius:10px!important;padding:6px 6px 8px!important;margin:0!important;width:auto!important;height:auto!important;cursor:pointer;font:600 13px Poppins,sans-serif!important;line-height:1.2!important;white-space:normal!important;text-align:center;box-shadow:none}
+.colorCard span{display:block;text-align:center;width:100%}
+.colorCard img{width:100%;aspect-ratio:3/2;object-fit:contain;background:#fff;border-radius:6px}
+.colorCard b{display:inline-block;background:#ff6600;color:#000;border-radius:12px;padding:2px 12px;font-size:12px}
+.colorCard:hover{transform:translateY(-3px);box-shadow:0 0 14px rgba(255,102,0,.7)}
+@media(max-width:600px){.colorGrid{grid-template-columns:repeat(2,1fr)}}
 </style>
 <!-- DG317 app mode: opened straight to a page (#stocks, #racing...)? don't flash the homepage first -->
 <script>(function(){var h=(location.hash||'').slice(1).toLowerCase(),q=location.search;if(/^(dashboard|racing|carstuff|stocks)$/.test(h)||/autoOpenStocks=true|[?&]rc=1/.test(q))document.documentElement.classList.add('appBoot');})();</script>
@@ -1336,8 +1343,10 @@ function closeAllPopups(){ closeStockChartPopup(); [1,2,3].forEach(closeLeftPopu
     <div class="disclaimer">These open YouTube. Grown-ups: YouTube Kids is the safest way to let little ones browse on their own.</div>
     <h3>🧠 Car Quiz - how many can you get?</h3>
     <div id="kidsQuiz" class="quiz"></div>
-    <h3>🖍️ Coloring page</h3>
-    <button onclick="openLink('guides/DG317-Kids-Coloring-Race-Car.pdf')">🖨️ Print the DG317 race car coloring page (free)</button>
+    <h3>🖍️ Coloring pages - free to print</h3>
+    <div class="small-note" style="margin:0 0 8px">Tap a picture to open it, then print it (letter size). Want them all? Grab the whole book.</div>
+    <div class="colorGrid"><button class="colorCard" onclick="openLink('coloring/holiday-cruiser.pdf')" title="Print Holiday Cruiser"><img src="coloring/holiday-cruiser.jpg" alt="Holiday Cruiser coloring page" loading="lazy"><span>Holiday Cruiser</span><b>🖨️ Print</b></button><button class="colorCard" onclick="openLink('coloring/winter-race-day.pdf')" title="Print DG's Winter Race Day"><img src="coloring/winter-race-day.jpg" alt="DG's Winter Race Day coloring page" loading="lazy"><span>DG's Winter Race Day</span><b>🖨️ Print</b></button><button class="colorCard" onclick="openLink('coloring/off-road-4x4.pdf')" title="Print Off-Road 4x4"><img src="coloring/off-road-4x4.jpg" alt="Off-Road 4x4 coloring page" loading="lazy"><span>Off-Road 4x4</span><b>🖨️ Print</b></button><button class="colorCard" onclick="openLink('coloring/winged-race-car.pdf')" title="Print Winged Race Car"><img src="coloring/winged-race-car.jpg" alt="Winged Race Car coloring page" loading="lazy"><span>Winged Race Car</span><b>🖨️ Print</b></button><button class="colorCard" onclick="openLink('coloring/checkered-flag-17.pdf')" title="Print Checkered Flag #17"><img src="coloring/checkered-flag-17.jpg" alt="Checkered Flag #17 coloring page" loading="lazy"><span>Checkered Flag #17</span><b>🖨️ Print</b></button><button class="colorCard" onclick="openLink('coloring/forest-road-racer.pdf')" title="Print Racing Through the Forest"><img src="coloring/forest-road-racer.jpg" alt="Racing Through the Forest coloring page" loading="lazy"><span>Racing Through the Forest</span><b>🖨️ Print</b></button><button class="colorCard" onclick="openLink('coloring/endurance-racer.pdf')" title="Print Endurance Racer"><img src="coloring/endurance-racer.jpg" alt="Endurance Racer coloring page" loading="lazy"><span>Endurance Racer</span><b>🖨️ Print</b></button><button class="colorCard" onclick="openLink('coloring/detailguy317s-garage.pdf')" title="Print DetailGuy317's Garage"><img src="coloring/detailguy317s-garage.jpg" alt="DetailGuy317's Garage coloring page" loading="lazy"><span>DetailGuy317's Garage</span><b>🖨️ Print</b></button></div>
+    <button onclick="openLink('coloring/DG317-Coloring-Book.pdf')" style="margin-top:10px">📚 Print the whole DG317 Coloring Book (all 8 pages, free)</button>
   </div>
 </div>
 
@@ -2380,7 +2389,7 @@ const DG_GUIDES=[
  ["❄️","Winter Car Emergency Kit","Checklist for the trunk + pre-winter checks","guides/DG317-Winter-Car-Emergency-Kit.pdf"],
  ["🗓️","Maintenance Schedule Cheat Sheet","Oil, tires, alignment, fluids, fuel system cleaning","guides/DG317-Maintenance-Schedule.pdf"],
  ["⚙️","Transmission Care + Warning Signs","Catch it before it costs $4,000+","guides/DG317-Transmission-Care-Guide.pdf"],
- ["🖍️","Kids Race Car Coloring Page","Free to print","guides/DG317-Kids-Coloring-Race-Car.pdf"]];
+ ["🖍️","Kids Coloring Book - 8 pages","Race cars, a 4x4, the DG317 garage + holiday pages","coloring/DG317-Coloring-Book.pdf"]];
 function premiumHTML(){
   if(DG_CONFIG.freeMode) return DG_CONFIG.premium.filter(g=>g.file).map(g=>`<button class="guide" onclick="openLink('${esc(g.file)}')"><span style="font-size:1.5em">${g.icon}</span><span>${esc(g.name)} - <b style="background:#111;color:#4ade80;border-radius:4px;padding:0 5px">FREE right now</b> <small>${esc(g.desc)} · PDF</small></span></button>`).join('');
   const codeNote='<div class="small-note" style="margin:4px 0 8px">Pay what you want - the price shown is the minimum. 🎟️ Got a DG317 code? Enter it at checkout. Garage Members get them all included.</div>';
