@@ -1,6 +1,6 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-12T19:45+00:00",
+ "updated": "2026-12-12T20:00+00:00",
  "slots": [
   {
    "type": "video",
@@ -9,7 +9,7 @@ window.DG_RACING_AUTO = {
    "channel": "NHRA",
    "kind": "live",
    "date": "2026-12-12T13:39:24Z",
-   "viewers": "197",
+   "viewers": "209",
    "thumb": "https://i.ytimg.com/vi/21Q8poWnlYg/mqdefault.jpg?v=6b1d4eb5",
    "trusted": true,
    "embed": true
@@ -21,8 +21,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "8",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=136b",
+   "viewers": "15",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=136e",
    "trusted": true,
    "embed": true
   },
@@ -47,7 +47,7 @@ window.DG_RACING_AUTO = {
    "channel": "NHRA",
    "kind": "live",
    "date": "2026-12-12T13:39:24Z",
-   "viewers": "197",
+   "viewers": "209",
    "thumb": "https://i.ytimg.com/vi/21Q8poWnlYg/mqdefault.jpg?v=6b1d4eb5",
    "trusted": true,
    "embed": true
@@ -59,8 +59,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "8",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=136b",
+   "viewers": "15",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=136e",
    "trusted": true,
    "embed": true
   },
@@ -74,6 +74,18 @@ window.DG_RACING_AUTO = {
    "viewers": null,
    "thumb": "https://i.ytimg.com/vi/xAzFK23h7w8/mqdefault.jpg",
    "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "To5uOH2CDBU",
+   "title": "Racers Elite 2nd Annual Frostbite 500 Heat #2 - Fixed NASCAR Next Gen Cars at Talladega 12/12/2026",
+   "channel": "Racers Elite Network",
+   "kind": "live",
+   "date": "2026-12-12T19:45:49Z",
+   "viewers": "29",
+   "thumb": "https://i.ytimg.com/vi/To5uOH2CDBU/mqdefault.jpg?v=6b1071fb",
+   "trusted": false,
    "embed": true
   },
   {
@@ -97,7 +109,7 @@ window.DG_RACING_AUTO = {
    "channel": "NHRA",
    "kind": "live",
    "date": "2026-12-12T13:39:24Z",
-   "viewers": "197",
+   "viewers": "209",
    "thumb": "https://i.ytimg.com/vi/21Q8poWnlYg/mqdefault.jpg?v=6b1d4eb5",
    "trusted": true,
    "embed": true
@@ -109,8 +121,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "8",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=136b",
+   "viewers": "15",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=136e",
    "trusted": true,
    "embed": true
   },
@@ -124,6 +136,18 @@ window.DG_RACING_AUTO = {
    "viewers": null,
    "thumb": "https://i.ytimg.com/vi/xAzFK23h7w8/mqdefault.jpg",
    "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "To5uOH2CDBU",
+   "title": "Racers Elite 2nd Annual Frostbite 500 Heat #2 - Fixed NASCAR Next Gen Cars at Talladega 12/12/2026",
+   "channel": "Racers Elite Network",
+   "kind": "live",
+   "date": "2026-12-12T19:45:49Z",
+   "viewers": "29",
+   "thumb": "https://i.ytimg.com/vi/To5uOH2CDBU/mqdefault.jpg?v=6b1071fb",
+   "trusted": false,
    "embed": true
   },
   {
@@ -157,7 +181,7 @@ window.DG_RACING_AUTO = {
    "channel": "NTT INDYCAR SERIES",
    "kind": "loop",
    "date": "2026-12-12T16:45:17Z",
-   "viewers": "185",
+   "viewers": "157",
    "thumb": "https://i.ytimg.com/vi/3_xoBp3wM5Y/mqdefault.jpg?v=6b1d75e2",
    "trusted": true,
    "embed": true
@@ -169,7 +193,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "51",
+   "viewers": "55",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
@@ -557,18 +581,6 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/9IZhWJIVIOo/mqdefault.jpg",
    "trusted": true,
    "embed": false
-  },
-  {
-   "type": "video",
-   "id": "BDlExtUeZ70",
-   "title": "Title rivals going wheel-to-wheel! Preining vs. Engel 👑 #DTM #racing #shorts",
-   "channel": "DTM",
-   "kind": "recent",
-   "date": "2026-12-09T15:00:29Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/BDlExtUeZ70/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
   }
  ],
  "reel": [
