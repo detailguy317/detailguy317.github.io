@@ -1,19 +1,7 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-12T03:30+00:00",
+ "updated": "2026-12-12T04:00+00:00",
  "slots": [
-  {
-   "type": "video",
-   "id": "lsm7vlkRO74",
-   "title": "LIVE: 2026 USAC Night of Champions",
-   "channel": "FloRacing",
-   "kind": "live",
-   "date": "2026-12-12T00:50:14Z",
-   "viewers": "17",
-   "thumb": "https://i.ytimg.com/vi/lsm7vlkRO74/mqdefault.jpg?v=6b187ef6",
-   "trusted": true,
-   "embed": true
-  },
   {
    "type": "video",
    "id": "1vaOnc8XbQU",
@@ -21,8 +9,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "15",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=12a7",
+   "viewers": "14",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=12ad",
    "trusted": true,
    "embed": true
   },
@@ -37,21 +25,21 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/cFu8A0kY_V8/mqdefault.jpg",
    "trusted": true,
    "embed": true
+  },
+  {
+   "type": "video",
+   "id": "ejrpxHl-64s",
+   "title": "🚨 Nonstop INDYCAR Racing! | Classic Full Race Marathon",
+   "channel": "NTT INDYCAR SERIES",
+   "kind": "loop",
+   "date": "2026-12-11T17:00:17Z",
+   "viewers": "157",
+   "thumb": "https://i.ytimg.com/vi/ejrpxHl-64s/mqdefault.jpg?v=6b1c1d43",
+   "trusted": true,
+   "embed": true
   }
  ],
  "live": [
-  {
-   "type": "video",
-   "id": "lsm7vlkRO74",
-   "title": "LIVE: 2026 USAC Night of Champions",
-   "channel": "FloRacing",
-   "kind": "live",
-   "date": "2026-12-12T00:50:14Z",
-   "viewers": "17",
-   "thumb": "https://i.ytimg.com/vi/lsm7vlkRO74/mqdefault.jpg?v=6b187ef6",
-   "trusted": true,
-   "embed": true
-  },
   {
    "type": "video",
    "id": "1vaOnc8XbQU",
@@ -59,8 +47,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "15",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=12a7",
+   "viewers": "14",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=12ad",
    "trusted": true,
    "embed": true
   },
@@ -71,20 +59,8 @@ window.DG_RACING_AUTO = {
    "channel": "Sydney Dragway Official",
    "kind": "live",
    "date": "2026-12-12T01:45:26Z",
-   "viewers": "321",
+   "viewers": "284",
    "thumb": "https://i.ytimg.com/vi/tjUdkbHbgbE/mqdefault.jpg?v=6b1a9cf9",
-   "trusted": false,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "oAizRfMsJao",
-   "title": "PRO STOCK DRAG RACING 🏁 7 SISTERS  🏁 giggles 💜 #SecondLife",
-   "channel": "Layla Anis",
-   "kind": "live",
-   "date": "2026-12-12T02:31:42Z",
-   "viewers": "2",
-   "thumb": "https://i.ytimg.com/vi/oAizRfMsJao/mqdefault.jpg?v=6b1cb203",
    "trusted": false,
    "embed": true
   },
@@ -104,25 +80,13 @@ window.DG_RACING_AUTO = {
  "found": [
   {
    "type": "video",
-   "id": "lsm7vlkRO74",
-   "title": "LIVE: 2026 USAC Night of Champions",
-   "channel": "FloRacing",
-   "kind": "live",
-   "date": "2026-12-12T00:50:14Z",
-   "viewers": "17",
-   "thumb": "https://i.ytimg.com/vi/lsm7vlkRO74/mqdefault.jpg?v=6b187ef6",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
    "id": "1vaOnc8XbQU",
    "title": "More Than Machine Seasons 1 and 2",
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "15",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=12a7",
+   "viewers": "14",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=12ad",
    "trusted": true,
    "embed": true
   },
@@ -133,20 +97,8 @@ window.DG_RACING_AUTO = {
    "channel": "Sydney Dragway Official",
    "kind": "live",
    "date": "2026-12-12T01:45:26Z",
-   "viewers": "321",
+   "viewers": "284",
    "thumb": "https://i.ytimg.com/vi/tjUdkbHbgbE/mqdefault.jpg?v=6b1a9cf9",
-   "trusted": false,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "oAizRfMsJao",
-   "title": "PRO STOCK DRAG RACING 🏁 7 SISTERS  🏁 giggles 💜 #SecondLife",
-   "channel": "Layla Anis",
-   "kind": "live",
-   "date": "2026-12-12T02:31:42Z",
-   "viewers": "2",
-   "thumb": "https://i.ytimg.com/vi/oAizRfMsJao/mqdefault.jpg?v=6b1cb203",
    "trusted": false,
    "embed": true
   },
@@ -205,7 +157,7 @@ window.DG_RACING_AUTO = {
    "channel": "NTT INDYCAR SERIES",
    "kind": "loop",
    "date": "2026-12-11T17:00:17Z",
-   "viewers": "193",
+   "viewers": "157",
    "thumb": "https://i.ytimg.com/vi/ejrpxHl-64s/mqdefault.jpg?v=6b1c1d43",
    "trusted": true,
    "embed": true
@@ -217,7 +169,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "35",
+   "viewers": "52",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
@@ -581,6 +533,30 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/gpgHGEl2lOA/mqdefault.jpg",
    "trusted": true,
    "embed": false
+  },
+  {
+   "type": "video",
+   "id": "p_Tdufqjp2k",
+   "title": "Five Trucks. One Trophy. Which Earned MotorTrend’s 2027 Truck of the Year?",
+   "channel": "MotorTrend Channel",
+   "kind": "recent",
+   "date": "2026-12-09T13:00:39Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/p_Tdufqjp2k/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "E95XmFcgL6c",
+   "title": "Formula E Launches the Women's Driver Programme",
+   "channel": "Formula E",
+   "kind": "recent",
+   "date": "2026-12-09T10:23:41Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/E95XmFcgL6c/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
   }
  ],
  "reel": [
