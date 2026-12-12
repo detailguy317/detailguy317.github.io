@@ -47,9 +47,9 @@ CHECKS = [  # (label, file, max hours before it's "stale", note)
     ("Today in Car History", "data/onthisday.js", 26, "update-feeds robot"),
     ("Race schedule", "data/schedule-auto.js", 8, "update-series robot"),
     ("Racing HQ standings + news", "data/series-live.js", 8, "update-series robot"),
-    ("F1 standings", "data/series-auto.js", 8, "update-feeds robot"),
+    ("F1 standings", "data/series-auto.js", 8 if NOW.astimezone(MT).month in range(3, 13) else 48, "update-feeds robot (off-season: every 2 days is fine)"),
     ("Race videos", "data/racing-auto.js", 24 * 2, "update-videos robot - needs YOUTUBE_API_KEY secret"),
-    ("Market-cap ranks", "data/marketcaps.js", 30 if market_day else 24 * 4, "update-marketcaps robot (weekdays only)"),
+    ("Market-cap ranks", "data/marketcaps.js", (80 if NOW.astimezone(MT).weekday() == 0 else 30) if market_day else 24 * 4, "update-marketcaps robot (weekdays only)"),
 ]
 health, problems = [], []
 for label, f, mx, note in CHECKS:
@@ -120,10 +120,14 @@ except FileNotFoundError:
 dead = []
 try:
     lr = json.load(open(os.path.join(ROOT, "link-report.json")))
-    for b in lr.get("bad", [])[:15]:
-        dead.append(f"- `{b['code'] or 'no answer'}` {b['url']}  _(in {b['file']})_")
-    if len(lr.get("bad", [])) > 15: dead.append(f"- ...and {len(lr['bad']) - 15} more")
-    link_line = f"Checked {lr.get('checked', 0)} links: " + ("all good ✅" if not dead else f"**{len(lr['bad'])} look dead** - send this list to Claude to fix:")
+    for b in lr.get("bad", [])[:40]:
+        dead.append(f"- `{b['code']}` {b['url']}  _(in {b['file']})_")
+    if len(lr.get("bad", [])) > 40: dead.append(f"- ...and {len(lr['bad']) - 40} more")
+    uns = lr.get("unsure", [])
+    if uns:
+        dead.append(f"- 🤷 {len(uns)} more didn't answer the robot (usually big sites that block robots - they normally work in a browser): " +
+                    ", ".join(u["url"].split("/")[2] for u in uns[:25]) + (" ..." if len(uns) > 25 else ""))
+    link_line = f"Checked {lr.get('checked', 0)} links: " + ("all good ✅" if not dead else f"**{len(lr['bad'])} look dead** (page gone) - send this list to Claude to fix:")
 except Exception:
     link_line = None
 

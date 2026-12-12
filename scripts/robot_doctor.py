@@ -19,7 +19,7 @@ CHECKS = [
     ("Headlines",                 "data/news.js",         6,  "update-feeds.yml"),
     ("Dashboard (gas, markets)",  "data/dashboard.js",    6,  "update-feeds.yml"),
     ("Today in Car History",      "data/onthisday.js",    26, "update-feeds.yml"),
-    ("F1 standings",              "data/series-auto.js",  8,  "update-feeds.yml"),
+    ("F1 standings",              "data/series-auto.js",  8 if NOW.astimezone(MT).month in range(3, 13) else 48,  "update-feeds.yml"),
     ("Racing HQ standings",       "data/series-live.js",  8,  "update-series.yml"),
     ("Race schedule",             "data/schedule-auto.js", 8, "update-series.yml"),
     ("Race videos",               "data/racing-auto.js",  24,  "update-videos.yml"),

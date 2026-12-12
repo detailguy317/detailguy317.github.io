@@ -4,6 +4,11 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
 <title>DETAILGUY317's Garage</title>
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<meta name="theme-color" content="#ff6600">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&family=Racing+Sans+One&family=UnifrakturCook:wght@700&display=swap" rel="stylesheet">
@@ -1144,7 +1149,7 @@ function closeAllPopups(){ closeStockChartPopup(); [1,2,3].forEach(closeLeftPopu
         <button class="racing-link-btn" onclick="openLink('https://fordauthority.com')">📰 Ford Authority</button>
         <button class="racing-link-btn" onclick="openLink('https://www.scca.com')">🏎️ SCCA Racing</button>
         <button class="racing-link-btn" onclick="openLink('https://www.formula1.com')">🏎️ F1</button>
-        <button class="racing-link-btn" onclick="openLink('https://www.nitrorallycross.com')">💨 Nitro Rally</button>
+        <button class="racing-link-btn" onclick="openLink('https://nitrocross.com')">💨 Nitrocross</button>
         <button class="racing-link-btn" onclick="openLink('https://www.indycar.com')">🏁 IndyCar</button>
         <button class="racing-link-btn" onclick="openLink('https://score-international.com')">🌵 SCORE Baja</button>
         <button class="racing-link-btn" onclick="openLink('https://racer.com')">📰 RACER</button>
@@ -1495,7 +1500,7 @@ const DG_ENTH=[
   ["🔧 LS1Tech (LS/LT swaps)","https://www.ls1tech.com"],["🏁 CorvetteForum","https://www.corvetteforum.com"],["🐝 Camaro6 Forum","https://www.camaro6.com"],
   ["🛻 GM-Trucks.com","https://www.gm-trucks.com"],["⚫ Pontiac – ForeverPontiac","https://foreverpontiac.com"]]},
  {g:"🔴 Dodge / Mopar / Jeep / Ram", note:"Mopar Muscle magazine closed in 2019 - these are where Mopar folks went.", l:[
-  ["🔧 Mopar (official)","https://www.mopar.com"],["😈 Dodge Direct Connection","https://www.dodge.com/direct-connection.html"],["📰 Mopar Insiders","https://moparinsiders.com"],
+  ["🔧 Mopar (official)","https://www.mopar.com"],["😈 Dodge Direct Connection","https://www.dodge.com/power-broker-direct-connection.html"],["📰 Mopar Insiders","https://moparinsiders.com"],
   ["🗞️ Mopar Connection Magazine (free)","https://moparconnectionmagazine.com"],["🅰️ For A-Bodies Only","https://www.forabodiesonly.com"],["🐱 Hellcat.org","https://www.hellcat.org"],
   ["🟢 JL Wrangler Forums","https://www.jlwranglerforums.com"],["🐏 Ram Forum","https://www.ramforum.com"]]},
  {g:"⚡ Tesla & EVs", l:[
@@ -1505,7 +1510,7 @@ const DG_ENTH=[
   ["🚙 Four Wheeler","https://www.motortrend.com/four-wheeler/"],["📺 TFL (The Fast Lane)","https://tflcar.com"],["⛽ Diesel World","https://www.dieselworldmag.com"],
   ["🏜️ Ultra4 / King of the Hammers","https://www.ultra4racing.com"],["🧭 Expedition Portal","https://expeditionportal.com"]]},
  {g:"🌏 Imports worth knowing", l:[
-  ["📸 Speedhunters","https://www.speedhunters.com"],["🇯🇵 Japanese Nostalgic Car","https://japanesenostalgiccar.com"],["🔴 Toyota GR (official)","https://www.toyota.com/gr/"],
+  ["📸 Speedhunters","https://www.speedhunters.com"],["🇯🇵 Japanese Nostalgic Car","https://japanesenostalgiccar.com"],["🔴 Toyota GR (official)","https://www.toyota.com/grfamily"],
   ["🏁 Honda-Tech","https://honda-tech.com"],["⭐ NASIOC (Subaru)","https://www.nasioc.com"],["🌀 Miata.net","https://www.miata.net"],
   ["🇩🇪 Rennlist (Porsche)","https://rennlist.com"],["🔵 Bimmerpost (BMW)","https://www.bimmerpost.com"],["🟦 VWVortex","https://www.vwvortex.com"],["🇸🇪 SwedeSpeed (Volvo)","https://www.swedespeed.com"]]},
  {g:"🏛️ Classics, restos & auctions", l:[
@@ -1673,8 +1678,8 @@ const OEM_RECALL=[
  [/^(1C|2C|3C|1J|1D|2D|3D|ZAC|ZFA)/,'Stellantis (Mopar)','https://www.mopar.com/en-us/my-vehicle/recalls.html'],
  [/^(4T|5T|JT|2T)/,'Toyota','https://www.toyota.com/recall'],
  [/^(1H|2H|5J|JH|5F)/,'Honda/Acura','https://owners.honda.com/service-maintenance/recalls'],
- [/^(1N|3N|5N1|JN)/,'Nissan','https://www.nissanusa.com/recalls-lookup'],
- [/^(KM|5NP|5NM)/,'Hyundai','https://www.hyundaiusa.com/us/en/resources/recall-information'],
+ [/^(1N|3N|5N1|JN)/,'Nissan','https://www.nissanusa.com/owners/recalls-vin.html'],
+ [/^(KM|5NP|5NM)/,'Hyundai','https://www.hyundaiusa.com/recall/'],
  [/^(KN|5XY)/,'Kia','https://owners.kia.com/us/en/recalls.html'],
  [/^(4S|JF)/,'Subaru','https://www.subaru.com/vehicle-recalls.html'],
  [/^(JM|3MZ)/,'Mazda','https://www.mazdausa.com/owners/recalls'],
@@ -2913,6 +2918,8 @@ function dV3Fit(){
 addEventListener('keydown',e=>{ if(e.key==='Escape'){ if(document.getElementById('dgBigMap').classList.contains('show')) dBigMap(false); else if(document.body.classList.contains('dashOpen')&&!document.querySelector('.stock-modal.show')) toggleDash(false); } });
 </script>
 
+<!-- Racing HQ: grouped series, CHAMPION / races-to-go labels, scroll arrows on chip rows (Dec 7) -->
+<script src="racing-hq.js"></script>
 <!-- DG317 app mode (tab bar, side menus, heatmap, pop out to a new tab) - keep this LAST -->
 <link rel="stylesheet" href="app-mode.css">
 <script src="app-mode.js"></script>

@@ -8,7 +8,7 @@ Output: data/series-live.js  (window.DG_SERIES_LIVE)
 If anything fails for a series, its last good copy is kept - the site never goes blank.
 Standard library only.
 """
-import json, os, re, sys, time, html, urllib.request, urllib.parse, datetime as dt
+import json, os, re, sys, time, html, urllib.request, urllib.error, urllib.parse, datetime as dt
 from html.parser import HTMLParser
 from email.utils import parsedate_to_datetime
 import xml.etree.ElementTree as ET
@@ -22,6 +22,7 @@ NOW = dt.datetime.now(dt.timezone.utc)
 # The robot tries each title in order and uses the first one that has a standings table.
 # No entry = event or series without a reliable season page -> news only.
 WIKI = {
+  "f1":       ["{Y} Formula One World Championship"],   # backup only - the site prefers the F1 data feed when it's fresh
   "nascar":   ["{Y} NASCAR Cup Series"],
   "nos":      ["{Y} NASCAR O'Reilly Auto Parts Series", "{Y} NASCAR Xfinity Series"],
   "trucks":   ["{Y} NASCAR Craftsman Truck Series"],
@@ -68,8 +69,19 @@ NEWSQ = {
 }
 
 def get(url, timeout=25):
-    with urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=timeout) as r:
-        return r.read()
+    # Wikipedia answers "429 too many requests" when we read ~50 pages fast - wait and try again instead of skipping the series
+    for attempt in range(4):
+        try:
+            with urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=timeout) as r:
+                return r.read()
+        except urllib.error.HTTPError as e:
+            if e.code in (429, 502, 503, 504) and attempt < 3:
+                wait = int(e.headers.get("Retry-After") or 0) or 8 * (attempt + 1)
+                print(f"   slow down ({e.code}) - waiting {wait}s"); time.sleep(min(wait, 60)); continue
+            raise
+        except (urllib.error.URLError, TimeoutError) as e:
+            if attempt < 3: time.sleep(5 * (attempt + 1)); continue
+            raise
 
 # ---------- tiny table parser that understands rowspan/colspan ----------
 class Tables(HTMLParser):
@@ -204,7 +216,7 @@ def standings(sid):
                         "src": "https://en.wikipedia.org/wiki/" + urllib.parse.quote(data["parse"]["title"].replace(" ", "_"))}
         except Exception as e:
             print(f"   wiki {title}: {e}")
-        time.sleep(0.4)
+        time.sleep(1.2)
     return None
 
 def news(sid, name):

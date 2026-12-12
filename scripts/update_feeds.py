@@ -296,13 +296,28 @@ CHAMPS = [(1950,"Giuseppe Farina","Alfa Romeo"),(1951,"Juan Manuel Fangio","Alfa
 def f1():
     """Live F1 standings from the free Jolpica (Ergast) API + the champions list above -> data/series-auto.js"""
     base = "https://api.jolpi.ca/ergast/f1/"
-    try:
-        cur = json.loads(get(base + "current/driverStandings.json"))["MRData"]["StandingsTable"]["StandingsLists"][0]
-        rows = [{"pos": int(d["position"]), "name": d["Driver"]["givenName"] + " " + d["Driver"]["familyName"],
-                 "team": (d.get("Constructors") or [{}])[0].get("name", ""), "pts": d["points"], "wins": d["wins"]}
-                for d in cur["DriverStandings"][:12]]
-    except Exception as e:
-        print(f"skip F1: {e}"); return
+    cur, rows, errs = None, None, []
+    # Jolpica sometimes errors for a day or two after a race while it loads results - try a few ways, a few times
+    for path in ("current/driverStandings.json", f"{now.year}/driverStandings.json", f"{now.year}/driverstandings/"):
+        for attempt in range(3):
+            try:
+                lists = json.loads(get(base + path, timeout=40))["MRData"]["StandingsTable"]["StandingsLists"]
+                if not lists: raise ValueError("no standings in the reply yet")
+                cur = lists[0]
+                rows = []
+                for d in cur["DriverStandings"][:12]:
+                    drv = d.get("Driver") or {}
+                    rows.append({"pos": int(d.get("position") or d.get("positionText") or len(rows) + 1),
+                                 "name": (drv.get("givenName", "") + " " + drv.get("familyName", "")).strip() or drv.get("driverId", "?"),
+                                 "team": (d.get("Constructors") or [{}])[0].get("name", ""), "pts": d.get("points", ""), "wins": d.get("wins", "0")})
+                break
+            except Exception as e:
+                errs.append(f"{path} try {attempt + 1}: {e}"); time.sleep(6 * (attempt + 1))
+        if rows: break
+    if not rows:
+        print("skip F1 (Jolpica F1 data service didn't answer - Racing HQ falls back to Wikipedia standings):")
+        for e in errs: print("   " + e)
+        return
     champs = [{"y": y, "name": n, "team": t} for y, n, t in CHAMPS]
     for y in range(CHAMPS[-1][0] + 1, now.year):          # finished seasons not in the list yet (e.g. 2026, starting Jan 2027)
         try:

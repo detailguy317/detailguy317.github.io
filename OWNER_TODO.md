@@ -7,7 +7,27 @@ The Sunday **Garage Report** (emailed to you) always shows the next unchecked it
 
 ---
 
-## 🆕 NOV 28 (LATE) - Intro, Racing phone fix, safer AI answers
+## 🆕 DEC 7 - Racing HQ upgrade + robot fixes (about 10 min)
+- [ ] Unzip **DG317-dec7-racing-hq.zip** → repo page → **Add file → Upload files** → drag in `index.html`, `racing-hq.js`, `OWNER_TODO.md`, the 6 icon files (`favicon.ico`, `favicon-32.png`, `favicon-192.png`, `favicon-512.png`, `apple-touch-icon.png`, `site.webmanifest`), the `data` folder and the `scripts` folder → **Commit changes**. (No `.github` files this time - nothing to make by hand.)
+- [ ] **Actions → update-series → Run workflow** → green ✅. This teaches the schedule robot how many races each season has, which turns on the 🏆 CHAMPION and 🏁 "to go" labels.
+- [ ] **Actions → update-feeds → Run workflow** → green ✅. If the F1 line in its log says `skip F1 (Jolpica ...)`, the free F1 data service is still down - nothing to fix on our end, Racing HQ uses Wikipedia's F1 table until it's back.
+- [ ] Hard-refresh detailguy317.com (Ctrl+Shift+R / pull down on phone) → **Racing HQ** and check:
+  - The series row has an orange **›** arrow on the right (+ "more ›"). Tap it → slides over, a **‹** shows up on the left. Mouse wheel over the row slides it too.
+  - The series buttons and the **All series** table are in the same family order. Table: no "Since" column. Series are grouped - 🏁 NASCAR (Cup → O'Reilly → Trucks → ARCA → Mexico → Canada → Euro), IndyCar, Formula, Sports cars, Touring cars, Drag, Dirt, Motorcycles, Rally, Drifting, Big rigs, Club & karting.
+  - Finished seasons say **🏆 Kyle Larson `2026 CHAMPION` · 2501 pts**. Seasons with 10 or fewer races left say **🏁 4 races to go** (Supercars/BTCC/DTM/F2/MotoGP/WSBK say "rounds"). Right after a finale: "Season finale done · final standings updating" until the standings catch up.
+  - Tap a series → its card still shows "racing since" up top, plus a 🏆 champion / to-go banner.
+- How the CHAMPION label stays honest: it only shows when the schedule robot says that season's last race is over AND the standings were refreshed after it (for F1 it also checks the round number). Series the schedule robot doesn't cover yet (World of Outlaws, Pro Pulling, etc.) just show the leader - never a guess. To force one by hand: `data/series.js` → that series → add `final:"2026",`.
+- **Fixed from the Dec 6/7 Garage Report:**
+  - ⚠️ *F1 standings stale* - the free F1 data service (Jolpica) has been erroring since Dec 5, so the robot skipped. It now tries 3 ways, 3 times each, and Racing HQ falls back to Wikipedia's F1 table. F1 standings still say "after rd 23" until one of them posts the Abu Dhabi result.
+  - ⚠️ *Market-cap ranks (2 days ago)* - false alarm. It's Friday's close; the market robot doesn't run weekends. Mondays before the market opens no longer count as stale.
+  - *Series robot couldn't read ~13 series* - Wikipedia was telling the robot "slow down". It now waits and retries instead of skipping (those cards kept their last good info the whole time).
+  - *47 dead links* - fixed Nitro Rally → **Nitrocross** (renamed), Dodge Direct Connection, Toyota GR, Nissan + Hyundai recall lookups, Pro Pulling source. The link checker now skips API addresses and half-built links (formspree `/f/`, zippopotam) and retries "no answer" sites before calling them dead - those go in a separate "🤷 didn't answer the robot" line (usually big sites that block robots but work fine in a browser). It also lists up to 40 dead links instead of 15. **Next Sunday's report = the real list → send it to Claude.**
+- [ ] **DG face bookmark/tab icon** (looking right, orange lenses) replaces the blank globe - on every page of the site, bookmarks bar, browser tabs, and phone home-screen shortcuts. Browsers remember the old blank icon for a while: after uploading, open detailguy317.com once, hard-refresh (Ctrl+Shift+R), then **delete the old bookmark and bookmark it again**. Still blank? Close and reopen the browser. Phones: remove the home-screen shortcut and add it again.
+- [ ] Optional: tap **Nitrocross** in Racing → make sure nitrocross.com opens (the robot couldn't double-check it).
+
+---
+
+## ✅ NOV 28 (LATE) - Intro, Racing phone fix, safer AI answers
 - [x] DG face intro (lightning, once a day per visitor) - `intro.js` + `index.html` uploaded. Replay it any time: `detailguy317.com/?intro=1`
 - [x] **Racing phone wiggle fix:** unzip **DG317-nov28-racing-wiggle-fix.zip** → upload `app-mode.js` + `app-mode.css` → Commit. On your phone, Racing should no longer slide side to side, and the schedule stacks one race per block.
 - [x] **Teen-safe AI answers (shop class):** Cloudflare → Workers & Pages → **dg317-ask** → **Edit code** → select all + delete → paste ALL of `worker/ask-dg317-worker.js` from **DG317-nov28-ai-update.zip** → **Deploy**. Also upload that zip's `worker/ask-dg317-worker.js` + `OWNER_TODO.md` to GitHub so the copies match. Test: ask "how do I change my brake pads" → the answer should mention jack stands.
@@ -17,18 +37,18 @@ The Sunday **Garage Report** (emailed to you) always shows the next unchecked it
 - Gas + diesel: fixed the robot that reads EIA's weekly prices (it was looking on the wrong side of "U.S."). Shows up after the next update-feeds run (every ~2 hrs) - or Actions → update-feeds → Run workflow.
 - CarStuff + Stocks on phones: tidy pick-list bubbles - CarStuff: Show tabs, then **🚗 Makers ▾** and **🏷️ Topics ▾** (tap → options open; pick Ford → they fold away and the bubble says Ford; ✕ Clear goes back to all). Stocks: search + CHART, then **👁 View ▾** and **🏷️ Category ▾**. The menu folds into a slim "☰ Search & filters" bar when you scroll down and comes back at the top or when tapped. Laptop unchanged.
 - beehiiv sign-up form (dark, stacked, orange "Join For Free") is wired into the dashboard's Market Mechanics card (form ID `6b5198f3-...` in `newsletterForm`). If an ad blocker stops it, the old box shows instead. ✅ Nov 29
-- [ ] Unzip **DG317-nov29-final.zip** (has everything from today - skip the earlier Nov 29 zips) → **Add file → Upload files** → drag in `index.html`, `app-mode.js`, `app-mode.css`, `OWNER_TODO.md`, the `data` folder and the `scripts` folder → **Commit changes**.
-- [ ] The workflow file has to be made by hand (the uploader skips `.github`): repo page → **Add file → Create new file** → name it exactly `.github/workflows/robot-doctor.yml` → paste in the `robot-doctor.yml` from the zip → **Commit changes**.
-- [ ] **Actions → robot-doctor → Run workflow** once → green ✅. Open the run → "Check freshness" step shows OK/STALE for every robot.
+- [x] Unzip **DG317-nov29-final.zip** (has everything from today - skip the earlier Nov 29 zips) → **Add file → Upload files** → drag in `index.html`, `app-mode.js`, `app-mode.css`, `OWNER_TODO.md`, the `data` folder and the `scripts` folder → **Commit changes**.
+- [x] The workflow file has to be made by hand (the uploader skips `.github`): repo page → **Add file → Create new file** → name it exactly `.github/workflows/robot-doctor.yml` → paste in the `robot-doctor.yml` from the zip → **Commit changes**.
+- [x] **Actions → robot-doctor → Run workflow** once → green ✅. Open the run → "Check freshness" step shows OK/STALE for every robot.
 - What it does: every 3 hours it checks how fresh each robot's data is. If one fell behind, it re-runs that robot for you. You only get the 6pm ⚠️ heads-up if the retry didn't fix it.
 - The daily heads-up no longer fires just because some series standings couldn't be read (those cards keep their last good info). That list shows in the Sunday report instead.
-- [ ] **Later (ask Claude):** fix the series robot so it reads standings for the ~18 series it misses (NHRA, Formula E, Supercars, BTCC, DTM, Super GT, etc.).
+- [ ] **Later (ask Claude):** fix the series robot so it reads standings for the ~18 series it misses (NHRA, Formula E, Supercars, BTCC, DTM, Super GT, etc.). *Dec 7: the "slow down" part is fixed - after the next Sunday report, whatever is still listed is a real page/table problem to fix one by one.*
 - Supercars schedule rows now link to **SuperView** (supercars.com/superview, the paid international stream).
 
 ### Nov 29 (afternoon) - race buttons, dashboard title, video robot alarm clock (about 15 min)
-- [ ] Unzip **DG317-nov29-race-alarm.zip** → upload `index.html`, `scripts/update_feeds.py`, `worker/go-live-worker.js` → **Commit**.
-- [ ] **update-videos.yml** (by hand - uploader skips `.github`): repo → `.github/workflows/update-videos.yml` → pencil ✏️ → select all → paste the `update-videos.yml` from the zip → **Commit**. (Gives the video robot its own line so other robots can't bump it.)
-- [ ] **GitHub token** (the GO LIVE one): github.com → Settings → Developer settings → Fine-grained tokens → click it → **Edit** → Permissions → **Actions: Read and write** (keep Contents: Read and write) → **Update**.
+- [x] Unzip **DG317-nov29-race-alarm.zip** → upload `index.html`, `scripts/update_feeds.py`, `worker/go-live-worker.js` → **Commit**.
+- [x] **update-videos.yml** (by hand - uploader skips `.github`): repo → `.github/workflows/update-videos.yml` → pencil ✏️ → select all → paste the `update-videos.yml` from the zip → **Commit**. (Gives the video robot its own line so other robots can't bump it.)
+- [ ] **(Probably done? tick if so)** **GitHub token** (the GO LIVE one): github.com → Settings → Developer settings → Fine-grained tokens → click it → **Edit** → Permissions → **Actions: Read and write** (keep Contents: Read and write) → **Update**.
 - [ ] **Cloudflare** → Workers → **dg317-golive** → Edit code → select all → paste ALL of `worker/go-live-worker.js` → **Deploy**. Then Settings → **Triggers / Trigger Events** → Add → **Cron Triggers** → `0,30 * * * *` → Add.
 - [ ] Check in an hour: Actions → **update-videos** should show runs every ~30 min ("workflow_dispatch").
 - What changed: race buttons show the winner after a race (F1 now; others say FINISHED · RESULTS), live timing only while a race is actually on, the 3rd button says what's next. Dashboard title has no dark box. Markets box uses ETFs for the rows TradingView left blank. Fuel strip shows last week's prices.
@@ -87,7 +107,7 @@ Do STEP 1 below first and make sure the site looks right. Then:
 - [x] GitHub → index.html → pencil ✏️ → find `newsletterForm: ""` → paste it between the quotes → **Commit changes**. Until then the box opens your sign-up page with their email filled in.
 
 ### S. Little extras (optional, any time)
-- [ ] **Follow DG317 buttons:** in index.html find `socials:` and paste your YouTube and X links (DG317 accounts only). Blank ones show as grey "soon".
+- [x] **Follow DG317 buttons:** in index.html find `socials:` and paste your YouTube and X links (DG317 accounts only). Blank ones show as grey "soon".
 - [ ] **Sharper gas/diesel numbers:** free key at eia.gov/opendata/register.php → GitHub **Settings → Secrets and variables → Actions → New repository secret** → name `EIA_API_KEY`, paste the key. (Without it the robot reads EIA's public feed, which can run a week or more behind - the Dashboard shows "week of" so you can tell.)
 - [ ] **EV charger finder:** works now on the shared DEMO_KEY. If it gets busy, get a free key at developer.nrel.gov/signup and paste it into `nrelKey:` in index.html.
 - [ ] **Quarterly:** after automakers report (early Jan/Apr/Jul/Oct), update the units in `data/sales.js` → `share:` (the pie works out the %). **When new dates come out:** add them in `data/events.js` (old ones drop off by themselves).

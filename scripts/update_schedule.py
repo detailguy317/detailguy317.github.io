@@ -50,6 +50,7 @@ WIKI = {
     "dakar":    ("Dakar Rally", ["{Y} Dakar Rally"]),
 }
 NASCAR = {"1": ("nascar", "NASCAR Cup"), "2": ("nos", "NASCAR O'Reilly"), "3": ("trucks", "NASCAR Trucks")}
+NON_POINTS = re.compile(r"clash|all-?star|duel|open\b|qualif|exhibition", re.I)
 
 MONTHS = {m: i + 1 for i, m in enumerate(["jan", "feb", "mar", "apr", "may", "jun", "jul", "aug", "sep", "oct", "nov", "dec"])}
 MON = r"(jan(?:uary)?|feb(?:ruary)?|mar(?:ch)?|apr(?:il)?|may|june?|july?|aug(?:ust)?|sep(?:t(?:ember)?)?|oct(?:ober)?|nov(?:ember)?|dec(?:ember)?)\.?"
@@ -166,8 +167,9 @@ def wiki_series(sid, name, pats):
                 if not cal: WHY.setdefault(sid, []).append(f"{title}: no calendar table; first table headers: {getattr(calendar_from_html, 'debug', [])}")
                 if cal:
                     src = "https://en.wikipedia.org/wiki/" + urllib.parse.quote(title.replace(" ", "_"))
+                    season = title.split(" ")[0]          # "2026" or "2026–27"
                     rows += [{"sid": sid, "series": name, "event": n, "start": a.isoformat(), "end": b.isoformat(),
-                              "exact": False, "src": src} for a, b, n in cal]
+                              "exact": False, "src": src, "season": season} for a, b, n in cal]
                     break
             except Exception as e:
                 print(f"   wiki {title}: {e}"); WHY.setdefault(sid, []).append(f"{title}: {e}")
@@ -195,7 +197,8 @@ def f1():
             extra = []
             if q and at(q): extra.append("Qualifying " + at(q).astimezone(MT).strftime("%a %-I:%M%p").replace(":00", "").replace("AM", "am").replace("PM", "pm"))
             if sp and at(sp): extra.append("Sprint " + at(sp).astimezone(MT).strftime("%a %-I:%M%p").replace(":00", "").replace("AM", "am").replace("PM", "pm"))
-            rows.append({"sid": "f1", "series": "Formula 1", "event": r.get("raceName", "Grand Prix"), "start": first.isoformat(),
+            rows.append({"sid": "f1", "series": "Formula 1", "season": str(r.get("season") or first.year), "round": int(r.get("round") or 0),
+                         "event": r.get("raceName", "Grand Prix"), "start": first.isoformat(),
                          "end": last.isoformat(), "exact": True, "race_utc": race.isoformat(), "extra": " · ".join(extra),
                          "src": r.get("url") or "https://www.formula1.com"})
     return rows
@@ -214,12 +217,13 @@ def nascar():
             for r in races:
                 ds = r.get("date_scheduled") or r.get("race_date")
                 if not ds: continue
+                if NON_POINTS.search(r.get("race_name") or ""): continue   # Clash, All-Star, Duels = not championship races
                 try:
                     t = dt.datetime.fromisoformat(ds.replace("Z", "+00:00"))
                     if not t.tzinfo: t = t.replace(tzinfo=ET_)   # nascar.com times are Eastern
                 except Exception:
                     continue
-                rows.append({"sid": sid, "series": name, "event": (r.get("race_name") or "Race").strip()[:80] + (f" · {r['track_name']}" if r.get("track_name") else ""),
+                rows.append({"sid": sid, "series": name, "season": str(year), "event": (r.get("race_name") or "Race").strip()[:80] + (f" · {r['track_name']}" if r.get("track_name") else ""),
                              "start": t.astimezone(MT).date().isoformat(), "end": t.astimezone(MT).date().isoformat(),
                              "exact": True, "race_utc": t.astimezone(dt.timezone.utc).isoformat(), "src": "https://www.nascar.com/nascar-cup-series/schedule/"})
     return rows
@@ -252,6 +256,18 @@ def main():
         else: print(f"miss {sid}: {WHY.get(sid)}")
     for sid, rows in old_by.items():                        # a source failed this run -> keep its last good copy
         if sid not in groups: groups[sid] = rows; stats["kept_old"].append(sid)
+    # Season summary for Racing HQ: how many races each season has and when the last one is.
+    # Racing HQ uses it to say "4 to go" and, once the last race is done, "CHAMPION".
+    seasons = {}
+    fresh_sids = {r["sid"] for rows in groups.values() for r in rows if r.get("season")} - set(stats["kept_old"])
+    for rows in groups.values():
+        for r in rows:
+            if not r.get("season") or r["sid"] not in fresh_sids: continue
+            x = seasons.setdefault(r["sid"], {}).setdefault(r["season"], {"total": 0, "last": r["end"], "left": 0})
+            x["total"] += 1; x["last"] = max(x["last"], r["end"])
+            if dt.date.fromisoformat(r["end"]) >= TODAY: x["left"] += 1
+    for sid, v in (old.get("seasons") or {}).items():       # reused copy this run -> keep its last summary
+        if sid not in seasons: seasons[sid] = v
     keep_all = [r for rows in groups.values() for r in rows if dt.date.fromisoformat(r["end"]) >= TODAY - dt.timedelta(days=KEEP_PAST_DAYS)]
     lo, hi = TODAY - dt.timedelta(days=KEEP_PAST_DAYS), TODAY + dt.timedelta(days=AHEAD_DAYS)
     allrows = [r for rows in groups.values() for r in rows
@@ -265,7 +281,7 @@ def main():
         print("nothing new - keeping the old schedule"); return
     open(OUT, "w", encoding="utf-8").write(
         "/* Written automatically by scripts/update_schedule.py - don't edit by hand. Add your own rows in admin.html instead. */\n"
-        "window.DG_SCHEDULE = " + json.dumps({"updated": NOW.isoformat(timespec="minutes"), "rows": out, "stats": stats, "why_missed": WHY, "wiki_at": wiki_at, "all": keep_all}, ensure_ascii=False) + ";\n")
+        "window.DG_SCHEDULE = " + json.dumps({"updated": NOW.isoformat(timespec="minutes"), "rows": out, "stats": stats, "why_missed": WHY, "wiki_at": wiki_at, "seasons": seasons, "all": keep_all}, ensure_ascii=False) + ";\n")
     print(f"schedule: {len(out)} upcoming dates from {len(groups)} series")
 
 if __name__ == "__main__":

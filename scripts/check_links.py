@@ -7,7 +7,8 @@ import json, os, re, sys, time, urllib.request, concurrent.futures as cf
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 FILES = ["index.html", "racing.html", "data/series.js", "data/live-content.js", "stocks-data.js"]
 SKIP = re.compile(r"googletagmanager|\{Y\}|\$\{|youtube\.com/results|news\.google\.com|localhost|example\.com|wikipedia\.org/w/index\.php|"
-                  r"googleapis|cdn\.|fonts\.|tradingview\.com/(embed|widget)|s3\.tradingview|\.js$|\.css$")
+                  r"googleapis|cdn\.|fonts\.|tradingview\.com/(embed|widget)|s3\.tradingview|\.js$|\.css$|"
+                  r"formspree\.io/f/$|api\.zippopotam\.us|api\.nhtsa\.gov|vpic\.nhtsa|api\.jolpi|/api/|\?.*=$")   # API bases + half-built links, not pages
 UA = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) DG317-linkcheck"}
 
 def urls():
@@ -35,13 +36,20 @@ def check(u):
     return u, 0, ""
 
 def main():
-    found = urls(); bad = []
+    found = urls(); bad, unsure, retry = [], [], []
     with cf.ThreadPoolExecutor(8) as ex:
         for u, code, info in ex.map(check, found):
             # 401/403/429 = site blocks robots but works in a browser -> not "dead"
-            if code in (404, 410) or code >= 500 or code == 0:
-                bad.append({"url": u, "code": code, "file": found[u], "info": info})
-    out = {"checked": len(found), "bad": sorted(bad, key=lambda x: x["file"]), "at": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime())}
+            if code in (404, 410): bad.append({"url": u, "code": code, "file": found[u], "info": info})
+            elif code >= 500 or code == 0: retry.append(u)
+    time.sleep(30)                       # no answer / server hiccup: try once more before calling it dead
+    with cf.ThreadPoolExecutor(4) as ex:
+        for u, code, info in ex.map(check, retry):
+            if code in (404, 410): bad.append({"url": u, "code": code, "file": found[u], "info": info})
+            elif code >= 500 or code == 0:   # many big sites (car makers, parts stores) just ignore robots - check by hand
+                unsure.append({"url": u, "code": code, "file": found[u], "info": info})
+    out = {"checked": len(found), "bad": sorted(bad, key=lambda x: x["file"]), "unsure": sorted(unsure, key=lambda x: x["file"]),
+           "at": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime())}
     json.dump(out, open(os.path.join(ROOT, "link-report.json"), "w"), indent=1)
     print(f"checked {len(found)} links, {len(bad)} look dead")
     for b in bad: print(f"  {b['code']}  {b['url']}  ({b['file']})")
