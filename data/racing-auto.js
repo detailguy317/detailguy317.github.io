@@ -1,6 +1,6 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-12T22:30+00:00",
+ "updated": "2026-12-12T23:00+00:00",
  "slots": [
   {
    "type": "video",
@@ -9,8 +9,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "11",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=138c",
+   "viewers": "8",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=1392",
    "trusted": true,
    "embed": true
   },
@@ -33,7 +33,7 @@ window.DG_RACING_AUTO = {
    "channel": "NTT INDYCAR SERIES",
    "kind": "loop",
    "date": "2026-12-12T16:45:17Z",
-   "viewers": "170",
+   "viewers": "191",
    "thumb": "https://i.ytimg.com/vi/3_xoBp3wM5Y/mqdefault.jpg?v=6b1d75e2",
    "trusted": true,
    "embed": true
@@ -47,21 +47,9 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "11",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=138c",
+   "viewers": "8",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=1392",
    "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "iDSRtmTyaoE",
-   "title": "Racers Elite 2nd Annual Frostbite 500 LCQ - Fixed NASCAR Next Gen Cars at Talladega 12/12/2026",
-   "channel": "Racers Elite Network",
-   "kind": "live",
-   "date": "2026-12-12T21:48:37Z",
-   "viewers": "57",
-   "thumb": "https://i.ytimg.com/vi/iDSRtmTyaoE/mqdefault.jpg?v=6b1071d7",
-   "trusted": false,
    "embed": true
   },
   {
@@ -85,21 +73,9 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "11",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=138c",
+   "viewers": "8",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=1392",
    "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "iDSRtmTyaoE",
-   "title": "Racers Elite 2nd Annual Frostbite 500 LCQ - Fixed NASCAR Next Gen Cars at Talladega 12/12/2026",
-   "channel": "Racers Elite Network",
-   "kind": "live",
-   "date": "2026-12-12T21:48:37Z",
-   "viewers": "57",
-   "thumb": "https://i.ytimg.com/vi/iDSRtmTyaoE/mqdefault.jpg?v=6b1071d7",
-   "trusted": false,
    "embed": true
   },
   {
@@ -133,7 +109,7 @@ window.DG_RACING_AUTO = {
    "channel": "NTT INDYCAR SERIES",
    "kind": "loop",
    "date": "2026-12-12T16:45:17Z",
-   "viewers": "170",
+   "viewers": "191",
    "thumb": "https://i.ytimg.com/vi/3_xoBp3wM5Y/mqdefault.jpg?v=6b1d75e2",
    "trusted": true,
    "embed": true
@@ -145,7 +121,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "40",
+   "viewers": "51",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
@@ -555,6 +531,18 @@ window.DG_RACING_AUTO = {
    "date": "2026-12-09T15:00:29Z",
    "viewers": null,
    "thumb": "https://i.ytimg.com/vi/BDlExtUeZ70/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "p_Tdufqjp2k",
+   "title": "Five Trucks. One Trophy. Which Earned MotorTrend’s 2027 Truck of the Year?",
+   "channel": "MotorTrend Channel",
+   "kind": "recent",
+   "date": "2026-12-09T13:00:39Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/p_Tdufqjp2k/mqdefault.jpg",
    "trusted": true,
    "embed": true
   }
