@@ -1,6 +1,6 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-12T01:00+00:00",
+ "updated": "2026-12-12T01:30+00:00",
  "slots": [
   {
    "type": "video",
@@ -9,20 +9,8 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "live",
    "date": "2026-12-12T00:34:59Z",
-   "viewers": "429",
+   "viewers": "540",
    "thumb": "https://i.ytimg.com/vi/qhVJ68tF_3Y/mqdefault.jpg?v=6b187fa9",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "1vaOnc8XbQU",
-   "title": "More Than Machine Seasons 1 and 2",
-   "channel": "FIA World Rally Championship",
-   "kind": "live",
-   "date": "2026-11-25T15:56:55Z",
-   "viewers": "11",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=1288",
    "trusted": true,
    "embed": true
   },
@@ -33,8 +21,20 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "live",
    "date": "2026-12-12T00:50:14Z",
-   "viewers": "8",
+   "viewers": "19",
    "thumb": "https://i.ytimg.com/vi/lsm7vlkRO74/mqdefault.jpg?v=6b187ef6",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "4QiwYmEN3EA",
+   "title": "LIVE: 2026 PDRA Banquet",
+   "channel": "FloRacing",
+   "kind": "live",
+   "date": "2026-12-12T01:00:23Z",
+   "viewers": "10",
+   "thumb": "https://i.ytimg.com/vi/4QiwYmEN3EA/mqdefault.jpg?v=6b187ea9",
    "trusted": true,
    "embed": true
   }
@@ -47,20 +47,8 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "live",
    "date": "2026-12-12T00:34:59Z",
-   "viewers": "429",
+   "viewers": "540",
    "thumb": "https://i.ytimg.com/vi/qhVJ68tF_3Y/mqdefault.jpg?v=6b187fa9",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "1vaOnc8XbQU",
-   "title": "More Than Machine Seasons 1 and 2",
-   "channel": "FIA World Rally Championship",
-   "kind": "live",
-   "date": "2026-11-25T15:56:55Z",
-   "viewers": "11",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=1288",
    "trusted": true,
    "embed": true
   },
@@ -71,7 +59,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "live",
    "date": "2026-12-12T00:50:14Z",
-   "viewers": "8",
+   "viewers": "19",
    "thumb": "https://i.ytimg.com/vi/lsm7vlkRO74/mqdefault.jpg?v=6b187ef6",
    "trusted": true,
    "embed": true
@@ -83,8 +71,20 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "live",
    "date": "2026-12-12T01:00:23Z",
-   "viewers": "1",
+   "viewers": "10",
    "thumb": "https://i.ytimg.com/vi/4QiwYmEN3EA/mqdefault.jpg?v=6b187ea9",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "1vaOnc8XbQU",
+   "title": "More Than Machine Seasons 1 and 2",
+   "channel": "FIA World Rally Championship",
+   "kind": "live",
+   "date": "2026-11-25T15:56:55Z",
+   "viewers": "10",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=128f",
    "trusted": true,
    "embed": true
   },
@@ -95,7 +95,7 @@ window.DG_RACING_AUTO = {
    "channel": "Sydney Dragway Official",
    "kind": "live",
    "date": "2026-12-11T22:04:03Z",
-   "viewers": "296",
+   "viewers": "283",
    "thumb": "https://i.ytimg.com/vi/bJlStFJmVhA/mqdefault.jpg?v=6b1a9ce2",
    "trusted": false,
    "embed": true
@@ -121,20 +121,8 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "live",
    "date": "2026-12-12T00:34:59Z",
-   "viewers": "429",
+   "viewers": "540",
    "thumb": "https://i.ytimg.com/vi/qhVJ68tF_3Y/mqdefault.jpg?v=6b187fa9",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "1vaOnc8XbQU",
-   "title": "More Than Machine Seasons 1 and 2",
-   "channel": "FIA World Rally Championship",
-   "kind": "live",
-   "date": "2026-11-25T15:56:55Z",
-   "viewers": "11",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=1288",
    "trusted": true,
    "embed": true
   },
@@ -145,7 +133,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "live",
    "date": "2026-12-12T00:50:14Z",
-   "viewers": "8",
+   "viewers": "19",
    "thumb": "https://i.ytimg.com/vi/lsm7vlkRO74/mqdefault.jpg?v=6b187ef6",
    "trusted": true,
    "embed": true
@@ -157,8 +145,20 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "live",
    "date": "2026-12-12T01:00:23Z",
-   "viewers": "1",
+   "viewers": "10",
    "thumb": "https://i.ytimg.com/vi/4QiwYmEN3EA/mqdefault.jpg?v=6b187ea9",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "1vaOnc8XbQU",
+   "title": "More Than Machine Seasons 1 and 2",
+   "channel": "FIA World Rally Championship",
+   "kind": "live",
+   "date": "2026-11-25T15:56:55Z",
+   "viewers": "10",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=128f",
    "trusted": true,
    "embed": true
   },
@@ -169,7 +169,7 @@ window.DG_RACING_AUTO = {
    "channel": "Sydney Dragway Official",
    "kind": "live",
    "date": "2026-12-11T22:04:03Z",
-   "viewers": "296",
+   "viewers": "283",
    "thumb": "https://i.ytimg.com/vi/bJlStFJmVhA/mqdefault.jpg?v=6b1a9ce2",
    "trusted": false,
    "embed": true
@@ -229,7 +229,7 @@ window.DG_RACING_AUTO = {
    "channel": "NTT INDYCAR SERIES",
    "kind": "loop",
    "date": "2026-12-11T17:00:17Z",
-   "viewers": "241",
+   "viewers": "209",
    "thumb": "https://i.ytimg.com/vi/ejrpxHl-64s/mqdefault.jpg?v=6b1c1d43",
    "trusted": true,
    "embed": true
@@ -241,7 +241,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "65",
+   "viewers": "71",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
@@ -512,6 +512,18 @@ window.DG_RACING_AUTO = {
   },
   {
    "type": "video",
+   "id": "unwl6sxaxD4",
+   "title": "Broc Feeney celebrated winning the Repco Sprint Cup in style 😮‍💨 📺#RepcoSC #Supercars",
+   "channel": "Supercars",
+   "kind": "recent",
+   "date": "2026-12-09T23:04:58Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/unwl6sxaxD4/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
    "id": "z_2E8SAZNrw",
    "title": "Top 10 Biggest Crashes | 2026 Repco Supercars Championship",
    "channel": "Supercars",
@@ -581,18 +593,6 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/gpgHGEl2lOA/mqdefault.jpg",
    "trusted": true,
    "embed": false
-  },
-  {
-   "type": "video",
-   "id": "p_Tdufqjp2k",
-   "title": "Five Trucks. One Trophy. Which Earned MotorTrend’s 2027 Truck of the Year?",
-   "channel": "MotorTrend Channel",
-   "kind": "recent",
-   "date": "2026-12-09T13:00:39Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/p_Tdufqjp2k/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
   }
  ],
  "reel": [
