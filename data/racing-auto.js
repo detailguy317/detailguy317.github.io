@@ -1,77 +1,15 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-12T02:00+00:00",
+ "updated": "2026-12-12T02:30+00:00",
  "slots": [
   {
    "type": "video",
-   "id": "qhVJ68tF_3Y",
-   "title": "LIVE: 2026 Lucas Oil Late Model Dirt Series Banquet",
-   "channel": "FloRacing",
-   "kind": "live",
-   "date": "2026-12-12T00:34:59Z",
-   "viewers": "450",
-   "thumb": "https://i.ytimg.com/vi/qhVJ68tF_3Y/mqdefault.jpg?v=6b187fa9",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "lsm7vlkRO74",
-   "title": "LIVE: 2026 USAC Night of Champions",
-   "channel": "FloRacing",
-   "kind": "live",
-   "date": "2026-12-12T00:50:14Z",
-   "viewers": "17",
-   "thumb": "https://i.ytimg.com/vi/lsm7vlkRO74/mqdefault.jpg?v=6b187ef6",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
    "id": "4QiwYmEN3EA",
    "title": "LIVE: 2026 PDRA Banquet",
    "channel": "FloRacing",
    "kind": "live",
    "date": "2026-12-12T01:00:23Z",
-   "viewers": "15",
-   "thumb": "https://i.ytimg.com/vi/4QiwYmEN3EA/mqdefault.jpg?v=6b187ea9",
-   "trusted": true,
-   "embed": true
-  }
- ],
- "live": [
-  {
-   "type": "video",
-   "id": "qhVJ68tF_3Y",
-   "title": "LIVE: 2026 Lucas Oil Late Model Dirt Series Banquet",
-   "channel": "FloRacing",
-   "kind": "live",
-   "date": "2026-12-12T00:34:59Z",
-   "viewers": "450",
-   "thumb": "https://i.ytimg.com/vi/qhVJ68tF_3Y/mqdefault.jpg?v=6b187fa9",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "lsm7vlkRO74",
-   "title": "LIVE: 2026 USAC Night of Champions",
-   "channel": "FloRacing",
-   "kind": "live",
-   "date": "2026-12-12T00:50:14Z",
-   "viewers": "17",
-   "thumb": "https://i.ytimg.com/vi/lsm7vlkRO74/mqdefault.jpg?v=6b187ef6",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "4QiwYmEN3EA",
-   "title": "LIVE: 2026 PDRA Banquet",
-   "channel": "FloRacing",
-   "kind": "live",
-   "date": "2026-12-12T01:00:23Z",
-   "viewers": "15",
+   "viewers": "22",
    "thumb": "https://i.ytimg.com/vi/4QiwYmEN3EA/mqdefault.jpg?v=6b187ea9",
    "trusted": true,
    "embed": true
@@ -83,9 +21,71 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "11",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=1295",
+   "viewers": "13",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=129b",
    "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "lsm7vlkRO74",
+   "title": "LIVE: 2026 USAC Night of Champions",
+   "channel": "FloRacing",
+   "kind": "live",
+   "date": "2026-12-12T00:50:14Z",
+   "viewers": "9",
+   "thumb": "https://i.ytimg.com/vi/lsm7vlkRO74/mqdefault.jpg?v=6b187ef6",
+   "trusted": true,
+   "embed": true
+  }
+ ],
+ "live": [
+  {
+   "type": "video",
+   "id": "4QiwYmEN3EA",
+   "title": "LIVE: 2026 PDRA Banquet",
+   "channel": "FloRacing",
+   "kind": "live",
+   "date": "2026-12-12T01:00:23Z",
+   "viewers": "22",
+   "thumb": "https://i.ytimg.com/vi/4QiwYmEN3EA/mqdefault.jpg?v=6b187ea9",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "1vaOnc8XbQU",
+   "title": "More Than Machine Seasons 1 and 2",
+   "channel": "FIA World Rally Championship",
+   "kind": "live",
+   "date": "2026-11-25T15:56:55Z",
+   "viewers": "13",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=129b",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "lsm7vlkRO74",
+   "title": "LIVE: 2026 USAC Night of Champions",
+   "channel": "FloRacing",
+   "kind": "live",
+   "date": "2026-12-12T00:50:14Z",
+   "viewers": "9",
+   "thumb": "https://i.ytimg.com/vi/lsm7vlkRO74/mqdefault.jpg?v=6b187ef6",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "tjUdkbHbgbE",
+   "title": "Afternoon Session - NSW Championship Round 8 - Sydney Dragway - Saturday, 12 December 2026",
+   "channel": "Sydney Dragway Official",
+   "kind": "live",
+   "date": "2026-12-12T01:45:26Z",
+   "viewers": "221",
+   "thumb": "https://i.ytimg.com/vi/tjUdkbHbgbE/mqdefault.jpg?v=6b1a9cf9",
+   "trusted": false,
    "embed": true
   },
   {
@@ -96,7 +96,7 @@ window.DG_RACING_AUTO = {
    "kind": "live",
    "date": "2026-12-12T01:57:22Z",
    "viewers": "1",
-   "thumb": "https://i.ytimg.com/vi/DZLYAXzh3bw/mqdefault.jpg?v=1",
+   "thumb": "https://i.ytimg.com/vi/DZLYAXzh3bw/mqdefault.jpg?v=9",
    "trusted": false,
    "embed": true
   },
@@ -116,36 +116,12 @@ window.DG_RACING_AUTO = {
  "found": [
   {
    "type": "video",
-   "id": "qhVJ68tF_3Y",
-   "title": "LIVE: 2026 Lucas Oil Late Model Dirt Series Banquet",
-   "channel": "FloRacing",
-   "kind": "live",
-   "date": "2026-12-12T00:34:59Z",
-   "viewers": "450",
-   "thumb": "https://i.ytimg.com/vi/qhVJ68tF_3Y/mqdefault.jpg?v=6b187fa9",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "lsm7vlkRO74",
-   "title": "LIVE: 2026 USAC Night of Champions",
-   "channel": "FloRacing",
-   "kind": "live",
-   "date": "2026-12-12T00:50:14Z",
-   "viewers": "17",
-   "thumb": "https://i.ytimg.com/vi/lsm7vlkRO74/mqdefault.jpg?v=6b187ef6",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
    "id": "4QiwYmEN3EA",
    "title": "LIVE: 2026 PDRA Banquet",
    "channel": "FloRacing",
    "kind": "live",
    "date": "2026-12-12T01:00:23Z",
-   "viewers": "15",
+   "viewers": "22",
    "thumb": "https://i.ytimg.com/vi/4QiwYmEN3EA/mqdefault.jpg?v=6b187ea9",
    "trusted": true,
    "embed": true
@@ -157,9 +133,33 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "11",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=1295",
+   "viewers": "13",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=129b",
    "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "lsm7vlkRO74",
+   "title": "LIVE: 2026 USAC Night of Champions",
+   "channel": "FloRacing",
+   "kind": "live",
+   "date": "2026-12-12T00:50:14Z",
+   "viewers": "9",
+   "thumb": "https://i.ytimg.com/vi/lsm7vlkRO74/mqdefault.jpg?v=6b187ef6",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "tjUdkbHbgbE",
+   "title": "Afternoon Session - NSW Championship Round 8 - Sydney Dragway - Saturday, 12 December 2026",
+   "channel": "Sydney Dragway Official",
+   "kind": "live",
+   "date": "2026-12-12T01:45:26Z",
+   "viewers": "221",
+   "thumb": "https://i.ytimg.com/vi/tjUdkbHbgbE/mqdefault.jpg?v=6b1a9cf9",
+   "trusted": false,
    "embed": true
   },
   {
@@ -170,7 +170,7 @@ window.DG_RACING_AUTO = {
    "kind": "live",
    "date": "2026-12-12T01:57:22Z",
    "viewers": "1",
-   "thumb": "https://i.ytimg.com/vi/DZLYAXzh3bw/mqdefault.jpg?v=1",
+   "thumb": "https://i.ytimg.com/vi/DZLYAXzh3bw/mqdefault.jpg?v=9",
    "trusted": false,
    "embed": true
   },
@@ -229,7 +229,7 @@ window.DG_RACING_AUTO = {
    "channel": "NTT INDYCAR SERIES",
    "kind": "loop",
    "date": "2026-12-11T17:00:17Z",
-   "viewers": "188",
+   "viewers": "180",
    "thumb": "https://i.ytimg.com/vi/ejrpxHl-64s/mqdefault.jpg?v=6b1c1d43",
    "trusted": true,
    "embed": true
@@ -241,7 +241,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "73",
+   "viewers": "79",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
@@ -255,6 +255,18 @@ window.DG_RACING_AUTO = {
    "date": "2026-12-12T01:30:04Z",
    "viewers": null,
    "thumb": "https://i.ytimg.com/vi/sXRs6nO64sw/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "qhVJ68tF_3Y",
+   "title": "LIVE: 2026 Lucas Oil Late Model Dirt Series Banquet",
+   "channel": "FloRacing",
+   "kind": "recent",
+   "date": "2026-12-12T00:34:59Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/qhVJ68tF_3Y/mqdefault.jpg",
    "trusted": true,
    "embed": true
   },
@@ -581,18 +593,6 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/BDlExtUeZ70/mqdefault.jpg",
    "trusted": true,
    "embed": true
-  },
-  {
-   "type": "video",
-   "id": "gpgHGEl2lOA",
-   "title": "Liam Lawson: Thriving Under Pressure | F1 Beyond The Grid Podcast",
-   "channel": "FORMULA 1",
-   "kind": "recent",
-   "date": "2026-12-09T13:30:29Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/gpgHGEl2lOA/mqdefault.jpg",
-   "trusted": true,
-   "embed": false
   }
  ],
  "reel": [
