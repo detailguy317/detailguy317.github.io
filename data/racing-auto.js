@@ -1,6 +1,6 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-12T11:00+00:00",
+ "updated": "2026-12-12T11:30+00:00",
  "slots": [
   {
    "type": "video",
@@ -9,8 +9,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "10",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=1302",
+   "viewers": "19",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=1308",
    "trusted": true,
    "embed": true
   },
@@ -33,7 +33,7 @@ window.DG_RACING_AUTO = {
    "channel": "NTT INDYCAR SERIES",
    "kind": "loop",
    "date": "2026-12-11T17:00:17Z",
-   "viewers": "77",
+   "viewers": "78",
    "thumb": "https://i.ytimg.com/vi/ejrpxHl-64s/mqdefault.jpg?v=6b1c1d43",
    "trusted": true,
    "embed": true
@@ -47,8 +47,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "10",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=1302",
+   "viewers": "19",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=1308",
    "trusted": true,
    "embed": true
   },
@@ -73,8 +73,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "10",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=1302",
+   "viewers": "19",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=1308",
    "trusted": true,
    "embed": true
   },
@@ -133,7 +133,7 @@ window.DG_RACING_AUTO = {
    "channel": "NTT INDYCAR SERIES",
    "kind": "loop",
    "date": "2026-12-11T17:00:17Z",
-   "viewers": "77",
+   "viewers": "78",
    "thumb": "https://i.ytimg.com/vi/ejrpxHl-64s/mqdefault.jpg?v=6b1c1d43",
    "trusted": true,
    "embed": true
@@ -145,8 +145,20 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "25",
+   "viewers": "23",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "-Sv5m7CZk94",
+   "title": "Reflecting On An Incredible 2026 ✨| FIA WEC",
+   "channel": "FIA World Endurance Championship",
+   "kind": "recent",
+   "date": "2026-12-12T11:00:32Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/-Sv5m7CZk94/mqdefault.jpg",
    "trusted": true,
    "embed": true
   },
@@ -531,18 +543,6 @@ window.DG_RACING_AUTO = {
    "date": "2026-12-09T13:00:39Z",
    "viewers": null,
    "thumb": "https://i.ytimg.com/vi/p_Tdufqjp2k/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "E95XmFcgL6c",
-   "title": "Formula E Launches the Women's Driver Programme",
-   "channel": "Formula E",
-   "kind": "recent",
-   "date": "2026-12-09T10:23:41Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/E95XmFcgL6c/mqdefault.jpg",
    "trusted": true,
    "embed": true
   }
