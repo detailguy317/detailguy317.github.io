@@ -1,6 +1,6 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-12T16:30+00:00",
+ "updated": "2026-12-12T17:00+00:00",
  "slots": [
   {
    "type": "video",
@@ -9,20 +9,8 @@ window.DG_RACING_AUTO = {
    "channel": "NHRA",
    "kind": "live",
    "date": "2026-12-12T13:39:24Z",
-   "viewers": "216",
+   "viewers": "210",
    "thumb": "https://i.ytimg.com/vi/21Q8poWnlYg/mqdefault.jpg?v=6b1d4eb5",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "sUZFFLSCMpw",
-   "title": "LIVE: PRI Conference - Saturday",
-   "channel": "FloRacing",
-   "kind": "live",
-   "date": "2026-12-12T14:17:25Z",
-   "viewers": "40",
-   "thumb": "https://i.ytimg.com/vi/sUZFFLSCMpw/mqdefault.jpg?v=1a",
    "trusted": true,
    "embed": true
   },
@@ -33,8 +21,20 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "6",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=1343",
+   "viewers": "11",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=1349",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "cFu8A0kY_V8",
+   "title": "WRC More Than Machine S3 E2: Mind Games | Rally Sweden & Safari Rally Kenya",
+   "channel": "FIA World Rally Championship",
+   "kind": "upcoming",
+   "date": "2026-12-13T10:00:00Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/cFu8A0kY_V8/mqdefault.jpg",
    "trusted": true,
    "embed": true
   }
@@ -47,20 +47,8 @@ window.DG_RACING_AUTO = {
    "channel": "NHRA",
    "kind": "live",
    "date": "2026-12-12T13:39:24Z",
-   "viewers": "216",
+   "viewers": "210",
    "thumb": "https://i.ytimg.com/vi/21Q8poWnlYg/mqdefault.jpg?v=6b1d4eb5",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "sUZFFLSCMpw",
-   "title": "LIVE: PRI Conference - Saturday",
-   "channel": "FloRacing",
-   "kind": "live",
-   "date": "2026-12-12T14:17:25Z",
-   "viewers": "40",
-   "thumb": "https://i.ytimg.com/vi/sUZFFLSCMpw/mqdefault.jpg?v=1a",
    "trusted": true,
    "embed": true
   },
@@ -71,10 +59,22 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "6",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=1343",
+   "viewers": "11",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=1349",
    "trusted": true,
    "embed": true
+  },
+  {
+   "type": "video",
+   "id": "jVLBTdbMxzs",
+   "title": "Kimi Antonelli’s Journey To F1 Champion, Animated | Narrated By Marco Antonelli",
+   "channel": "FORMULA 1",
+   "kind": "live",
+   "date": "2026-12-12T17:00:08Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/jVLBTdbMxzs/mqdefault.jpg",
+   "trusted": true,
+   "embed": false
   },
   {
    "type": "video",
@@ -83,7 +83,7 @@ window.DG_RACING_AUTO = {
    "channel": "RazenYG",
    "kind": "live",
    "date": "2026-12-12T15:57:23Z",
-   "viewers": "4",
+   "viewers": "2",
    "thumb": "https://i.ytimg.com/vi/TqoLbHP1u40/mqdefault.jpg?v=6b1d5ba2",
    "trusted": false,
    "embed": true
@@ -109,20 +109,8 @@ window.DG_RACING_AUTO = {
    "channel": "NHRA",
    "kind": "live",
    "date": "2026-12-12T13:39:24Z",
-   "viewers": "216",
+   "viewers": "210",
    "thumb": "https://i.ytimg.com/vi/21Q8poWnlYg/mqdefault.jpg?v=6b1d4eb5",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "sUZFFLSCMpw",
-   "title": "LIVE: PRI Conference - Saturday",
-   "channel": "FloRacing",
-   "kind": "live",
-   "date": "2026-12-12T14:17:25Z",
-   "viewers": "40",
-   "thumb": "https://i.ytimg.com/vi/sUZFFLSCMpw/mqdefault.jpg?v=1a",
    "trusted": true,
    "embed": true
   },
@@ -133,10 +121,22 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "6",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=1343",
+   "viewers": "11",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=1349",
    "trusted": true,
    "embed": true
+  },
+  {
+   "type": "video",
+   "id": "jVLBTdbMxzs",
+   "title": "Kimi Antonelli’s Journey To F1 Champion, Animated | Narrated By Marco Antonelli",
+   "channel": "FORMULA 1",
+   "kind": "live",
+   "date": "2026-12-12T17:00:08Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/jVLBTdbMxzs/mqdefault.jpg",
+   "trusted": true,
+   "embed": false
   },
   {
    "type": "video",
@@ -145,7 +145,7 @@ window.DG_RACING_AUTO = {
    "channel": "RazenYG",
    "kind": "live",
    "date": "2026-12-12T15:57:23Z",
-   "viewers": "4",
+   "viewers": "2",
    "thumb": "https://i.ytimg.com/vi/TqoLbHP1u40/mqdefault.jpg?v=6b1d5ba2",
    "trusted": false,
    "embed": true
@@ -176,15 +176,15 @@ window.DG_RACING_AUTO = {
   },
   {
    "type": "video",
-   "id": "jVLBTdbMxzs",
-   "title": "Kimi Antonelli’s Journey To F1 Champion, Animated | Narrated By Marco Antonelli",
-   "channel": "FORMULA 1",
-   "kind": "upcoming",
-   "date": "2026-12-12T17:00:00Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/jVLBTdbMxzs/mqdefault.jpg",
+   "id": "3_xoBp3wM5Y",
+   "title": "🚨 Nonstop INDYCAR Racing! | Classic Full Race Marathon",
+   "channel": "NTT INDYCAR SERIES",
+   "kind": "loop",
+   "date": "2026-12-12T16:45:17Z",
+   "viewers": "94",
+   "thumb": "https://i.ytimg.com/vi/3_xoBp3wM5Y/mqdefault.jpg?v=6b1d75e2",
    "trusted": true,
-   "embed": false
+   "embed": true
   },
   {
    "type": "video",
@@ -193,7 +193,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "26",
+   "viewers": "27",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
