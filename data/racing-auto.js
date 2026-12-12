@@ -1,31 +1,7 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-12T05:30+00:00",
+ "updated": "2026-12-12T06:00+00:00",
  "slots": [
-  {
-   "type": "video",
-   "id": "1vaOnc8XbQU",
-   "title": "More Than Machine Seasons 1 and 2",
-   "channel": "FIA World Rally Championship",
-   "kind": "live",
-   "date": "2026-11-25T15:56:55Z",
-   "viewers": "11",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=12bf",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "cFu8A0kY_V8",
-   "title": "WRC More Than Machine S3 E2: Mind Games | Rally Sweden & Safari Rally Kenya",
-   "channel": "FIA World Rally Championship",
-   "kind": "upcoming",
-   "date": "2026-12-13T10:00:00Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/cFu8A0kY_V8/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
   {
    "type": "video",
    "id": "YA1ruaeoZZY",
@@ -33,8 +9,32 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "39",
+   "viewers": "37",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "dsoH64doLMY",
+   "title": "Maple Grove Raceway returns to NHRA Member Track Network",
+   "channel": "NHRA",
+   "kind": "recent",
+   "date": "2026-12-10T22:09:54Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/dsoH64doLMY/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "iiPZlRzS91A",
+   "title": "Maddi Gordon and Ron Capps recap their 2026 seasons at the NHRA PRI stage",
+   "channel": "NHRA",
+   "kind": "recent",
+   "date": "2026-12-10T19:20:17Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/iiPZlRzS91A/mqdefault.jpg",
    "trusted": true,
    "embed": true
   }
@@ -42,24 +42,12 @@ window.DG_RACING_AUTO = {
  "live": [
   {
    "type": "video",
-   "id": "1vaOnc8XbQU",
-   "title": "More Than Machine Seasons 1 and 2",
-   "channel": "FIA World Rally Championship",
-   "kind": "live",
-   "date": "2026-11-25T15:56:55Z",
-   "viewers": "11",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=12bf",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
    "id": "tjUdkbHbgbE",
    "title": "Afternoon Session - NSW Championship Round 8 - Sydney Dragway - Saturday, 12 December 2026",
    "channel": "Sydney Dragway Official",
    "kind": "live",
    "date": "2026-12-12T01:45:26Z",
-   "viewers": "337",
+   "viewers": "311",
    "thumb": "https://i.ytimg.com/vi/tjUdkbHbgbE/mqdefault.jpg?v=6b1a9cf9",
    "trusted": false,
    "embed": true
@@ -80,24 +68,12 @@ window.DG_RACING_AUTO = {
  "found": [
   {
    "type": "video",
-   "id": "1vaOnc8XbQU",
-   "title": "More Than Machine Seasons 1 and 2",
-   "channel": "FIA World Rally Championship",
-   "kind": "live",
-   "date": "2026-11-25T15:56:55Z",
-   "viewers": "11",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=12bf",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
    "id": "tjUdkbHbgbE",
    "title": "Afternoon Session - NSW Championship Round 8 - Sydney Dragway - Saturday, 12 December 2026",
    "channel": "Sydney Dragway Official",
    "kind": "live",
    "date": "2026-12-12T01:45:26Z",
-   "viewers": "337",
+   "viewers": "311",
    "thumb": "https://i.ytimg.com/vi/tjUdkbHbgbE/mqdefault.jpg?v=6b1a9cf9",
    "trusted": false,
    "embed": true
@@ -112,18 +88,6 @@ window.DG_RACING_AUTO = {
    "viewers": null,
    "thumb": "https://i.ytimg.com/vi/eesYd1DlpvE/mqdefault.jpg?v=6afa41bc",
    "trusted": false,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "cFu8A0kY_V8",
-   "title": "WRC More Than Machine S3 E2: Mind Games | Rally Sweden & Safari Rally Kenya",
-   "channel": "FIA World Rally Championship",
-   "kind": "upcoming",
-   "date": "2026-12-13T10:00:00Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/cFu8A0kY_V8/mqdefault.jpg",
-   "trusted": true,
    "embed": true
   },
   {
@@ -157,7 +121,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "39",
+   "viewers": "37",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
@@ -260,18 +224,6 @@ window.DG_RACING_AUTO = {
   },
   {
    "type": "video",
-   "id": "p_Tdufqjp2k",
-   "title": "Five Trucks. One Trophy. Which Earned MotorTrend’s 2027 Truck of the Year?",
-   "channel": "MotorTrend Channel",
-   "kind": "recent",
-   "date": "2026-12-09T13:00:39Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/p_Tdufqjp2k/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
    "id": "h_ftejhIp1M",
    "title": "Behind Max Verstappen's Overtaking MASTERCLASS In Abu Dhabi | F1 TV's Palmer's Analysis",
    "channel": "FORMULA 1",
@@ -293,18 +245,6 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/tanMSD59hc8/mqdefault.jpg",
    "trusted": true,
    "embed": false
-  },
-  {
-   "type": "video",
-   "id": "6tk_INs7M3M",
-   "title": "Which Off-Roader is the Best Do-It-All Truck?",
-   "channel": "MotorTrend Channel",
-   "kind": "recent",
-   "date": "2026-12-07T20:00:07Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/6tk_INs7M3M/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
   }
  ],
  "reel": [
