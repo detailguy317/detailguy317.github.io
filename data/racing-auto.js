@@ -1,6 +1,6 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-12T11:30+00:00",
+ "updated": "2026-12-12T12:00+00:00",
  "slots": [
   {
    "type": "video",
@@ -9,8 +9,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "19",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=1308",
+   "viewers": "18",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=130e",
    "trusted": true,
    "embed": true
   },
@@ -33,7 +33,7 @@ window.DG_RACING_AUTO = {
    "channel": "NTT INDYCAR SERIES",
    "kind": "loop",
    "date": "2026-12-11T17:00:17Z",
-   "viewers": "78",
+   "viewers": "84",
    "thumb": "https://i.ytimg.com/vi/ejrpxHl-64s/mqdefault.jpg?v=6b1c1d43",
    "trusted": true,
    "embed": true
@@ -42,13 +42,25 @@ window.DG_RACING_AUTO = {
  "live": [
   {
    "type": "video",
+   "id": "8nMB5cFFooU",
+   "title": "LIVE: 2026 FIA Awards",
+   "channel": "FORMULA 1",
+   "kind": "live",
+   "date": "2026-12-12T11:59:41Z",
+   "viewers": "11960",
+   "thumb": "https://i.ytimg.com/vi/8nMB5cFFooU/mqdefault.jpg?v=6b1be82a",
+   "trusted": true,
+   "embed": false
+  },
+  {
+   "type": "video",
    "id": "1vaOnc8XbQU",
    "title": "More Than Machine Seasons 1 and 2",
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "19",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=1308",
+   "viewers": "18",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=130e",
    "trusted": true,
    "embed": true
   },
@@ -68,13 +80,25 @@ window.DG_RACING_AUTO = {
  "found": [
   {
    "type": "video",
+   "id": "8nMB5cFFooU",
+   "title": "LIVE: 2026 FIA Awards",
+   "channel": "FORMULA 1",
+   "kind": "live",
+   "date": "2026-12-12T11:59:41Z",
+   "viewers": "11960",
+   "thumb": "https://i.ytimg.com/vi/8nMB5cFFooU/mqdefault.jpg?v=6b1be82a",
+   "trusted": true,
+   "embed": false
+  },
+  {
+   "type": "video",
    "id": "1vaOnc8XbQU",
    "title": "More Than Machine Seasons 1 and 2",
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "19",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=1308",
+   "viewers": "18",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=130e",
    "trusted": true,
    "embed": true
   },
@@ -116,24 +140,12 @@ window.DG_RACING_AUTO = {
   },
   {
    "type": "video",
-   "id": "8nMB5cFFooU",
-   "title": "LIVE: 2026 FIA Awards",
-   "channel": "FORMULA 1",
-   "kind": "upcoming",
-   "date": "2026-12-12T12:00:00Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/8nMB5cFFooU/mqdefault.jpg?v=6b1be82a",
-   "trusted": true,
-   "embed": false
-  },
-  {
-   "type": "video",
    "id": "ejrpxHl-64s",
    "title": "🚨 Nonstop INDYCAR Racing! | Classic Full Race Marathon",
    "channel": "NTT INDYCAR SERIES",
    "kind": "loop",
    "date": "2026-12-11T17:00:17Z",
-   "viewers": "78",
+   "viewers": "84",
    "thumb": "https://i.ytimg.com/vi/ejrpxHl-64s/mqdefault.jpg?v=6b1c1d43",
    "trusted": true,
    "embed": true
