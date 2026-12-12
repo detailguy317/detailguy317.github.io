@@ -1,7 +1,19 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-12T00:30+00:00",
+ "updated": "2026-12-12T01:00+00:00",
  "slots": [
+  {
+   "type": "video",
+   "id": "qhVJ68tF_3Y",
+   "title": "LIVE: 2026 Lucas Oil Late Model Dirt Series Banquet",
+   "channel": "FloRacing",
+   "kind": "live",
+   "date": "2026-12-12T00:34:59Z",
+   "viewers": "429",
+   "thumb": "https://i.ytimg.com/vi/qhVJ68tF_3Y/mqdefault.jpg?v=6b187fa9",
+   "trusted": true,
+   "embed": true
+  },
   {
    "type": "video",
    "id": "1vaOnc8XbQU",
@@ -10,31 +22,19 @@ window.DG_RACING_AUTO = {
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
    "viewers": "11",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=1282",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=1288",
    "trusted": true,
    "embed": true
   },
   {
    "type": "video",
-   "id": "cFu8A0kY_V8",
-   "title": "WRC More Than Machine S3 E2: Mind Games | Rally Sweden & Safari Rally Kenya",
-   "channel": "FIA World Rally Championship",
-   "kind": "upcoming",
-   "date": "2026-12-13T10:00:00Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/cFu8A0kY_V8/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "ejrpxHl-64s",
-   "title": "🚨 Nonstop INDYCAR Racing! | Classic Full Race Marathon",
-   "channel": "NTT INDYCAR SERIES",
-   "kind": "loop",
-   "date": "2026-12-11T17:00:17Z",
-   "viewers": "200",
-   "thumb": "https://i.ytimg.com/vi/ejrpxHl-64s/mqdefault.jpg?v=6b1c1d43",
+   "id": "lsm7vlkRO74",
+   "title": "LIVE: 2026 USAC Night of Champions",
+   "channel": "FloRacing",
+   "kind": "live",
+   "date": "2026-12-12T00:50:14Z",
+   "viewers": "8",
+   "thumb": "https://i.ytimg.com/vi/lsm7vlkRO74/mqdefault.jpg?v=6b187ef6",
    "trusted": true,
    "embed": true
   }
@@ -42,13 +42,49 @@ window.DG_RACING_AUTO = {
  "live": [
   {
    "type": "video",
+   "id": "qhVJ68tF_3Y",
+   "title": "LIVE: 2026 Lucas Oil Late Model Dirt Series Banquet",
+   "channel": "FloRacing",
+   "kind": "live",
+   "date": "2026-12-12T00:34:59Z",
+   "viewers": "429",
+   "thumb": "https://i.ytimg.com/vi/qhVJ68tF_3Y/mqdefault.jpg?v=6b187fa9",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
    "id": "1vaOnc8XbQU",
    "title": "More Than Machine Seasons 1 and 2",
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
    "viewers": "11",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=1282",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=1288",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "lsm7vlkRO74",
+   "title": "LIVE: 2026 USAC Night of Champions",
+   "channel": "FloRacing",
+   "kind": "live",
+   "date": "2026-12-12T00:50:14Z",
+   "viewers": "8",
+   "thumb": "https://i.ytimg.com/vi/lsm7vlkRO74/mqdefault.jpg?v=6b187ef6",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "4QiwYmEN3EA",
+   "title": "LIVE: 2026 PDRA Banquet",
+   "channel": "FloRacing",
+   "kind": "live",
+   "date": "2026-12-12T01:00:23Z",
+   "viewers": "1",
+   "thumb": "https://i.ytimg.com/vi/4QiwYmEN3EA/mqdefault.jpg?v=6b187ea9",
    "trusted": true,
    "embed": true
   },
@@ -59,7 +95,7 @@ window.DG_RACING_AUTO = {
    "channel": "Sydney Dragway Official",
    "kind": "live",
    "date": "2026-12-11T22:04:03Z",
-   "viewers": "267",
+   "viewers": "296",
    "thumb": "https://i.ytimg.com/vi/bJlStFJmVhA/mqdefault.jpg?v=6b1a9ce2",
    "trusted": false,
    "embed": true
@@ -80,13 +116,49 @@ window.DG_RACING_AUTO = {
  "found": [
   {
    "type": "video",
+   "id": "qhVJ68tF_3Y",
+   "title": "LIVE: 2026 Lucas Oil Late Model Dirt Series Banquet",
+   "channel": "FloRacing",
+   "kind": "live",
+   "date": "2026-12-12T00:34:59Z",
+   "viewers": "429",
+   "thumb": "https://i.ytimg.com/vi/qhVJ68tF_3Y/mqdefault.jpg?v=6b187fa9",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
    "id": "1vaOnc8XbQU",
    "title": "More Than Machine Seasons 1 and 2",
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
    "viewers": "11",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=1282",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=1288",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "lsm7vlkRO74",
+   "title": "LIVE: 2026 USAC Night of Champions",
+   "channel": "FloRacing",
+   "kind": "live",
+   "date": "2026-12-12T00:50:14Z",
+   "viewers": "8",
+   "thumb": "https://i.ytimg.com/vi/lsm7vlkRO74/mqdefault.jpg?v=6b187ef6",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "4QiwYmEN3EA",
+   "title": "LIVE: 2026 PDRA Banquet",
+   "channel": "FloRacing",
+   "kind": "live",
+   "date": "2026-12-12T01:00:23Z",
+   "viewers": "1",
+   "thumb": "https://i.ytimg.com/vi/4QiwYmEN3EA/mqdefault.jpg?v=6b187ea9",
    "trusted": true,
    "embed": true
   },
@@ -97,7 +169,7 @@ window.DG_RACING_AUTO = {
    "channel": "Sydney Dragway Official",
    "kind": "live",
    "date": "2026-12-11T22:04:03Z",
-   "viewers": "267",
+   "viewers": "296",
    "thumb": "https://i.ytimg.com/vi/bJlStFJmVhA/mqdefault.jpg?v=6b1a9ce2",
    "trusted": false,
    "embed": true
@@ -157,7 +229,7 @@ window.DG_RACING_AUTO = {
    "channel": "NTT INDYCAR SERIES",
    "kind": "loop",
    "date": "2026-12-11T17:00:17Z",
-   "viewers": "200",
+   "viewers": "241",
    "thumb": "https://i.ytimg.com/vi/ejrpxHl-64s/mqdefault.jpg?v=6b1c1d43",
    "trusted": true,
    "embed": true
@@ -169,7 +241,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "58",
+   "viewers": "65",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
@@ -464,18 +536,6 @@ window.DG_RACING_AUTO = {
   },
   {
    "type": "video",
-   "id": "JnjNVjaRzag",
-   "title": "Dale Earnhardt Jr. Becomes A High Limit Racing Sprint Car Team Owner",
-   "channel": "FloRacing",
-   "kind": "recent",
-   "date": "2026-12-09T20:17:34Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/JnjNVjaRzag/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
    "id": "eDNx6UaAM0Q",
    "title": "Chasing The Dream | 2026 Abu Dhabi Grand Prix | F2 Behind The Scenes",
    "channel": "FORMULA 1",
@@ -531,30 +591,6 @@ window.DG_RACING_AUTO = {
    "date": "2026-12-09T13:00:39Z",
    "viewers": null,
    "thumb": "https://i.ytimg.com/vi/p_Tdufqjp2k/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "E95XmFcgL6c",
-   "title": "Formula E Launches the Women's Driver Programme",
-   "channel": "Formula E",
-   "kind": "recent",
-   "date": "2026-12-09T10:23:41Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/E95XmFcgL6c/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "_zrKaj9U77s",
-   "title": "元F1ドライバー ダニール・クビアト SUPER GT 初優勝を決める 技ありオーバーテイク!! VENTENY Lamborghini GT3",
-   "channel": "SUPER GT Official Channel",
-   "kind": "recent",
-   "date": "2026-12-09T03:00:29Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/_zrKaj9U77s/mqdefault.jpg",
    "trusted": true,
    "embed": true
   }
