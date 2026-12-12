@@ -1,6 +1,6 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-12T14:00+00:00",
+ "updated": "2026-12-12T14:30+00:00",
  "slots": [
   {
    "type": "video",
@@ -9,8 +9,20 @@ window.DG_RACING_AUTO = {
    "channel": "NHRA",
    "kind": "live",
    "date": "2026-12-12T13:39:24Z",
-   "viewers": "63",
+   "viewers": "112",
    "thumb": "https://i.ytimg.com/vi/21Q8poWnlYg/mqdefault.jpg?v=6b1d4eb5",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "sUZFFLSCMpw",
+   "title": "LIVE: PRI Conference - Saturday",
+   "channel": "FloRacing",
+   "kind": "live",
+   "date": "2026-12-12T14:17:25Z",
+   "viewers": "83",
+   "thumb": "https://i.ytimg.com/vi/sUZFFLSCMpw/mqdefault.jpg?v=3",
    "trusted": true,
    "embed": true
   },
@@ -22,19 +34,7 @@ window.DG_RACING_AUTO = {
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
    "viewers": "8",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=1326",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "cFu8A0kY_V8",
-   "title": "WRC More Than Machine S3 E2: Mind Games | Rally Sweden & Safari Rally Kenya",
-   "channel": "FIA World Rally Championship",
-   "kind": "upcoming",
-   "date": "2026-12-13T10:00:00Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/cFu8A0kY_V8/mqdefault.jpg",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=132c",
    "trusted": true,
    "embed": true
   }
@@ -42,25 +42,25 @@ window.DG_RACING_AUTO = {
  "live": [
   {
    "type": "video",
-   "id": "8nMB5cFFooU",
-   "title": "LIVE: 2026 FIA Awards",
-   "channel": "FORMULA 1",
-   "kind": "live",
-   "date": "2026-12-12T11:59:41Z",
-   "viewers": "76961",
-   "thumb": "https://i.ytimg.com/vi/8nMB5cFFooU/mqdefault.jpg?v=6b1be82a",
-   "trusted": true,
-   "embed": false
-  },
-  {
-   "type": "video",
    "id": "21Q8poWnlYg",
    "title": "PRI - DAY 3",
    "channel": "NHRA",
    "kind": "live",
    "date": "2026-12-12T13:39:24Z",
-   "viewers": "63",
+   "viewers": "112",
    "thumb": "https://i.ytimg.com/vi/21Q8poWnlYg/mqdefault.jpg?v=6b1d4eb5",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "sUZFFLSCMpw",
+   "title": "LIVE: PRI Conference - Saturday",
+   "channel": "FloRacing",
+   "kind": "live",
+   "date": "2026-12-12T14:17:25Z",
+   "viewers": "83",
+   "thumb": "https://i.ytimg.com/vi/sUZFFLSCMpw/mqdefault.jpg?v=3",
    "trusted": true,
    "embed": true
   },
@@ -72,7 +72,7 @@ window.DG_RACING_AUTO = {
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
    "viewers": "8",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=1326",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=132c",
    "trusted": true,
    "embed": true
   },
@@ -92,25 +92,25 @@ window.DG_RACING_AUTO = {
  "found": [
   {
    "type": "video",
-   "id": "8nMB5cFFooU",
-   "title": "LIVE: 2026 FIA Awards",
-   "channel": "FORMULA 1",
-   "kind": "live",
-   "date": "2026-12-12T11:59:41Z",
-   "viewers": "76961",
-   "thumb": "https://i.ytimg.com/vi/8nMB5cFFooU/mqdefault.jpg?v=6b1be82a",
-   "trusted": true,
-   "embed": false
-  },
-  {
-   "type": "video",
    "id": "21Q8poWnlYg",
    "title": "PRI - DAY 3",
    "channel": "NHRA",
    "kind": "live",
    "date": "2026-12-12T13:39:24Z",
-   "viewers": "63",
+   "viewers": "112",
    "thumb": "https://i.ytimg.com/vi/21Q8poWnlYg/mqdefault.jpg?v=6b1d4eb5",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "sUZFFLSCMpw",
+   "title": "LIVE: PRI Conference - Saturday",
+   "channel": "FloRacing",
+   "kind": "live",
+   "date": "2026-12-12T14:17:25Z",
+   "viewers": "83",
+   "thumb": "https://i.ytimg.com/vi/sUZFFLSCMpw/mqdefault.jpg?v=3",
    "trusted": true,
    "embed": true
   },
@@ -122,7 +122,7 @@ window.DG_RACING_AUTO = {
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
    "viewers": "8",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=1326",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=132c",
    "trusted": true,
    "embed": true
   },
@@ -169,7 +169,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "20",
+   "viewers": "24",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
@@ -488,18 +488,6 @@ window.DG_RACING_AUTO = {
   },
   {
    "type": "video",
-   "id": "68f6cLJ8VDg",
-   "title": "FULL RACE: Modifieds Finale | Eibach Gateway Dirt Nationals 12/5/2026",
-   "channel": "FloRacing",
-   "kind": "recent",
-   "date": "2026-12-10T01:00:08Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/68f6cLJ8VDg/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
    "id": "unwl6sxaxD4",
    "title": "Broc Feeney celebrated winning the Repco Sprint Cup in style 😮‍💨 📺#RepcoSC #Supercars",
    "channel": "Supercars",
@@ -569,6 +557,18 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/BDlExtUeZ70/mqdefault.jpg",
    "trusted": true,
    "embed": true
+  },
+  {
+   "type": "video",
+   "id": "gpgHGEl2lOA",
+   "title": "Liam Lawson: Thriving Under Pressure | F1 Beyond The Grid Podcast",
+   "channel": "FORMULA 1",
+   "kind": "recent",
+   "date": "2026-12-09T13:30:29Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/gpgHGEl2lOA/mqdefault.jpg",
+   "trusted": true,
+   "embed": false
   }
  ],
  "reel": [
