@@ -1,6 +1,6 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-12T06:00+00:00",
+ "updated": "2026-12-12T06:30+00:00",
  "slots": [
   {
    "type": "video",
@@ -9,49 +9,25 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "37",
+   "viewers": "35",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
   },
   {
    "type": "video",
-   "id": "dsoH64doLMY",
-   "title": "Maple Grove Raceway returns to NHRA Member Track Network",
-   "channel": "NHRA",
+   "id": "7HFSpMPBZAo",
+   "title": "MotoGP Lucky Fan at Austria, Malaysia and Valencia!",
+   "channel": "MotoGP",
    "kind": "recent",
-   "date": "2026-12-10T22:09:54Z",
+   "date": "2026-12-07T15:00:19Z",
    "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/dsoH64doLMY/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "iiPZlRzS91A",
-   "title": "Maddi Gordon and Ron Capps recap their 2026 seasons at the NHRA PRI stage",
-   "channel": "NHRA",
-   "kind": "recent",
-   "date": "2026-12-10T19:20:17Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/iiPZlRzS91A/mqdefault.jpg",
+   "thumb": "https://i.ytimg.com/vi/7HFSpMPBZAo/mqdefault.jpg",
    "trusted": true,
    "embed": true
   }
  ],
  "live": [
-  {
-   "type": "video",
-   "id": "tjUdkbHbgbE",
-   "title": "Afternoon Session - NSW Championship Round 8 - Sydney Dragway - Saturday, 12 December 2026",
-   "channel": "Sydney Dragway Official",
-   "kind": "live",
-   "date": "2026-12-12T01:45:26Z",
-   "viewers": "311",
-   "thumb": "https://i.ytimg.com/vi/tjUdkbHbgbE/mqdefault.jpg?v=6b1a9cf9",
-   "trusted": false,
-   "embed": true
-  },
   {
    "type": "video",
    "id": "eesYd1DlpvE",
@@ -68,18 +44,6 @@ window.DG_RACING_AUTO = {
  "found": [
   {
    "type": "video",
-   "id": "tjUdkbHbgbE",
-   "title": "Afternoon Session - NSW Championship Round 8 - Sydney Dragway - Saturday, 12 December 2026",
-   "channel": "Sydney Dragway Official",
-   "kind": "live",
-   "date": "2026-12-12T01:45:26Z",
-   "viewers": "311",
-   "thumb": "https://i.ytimg.com/vi/tjUdkbHbgbE/mqdefault.jpg?v=6b1a9cf9",
-   "trusted": false,
-   "embed": true
-  },
-  {
-   "type": "video",
    "id": "eesYd1DlpvE",
    "title": "Drag Racing — Muscle Cars, Imports & Exotics | Drag Strips",
    "channel": "Mopar Bro",
@@ -92,159 +56,27 @@ window.DG_RACING_AUTO = {
   },
   {
    "type": "video",
-   "id": "jVLBTdbMxzs",
-   "title": "Kimi Antonelli’s Journey To F1 Champion, Animated | Narrated By Marco Antonelli",
-   "channel": "FORMULA 1",
-   "kind": "upcoming",
-   "date": "2026-12-12T17:00:00Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/jVLBTdbMxzs/mqdefault.jpg",
-   "trusted": true,
-   "embed": false
-  },
-  {
-   "type": "video",
-   "id": "8nMB5cFFooU",
-   "title": "LIVE: 2026 FIA Awards",
-   "channel": "FORMULA 1",
-   "kind": "upcoming",
-   "date": "2026-12-12T12:00:00Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/8nMB5cFFooU/mqdefault.jpg?v=6b1be82a",
-   "trusted": true,
-   "embed": false
-  },
-  {
-   "type": "video",
    "id": "YA1ruaeoZZY",
    "title": "LIVE NOW: FloRacing 24/7",
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "37",
+   "viewers": "35",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
   },
   {
    "type": "video",
-   "id": "r8I-z77bQzA",
-   "title": "The Story of the 2026 F1 Season",
-   "channel": "FORMULA 1",
+   "id": "7HFSpMPBZAo",
+   "title": "MotoGP Lucky Fan at Austria, Malaysia and Valencia!",
+   "channel": "MotoGP",
    "kind": "recent",
-   "date": "2026-12-11T18:30:28Z",
+   "date": "2026-12-07T15:00:19Z",
    "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/r8I-z77bQzA/mqdefault.jpg",
-   "trusted": true,
-   "embed": false
-  },
-  {
-   "type": "video",
-   "id": "dsoH64doLMY",
-   "title": "Maple Grove Raceway returns to NHRA Member Track Network",
-   "channel": "NHRA",
-   "kind": "recent",
-   "date": "2026-12-10T22:09:54Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/dsoH64doLMY/mqdefault.jpg",
+   "thumb": "https://i.ytimg.com/vi/7HFSpMPBZAo/mqdefault.jpg",
    "trusted": true,
    "embed": true
-  },
-  {
-   "type": "video",
-   "id": "iiPZlRzS91A",
-   "title": "Maddi Gordon and Ron Capps recap their 2026 seasons at the NHRA PRI stage",
-   "channel": "NHRA",
-   "kind": "recent",
-   "date": "2026-12-10T19:20:17Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/iiPZlRzS91A/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "U4RctXelC34",
-   "title": "Uwharrie Bank named title sponsor for 10-race NHRA Pro Mod Series in 2027",
-   "channel": "NHRA",
-   "kind": "recent",
-   "date": "2026-12-10T19:20:08Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/U4RctXelC34/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "wE0eOWTJi3E",
-   "title": "The F1 Drivers Predicted The Season... Who Got It Right?!",
-   "channel": "FORMULA 1",
-   "kind": "recent",
-   "date": "2026-12-10T18:00:39Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/wE0eOWTJi3E/mqdefault.jpg",
-   "trusted": true,
-   "embed": false
-  },
-  {
-   "type": "video",
-   "id": "eDNx6UaAM0Q",
-   "title": "Chasing The Dream | 2026 Abu Dhabi Grand Prix | F2 Behind The Scenes",
-   "channel": "FORMULA 1",
-   "kind": "recent",
-   "date": "2026-12-09T19:00:22Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/eDNx6UaAM0Q/mqdefault.jpg",
-   "trusted": true,
-   "embed": false
-  },
-  {
-   "type": "video",
-   "id": "9IZhWJIVIOo",
-   "title": "Max Verstappen & GP's Final Grand Prix Together Through The Radio!",
-   "channel": "FORMULA 1",
-   "kind": "recent",
-   "date": "2026-12-09T17:00:05Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/9IZhWJIVIOo/mqdefault.jpg",
-   "trusted": true,
-   "embed": false
-  },
-  {
-   "type": "video",
-   "id": "gpgHGEl2lOA",
-   "title": "Liam Lawson: Thriving Under Pressure | F1 Beyond The Grid Podcast",
-   "channel": "FORMULA 1",
-   "kind": "recent",
-   "date": "2026-12-09T13:30:29Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/gpgHGEl2lOA/mqdefault.jpg",
-   "trusted": true,
-   "embed": false
-  },
-  {
-   "type": "video",
-   "id": "h_ftejhIp1M",
-   "title": "Behind Max Verstappen's Overtaking MASTERCLASS In Abu Dhabi | F1 TV's Palmer's Analysis",
-   "channel": "FORMULA 1",
-   "kind": "recent",
-   "date": "2026-12-08T18:30:32Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/h_ftejhIp1M/mqdefault.jpg",
-   "trusted": true,
-   "embed": false
-  },
-  {
-   "type": "video",
-   "id": "tanMSD59hc8",
-   "title": "Top 10 Onboards | 2026 Abu Dhabi Grand Prix | Qatar Airways",
-   "channel": "FORMULA 1",
-   "kind": "recent",
-   "date": "2026-12-08T15:00:39Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/tanMSD59hc8/mqdefault.jpg",
-   "trusted": true,
-   "embed": false
   }
  ],
  "reel": [
