@@ -1,6 +1,6 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-13T20:00+00:00",
+ "updated": "2026-12-13T20:30+00:00",
  "slots": [
   {
    "type": "video",
@@ -9,8 +9,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "8",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=1490",
+   "viewers": "9",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=1495",
    "trusted": true,
    "embed": true
   },
@@ -21,7 +21,7 @@ window.DG_RACING_AUTO = {
    "channel": "NTT INDYCAR SERIES",
    "kind": "loop",
    "date": "2026-12-12T16:45:17Z",
-   "viewers": "262",
+   "viewers": "294",
    "thumb": "https://i.ytimg.com/vi/3_xoBp3wM5Y/mqdefault.jpg?v=6b1d75e2",
    "trusted": true,
    "embed": true
@@ -33,7 +33,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "34",
+   "viewers": "39",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
@@ -47,9 +47,21 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "8",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=1490",
+   "viewers": "9",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=1495",
    "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "JkKsaVZUAiA",
+   "title": "DRAG RACING NEW DRSL Sunday Switch at 🏁 Heartland 🏁 giggles 💜 #SecondLife",
+   "channel": "Layla Anis",
+   "kind": "live",
+   "date": "2026-12-13T20:05:42Z",
+   "viewers": "2",
+   "thumb": "https://i.ytimg.com/vi/JkKsaVZUAiA/mqdefault.jpg?v=5",
+   "trusted": false,
    "embed": true
   },
   {
@@ -73,9 +85,21 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "8",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=1490",
+   "viewers": "9",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=1495",
    "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "JkKsaVZUAiA",
+   "title": "DRAG RACING NEW DRSL Sunday Switch at 🏁 Heartland 🏁 giggles 💜 #SecondLife",
+   "channel": "Layla Anis",
+   "kind": "live",
+   "date": "2026-12-13T20:05:42Z",
+   "viewers": "2",
+   "thumb": "https://i.ytimg.com/vi/JkKsaVZUAiA/mqdefault.jpg?v=5",
+   "trusted": false,
    "embed": true
   },
   {
@@ -97,7 +121,7 @@ window.DG_RACING_AUTO = {
    "channel": "NTT INDYCAR SERIES",
    "kind": "loop",
    "date": "2026-12-12T16:45:17Z",
-   "viewers": "262",
+   "viewers": "294",
    "thumb": "https://i.ytimg.com/vi/3_xoBp3wM5Y/mqdefault.jpg?v=6b1d75e2",
    "trusted": true,
    "embed": true
@@ -109,7 +133,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "34",
+   "viewers": "39",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
@@ -531,18 +555,6 @@ window.DG_RACING_AUTO = {
    "date": "2026-12-10T09:00:13Z",
    "viewers": null,
    "thumb": "https://i.ytimg.com/vi/sNtIz829JMA/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "unwl6sxaxD4",
-   "title": "Broc Feeney celebrated winning the Repco Sprint Cup in style 😮‍💨 📺#RepcoSC #Supercars",
-   "channel": "Supercars",
-   "kind": "recent",
-   "date": "2026-12-09T23:04:58Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/unwl6sxaxD4/mqdefault.jpg",
    "trusted": true,
    "embed": true
   }
