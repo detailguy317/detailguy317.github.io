@@ -1,6 +1,6 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-13T07:00+00:00",
+ "updated": "2026-12-13T07:30+00:00",
  "slots": [
   {
    "type": "video",
@@ -9,25 +9,13 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "35",
+   "viewers": "28",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
   }
  ],
  "live": [
-  {
-   "type": "video",
-   "id": "yPFg_IwZy7U",
-   "title": "DRAG🚦RACING TX 🤘🏿STYLE ‼️LIVE ‼️IN THA GUT📍🗣️ BIG 💰 BIG POWER GRUDGE INDEX ‼️MUST L👀K👍🏿🔔SUB 12/10/26",
-   "channel": "The Kings World 🌍 (MrTopOffJking)",
-   "kind": "live",
-   "date": "2026-12-13T05:35:45Z",
-   "viewers": "123",
-   "thumb": "https://i.ytimg.com/vi/yPFg_IwZy7U/mqdefault.jpg?v=6b1e10a6",
-   "trusted": false,
-   "embed": true
-  },
   {
    "type": "video",
    "id": "eesYd1DlpvE",
@@ -44,18 +32,6 @@ window.DG_RACING_AUTO = {
  "found": [
   {
    "type": "video",
-   "id": "yPFg_IwZy7U",
-   "title": "DRAG🚦RACING TX 🤘🏿STYLE ‼️LIVE ‼️IN THA GUT📍🗣️ BIG 💰 BIG POWER GRUDGE INDEX ‼️MUST L👀K👍🏿🔔SUB 12/10/26",
-   "channel": "The Kings World 🌍 (MrTopOffJking)",
-   "kind": "live",
-   "date": "2026-12-13T05:35:45Z",
-   "viewers": "123",
-   "thumb": "https://i.ytimg.com/vi/yPFg_IwZy7U/mqdefault.jpg?v=6b1e10a6",
-   "trusted": false,
-   "embed": true
-  },
-  {
-   "type": "video",
    "id": "eesYd1DlpvE",
    "title": "Drag Racing — Muscle Cars, Imports & Exotics | Drag Strips",
    "channel": "Mopar Bro",
@@ -73,70 +49,10 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "35",
+   "viewers": "28",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
-  },
-  {
-   "type": "video",
-   "id": "jVLBTdbMxzs",
-   "title": "Kimi Antonelli’s Racing Story, Narrated By His Dad",
-   "channel": "FORMULA 1",
-   "kind": "recent",
-   "date": "2026-12-12T17:00:08Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/jVLBTdbMxzs/mqdefault.jpg",
-   "trusted": true,
-   "embed": false
-  },
-  {
-   "type": "video",
-   "id": "r8I-z77bQzA",
-   "title": "The Story of the 2026 F1 Season",
-   "channel": "FORMULA 1",
-   "kind": "recent",
-   "date": "2026-12-11T18:30:28Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/r8I-z77bQzA/mqdefault.jpg",
-   "trusted": true,
-   "embed": false
-  },
-  {
-   "type": "video",
-   "id": "wE0eOWTJi3E",
-   "title": "The F1 Drivers Predicted The Season... Who Got It Right?!",
-   "channel": "FORMULA 1",
-   "kind": "recent",
-   "date": "2026-12-10T18:00:39Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/wE0eOWTJi3E/mqdefault.jpg",
-   "trusted": true,
-   "embed": false
-  },
-  {
-   "type": "video",
-   "id": "eDNx6UaAM0Q",
-   "title": "Chasing The Dream | 2026 Abu Dhabi Grand Prix | F2 Behind The Scenes",
-   "channel": "FORMULA 1",
-   "kind": "recent",
-   "date": "2026-12-09T19:00:22Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/eDNx6UaAM0Q/mqdefault.jpg",
-   "trusted": true,
-   "embed": false
-  },
-  {
-   "type": "video",
-   "id": "9IZhWJIVIOo",
-   "title": "Max Verstappen & GP's Final Grand Prix Together Through The Radio!",
-   "channel": "FORMULA 1",
-   "kind": "recent",
-   "date": "2026-12-09T17:00:05Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/9IZhWJIVIOo/mqdefault.jpg",
-   "trusted": true,
-   "embed": false
   }
  ],
  "reel": [
