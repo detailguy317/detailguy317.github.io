@@ -1,6 +1,6 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-13T09:00+00:00",
+ "updated": "2026-12-13T09:30+00:00",
  "slots": [
   {
    "type": "video",
@@ -9,8 +9,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "6",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=140a",
+   "viewers": "10",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=140f",
    "trusted": true,
    "embed": true
   },
@@ -33,7 +33,7 @@ window.DG_RACING_AUTO = {
    "channel": "NTT INDYCAR SERIES",
    "kind": "loop",
    "date": "2026-12-12T16:45:17Z",
-   "viewers": "98",
+   "viewers": "88",
    "thumb": "https://i.ytimg.com/vi/3_xoBp3wM5Y/mqdefault.jpg?v=6b1d75e2",
    "trusted": true,
    "embed": true
@@ -47,9 +47,21 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "6",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=140a",
+   "viewers": "10",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=140f",
    "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "Otu4R_7wC1k",
+   "title": "Mariokart hot wheels, let’s play drag racing",
+   "channel": "Car toys racing ",
+   "kind": "live",
+   "date": "2026-12-13T09:23:50Z",
+   "viewers": "1",
+   "thumb": "https://i.ytimg.com/vi/Otu4R_7wC1k/mqdefault.jpg?v=6b1e6411",
+   "trusted": false,
    "embed": true
   },
   {
@@ -73,9 +85,21 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "6",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=140a",
+   "viewers": "10",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=140f",
    "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "Otu4R_7wC1k",
+   "title": "Mariokart hot wheels, let’s play drag racing",
+   "channel": "Car toys racing ",
+   "kind": "live",
+   "date": "2026-12-13T09:23:50Z",
+   "viewers": "1",
+   "thumb": "https://i.ytimg.com/vi/Otu4R_7wC1k/mqdefault.jpg?v=6b1e6411",
+   "trusted": false,
    "embed": true
   },
   {
@@ -109,7 +133,7 @@ window.DG_RACING_AUTO = {
    "channel": "NTT INDYCAR SERIES",
    "kind": "loop",
    "date": "2026-12-12T16:45:17Z",
-   "viewers": "98",
+   "viewers": "88",
    "thumb": "https://i.ytimg.com/vi/3_xoBp3wM5Y/mqdefault.jpg?v=6b1d75e2",
    "trusted": true,
    "embed": true
@@ -121,7 +145,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "26",
+   "viewers": "25",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
@@ -533,18 +557,6 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/9IZhWJIVIOo/mqdefault.jpg",
    "trusted": true,
    "embed": false
-  },
-  {
-   "type": "video",
-   "id": "BDlExtUeZ70",
-   "title": "Title rivals going wheel-to-wheel! Preining vs. Engel 👑 #DTM #racing #shorts",
-   "channel": "DTM",
-   "kind": "recent",
-   "date": "2026-12-09T15:00:29Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/BDlExtUeZ70/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
   }
  ],
  "reel": [
