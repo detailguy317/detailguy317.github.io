@@ -1,6 +1,6 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-13T01:30+00:00",
+ "updated": "2026-12-13T02:00+00:00",
  "slots": [
   {
    "type": "video",
@@ -9,8 +9,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "9",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=13b1",
+   "viewers": "5",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=13b7",
    "trusted": true,
    "embed": true
   },
@@ -33,7 +33,7 @@ window.DG_RACING_AUTO = {
    "channel": "NTT INDYCAR SERIES",
    "kind": "loop",
    "date": "2026-12-12T16:45:17Z",
-   "viewers": "301",
+   "viewers": "159",
    "thumb": "https://i.ytimg.com/vi/3_xoBp3wM5Y/mqdefault.jpg?v=6b1d75e2",
    "trusted": true,
    "embed": true
@@ -47,45 +47,9 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "9",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=13b1",
+   "viewers": "5",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=13b7",
    "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "qP35UJ4wihM",
-   "title": "Racers Elite 2nd Annual Frostbite 500 Feature - Fixed NASCAR Next Gen Cars at Talladega 12/12/2026",
-   "channel": "Racers Elite Network",
-   "kind": "live",
-   "date": "2026-12-13T00:27:00Z",
-   "viewers": "59",
-   "thumb": "https://i.ytimg.com/vi/qP35UJ4wihM/mqdefault.jpg?v=6b107218",
-   "trusted": false,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "lDWR3JbIXOM",
-   "title": "Drag Racing on Beam.NG",
-   "channel": "Michael Romero",
-   "kind": "live",
-   "date": "2026-12-13T00:35:18Z",
-   "viewers": "3",
-   "thumb": "https://i.ytimg.com/vi/lDWR3JbIXOM/mqdefault.jpg?v=b",
-   "trusted": false,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "U5p8VlMLXvQ",
-   "title": "Drag Racing on Beam.NG (Portrait)",
-   "channel": "Michael Romero",
-   "kind": "live",
-   "date": "2026-12-13T00:35:19Z",
-   "viewers": "1",
-   "thumb": "https://i.ytimg.com/vi/U5p8VlMLXvQ/mqdefault.jpg?v=c",
-   "trusted": false,
    "embed": true
   },
   {
@@ -109,45 +73,9 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "9",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=13b1",
+   "viewers": "5",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=13b7",
    "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "qP35UJ4wihM",
-   "title": "Racers Elite 2nd Annual Frostbite 500 Feature - Fixed NASCAR Next Gen Cars at Talladega 12/12/2026",
-   "channel": "Racers Elite Network",
-   "kind": "live",
-   "date": "2026-12-13T00:27:00Z",
-   "viewers": "59",
-   "thumb": "https://i.ytimg.com/vi/qP35UJ4wihM/mqdefault.jpg?v=6b107218",
-   "trusted": false,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "lDWR3JbIXOM",
-   "title": "Drag Racing on Beam.NG",
-   "channel": "Michael Romero",
-   "kind": "live",
-   "date": "2026-12-13T00:35:18Z",
-   "viewers": "3",
-   "thumb": "https://i.ytimg.com/vi/lDWR3JbIXOM/mqdefault.jpg?v=b",
-   "trusted": false,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "U5p8VlMLXvQ",
-   "title": "Drag Racing on Beam.NG (Portrait)",
-   "channel": "Michael Romero",
-   "kind": "live",
-   "date": "2026-12-13T00:35:19Z",
-   "viewers": "1",
-   "thumb": "https://i.ytimg.com/vi/U5p8VlMLXvQ/mqdefault.jpg?v=c",
-   "trusted": false,
    "embed": true
   },
   {
@@ -181,7 +109,7 @@ window.DG_RACING_AUTO = {
    "channel": "NTT INDYCAR SERIES",
    "kind": "loop",
    "date": "2026-12-12T16:45:17Z",
-   "viewers": "301",
+   "viewers": "159",
    "thumb": "https://i.ytimg.com/vi/3_xoBp3wM5Y/mqdefault.jpg?v=6b1d75e2",
    "trusted": true,
    "embed": true
@@ -193,7 +121,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "91",
+   "viewers": "94",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
@@ -581,6 +509,42 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/eDNx6UaAM0Q/mqdefault.jpg",
    "trusted": true,
    "embed": false
+  },
+  {
+   "type": "video",
+   "id": "9IZhWJIVIOo",
+   "title": "Max Verstappen & GP's Final Grand Prix Together Through The Radio!",
+   "channel": "FORMULA 1",
+   "kind": "recent",
+   "date": "2026-12-09T17:00:05Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/9IZhWJIVIOo/mqdefault.jpg",
+   "trusted": true,
+   "embed": false
+  },
+  {
+   "type": "video",
+   "id": "BDlExtUeZ70",
+   "title": "Title rivals going wheel-to-wheel! Preining vs. Engel 👑 #DTM #racing #shorts",
+   "channel": "DTM",
+   "kind": "recent",
+   "date": "2026-12-09T15:00:29Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/BDlExtUeZ70/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "p_Tdufqjp2k",
+   "title": "Five Trucks. One Trophy. Which Earned MotorTrend’s 2027 Truck of the Year?",
+   "channel": "MotorTrend Channel",
+   "kind": "recent",
+   "date": "2026-12-09T13:00:39Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/p_Tdufqjp2k/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
   }
  ],
  "reel": [
