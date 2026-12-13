@@ -1,6 +1,6 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-13T23:00+00:00",
+ "updated": "2026-12-13T23:30+00:00",
  "slots": [
   {
    "type": "video",
@@ -9,8 +9,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "5",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=14b3",
+   "viewers": "3",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=14b9",
    "trusted": true,
    "embed": true
   },
@@ -21,7 +21,7 @@ window.DG_RACING_AUTO = {
    "channel": "NTT INDYCAR SERIES",
    "kind": "loop",
    "date": "2026-12-12T16:45:17Z",
-   "viewers": "274",
+   "viewers": "330",
    "thumb": "https://i.ytimg.com/vi/3_xoBp3wM5Y/mqdefault.jpg?v=6b1d75e2",
    "trusted": true,
    "embed": true
@@ -33,7 +33,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "52",
+   "viewers": "56",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
@@ -47,9 +47,21 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "5",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=14b3",
+   "viewers": "3",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=14b9",
    "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "0_V4my1e2jg",
+   "title": "AMBER NITRO Drag Racing🏁FAST CARS 🏁 giggles 💜 #SecondLife",
+   "channel": "Layla Anis",
+   "kind": "live",
+   "date": "2026-12-13T23:03:24Z",
+   "viewers": "3",
+   "thumb": "https://i.ytimg.com/vi/0_V4my1e2jg/mqdefault.jpg?v=6b1f2432",
+   "trusted": false,
    "embed": true
   },
   {
@@ -59,7 +71,7 @@ window.DG_RACING_AUTO = {
    "channel": "Mopar Bro",
    "kind": "live",
    "date": "2026-11-15T23:36:50Z",
-   "viewers": "1",
+   "viewers": null,
    "thumb": "https://i.ytimg.com/vi/eesYd1DlpvE/mqdefault.jpg?v=6afa41bc",
    "trusted": false,
    "embed": true
@@ -73,9 +85,21 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "5",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=14b3",
+   "viewers": "3",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=14b9",
    "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "0_V4my1e2jg",
+   "title": "AMBER NITRO Drag Racing🏁FAST CARS 🏁 giggles 💜 #SecondLife",
+   "channel": "Layla Anis",
+   "kind": "live",
+   "date": "2026-12-13T23:03:24Z",
+   "viewers": "3",
+   "thumb": "https://i.ytimg.com/vi/0_V4my1e2jg/mqdefault.jpg?v=6b1f2432",
+   "trusted": false,
    "embed": true
   },
   {
@@ -85,7 +109,7 @@ window.DG_RACING_AUTO = {
    "channel": "Mopar Bro",
    "kind": "live",
    "date": "2026-11-15T23:36:50Z",
-   "viewers": "1",
+   "viewers": null,
    "thumb": "https://i.ytimg.com/vi/eesYd1DlpvE/mqdefault.jpg?v=6afa41bc",
    "trusted": false,
    "embed": true
@@ -97,7 +121,7 @@ window.DG_RACING_AUTO = {
    "channel": "NTT INDYCAR SERIES",
    "kind": "loop",
    "date": "2026-12-12T16:45:17Z",
-   "viewers": "274",
+   "viewers": "330",
    "thumb": "https://i.ytimg.com/vi/3_xoBp3wM5Y/mqdefault.jpg?v=6b1d75e2",
    "trusted": true,
    "embed": true
@@ -109,8 +133,20 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "52",
+   "viewers": "56",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "rQ2_Tk9_SDM",
+   "title": "🙌 Chase Briscoe is excited for sprint car racing to have Dale Earnhardt Jr involved #HighLimitRacing",
+   "channel": "FloRacing",
+   "kind": "recent",
+   "date": "2026-12-13T22:54:41Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/rQ2_Tk9_SDM/mqdefault.jpg",
    "trusted": true,
    "embed": true
   },
@@ -428,18 +464,6 @@ window.DG_RACING_AUTO = {
   },
   {
    "type": "video",
-   "id": "pz9RlTokrzI",
-   "title": "FULL RACE: 59th Snowball Derby at Five Flags Speedway 12/6/2026",
-   "channel": "FloRacing",
-   "kind": "recent",
-   "date": "2026-12-11T00:00:08Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/pz9RlTokrzI/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
    "id": "dsoH64doLMY",
    "title": "Maple Grove Raceway returns to NHRA Member Track Network",
    "channel": "NHRA",
@@ -531,18 +555,6 @@ window.DG_RACING_AUTO = {
    "date": "2026-12-10T15:00:13Z",
    "viewers": null,
    "thumb": "https://i.ytimg.com/vi/TnPjHv5dg8M/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "sNtIz829JMA",
-   "title": "Supercars: Road To Glory | Season 2 | 2026 Repco Supercars Championship",
-   "channel": "Supercars",
-   "kind": "recent",
-   "date": "2026-12-10T09:00:13Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/sNtIz829JMA/mqdefault.jpg",
    "trusted": true,
    "embed": true
   }
