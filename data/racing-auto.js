@@ -1,6 +1,6 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-13T01:00+00:00",
+ "updated": "2026-12-13T01:30+00:00",
  "slots": [
   {
    "type": "video",
@@ -9,8 +9,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "10",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=13ab",
+   "viewers": "9",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=13b1",
    "trusted": true,
    "embed": true
   },
@@ -33,7 +33,7 @@ window.DG_RACING_AUTO = {
    "channel": "NTT INDYCAR SERIES",
    "kind": "loop",
    "date": "2026-12-12T16:45:17Z",
-   "viewers": "238",
+   "viewers": "301",
    "thumb": "https://i.ytimg.com/vi/3_xoBp3wM5Y/mqdefault.jpg?v=6b1d75e2",
    "trusted": true,
    "embed": true
@@ -47,8 +47,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "10",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=13ab",
+   "viewers": "9",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=13b1",
    "trusted": true,
    "embed": true
   },
@@ -59,20 +59,8 @@ window.DG_RACING_AUTO = {
    "channel": "Racers Elite Network",
    "kind": "live",
    "date": "2026-12-13T00:27:00Z",
-   "viewers": "58",
+   "viewers": "59",
    "thumb": "https://i.ytimg.com/vi/qP35UJ4wihM/mqdefault.jpg?v=6b107218",
-   "trusted": false,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "U5p8VlMLXvQ",
-   "title": "Drag Racing on Beam.NG (Portrait)",
-   "channel": "Michael Romero",
-   "kind": "live",
-   "date": "2026-12-13T00:35:19Z",
-   "viewers": "2",
-   "thumb": "https://i.ytimg.com/vi/U5p8VlMLXvQ/mqdefault.jpg?v=5",
    "trusted": false,
    "embed": true
   },
@@ -83,8 +71,20 @@ window.DG_RACING_AUTO = {
    "channel": "Michael Romero",
    "kind": "live",
    "date": "2026-12-13T00:35:18Z",
+   "viewers": "3",
+   "thumb": "https://i.ytimg.com/vi/lDWR3JbIXOM/mqdefault.jpg?v=b",
+   "trusted": false,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "U5p8VlMLXvQ",
+   "title": "Drag Racing on Beam.NG (Portrait)",
+   "channel": "Michael Romero",
+   "kind": "live",
+   "date": "2026-12-13T00:35:19Z",
    "viewers": "1",
-   "thumb": "https://i.ytimg.com/vi/lDWR3JbIXOM/mqdefault.jpg?v=5",
+   "thumb": "https://i.ytimg.com/vi/U5p8VlMLXvQ/mqdefault.jpg?v=c",
    "trusted": false,
    "embed": true
   },
@@ -109,8 +109,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "10",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=13ab",
+   "viewers": "9",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=13b1",
    "trusted": true,
    "embed": true
   },
@@ -121,20 +121,8 @@ window.DG_RACING_AUTO = {
    "channel": "Racers Elite Network",
    "kind": "live",
    "date": "2026-12-13T00:27:00Z",
-   "viewers": "58",
+   "viewers": "59",
    "thumb": "https://i.ytimg.com/vi/qP35UJ4wihM/mqdefault.jpg?v=6b107218",
-   "trusted": false,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "U5p8VlMLXvQ",
-   "title": "Drag Racing on Beam.NG (Portrait)",
-   "channel": "Michael Romero",
-   "kind": "live",
-   "date": "2026-12-13T00:35:19Z",
-   "viewers": "2",
-   "thumb": "https://i.ytimg.com/vi/U5p8VlMLXvQ/mqdefault.jpg?v=5",
    "trusted": false,
    "embed": true
   },
@@ -145,8 +133,20 @@ window.DG_RACING_AUTO = {
    "channel": "Michael Romero",
    "kind": "live",
    "date": "2026-12-13T00:35:18Z",
+   "viewers": "3",
+   "thumb": "https://i.ytimg.com/vi/lDWR3JbIXOM/mqdefault.jpg?v=b",
+   "trusted": false,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "U5p8VlMLXvQ",
+   "title": "Drag Racing on Beam.NG (Portrait)",
+   "channel": "Michael Romero",
+   "kind": "live",
+   "date": "2026-12-13T00:35:19Z",
    "viewers": "1",
-   "thumb": "https://i.ytimg.com/vi/lDWR3JbIXOM/mqdefault.jpg?v=5",
+   "thumb": "https://i.ytimg.com/vi/U5p8VlMLXvQ/mqdefault.jpg?v=c",
    "trusted": false,
    "embed": true
   },
@@ -181,7 +181,7 @@ window.DG_RACING_AUTO = {
    "channel": "NTT INDYCAR SERIES",
    "kind": "loop",
    "date": "2026-12-12T16:45:17Z",
-   "viewers": "238",
+   "viewers": "301",
    "thumb": "https://i.ytimg.com/vi/3_xoBp3wM5Y/mqdefault.jpg?v=6b1d75e2",
    "trusted": true,
    "embed": true
@@ -193,7 +193,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "87",
+   "viewers": "91",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
