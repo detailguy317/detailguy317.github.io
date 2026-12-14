@@ -1,6 +1,6 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-14T14:00+00:00",
+ "updated": "2026-12-14T14:30+00:00",
  "slots": [
   {
    "type": "video",
@@ -9,8 +9,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "8",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=1567",
+   "viewers": "2",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=156d",
    "trusted": true,
    "embed": true
   },
@@ -21,7 +21,7 @@ window.DG_RACING_AUTO = {
    "channel": "NTT INDYCAR SERIES",
    "kind": "loop",
    "date": "2026-12-12T16:45:17Z",
-   "viewers": "108",
+   "viewers": "126",
    "thumb": "https://i.ytimg.com/vi/3_xoBp3wM5Y/mqdefault.jpg?v=6b1d75e2",
    "trusted": true,
    "embed": true
@@ -33,7 +33,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "17",
+   "viewers": "18",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
@@ -47,9 +47,21 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "8",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=1567",
+   "viewers": "2",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=156d",
    "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "YBh6QBN2dkY",
+   "title": "Cms 21 Building Racing And Drag Cars",
+   "channel": "assassin gaming",
+   "kind": "live",
+   "date": "2026-12-14T14:26:38Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/YBh6QBN2dkY/mqdefault.jpg",
+   "trusted": false,
    "embed": true
   },
   {
@@ -73,9 +85,21 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "8",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=1567",
+   "viewers": "2",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=156d",
    "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "YBh6QBN2dkY",
+   "title": "Cms 21 Building Racing And Drag Cars",
+   "channel": "assassin gaming",
+   "kind": "live",
+   "date": "2026-12-14T14:26:38Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/YBh6QBN2dkY/mqdefault.jpg",
+   "trusted": false,
    "embed": true
   },
   {
@@ -97,7 +121,7 @@ window.DG_RACING_AUTO = {
    "channel": "NTT INDYCAR SERIES",
    "kind": "loop",
    "date": "2026-12-12T16:45:17Z",
-   "viewers": "108",
+   "viewers": "126",
    "thumb": "https://i.ytimg.com/vi/3_xoBp3wM5Y/mqdefault.jpg?v=6b1d75e2",
    "trusted": true,
    "embed": true
@@ -109,10 +133,34 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "17",
+   "viewers": "18",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
+  },
+  {
+   "type": "video",
+   "id": "1hAWuKaGkyI",
+   "title": "Fred Vasseur Resigns: What Next For Ferrari? | Official F1 Podcast",
+   "channel": "FORMULA 1",
+   "kind": "recent",
+   "date": "2026-12-14T14:15:35Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/1hAWuKaGkyI/mqdefault.jpg",
+   "trusted": true,
+   "embed": false
+  },
+  {
+   "type": "video",
+   "id": "8O9FVa-OE-s",
+   "title": "Ugo Ugochukwu's Road To Glory! | 2026 FIA Formula 3 Championship",
+   "channel": "FORMULA 1",
+   "kind": "recent",
+   "date": "2026-12-14T14:00:24Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/8O9FVa-OE-s/mqdefault.jpg",
+   "trusted": true,
+   "embed": false
   },
   {
    "type": "video",
@@ -507,42 +555,6 @@ window.DG_RACING_AUTO = {
    "date": "2026-12-10T19:20:17Z",
    "viewers": null,
    "thumb": "https://i.ytimg.com/vi/iiPZlRzS91A/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "U4RctXelC34",
-   "title": "Uwharrie Bank named title sponsor for 10-race NHRA Pro Mod Series in 2027",
-   "channel": "NHRA",
-   "kind": "recent",
-   "date": "2026-12-10T19:20:08Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/U4RctXelC34/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "wE0eOWTJi3E",
-   "title": "The F1 Drivers Predicted The Season... Who Got It Right?!",
-   "channel": "FORMULA 1",
-   "kind": "recent",
-   "date": "2026-12-10T18:00:39Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/wE0eOWTJi3E/mqdefault.jpg",
-   "trusted": true,
-   "embed": false
-  },
-  {
-   "type": "video",
-   "id": "FWvrW9F8p2Q",
-   "title": "Heavyweight DTM battle! Van der Linde vs. Engel ⚡️ #DTM #racing #shorts",
-   "channel": "DTM",
-   "kind": "recent",
-   "date": "2026-12-10T15:00:20Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/FWvrW9F8p2Q/mqdefault.jpg",
    "trusted": true,
    "embed": true
   }
