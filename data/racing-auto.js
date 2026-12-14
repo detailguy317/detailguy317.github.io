@@ -1,7 +1,31 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-14T07:00+00:00",
+ "updated": "2026-12-14T07:30+00:00",
  "slots": [
+  {
+   "type": "video",
+   "id": "1vaOnc8XbQU",
+   "title": "More Than Machine Seasons 1 and 2",
+   "channel": "FIA World Rally Championship",
+   "kind": "live",
+   "date": "2026-11-25T15:56:55Z",
+   "viewers": "8",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=1519",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "3_xoBp3wM5Y",
+   "title": "🚨 Nonstop INDYCAR Racing! | Classic Full Race Marathon",
+   "channel": "NTT INDYCAR SERIES",
+   "kind": "loop",
+   "date": "2026-12-12T16:45:17Z",
+   "viewers": "88",
+   "thumb": "https://i.ytimg.com/vi/3_xoBp3wM5Y/mqdefault.jpg?v=6b1d75e2",
+   "trusted": true,
+   "embed": true
+  },
   {
    "type": "video",
    "id": "YA1ruaeoZZY",
@@ -13,33 +37,21 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
-  },
-  {
-   "type": "video",
-   "id": "p_Tdufqjp2k",
-   "title": "Five Trucks. One Trophy. Which Earned MotorTrend’s 2027 Truck of the Year?",
-   "channel": "MotorTrend Channel",
-   "kind": "recent",
-   "date": "2026-12-09T13:00:39Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/p_Tdufqjp2k/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "E95XmFcgL6c",
-   "title": "Formula E Launches the Women's Driver Programme",
-   "channel": "Formula E",
-   "kind": "recent",
-   "date": "2026-12-09T10:23:41Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/E95XmFcgL6c/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
   }
  ],
  "live": [
+  {
+   "type": "video",
+   "id": "1vaOnc8XbQU",
+   "title": "More Than Machine Seasons 1 and 2",
+   "channel": "FIA World Rally Championship",
+   "kind": "live",
+   "date": "2026-11-25T15:56:55Z",
+   "viewers": "8",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=1519",
+   "trusted": true,
+   "embed": true
+  },
   {
    "type": "video",
    "id": "eesYd1DlpvE",
@@ -56,6 +68,18 @@ window.DG_RACING_AUTO = {
  "found": [
   {
    "type": "video",
+   "id": "1vaOnc8XbQU",
+   "title": "More Than Machine Seasons 1 and 2",
+   "channel": "FIA World Rally Championship",
+   "kind": "live",
+   "date": "2026-11-25T15:56:55Z",
+   "viewers": "8",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=1519",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
    "id": "eesYd1DlpvE",
    "title": "Drag Racing — Muscle Cars, Imports & Exotics | Drag Strips",
    "channel": "Mopar Bro",
@@ -68,6 +92,18 @@ window.DG_RACING_AUTO = {
   },
   {
    "type": "video",
+   "id": "3_xoBp3wM5Y",
+   "title": "🚨 Nonstop INDYCAR Racing! | Classic Full Race Marathon",
+   "channel": "NTT INDYCAR SERIES",
+   "kind": "loop",
+   "date": "2026-12-12T16:45:17Z",
+   "viewers": "88",
+   "thumb": "https://i.ytimg.com/vi/3_xoBp3wM5Y/mqdefault.jpg?v=6b1d75e2",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
    "id": "YA1ruaeoZZY",
    "title": "LIVE NOW: FloRacing 24/7",
    "channel": "FloRacing",
@@ -75,6 +111,18 @@ window.DG_RACING_AUTO = {
    "date": "2025-10-14T14:49:37Z",
    "viewers": "36",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "rQ2_Tk9_SDM",
+   "title": "🙌 Chase Briscoe is excited for sprint car racing to have Dale Earnhardt Jr involved #HighLimitRacing",
+   "channel": "FloRacing",
+   "kind": "recent",
+   "date": "2026-12-13T22:54:41Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/rQ2_Tk9_SDM/mqdefault.jpg",
    "trusted": true,
    "embed": true
   },
@@ -92,6 +140,18 @@ window.DG_RACING_AUTO = {
   },
   {
    "type": "video",
+   "id": "CrfV-YUxJ90",
+   "title": "Adrien Fourmaux Going on a Real Safari After Safari Rally Kenya",
+   "channel": "FIA World Rally Championship",
+   "kind": "recent",
+   "date": "2026-12-13T16:00:01Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/CrfV-YUxJ90/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
    "id": "vEg5tEG0kSw",
    "title": "EVERY Grand Prix Highlight Of The 2026 F1 Season",
    "channel": "FORMULA 1",
@@ -101,6 +161,54 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/vEg5tEG0kSw/mqdefault.jpg",
    "trusted": true,
    "embed": false
+  },
+  {
+   "type": "video",
+   "id": "5d9Uz1goUkw",
+   "title": "Street fight at the Norisring! Auer vs. Preining 🧱🔥 #DTM #racing #shorts",
+   "channel": "DTM",
+   "kind": "recent",
+   "date": "2026-12-13T11:00:19Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/5d9Uz1goUkw/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "2DEPxWW4EuQ",
+   "title": "Title Contenders Collide! Lead Crash & Pure Drama! | DTM Nürburgring 2022 – Race 2",
+   "channel": "DTM",
+   "kind": "recent",
+   "date": "2026-12-13T11:00:16Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/2DEPxWW4EuQ/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "cFu8A0kY_V8",
+   "title": "WRC More Than Machine S3 E2: Mind Games | Rally Sweden & Safari Rally Kenya",
+   "channel": "FIA World Rally Championship",
+   "kind": "recent",
+   "date": "2026-12-13T10:00:09Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/cFu8A0kY_V8/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "Jv4FC8jQf-U",
+   "title": "🏁 Devin Moran gives his thoughts on the announced #LucasDirt Charters coming in 2028. 👍",
+   "channel": "FloRacing",
+   "kind": "recent",
+   "date": "2026-12-13T00:45:11Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/Jv4FC8jQf-U/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
   },
   {
    "type": "video",
@@ -116,6 +224,102 @@ window.DG_RACING_AUTO = {
   },
   {
    "type": "video",
+   "id": "ZpZnSczhNR0",
+   "title": "Taking my crew with me to NAPA Racing UK | Ash Sutton",
+   "channel": "BTCC",
+   "kind": "recent",
+   "date": "2026-12-12T13:00:24Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/ZpZnSczhNR0/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "PXRIC5Op-60",
+   "title": "P22 to Victory?! Chaos & Eifel Drama! | DTM Nürburgring 2022 – Race 1",
+   "channel": "DTM",
+   "kind": "recent",
+   "date": "2026-12-12T13:00:11Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/PXRIC5Op-60/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "sa80JG2PTYU",
+   "title": "Pure Turn 1 chaos at the Nürburgring! 🤯 #DTM #racing #shorts",
+   "channel": "DTM",
+   "kind": "recent",
+   "date": "2026-12-12T11:00:09Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/sa80JG2PTYU/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "sXRs6nO64sw",
+   "title": "🫡 Rico Abreu says he’s ready to leave his comfort zone to help promote the sport. 🏁 #HighLimitRacing",
+   "channel": "FloRacing",
+   "kind": "recent",
+   "date": "2026-12-12T01:30:04Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/sXRs6nO64sw/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "qhVJ68tF_3Y",
+   "title": "LIVE: 2026 Lucas Oil Late Model Dirt Series Banquet",
+   "channel": "FloRacing",
+   "kind": "recent",
+   "date": "2026-12-12T00:34:59Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/qhVJ68tF_3Y/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "QG3HBhO-mYI",
+   "title": "😆 How soon could we see Tony Stewart’s son Dom get in a race car? 🏁",
+   "channel": "FloRacing",
+   "kind": "recent",
+   "date": "2026-12-11T20:55:27Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/QG3HBhO-mYI/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "1ceKqY1PZVQ",
+   "title": "Alles oder nichts im Titelkampf: DTM 2026 Behind the Grid | HIGHLIGHTS (Teil 2)",
+   "channel": "DTM",
+   "kind": "recent",
+   "date": "2026-12-11T19:00:39Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/1ceKqY1PZVQ/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "X1MCHg0QYsA",
+   "title": "All or Nothing: DTM 2026 Behind the Grid | HIGHLIGHTS (Part 2)",
+   "channel": "DTM",
+   "kind": "recent",
+   "date": "2026-12-11T19:00:29Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/X1MCHg0QYsA/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
    "id": "r8I-z77bQzA",
    "title": "The Story of the 2026 F1 Season",
    "channel": "FORMULA 1",
@@ -125,6 +329,54 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/r8I-z77bQzA/mqdefault.jpg",
    "trusted": true,
    "embed": false
+  },
+  {
+   "type": "video",
+   "id": "3EwKxgkzt_w",
+   "title": "Definitely a memorable debut for Christian Lundgaard 😅 #indycar #racing",
+   "channel": "NTT INDYCAR SERIES",
+   "kind": "recent",
+   "date": "2026-12-11T17:00:33Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/3EwKxgkzt_w/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "BPCfG7YoqfQ",
+   "title": "Three-wide chaos and nobody backing down! 😱 #DTM #racing #shorts",
+   "channel": "DTM",
+   "kind": "recent",
+   "date": "2026-12-11T15:00:33Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/BPCfG7YoqfQ/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "arq2qRzDRz0",
+   "title": "🤔 Why is three-time #LucasDirt champion Jonathan Davenport returning to the series in 2027? 🏁",
+   "channel": "FloRacing",
+   "kind": "recent",
+   "date": "2026-12-11T01:00:29Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/arq2qRzDRz0/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "a8_miDEFMDk",
+   "title": "Have to show some love for turning left 🫶  #indycar #racing #ovals",
+   "channel": "NTT INDYCAR SERIES",
+   "kind": "recent",
+   "date": "2026-12-10T20:58:55Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/a8_miDEFMDk/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
   },
   {
    "type": "video",
@@ -140,13 +392,37 @@ window.DG_RACING_AUTO = {
   },
   {
    "type": "video",
-   "id": "p_Tdufqjp2k",
-   "title": "Five Trucks. One Trophy. Which Earned MotorTrend’s 2027 Truck of the Year?",
-   "channel": "MotorTrend Channel",
+   "id": "FWvrW9F8p2Q",
+   "title": "Heavyweight DTM battle! Van der Linde vs. Engel ⚡️ #DTM #racing #shorts",
+   "channel": "DTM",
    "kind": "recent",
-   "date": "2026-12-09T13:00:39Z",
+   "date": "2026-12-10T15:00:20Z",
    "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/p_Tdufqjp2k/mqdefault.jpg",
+   "thumb": "https://i.ytimg.com/vi/FWvrW9F8p2Q/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "TnPjHv5dg8M",
+   "title": "A Familiar Name Returns to INDYCAR",
+   "channel": "NTT INDYCAR SERIES",
+   "kind": "recent",
+   "date": "2026-12-10T15:00:13Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/TnPjHv5dg8M/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "BDlExtUeZ70",
+   "title": "Title rivals going wheel-to-wheel! Preining vs. Engel 👑 #DTM #racing #shorts",
+   "channel": "DTM",
+   "kind": "recent",
+   "date": "2026-12-09T15:00:29Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/BDlExtUeZ70/mqdefault.jpg",
    "trusted": true,
    "embed": true
   },
