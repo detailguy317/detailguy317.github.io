@@ -1,6 +1,6 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-14T15:00+00:00",
+ "updated": "2026-12-14T15:30+00:00",
  "slots": [
   {
    "type": "video",
@@ -9,8 +9,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "6",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=1573",
+   "viewers": "9",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=1579",
    "trusted": true,
    "embed": true
   },
@@ -21,7 +21,7 @@ window.DG_RACING_AUTO = {
    "channel": "NTT INDYCAR SERIES",
    "kind": "loop",
    "date": "2026-12-12T16:45:17Z",
-   "viewers": "136",
+   "viewers": "140",
    "thumb": "https://i.ytimg.com/vi/3_xoBp3wM5Y/mqdefault.jpg?v=6b1d75e2",
    "trusted": true,
    "embed": true
@@ -33,7 +33,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "19",
+   "viewers": "23",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
@@ -47,20 +47,20 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "6",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=1573",
+   "viewers": "9",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=1579",
    "trusted": true,
    "embed": true
   },
   {
    "type": "video",
-   "id": "YBh6QBN2dkY",
-   "title": "Cms 21 Building Racing And Drag Cars",
-   "channel": "assassin gaming",
+   "id": "VUcHg5fSwQA",
+   "title": "#Live gaming #short#trending#Car#Racing",
+   "channel": "OMNIGAMIX $$",
    "kind": "live",
-   "date": "2026-12-14T14:26:38Z",
+   "date": "2026-12-14T15:28:52Z",
    "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/YBh6QBN2dkY/mqdefault.jpg?v=7",
+   "thumb": "https://i.ytimg.com/vi/VUcHg5fSwQA/mqdefault.jpg?v=6b200ad8",
    "trusted": false,
    "embed": true
   },
@@ -85,20 +85,20 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "6",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=1573",
+   "viewers": "9",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=1579",
    "trusted": true,
    "embed": true
   },
   {
    "type": "video",
-   "id": "YBh6QBN2dkY",
-   "title": "Cms 21 Building Racing And Drag Cars",
-   "channel": "assassin gaming",
+   "id": "VUcHg5fSwQA",
+   "title": "#Live gaming #short#trending#Car#Racing",
+   "channel": "OMNIGAMIX $$",
    "kind": "live",
-   "date": "2026-12-14T14:26:38Z",
+   "date": "2026-12-14T15:28:52Z",
    "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/YBh6QBN2dkY/mqdefault.jpg?v=7",
+   "thumb": "https://i.ytimg.com/vi/VUcHg5fSwQA/mqdefault.jpg?v=6b200ad8",
    "trusted": false,
    "embed": true
   },
@@ -121,7 +121,7 @@ window.DG_RACING_AUTO = {
    "channel": "NTT INDYCAR SERIES",
    "kind": "loop",
    "date": "2026-12-12T16:45:17Z",
-   "viewers": "136",
+   "viewers": "140",
    "thumb": "https://i.ytimg.com/vi/3_xoBp3wM5Y/mqdefault.jpg?v=6b1d75e2",
    "trusted": true,
    "embed": true
@@ -133,8 +133,20 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "19",
+   "viewers": "23",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "bLcEcuxrwCE",
+   "title": "Mustang teammates going at it! No team orders here 👀 #DTM #racing #shorts",
+   "channel": "DTM",
+   "kind": "recent",
+   "date": "2026-12-14T15:00:06Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/bLcEcuxrwCE/mqdefault.jpg",
    "trusted": true,
    "embed": true
   },
@@ -543,18 +555,6 @@ window.DG_RACING_AUTO = {
    "date": "2026-12-10T20:58:55Z",
    "viewers": null,
    "thumb": "https://i.ytimg.com/vi/a8_miDEFMDk/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "iiPZlRzS91A",
-   "title": "Maddi Gordon and Ron Capps recap their 2026 seasons at the NHRA PRI stage",
-   "channel": "NHRA",
-   "kind": "recent",
-   "date": "2026-12-10T19:20:17Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/iiPZlRzS91A/mqdefault.jpg",
    "trusted": true,
    "embed": true
   }
