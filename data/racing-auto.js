@@ -1,6 +1,6 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-14T17:00+00:00",
+ "updated": "2026-12-14T17:30+00:00",
  "slots": [
   {
    "type": "video",
@@ -9,8 +9,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "7",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=158b",
+   "viewers": "10",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=1591",
    "trusted": true,
    "embed": true
   },
@@ -21,7 +21,7 @@ window.DG_RACING_AUTO = {
    "channel": "NTT INDYCAR SERIES",
    "kind": "loop",
    "date": "2026-12-12T16:45:17Z",
-   "viewers": "156",
+   "viewers": "151",
    "thumb": "https://i.ytimg.com/vi/3_xoBp3wM5Y/mqdefault.jpg?v=6b1d75e2",
    "trusted": true,
    "embed": true
@@ -33,7 +33,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "27",
+   "viewers": "31",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
@@ -47,9 +47,21 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "7",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=158b",
+   "viewers": "10",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=1591",
    "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "NydFs7aLPXM",
+   "title": "Let’s play drag racing hot wheels toy car",
+   "channel": "Car toys racing ",
+   "kind": "live",
+   "date": "2026-12-14T17:13:04Z",
+   "viewers": "1",
+   "thumb": "https://i.ytimg.com/vi/NydFs7aLPXM/mqdefault.jpg?v=6b202389",
+   "trusted": false,
    "embed": true
   },
   {
@@ -73,9 +85,21 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "7",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=158b",
+   "viewers": "10",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=1591",
    "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "NydFs7aLPXM",
+   "title": "Let’s play drag racing hot wheels toy car",
+   "channel": "Car toys racing ",
+   "kind": "live",
+   "date": "2026-12-14T17:13:04Z",
+   "viewers": "1",
+   "thumb": "https://i.ytimg.com/vi/NydFs7aLPXM/mqdefault.jpg?v=6b202389",
+   "trusted": false,
    "embed": true
   },
   {
@@ -97,7 +121,7 @@ window.DG_RACING_AUTO = {
    "channel": "NTT INDYCAR SERIES",
    "kind": "loop",
    "date": "2026-12-12T16:45:17Z",
-   "viewers": "156",
+   "viewers": "151",
    "thumb": "https://i.ytimg.com/vi/3_xoBp3wM5Y/mqdefault.jpg?v=6b1d75e2",
    "trusted": true,
    "embed": true
@@ -109,8 +133,20 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "27",
+   "viewers": "31",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "sGImU-sZYn8",
+   "title": "Every Race Start of the Season Part 1 🚦",
+   "channel": "FIA World Endurance Championship",
+   "kind": "recent",
+   "date": "2026-12-14T17:00:10Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/sGImU-sZYn8/mqdefault.jpg",
    "trusted": true,
    "embed": true
   },
@@ -519,30 +555,6 @@ window.DG_RACING_AUTO = {
    "date": "2026-12-10T22:00:28Z",
    "viewers": null,
    "thumb": "https://i.ytimg.com/vi/kapjtHadxA4/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "a8_miDEFMDk",
-   "title": "Have to show some love for turning left 🫶  #indycar #racing #ovals",
-   "channel": "NTT INDYCAR SERIES",
-   "kind": "recent",
-   "date": "2026-12-10T20:58:55Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/a8_miDEFMDk/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "iiPZlRzS91A",
-   "title": "Maddi Gordon and Ron Capps recap their 2026 seasons at the NHRA PRI stage",
-   "channel": "NHRA",
-   "kind": "recent",
-   "date": "2026-12-10T19:20:17Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/iiPZlRzS91A/mqdefault.jpg",
    "trusted": true,
    "embed": true
   }
