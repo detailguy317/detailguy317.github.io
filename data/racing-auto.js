@@ -1,6 +1,6 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-14T11:30+00:00",
+ "updated": "2026-12-14T12:00+00:00",
  "slots": [
   {
    "type": "video",
@@ -9,8 +9,20 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "7",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=1549",
+   "viewers": "4",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=154f",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "AfR4Isph8O8",
+   "title": "【FORMATION LAP Produced by auto sport】2026 Episode 4 | 「1番」の記憶",
+   "channel": "SUPER GT Official Channel",
+   "kind": "live",
+   "date": "2026-12-14T12:00:10Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/AfR4Isph8O8/mqdefault.jpg",
    "trusted": true,
    "embed": true
   },
@@ -21,20 +33,8 @@ window.DG_RACING_AUTO = {
    "channel": "NTT INDYCAR SERIES",
    "kind": "loop",
    "date": "2026-12-12T16:45:17Z",
-   "viewers": "96",
+   "viewers": "109",
    "thumb": "https://i.ytimg.com/vi/3_xoBp3wM5Y/mqdefault.jpg?v=6b1d75e2",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "YA1ruaeoZZY",
-   "title": "LIVE NOW: FloRacing 24/7",
-   "channel": "FloRacing",
-   "kind": "loop",
-   "date": "2025-10-14T14:49:37Z",
-   "viewers": "24",
-   "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
   }
@@ -47,8 +47,20 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "7",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=1549",
+   "viewers": "4",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=154f",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "AfR4Isph8O8",
+   "title": "【FORMATION LAP Produced by auto sport】2026 Episode 4 | 「1番」の記憶",
+   "channel": "SUPER GT Official Channel",
+   "kind": "live",
+   "date": "2026-12-14T12:00:10Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/AfR4Isph8O8/mqdefault.jpg",
    "trusted": true,
    "embed": true
   },
@@ -73,8 +85,20 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "7",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=1549",
+   "viewers": "4",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=154f",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "AfR4Isph8O8",
+   "title": "【FORMATION LAP Produced by auto sport】2026 Episode 4 | 「1番」の記憶",
+   "channel": "SUPER GT Official Channel",
+   "kind": "live",
+   "date": "2026-12-14T12:00:10Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/AfR4Isph8O8/mqdefault.jpg",
    "trusted": true,
    "embed": true
   },
@@ -97,7 +121,7 @@ window.DG_RACING_AUTO = {
    "channel": "NTT INDYCAR SERIES",
    "kind": "loop",
    "date": "2026-12-12T16:45:17Z",
-   "viewers": "96",
+   "viewers": "109",
    "thumb": "https://i.ytimg.com/vi/3_xoBp3wM5Y/mqdefault.jpg?v=6b1d75e2",
    "trusted": true,
    "embed": true
@@ -533,18 +557,6 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/wE0eOWTJi3E/mqdefault.jpg",
    "trusted": true,
    "embed": false
-  },
-  {
-   "type": "video",
-   "id": "FWvrW9F8p2Q",
-   "title": "Heavyweight DTM battle! Van der Linde vs. Engel ⚡️ #DTM #racing #shorts",
-   "channel": "DTM",
-   "kind": "recent",
-   "date": "2026-12-10T15:00:20Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/FWvrW9F8p2Q/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
   }
  ],
  "reel": [
