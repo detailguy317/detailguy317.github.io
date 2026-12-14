@@ -1,6 +1,6 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-14T06:30+00:00",
+ "updated": "2026-12-14T07:00+00:00",
  "slots": [
   {
    "type": "video",
@@ -9,8 +9,32 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "34",
+   "viewers": "36",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "p_Tdufqjp2k",
+   "title": "Five Trucks. One Trophy. Which Earned MotorTrend’s 2027 Truck of the Year?",
+   "channel": "MotorTrend Channel",
+   "kind": "recent",
+   "date": "2026-12-09T13:00:39Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/p_Tdufqjp2k/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "E95XmFcgL6c",
+   "title": "Formula E Launches the Women's Driver Programme",
+   "channel": "Formula E",
+   "kind": "recent",
+   "date": "2026-12-09T10:23:41Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/E95XmFcgL6c/mqdefault.jpg",
    "trusted": true,
    "embed": true
   }
@@ -49,8 +73,92 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "34",
+   "viewers": "36",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "-IQaTiYfF54",
+   "title": "F1 2026 Season Montage",
+   "channel": "FORMULA 1",
+   "kind": "recent",
+   "date": "2026-12-13T17:00:24Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/-IQaTiYfF54/mqdefault.jpg",
+   "trusted": true,
+   "embed": false
+  },
+  {
+   "type": "video",
+   "id": "vEg5tEG0kSw",
+   "title": "EVERY Grand Prix Highlight Of The 2026 F1 Season",
+   "channel": "FORMULA 1",
+   "kind": "recent",
+   "date": "2026-12-13T15:00:34Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/vEg5tEG0kSw/mqdefault.jpg",
+   "trusted": true,
+   "embed": false
+  },
+  {
+   "type": "video",
+   "id": "jVLBTdbMxzs",
+   "title": "Kimi Antonelli’s Racing Story, Narrated By His Dad",
+   "channel": "FORMULA 1",
+   "kind": "recent",
+   "date": "2026-12-12T17:00:08Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/jVLBTdbMxzs/mqdefault.jpg",
+   "trusted": true,
+   "embed": false
+  },
+  {
+   "type": "video",
+   "id": "r8I-z77bQzA",
+   "title": "The Story of the 2026 F1 Season",
+   "channel": "FORMULA 1",
+   "kind": "recent",
+   "date": "2026-12-11T18:30:28Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/r8I-z77bQzA/mqdefault.jpg",
+   "trusted": true,
+   "embed": false
+  },
+  {
+   "type": "video",
+   "id": "wE0eOWTJi3E",
+   "title": "The F1 Drivers Predicted The Season... Who Got It Right?!",
+   "channel": "FORMULA 1",
+   "kind": "recent",
+   "date": "2026-12-10T18:00:39Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/wE0eOWTJi3E/mqdefault.jpg",
+   "trusted": true,
+   "embed": false
+  },
+  {
+   "type": "video",
+   "id": "p_Tdufqjp2k",
+   "title": "Five Trucks. One Trophy. Which Earned MotorTrend’s 2027 Truck of the Year?",
+   "channel": "MotorTrend Channel",
+   "kind": "recent",
+   "date": "2026-12-09T13:00:39Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/p_Tdufqjp2k/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "E95XmFcgL6c",
+   "title": "Formula E Launches the Women's Driver Programme",
+   "channel": "Formula E",
+   "kind": "recent",
+   "date": "2026-12-09T10:23:41Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/E95XmFcgL6c/mqdefault.jpg",
    "trusted": true,
    "embed": true
   }
