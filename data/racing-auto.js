@@ -1,6 +1,6 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-14T06:00+00:00",
+ "updated": "2026-12-14T06:30+00:00",
  "slots": [
   {
    "type": "video",
@@ -9,32 +9,8 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "38",
+   "viewers": "34",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "dsb1xjKMy48",
-   "title": "FUNNY MOMENTS from the 2026 Repco Supercars Championship",
-   "channel": "Supercars",
-   "kind": "recent",
-   "date": "2026-12-13T22:00:38Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/dsb1xjKMy48/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "VxqYodej9lA",
-   "title": "2026: A season to remember! | 2026 Supercars Championship",
-   "channel": "Supercars",
-   "kind": "recent",
-   "date": "2026-12-13T09:00:29Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/VxqYodej9lA/mqdefault.jpg",
    "trusted": true,
    "embed": true
   }
@@ -73,104 +49,8 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "38",
+   "viewers": "34",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "dsb1xjKMy48",
-   "title": "FUNNY MOMENTS from the 2026 Repco Supercars Championship",
-   "channel": "Supercars",
-   "kind": "recent",
-   "date": "2026-12-13T22:00:38Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/dsb1xjKMy48/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "VxqYodej9lA",
-   "title": "2026: A season to remember! | 2026 Supercars Championship",
-   "channel": "Supercars",
-   "kind": "recent",
-   "date": "2026-12-13T09:00:29Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/VxqYodej9lA/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "l8nVdXxK_AA",
-   "title": "Top 10 Best Burnouts | 2026 Repco Supercars Championship",
-   "channel": "Supercars",
-   "kind": "recent",
-   "date": "2026-12-11T22:00:12Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/l8nVdXxK_AA/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "kapjtHadxA4",
-   "title": "David Reynolds: Truly One of a Kind | 2026 Repco Supercars Championship",
-   "channel": "Supercars",
-   "kind": "recent",
-   "date": "2026-12-10T22:00:28Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/kapjtHadxA4/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "sNtIz829JMA",
-   "title": "Supercars: Road To Glory | Season 2 | 2026 Repco Supercars Championship",
-   "channel": "Supercars",
-   "kind": "recent",
-   "date": "2026-12-10T09:00:13Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/sNtIz829JMA/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "unwl6sxaxD4",
-   "title": "Broc Feeney celebrated winning the Repco Sprint Cup in style 😮‍💨 📺#RepcoSC #Supercars",
-   "channel": "Supercars",
-   "kind": "recent",
-   "date": "2026-12-09T23:04:58Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/unwl6sxaxD4/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "z_2E8SAZNrw",
-   "title": "Top 10 Biggest Crashes | 2026 Repco Supercars Championship",
-   "channel": "Supercars",
-   "kind": "recent",
-   "date": "2026-12-09T22:00:33Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/z_2E8SAZNrw/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "E95XmFcgL6c",
-   "title": "Formula E Launches the Women's Driver Programme",
-   "channel": "Formula E",
-   "kind": "recent",
-   "date": "2026-12-09T10:23:41Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/E95XmFcgL6c/mqdefault.jpg",
    "trusted": true,
    "embed": true
   }
