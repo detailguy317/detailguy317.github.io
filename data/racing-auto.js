@@ -1,6 +1,6 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-14T03:30+00:00",
+ "updated": "2026-12-14T03:50+00:00",
  "slots": [
   {
    "type": "video",
@@ -9,8 +9,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "8",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=14e9",
+   "viewers": "9",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=14ed",
    "trusted": true,
    "embed": true
   },
@@ -21,7 +21,7 @@ window.DG_RACING_AUTO = {
    "channel": "NTT INDYCAR SERIES",
    "kind": "loop",
    "date": "2026-12-12T16:45:17Z",
-   "viewers": "155",
+   "viewers": "160",
    "thumb": "https://i.ytimg.com/vi/3_xoBp3wM5Y/mqdefault.jpg?v=6b1d75e2",
    "trusted": true,
    "embed": true
@@ -47,8 +47,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "8",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=14e9",
+   "viewers": "9",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=14ed",
    "trusted": true,
    "embed": true
   },
@@ -59,8 +59,8 @@ window.DG_RACING_AUTO = {
    "channel": "Revved Up And Reckless",
    "kind": "live",
    "date": "2026-12-14T02:28:05Z",
-   "viewers": "4",
-   "thumb": "https://i.ytimg.com/vi/ybgSMw34IIU/mqdefault.jpg?v=d",
+   "viewers": "2",
+   "thumb": "https://i.ytimg.com/vi/ybgSMw34IIU/mqdefault.jpg?v=11",
    "trusted": false,
    "embed": false
   },
@@ -85,8 +85,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "8",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=14e9",
+   "viewers": "9",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=14ed",
    "trusted": true,
    "embed": true
   },
@@ -97,8 +97,8 @@ window.DG_RACING_AUTO = {
    "channel": "Revved Up And Reckless",
    "kind": "live",
    "date": "2026-12-14T02:28:05Z",
-   "viewers": "4",
-   "thumb": "https://i.ytimg.com/vi/ybgSMw34IIU/mqdefault.jpg?v=d",
+   "viewers": "2",
+   "thumb": "https://i.ytimg.com/vi/ybgSMw34IIU/mqdefault.jpg?v=11",
    "trusted": false,
    "embed": false
   },
@@ -121,7 +121,7 @@ window.DG_RACING_AUTO = {
    "channel": "NTT INDYCAR SERIES",
    "kind": "loop",
    "date": "2026-12-12T16:45:17Z",
-   "viewers": "155",
+   "viewers": "160",
    "thumb": "https://i.ytimg.com/vi/3_xoBp3wM5Y/mqdefault.jpg?v=6b1d75e2",
    "trusted": true,
    "embed": true
