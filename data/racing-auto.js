@@ -1,19 +1,7 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-15T06:00+00:00",
+ "updated": "2026-12-15T06:30+00:00",
  "slots": [
-  {
-   "type": "video",
-   "id": "1vaOnc8XbQU",
-   "title": "More Than Machine Seasons 1 and 2",
-   "channel": "FIA World Rally Championship",
-   "kind": "live",
-   "date": "2026-11-25T15:56:55Z",
-   "viewers": "5",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=1628",
-   "trusted": true,
-   "embed": true
-  },
   {
    "type": "video",
    "id": "YA1ruaeoZZY",
@@ -21,49 +9,13 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "24",
+   "viewers": "22",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "bLcEcuxrwCE",
-   "title": "Mustang teammates going at it! No team orders here 👀 #DTM #racing #shorts",
-   "channel": "DTM",
-   "kind": "recent",
-   "date": "2026-12-14T15:00:06Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/bLcEcuxrwCE/mqdefault.jpg",
    "trusted": true,
    "embed": true
   }
  ],
  "live": [
-  {
-   "type": "video",
-   "id": "1vaOnc8XbQU",
-   "title": "More Than Machine Seasons 1 and 2",
-   "channel": "FIA World Rally Championship",
-   "kind": "live",
-   "date": "2026-11-25T15:56:55Z",
-   "viewers": "5",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=1628",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "EyuwzIVIKLQ",
-   "title": "Only 1 Try Challenge in Hill Climb Racing! 😱🔥#shortsfeed #hillclimb",
-   "channel": "JUNGLEE BANDE ",
-   "kind": "live",
-   "date": "2026-12-15T05:43:45Z",
-   "viewers": "1",
-   "thumb": "https://i.ytimg.com/vi/EyuwzIVIKLQ/mqdefault.jpg?v=6b20d35b",
-   "trusted": false,
-   "embed": true
-  },
   {
    "type": "video",
    "id": "eesYd1DlpvE",
@@ -80,30 +32,6 @@ window.DG_RACING_AUTO = {
  "found": [
   {
    "type": "video",
-   "id": "1vaOnc8XbQU",
-   "title": "More Than Machine Seasons 1 and 2",
-   "channel": "FIA World Rally Championship",
-   "kind": "live",
-   "date": "2026-11-25T15:56:55Z",
-   "viewers": "5",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=1628",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "EyuwzIVIKLQ",
-   "title": "Only 1 Try Challenge in Hill Climb Racing! 😱🔥#shortsfeed #hillclimb",
-   "channel": "JUNGLEE BANDE ",
-   "kind": "live",
-   "date": "2026-12-15T05:43:45Z",
-   "viewers": "1",
-   "thumb": "https://i.ytimg.com/vi/EyuwzIVIKLQ/mqdefault.jpg?v=6b20d35b",
-   "trusted": false,
-   "embed": true
-  },
-  {
-   "type": "video",
    "id": "eesYd1DlpvE",
    "title": "Drag Racing — Muscle Cars, Imports & Exotics | Drag Strips",
    "channel": "Mopar Bro",
@@ -121,140 +49,8 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "24",
+   "viewers": "22",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "bLcEcuxrwCE",
-   "title": "Mustang teammates going at it! No team orders here 👀 #DTM #racing #shorts",
-   "channel": "DTM",
-   "kind": "recent",
-   "date": "2026-12-14T15:00:06Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/bLcEcuxrwCE/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "CrfV-YUxJ90",
-   "title": "Adrien Fourmaux Going on a Real Safari After Safari Rally Kenya",
-   "channel": "FIA World Rally Championship",
-   "kind": "recent",
-   "date": "2026-12-13T16:00:01Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/CrfV-YUxJ90/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "5d9Uz1goUkw",
-   "title": "Street fight at the Norisring! Auer vs. Preining 🧱🔥 #DTM #racing #shorts",
-   "channel": "DTM",
-   "kind": "recent",
-   "date": "2026-12-13T11:00:19Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/5d9Uz1goUkw/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "2DEPxWW4EuQ",
-   "title": "Title Contenders Collide! Lead Crash & Pure Drama! | DTM Nürburgring 2022 – Race 2",
-   "channel": "DTM",
-   "kind": "recent",
-   "date": "2026-12-13T11:00:16Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/2DEPxWW4EuQ/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "cFu8A0kY_V8",
-   "title": "WRC More Than Machine S3 E2: Mind Games | Rally Sweden & Safari Rally Kenya",
-   "channel": "FIA World Rally Championship",
-   "kind": "recent",
-   "date": "2026-12-13T10:00:09Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/cFu8A0kY_V8/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "PXRIC5Op-60",
-   "title": "P22 to Victory?! Chaos & Eifel Drama! | DTM Nürburgring 2022 – Race 1",
-   "channel": "DTM",
-   "kind": "recent",
-   "date": "2026-12-12T13:00:11Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/PXRIC5Op-60/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "sa80JG2PTYU",
-   "title": "Pure Turn 1 chaos at the Nürburgring! 🤯 #DTM #racing #shorts",
-   "channel": "DTM",
-   "kind": "recent",
-   "date": "2026-12-12T11:00:09Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/sa80JG2PTYU/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "1ceKqY1PZVQ",
-   "title": "Alles oder nichts im Titelkampf: DTM 2026 Behind the Grid | HIGHLIGHTS (Teil 2)",
-   "channel": "DTM",
-   "kind": "recent",
-   "date": "2026-12-11T19:00:39Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/1ceKqY1PZVQ/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "X1MCHg0QYsA",
-   "title": "All or Nothing: DTM 2026 Behind the Grid | HIGHLIGHTS (Part 2)",
-   "channel": "DTM",
-   "kind": "recent",
-   "date": "2026-12-11T19:00:29Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/X1MCHg0QYsA/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "BPCfG7YoqfQ",
-   "title": "Three-wide chaos and nobody backing down! 😱 #DTM #racing #shorts",
-   "channel": "DTM",
-   "kind": "recent",
-   "date": "2026-12-11T15:00:33Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/BPCfG7YoqfQ/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "FWvrW9F8p2Q",
-   "title": "Heavyweight DTM battle! Van der Linde vs. Engel ⚡️ #DTM #racing #shorts",
-   "channel": "DTM",
-   "kind": "recent",
-   "date": "2026-12-10T15:00:20Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/FWvrW9F8p2Q/mqdefault.jpg",
    "trusted": true,
    "embed": true
   }
