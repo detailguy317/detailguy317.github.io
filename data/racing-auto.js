@@ -1,6 +1,6 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-15T01:00+00:00",
+ "updated": "2026-12-15T01:30+00:00",
  "slots": [
   {
    "type": "video",
@@ -10,7 +10,7 @@ window.DG_RACING_AUTO = {
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
    "viewers": "5",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=15ec",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=15f2",
    "trusted": true,
    "embed": true
   },
@@ -21,7 +21,7 @@ window.DG_RACING_AUTO = {
    "channel": "NTT INDYCAR SERIES",
    "kind": "loop",
    "date": "2026-12-12T16:45:17Z",
-   "viewers": "166",
+   "viewers": "131",
    "thumb": "https://i.ytimg.com/vi/3_xoBp3wM5Y/mqdefault.jpg?v=6b1d75e2",
    "trusted": true,
    "embed": true
@@ -33,7 +33,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "32",
+   "viewers": "33",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
@@ -48,7 +48,7 @@ window.DG_RACING_AUTO = {
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
    "viewers": "5",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=15ec",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=15f2",
    "trusted": true,
    "embed": true
   },
@@ -74,7 +74,7 @@ window.DG_RACING_AUTO = {
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
    "viewers": "5",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=15ec",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=15f2",
    "trusted": true,
    "embed": true
   },
@@ -97,7 +97,7 @@ window.DG_RACING_AUTO = {
    "channel": "NTT INDYCAR SERIES",
    "kind": "loop",
    "date": "2026-12-12T16:45:17Z",
-   "viewers": "166",
+   "viewers": "131",
    "thumb": "https://i.ytimg.com/vi/3_xoBp3wM5Y/mqdefault.jpg?v=6b1d75e2",
    "trusted": true,
    "embed": true
@@ -109,8 +109,20 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "32",
+   "viewers": "33",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "0I8BEs616dc",
+   "title": "🚜 The dirt has entered the building. 😎  Soon it will be #TulsaShootout and #ChiliBowl time. 🏁",
+   "channel": "FloRacing",
+   "kind": "recent",
+   "date": "2026-12-15T01:00:47Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/0I8BEs616dc/mqdefault.jpg",
    "trusted": true,
    "embed": true
   },
@@ -519,18 +531,6 @@ window.DG_RACING_AUTO = {
    "date": "2026-12-11T15:00:33Z",
    "viewers": null,
    "thumb": "https://i.ytimg.com/vi/BPCfG7YoqfQ/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "arq2qRzDRz0",
-   "title": "🤔 Why is three-time #LucasDirt champion Jonathan Davenport returning to the series in 2027? 🏁",
-   "channel": "FloRacing",
-   "kind": "recent",
-   "date": "2026-12-11T01:00:29Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/arq2qRzDRz0/mqdefault.jpg",
    "trusted": true,
    "embed": true
   },
