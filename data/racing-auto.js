@@ -1,6 +1,6 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-15T03:30+00:00",
+ "updated": "2026-12-15T04:00+00:00",
  "slots": [
   {
    "type": "video",
@@ -9,8 +9,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "6",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=160a",
+   "viewers": "4",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=1610",
    "trusted": true,
    "embed": true
   },
@@ -21,7 +21,7 @@ window.DG_RACING_AUTO = {
    "channel": "NTT INDYCAR SERIES",
    "kind": "loop",
    "date": "2026-12-12T16:45:17Z",
-   "viewers": "126",
+   "viewers": "140",
    "thumb": "https://i.ytimg.com/vi/3_xoBp3wM5Y/mqdefault.jpg?v=6b1d75e2",
    "trusted": true,
    "embed": true
@@ -33,7 +33,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "29",
+   "viewers": "28",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
@@ -47,21 +47,9 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "6",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=160a",
+   "viewers": "4",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=1610",
    "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "WCVYZuo9vy0",
-   "title": "Coal Roller Vs Nostalgia DRAG RACING 🏁 7 SISTERS  🏁 giggles 💜 #SecondLife",
-   "channel": "Layla Anis",
-   "kind": "live",
-   "date": "2026-12-15T02:40:36Z",
-   "viewers": "3",
-   "thumb": "https://i.ytimg.com/vi/WCVYZuo9vy0/mqdefault.jpg?v=6b20a89a",
-   "trusted": false,
    "embed": true
   },
   {
@@ -97,21 +85,9 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "6",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=160a",
+   "viewers": "4",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=1610",
    "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "WCVYZuo9vy0",
-   "title": "Coal Roller Vs Nostalgia DRAG RACING 🏁 7 SISTERS  🏁 giggles 💜 #SecondLife",
-   "channel": "Layla Anis",
-   "kind": "live",
-   "date": "2026-12-15T02:40:36Z",
-   "viewers": "3",
-   "thumb": "https://i.ytimg.com/vi/WCVYZuo9vy0/mqdefault.jpg?v=6b20a89a",
-   "trusted": false,
    "embed": true
   },
   {
@@ -145,7 +121,7 @@ window.DG_RACING_AUTO = {
    "channel": "NTT INDYCAR SERIES",
    "kind": "loop",
    "date": "2026-12-12T16:45:17Z",
-   "viewers": "126",
+   "viewers": "140",
    "thumb": "https://i.ytimg.com/vi/3_xoBp3wM5Y/mqdefault.jpg?v=6b1d75e2",
    "trusted": true,
    "embed": true
@@ -157,7 +133,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "29",
+   "viewers": "28",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
@@ -567,6 +543,18 @@ window.DG_RACING_AUTO = {
    "date": "2026-12-11T17:00:08Z",
    "viewers": null,
    "thumb": "https://i.ytimg.com/vi/riaE0m4XCYg/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "BPCfG7YoqfQ",
+   "title": "Three-wide chaos and nobody backing down! 😱 #DTM #racing #shorts",
+   "channel": "DTM",
+   "kind": "recent",
+   "date": "2026-12-11T15:00:33Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/BPCfG7YoqfQ/mqdefault.jpg",
    "trusted": true,
    "embed": true
   }
