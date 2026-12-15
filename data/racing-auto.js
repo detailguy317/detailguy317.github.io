@@ -1,19 +1,7 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-15T17:00+00:00",
+ "updated": "2026-12-15T17:30+00:00",
  "slots": [
-  {
-   "type": "video",
-   "id": "ISLZ9JHxJ_0",
-   "title": "2019 Thai GP | MotoGP™ Full Race",
-   "channel": "MotoGP",
-   "kind": "live",
-   "date": "2026-12-15T16:00:12Z",
-   "viewers": "727",
-   "thumb": "https://i.ytimg.com/vi/ISLZ9JHxJ_0/mqdefault.jpg?v=6b216849",
-   "trusted": true,
-   "embed": true
-  },
   {
    "type": "video",
    "id": "1vaOnc8XbQU",
@@ -21,8 +9,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "6",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=16ab",
+   "viewers": "3",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=16b1",
    "trusted": true,
    "embed": true
   },
@@ -37,21 +25,21 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/3_xoBp3wM5Y/mqdefault.jpg?v=6b1d75e2",
    "trusted": true,
    "embed": true
+  },
+  {
+   "type": "video",
+   "id": "YA1ruaeoZZY",
+   "title": "LIVE NOW: FloRacing 24/7",
+   "channel": "FloRacing",
+   "kind": "loop",
+   "date": "2025-10-14T14:49:37Z",
+   "viewers": "24",
+   "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
+   "trusted": true,
+   "embed": true
   }
  ],
  "live": [
-  {
-   "type": "video",
-   "id": "ISLZ9JHxJ_0",
-   "title": "2019 Thai GP | MotoGP™ Full Race",
-   "channel": "MotoGP",
-   "kind": "live",
-   "date": "2026-12-15T16:00:12Z",
-   "viewers": "727",
-   "thumb": "https://i.ytimg.com/vi/ISLZ9JHxJ_0/mqdefault.jpg?v=6b216849",
-   "trusted": true,
-   "embed": true
-  },
   {
    "type": "video",
    "id": "1vaOnc8XbQU",
@@ -59,8 +47,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "6",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=16ab",
+   "viewers": "3",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=16b1",
    "trusted": true,
    "embed": true
   },
@@ -80,25 +68,13 @@ window.DG_RACING_AUTO = {
  "found": [
   {
    "type": "video",
-   "id": "ISLZ9JHxJ_0",
-   "title": "2019 Thai GP | MotoGP™ Full Race",
-   "channel": "MotoGP",
-   "kind": "live",
-   "date": "2026-12-15T16:00:12Z",
-   "viewers": "727",
-   "thumb": "https://i.ytimg.com/vi/ISLZ9JHxJ_0/mqdefault.jpg?v=6b216849",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
    "id": "1vaOnc8XbQU",
    "title": "More Than Machine Seasons 1 and 2",
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "6",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=16ab",
+   "viewers": "3",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=16b1",
    "trusted": true,
    "embed": true
   },
@@ -133,8 +109,44 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "29",
+   "viewers": "24",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "87r-VD36yyg",
+   "title": "International Highlights | DTM Nürburgring 2022",
+   "channel": "DTM",
+   "kind": "recent",
+   "date": "2026-12-15T17:00:35Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/87r-VD36yyg/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "Xg6x-IL4Vh4",
+   "title": "(Driver ok) Ford GT's Terrifying High-Speed Crash at Eau Rouge! | 6 Hours of Spa 2016 | FIA WEC",
+   "channel": "FIA World Endurance Championship",
+   "kind": "recent",
+   "date": "2026-12-15T17:00:24Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/Xg6x-IL4Vh4/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "ISLZ9JHxJ_0",
+   "title": "2019 Thai GP | MotoGP™ Full Race",
+   "channel": "MotoGP",
+   "kind": "recent",
+   "date": "2026-12-15T16:00:12Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/ISLZ9JHxJ_0/mqdefault.jpg",
    "trusted": true,
    "embed": true
   },
@@ -531,30 +543,6 @@ window.DG_RACING_AUTO = {
    "date": "2026-12-11T19:00:29Z",
    "viewers": null,
    "thumb": "https://i.ytimg.com/vi/X1MCHg0QYsA/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "3EwKxgkzt_w",
-   "title": "Definitely a memorable debut for Christian Lundgaard 😅 #indycar #racing",
-   "channel": "NTT INDYCAR SERIES",
-   "kind": "recent",
-   "date": "2026-12-11T17:00:33Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/3EwKxgkzt_w/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "riaE0m4XCYg",
-   "title": "Best Team Radio Moments of the Season | FIA WEC",
-   "channel": "FIA World Endurance Championship",
-   "kind": "recent",
-   "date": "2026-12-11T17:00:08Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/riaE0m4XCYg/mqdefault.jpg",
    "trusted": true,
    "embed": true
   }
