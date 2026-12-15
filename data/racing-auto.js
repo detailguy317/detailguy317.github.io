@@ -1,6 +1,6 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-15T02:30+00:00",
+ "updated": "2026-12-15T03:00+00:00",
  "slots": [
   {
    "type": "video",
@@ -9,8 +9,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "7",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=15fe",
+   "viewers": "2",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=1604",
    "trusted": true,
    "embed": true
   },
@@ -21,7 +21,7 @@ window.DG_RACING_AUTO = {
    "channel": "NTT INDYCAR SERIES",
    "kind": "loop",
    "date": "2026-12-12T16:45:17Z",
-   "viewers": "142",
+   "viewers": "139",
    "thumb": "https://i.ytimg.com/vi/3_xoBp3wM5Y/mqdefault.jpg?v=6b1d75e2",
    "trusted": true,
    "embed": true
@@ -33,7 +33,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "27",
+   "viewers": "32",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
@@ -47,9 +47,33 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "7",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=15fe",
+   "viewers": "2",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=1604",
    "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "WCVYZuo9vy0",
+   "title": "Coal Roller Vs Nostalgia DRAG RACING 🏁 7 SISTERS  🏁 giggles 💜 #SecondLife",
+   "channel": "Layla Anis",
+   "kind": "live",
+   "date": "2026-12-15T02:40:36Z",
+   "viewers": "5",
+   "thumb": "https://i.ytimg.com/vi/WCVYZuo9vy0/mqdefault.jpg?v=6b20a89a",
+   "trusted": false,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "F1TkRTU-q10",
+   "title": "Carx street- honda civic- drag racing club",
+   "channel": "MICHAEL.",
+   "kind": "live",
+   "date": "2026-12-15T02:43:26Z",
+   "viewers": "1",
+   "thumb": "https://i.ytimg.com/vi/F1TkRTU-q10/mqdefault.jpg?v=6b20a943",
+   "trusted": false,
    "embed": true
   },
   {
@@ -73,9 +97,33 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "7",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=15fe",
+   "viewers": "2",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=1604",
    "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "WCVYZuo9vy0",
+   "title": "Coal Roller Vs Nostalgia DRAG RACING 🏁 7 SISTERS  🏁 giggles 💜 #SecondLife",
+   "channel": "Layla Anis",
+   "kind": "live",
+   "date": "2026-12-15T02:40:36Z",
+   "viewers": "5",
+   "thumb": "https://i.ytimg.com/vi/WCVYZuo9vy0/mqdefault.jpg?v=6b20a89a",
+   "trusted": false,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "F1TkRTU-q10",
+   "title": "Carx street- honda civic- drag racing club",
+   "channel": "MICHAEL.",
+   "kind": "live",
+   "date": "2026-12-15T02:43:26Z",
+   "viewers": "1",
+   "thumb": "https://i.ytimg.com/vi/F1TkRTU-q10/mqdefault.jpg?v=6b20a943",
+   "trusted": false,
    "embed": true
   },
   {
@@ -97,7 +145,7 @@ window.DG_RACING_AUTO = {
    "channel": "NTT INDYCAR SERIES",
    "kind": "loop",
    "date": "2026-12-12T16:45:17Z",
-   "viewers": "142",
+   "viewers": "139",
    "thumb": "https://i.ytimg.com/vi/3_xoBp3wM5Y/mqdefault.jpg?v=6b1d75e2",
    "trusted": true,
    "embed": true
@@ -109,7 +157,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "27",
+   "viewers": "32",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
@@ -519,30 +567,6 @@ window.DG_RACING_AUTO = {
    "date": "2026-12-11T17:00:08Z",
    "viewers": null,
    "thumb": "https://i.ytimg.com/vi/riaE0m4XCYg/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "BPCfG7YoqfQ",
-   "title": "Three-wide chaos and nobody backing down! 😱 #DTM #racing #shorts",
-   "channel": "DTM",
-   "kind": "recent",
-   "date": "2026-12-11T15:00:33Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/BPCfG7YoqfQ/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "dsoH64doLMY",
-   "title": "Maple Grove Raceway returns to NHRA Member Track Network",
-   "channel": "NHRA",
-   "kind": "recent",
-   "date": "2026-12-10T22:09:54Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/dsoH64doLMY/mqdefault.jpg",
    "trusted": true,
    "embed": true
   }
