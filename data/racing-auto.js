@@ -1,16 +1,16 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-15T05:30+00:00",
+ "updated": "2026-12-15T06:00+00:00",
  "slots": [
   {
    "type": "video",
-   "id": "3_xoBp3wM5Y",
-   "title": "🚨 Nonstop INDYCAR Racing! | Classic Full Race Marathon",
-   "channel": "NTT INDYCAR SERIES",
-   "kind": "loop",
-   "date": "2026-12-12T16:45:17Z",
-   "viewers": "130",
-   "thumb": "https://i.ytimg.com/vi/3_xoBp3wM5Y/mqdefault.jpg?v=6b1d75e2",
+   "id": "1vaOnc8XbQU",
+   "title": "More Than Machine Seasons 1 and 2",
+   "channel": "FIA World Rally Championship",
+   "kind": "live",
+   "date": "2026-11-25T15:56:55Z",
+   "viewers": "5",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=1628",
    "trusted": true,
    "embed": true
   },
@@ -21,25 +21,49 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "26",
+   "viewers": "24",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
   },
   {
    "type": "video",
-   "id": "UQxRe7AHEtE",
-   "title": "Where INDYCAR Drivers Call Home",
-   "channel": "NTT INDYCAR SERIES",
+   "id": "bLcEcuxrwCE",
+   "title": "Mustang teammates going at it! No team orders here 👀 #DTM #racing #shorts",
+   "channel": "DTM",
    "kind": "recent",
-   "date": "2026-12-14T19:30:18Z",
+   "date": "2026-12-14T15:00:06Z",
    "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/UQxRe7AHEtE/mqdefault.jpg",
+   "thumb": "https://i.ytimg.com/vi/bLcEcuxrwCE/mqdefault.jpg",
    "trusted": true,
    "embed": true
   }
  ],
  "live": [
+  {
+   "type": "video",
+   "id": "1vaOnc8XbQU",
+   "title": "More Than Machine Seasons 1 and 2",
+   "channel": "FIA World Rally Championship",
+   "kind": "live",
+   "date": "2026-11-25T15:56:55Z",
+   "viewers": "5",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=1628",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "EyuwzIVIKLQ",
+   "title": "Only 1 Try Challenge in Hill Climb Racing! 😱🔥#shortsfeed #hillclimb",
+   "channel": "JUNGLEE BANDE ",
+   "kind": "live",
+   "date": "2026-12-15T05:43:45Z",
+   "viewers": "1",
+   "thumb": "https://i.ytimg.com/vi/EyuwzIVIKLQ/mqdefault.jpg?v=6b20d35b",
+   "trusted": false,
+   "embed": true
+  },
   {
    "type": "video",
    "id": "eesYd1DlpvE",
@@ -56,6 +80,30 @@ window.DG_RACING_AUTO = {
  "found": [
   {
    "type": "video",
+   "id": "1vaOnc8XbQU",
+   "title": "More Than Machine Seasons 1 and 2",
+   "channel": "FIA World Rally Championship",
+   "kind": "live",
+   "date": "2026-11-25T15:56:55Z",
+   "viewers": "5",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=1628",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "EyuwzIVIKLQ",
+   "title": "Only 1 Try Challenge in Hill Climb Racing! 😱🔥#shortsfeed #hillclimb",
+   "channel": "JUNGLEE BANDE ",
+   "kind": "live",
+   "date": "2026-12-15T05:43:45Z",
+   "viewers": "1",
+   "thumb": "https://i.ytimg.com/vi/EyuwzIVIKLQ/mqdefault.jpg?v=6b20d35b",
+   "trusted": false,
+   "embed": true
+  },
+  {
+   "type": "video",
    "id": "eesYd1DlpvE",
    "title": "Drag Racing — Muscle Cars, Imports & Exotics | Drag Strips",
    "channel": "Mopar Bro",
@@ -68,61 +116,13 @@ window.DG_RACING_AUTO = {
   },
   {
    "type": "video",
-   "id": "3_xoBp3wM5Y",
-   "title": "🚨 Nonstop INDYCAR Racing! | Classic Full Race Marathon",
-   "channel": "NTT INDYCAR SERIES",
-   "kind": "loop",
-   "date": "2026-12-12T16:45:17Z",
-   "viewers": "130",
-   "thumb": "https://i.ytimg.com/vi/3_xoBp3wM5Y/mqdefault.jpg?v=6b1d75e2",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
    "id": "YA1ruaeoZZY",
    "title": "LIVE NOW: FloRacing 24/7",
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "26",
+   "viewers": "24",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "UQxRe7AHEtE",
-   "title": "Where INDYCAR Drivers Call Home",
-   "channel": "NTT INDYCAR SERIES",
-   "kind": "recent",
-   "date": "2026-12-14T19:30:18Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/UQxRe7AHEtE/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "kmuLSVHia8g",
-   "title": "A little bit of INDYCAR in every month 🫶 #indycar #racing #yearinreview",
-   "channel": "NTT INDYCAR SERIES",
-   "kind": "recent",
-   "date": "2026-12-14T18:00:05Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/kmuLSVHia8g/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "sGImU-sZYn8",
-   "title": "Every Race Start of the Season Part 1 🚦",
-   "channel": "FIA World Endurance Championship",
-   "kind": "recent",
-   "date": "2026-12-14T17:00:10Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/sGImU-sZYn8/mqdefault.jpg",
    "trusted": true,
    "embed": true
   },
@@ -135,6 +135,18 @@ window.DG_RACING_AUTO = {
    "date": "2026-12-14T15:00:06Z",
    "viewers": null,
    "thumb": "https://i.ytimg.com/vi/bLcEcuxrwCE/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "CrfV-YUxJ90",
+   "title": "Adrien Fourmaux Going on a Real Safari After Safari Rally Kenya",
+   "channel": "FIA World Rally Championship",
+   "kind": "recent",
+   "date": "2026-12-13T16:00:01Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/CrfV-YUxJ90/mqdefault.jpg",
    "trusted": true,
    "embed": true
   },
@@ -164,6 +176,18 @@ window.DG_RACING_AUTO = {
   },
   {
    "type": "video",
+   "id": "cFu8A0kY_V8",
+   "title": "WRC More Than Machine S3 E2: Mind Games | Rally Sweden & Safari Rally Kenya",
+   "channel": "FIA World Rally Championship",
+   "kind": "recent",
+   "date": "2026-12-13T10:00:09Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/cFu8A0kY_V8/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
    "id": "PXRIC5Op-60",
    "title": "P22 to Victory?! Chaos & Eifel Drama! | DTM Nürburgring 2022 – Race 1",
    "channel": "DTM",
@@ -171,18 +195,6 @@ window.DG_RACING_AUTO = {
    "date": "2026-12-12T13:00:11Z",
    "viewers": null,
    "thumb": "https://i.ytimg.com/vi/PXRIC5Op-60/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "-Sv5m7CZk94",
-   "title": "Reflecting On An Incredible 2026 ✨| FIA WEC",
-   "channel": "FIA World Endurance Championship",
-   "kind": "recent",
-   "date": "2026-12-12T11:00:32Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/-Sv5m7CZk94/mqdefault.jpg",
    "trusted": true,
    "embed": true
   },
@@ -224,30 +236,6 @@ window.DG_RACING_AUTO = {
   },
   {
    "type": "video",
-   "id": "3EwKxgkzt_w",
-   "title": "Definitely a memorable debut for Christian Lundgaard 😅 #indycar #racing",
-   "channel": "NTT INDYCAR SERIES",
-   "kind": "recent",
-   "date": "2026-12-11T17:00:33Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/3EwKxgkzt_w/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "riaE0m4XCYg",
-   "title": "Best Team Radio Moments of the Season | FIA WEC",
-   "channel": "FIA World Endurance Championship",
-   "kind": "recent",
-   "date": "2026-12-11T17:00:08Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/riaE0m4XCYg/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
    "id": "BPCfG7YoqfQ",
    "title": "Three-wide chaos and nobody backing down! 😱 #DTM #racing #shorts",
    "channel": "DTM",
@@ -260,18 +248,6 @@ window.DG_RACING_AUTO = {
   },
   {
    "type": "video",
-   "id": "a8_miDEFMDk",
-   "title": "Have to show some love for turning left 🫶  #indycar #racing #ovals",
-   "channel": "NTT INDYCAR SERIES",
-   "kind": "recent",
-   "date": "2026-12-10T20:58:55Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/a8_miDEFMDk/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
    "id": "FWvrW9F8p2Q",
    "title": "Heavyweight DTM battle! Van der Linde vs. Engel ⚡️ #DTM #racing #shorts",
    "channel": "DTM",
@@ -279,18 +255,6 @@ window.DG_RACING_AUTO = {
    "date": "2026-12-10T15:00:20Z",
    "viewers": null,
    "thumb": "https://i.ytimg.com/vi/FWvrW9F8p2Q/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "TnPjHv5dg8M",
-   "title": "A Familiar Name Returns to INDYCAR",
-   "channel": "NTT INDYCAR SERIES",
-   "kind": "recent",
-   "date": "2026-12-10T15:00:13Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/TnPjHv5dg8M/mqdefault.jpg",
    "trusted": true,
    "embed": true
   }
