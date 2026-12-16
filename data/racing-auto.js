@@ -1,6 +1,6 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-16T23:00+00:00",
+ "updated": "2026-12-16T23:30+00:00",
  "slots": [
   {
    "type": "video",
@@ -9,8 +9,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "14",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=1813",
+   "viewers": "13",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=1819",
    "trusted": true,
    "embed": true
   },
@@ -33,7 +33,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "43",
+   "viewers": "48",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
@@ -47,8 +47,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "14",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=1813",
+   "viewers": "13",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=1819",
    "trusted": true,
    "embed": true
   },
@@ -59,20 +59,8 @@ window.DG_RACING_AUTO = {
    "channel": "Fora das Pistas",
    "kind": "live",
    "date": "2026-12-16T22:50:10Z",
-   "viewers": "19",
+   "viewers": "93",
    "thumb": "https://i.ytimg.com/vi/qtKX7sEqQNE/mqdefault.jpg?v=6b22e249",
-   "trusted": false,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "YCLzWp-Cp9k",
-   "title": "SEGA Live #47 - 2026 B/Gas Champion - Ted McKee | Gasser Drag Racing",
-   "channel": "Southeast Gassers Association",
-   "kind": "live",
-   "date": "2026-12-16T22:30:46Z",
-   "viewers": "13",
-   "thumb": "https://i.ytimg.com/vi/YCLzWp-Cp9k/mqdefault.jpg?v=6b229ef2",
    "trusted": false,
    "embed": true
   },
@@ -83,7 +71,7 @@ window.DG_RACING_AUTO = {
    "channel": "Mopar Bro",
    "kind": "live",
    "date": "2026-11-15T23:36:50Z",
-   "viewers": "1",
+   "viewers": "2",
    "thumb": "https://i.ytimg.com/vi/eesYd1DlpvE/mqdefault.jpg?v=6afa41bc",
    "trusted": false,
    "embed": true
@@ -97,8 +85,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "14",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=1813",
+   "viewers": "13",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=1819",
    "trusted": true,
    "embed": true
   },
@@ -109,20 +97,8 @@ window.DG_RACING_AUTO = {
    "channel": "Fora das Pistas",
    "kind": "live",
    "date": "2026-12-16T22:50:10Z",
-   "viewers": "19",
+   "viewers": "93",
    "thumb": "https://i.ytimg.com/vi/qtKX7sEqQNE/mqdefault.jpg?v=6b22e249",
-   "trusted": false,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "YCLzWp-Cp9k",
-   "title": "SEGA Live #47 - 2026 B/Gas Champion - Ted McKee | Gasser Drag Racing",
-   "channel": "Southeast Gassers Association",
-   "kind": "live",
-   "date": "2026-12-16T22:30:46Z",
-   "viewers": "13",
-   "thumb": "https://i.ytimg.com/vi/YCLzWp-Cp9k/mqdefault.jpg?v=6b229ef2",
    "trusted": false,
    "embed": true
   },
@@ -133,7 +109,7 @@ window.DG_RACING_AUTO = {
    "channel": "Mopar Bro",
    "kind": "live",
    "date": "2026-11-15T23:36:50Z",
-   "viewers": "1",
+   "viewers": "2",
    "thumb": "https://i.ytimg.com/vi/eesYd1DlpvE/mqdefault.jpg?v=6afa41bc",
    "trusted": false,
    "embed": true
@@ -157,7 +133,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "43",
+   "viewers": "48",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
@@ -567,6 +543,18 @@ window.DG_RACING_AUTO = {
    "date": "2026-12-13T09:00:29Z",
    "viewers": null,
    "thumb": "https://i.ytimg.com/vi/VxqYodej9lA/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "Jv4FC8jQf-U",
+   "title": "🏁 Devin Moran gives his thoughts on the announced #LucasDirt Charters coming in 2028. 👍",
+   "channel": "FloRacing",
+   "kind": "recent",
+   "date": "2026-12-13T00:45:11Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/Jv4FC8jQf-U/mqdefault.jpg",
    "trusted": true,
    "embed": true
   }
