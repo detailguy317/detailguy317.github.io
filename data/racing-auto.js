@@ -1,6 +1,6 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-16T06:30+00:00",
+ "updated": "2026-12-16T07:00+00:00",
  "slots": [
   {
    "type": "video",
@@ -9,8 +9,32 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "26",
+   "viewers": "25",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "BEW9kJv7I-Q",
+   "title": "GEN4 IN ACTION | Formula E Pre-Season Testing 2027",
+   "channel": "Formula E",
+   "kind": "recent",
+   "date": "2026-12-15T18:05:06Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/BEW9kJv7I-Q/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "Xg6x-IL4Vh4",
+   "title": "(Driver ok) Ford GT's Terrifying High-Speed Crash at Eau Rouge! | 6 Hours of Spa 2016 | FIA WEC",
+   "channel": "FIA World Endurance Championship",
+   "kind": "recent",
+   "date": "2026-12-15T17:00:24Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/Xg6x-IL4Vh4/mqdefault.jpg",
    "trusted": true,
    "embed": true
   }
@@ -49,8 +73,68 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "26",
+   "viewers": "25",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "BEW9kJv7I-Q",
+   "title": "GEN4 IN ACTION | Formula E Pre-Season Testing 2027",
+   "channel": "Formula E",
+   "kind": "recent",
+   "date": "2026-12-15T18:05:06Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/BEW9kJv7I-Q/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "Xg6x-IL4Vh4",
+   "title": "(Driver ok) Ford GT's Terrifying High-Speed Crash at Eau Rouge! | 6 Hours of Spa 2016 | FIA WEC",
+   "channel": "FIA World Endurance Championship",
+   "kind": "recent",
+   "date": "2026-12-15T17:00:24Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/Xg6x-IL4Vh4/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "sGImU-sZYn8",
+   "title": "Every Race Start of the Season Part 1 🚦",
+   "channel": "FIA World Endurance Championship",
+   "kind": "recent",
+   "date": "2026-12-14T17:00:10Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/sGImU-sZYn8/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "-Sv5m7CZk94",
+   "title": "Reflecting On An Incredible 2026 ✨| FIA WEC",
+   "channel": "FIA World Endurance Championship",
+   "kind": "recent",
+   "date": "2026-12-12T11:00:32Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/-Sv5m7CZk94/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "riaE0m4XCYg",
+   "title": "Best Team Radio Moments of the Season | FIA WEC",
+   "channel": "FIA World Endurance Championship",
+   "kind": "recent",
+   "date": "2026-12-11T17:00:08Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/riaE0m4XCYg/mqdefault.jpg",
    "trusted": true,
    "embed": true
   }
