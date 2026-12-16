@@ -1,6 +1,6 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-16T07:00+00:00",
+ "updated": "2026-12-16T07:30+00:00",
  "slots": [
   {
    "type": "video",
@@ -16,18 +16,6 @@ window.DG_RACING_AUTO = {
   },
   {
    "type": "video",
-   "id": "BEW9kJv7I-Q",
-   "title": "GEN4 IN ACTION | Formula E Pre-Season Testing 2027",
-   "channel": "Formula E",
-   "kind": "recent",
-   "date": "2026-12-15T18:05:06Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/BEW9kJv7I-Q/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
    "id": "Xg6x-IL4Vh4",
    "title": "(Driver ok) Ford GT's Terrifying High-Speed Crash at Eau Rouge! | 6 Hours of Spa 2016 | FIA WEC",
    "channel": "FIA World Endurance Championship",
@@ -35,6 +23,18 @@ window.DG_RACING_AUTO = {
    "date": "2026-12-15T17:00:24Z",
    "viewers": null,
    "thumb": "https://i.ytimg.com/vi/Xg6x-IL4Vh4/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "sGImU-sZYn8",
+   "title": "Every Race Start of the Season Part 1 🚦",
+   "channel": "FIA World Endurance Championship",
+   "kind": "recent",
+   "date": "2026-12-14T17:00:10Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/sGImU-sZYn8/mqdefault.jpg",
    "trusted": true,
    "embed": true
   }
@@ -47,7 +47,7 @@ window.DG_RACING_AUTO = {
    "channel": "Mopar Bro",
    "kind": "live",
    "date": "2026-11-15T23:36:50Z",
-   "viewers": "1",
+   "viewers": "2",
    "thumb": "https://i.ytimg.com/vi/eesYd1DlpvE/mqdefault.jpg?v=6afa41bc",
    "trusted": false,
    "embed": true
@@ -61,7 +61,7 @@ window.DG_RACING_AUTO = {
    "channel": "Mopar Bro",
    "kind": "live",
    "date": "2026-11-15T23:36:50Z",
-   "viewers": "1",
+   "viewers": "2",
    "thumb": "https://i.ytimg.com/vi/eesYd1DlpvE/mqdefault.jpg?v=6afa41bc",
    "trusted": false,
    "embed": true
@@ -75,18 +75,6 @@ window.DG_RACING_AUTO = {
    "date": "2025-10-14T14:49:37Z",
    "viewers": "25",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "BEW9kJv7I-Q",
-   "title": "GEN4 IN ACTION | Formula E Pre-Season Testing 2027",
-   "channel": "Formula E",
-   "kind": "recent",
-   "date": "2026-12-15T18:05:06Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/BEW9kJv7I-Q/mqdefault.jpg",
    "trusted": true,
    "embed": true
   },
