@@ -1,31 +1,7 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-16T04:00+00:00",
+ "updated": "2026-12-16T04:30+00:00",
  "slots": [
-  {
-   "type": "video",
-   "id": "1vaOnc8XbQU",
-   "title": "More Than Machine Seasons 1 and 2",
-   "channel": "FIA World Rally Championship",
-   "kind": "live",
-   "date": "2026-11-25T15:56:55Z",
-   "viewers": "7",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=172f",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "3_xoBp3wM5Y",
-   "title": "🚨 Nonstop INDYCAR Racing! | Classic Full Race Marathon",
-   "channel": "NTT INDYCAR SERIES",
-   "kind": "loop",
-   "date": "2026-12-12T16:45:17Z",
-   "viewers": "118",
-   "thumb": "https://i.ytimg.com/vi/3_xoBp3wM5Y/mqdefault.jpg?v=6b1d75e2",
-   "trusted": true,
-   "embed": true
-  },
   {
    "type": "video",
    "id": "YA1ruaeoZZY",
@@ -33,25 +9,37 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "36",
+   "viewers": "32",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "BEW9kJv7I-Q",
+   "title": "GEN4 IN ACTION | Formula E Pre-Season Testing 2027",
+   "channel": "Formula E",
+   "kind": "recent",
+   "date": "2026-12-15T18:05:06Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/BEW9kJv7I-Q/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "87r-VD36yyg",
+   "title": "International Highlights | DTM Nürburgring 2022",
+   "channel": "DTM",
+   "kind": "recent",
+   "date": "2026-12-15T17:00:35Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/87r-VD36yyg/mqdefault.jpg",
    "trusted": true,
    "embed": true
   }
  ],
  "live": [
-  {
-   "type": "video",
-   "id": "1vaOnc8XbQU",
-   "title": "More Than Machine Seasons 1 and 2",
-   "channel": "FIA World Rally Championship",
-   "kind": "live",
-   "date": "2026-11-25T15:56:55Z",
-   "viewers": "7",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=172f",
-   "trusted": true,
-   "embed": true
-  },
   {
    "type": "video",
    "id": "eesYd1DlpvE",
@@ -68,18 +56,6 @@ window.DG_RACING_AUTO = {
  "found": [
   {
    "type": "video",
-   "id": "1vaOnc8XbQU",
-   "title": "More Than Machine Seasons 1 and 2",
-   "channel": "FIA World Rally Championship",
-   "kind": "live",
-   "date": "2026-11-25T15:56:55Z",
-   "viewers": "7",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=172f",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
    "id": "eesYd1DlpvE",
    "title": "Drag Racing — Muscle Cars, Imports & Exotics | Drag Strips",
    "channel": "Mopar Bro",
@@ -92,61 +68,13 @@ window.DG_RACING_AUTO = {
   },
   {
    "type": "video",
-   "id": "3_xoBp3wM5Y",
-   "title": "🚨 Nonstop INDYCAR Racing! | Classic Full Race Marathon",
-   "channel": "NTT INDYCAR SERIES",
-   "kind": "loop",
-   "date": "2026-12-12T16:45:17Z",
-   "viewers": "118",
-   "thumb": "https://i.ytimg.com/vi/3_xoBp3wM5Y/mqdefault.jpg?v=6b1d75e2",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
    "id": "YA1ruaeoZZY",
    "title": "LIVE NOW: FloRacing 24/7",
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "36",
+   "viewers": "32",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "di0KjMmZE3A",
-   "title": "Hunt the Front’s Joseph Joiner can’t get enough of that Crown Vic racing! 😀",
-   "channel": "FloRacing",
-   "kind": "recent",
-   "date": "2026-12-15T22:28:41Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/di0KjMmZE3A/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "TtFmhbR43zQ",
-   "title": "BEST OF RADIO | 2026 Supercars Championship",
-   "channel": "Supercars",
-   "kind": "recent",
-   "date": "2026-12-15T22:00:28Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/TtFmhbR43zQ/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "A0oTOj75QGo",
-   "title": "Beyond the Machine | A DESDER Motorsport Film - Indy 8 Hour",
-   "channel": "GTWorld",
-   "kind": "recent",
-   "date": "2026-12-15T20:53:18Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/A0oTOj75QGo/mqdefault.jpg",
    "trusted": true,
    "embed": true
   },
@@ -188,30 +116,6 @@ window.DG_RACING_AUTO = {
   },
   {
    "type": "video",
-   "id": "Xg6x-IL4Vh4",
-   "title": "(Driver ok) Ford GT's Terrifying High-Speed Crash at Eau Rouge! | 6 Hours of Spa 2016 | FIA WEC",
-   "channel": "FIA World Endurance Championship",
-   "kind": "recent",
-   "date": "2026-12-15T17:00:24Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/Xg6x-IL4Vh4/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "ISLZ9JHxJ_0",
-   "title": "2019 Thai GP | MotoGP™ Full Race",
-   "channel": "MotoGP",
-   "kind": "recent",
-   "date": "2026-12-15T16:00:12Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/ISLZ9JHxJ_0/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
    "id": "R4rFolPz_sc",
    "title": "Alex Dunne's Best Moments | 2026 FIA Formula 2 Championship",
    "channel": "FORMULA 1",
@@ -221,66 +125,6 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/R4rFolPz_sc/mqdefault.jpg",
    "trusted": true,
    "embed": false
-  },
-  {
-   "type": "video",
-   "id": "0I8BEs616dc",
-   "title": "🚜 The dirt has entered the building. 😎  Soon it will be #TulsaShootout and #ChiliBowl time. 🏁",
-   "channel": "FloRacing",
-   "kind": "recent",
-   "date": "2026-12-15T01:00:47Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/0I8BEs616dc/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "m97Rm3nVTsw",
-   "title": "Top 10 Dramatic Moments | 2026 Repco Supercars Championship",
-   "channel": "Supercars",
-   "kind": "recent",
-   "date": "2026-12-14T22:00:20Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/m97Rm3nVTsw/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "UQxRe7AHEtE",
-   "title": "Where INDYCAR Drivers Call Home",
-   "channel": "NTT INDYCAR SERIES",
-   "kind": "recent",
-   "date": "2026-12-14T19:30:18Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/UQxRe7AHEtE/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "kmuLSVHia8g",
-   "title": "A little bit of INDYCAR in every month 🫶 #indycar #racing #yearinreview",
-   "channel": "NTT INDYCAR SERIES",
-   "kind": "recent",
-   "date": "2026-12-14T18:00:05Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/kmuLSVHia8g/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "sGImU-sZYn8",
-   "title": "Every Race Start of the Season Part 1 🚦",
-   "channel": "FIA World Endurance Championship",
-   "kind": "recent",
-   "date": "2026-12-14T17:00:10Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/sGImU-sZYn8/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
   },
   {
    "type": "video",
@@ -320,54 +164,6 @@ window.DG_RACING_AUTO = {
   },
   {
    "type": "video",
-   "id": "bVTmGuqWRmg",
-   "title": "CVSTOS SUPER GT 2026 GT500 CHAMPION WATCH",
-   "channel": "SUPER GT Official Channel",
-   "kind": "recent",
-   "date": "2026-12-14T09:00:36Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/bVTmGuqWRmg/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "qqsX6EWQ9Fw",
-   "title": "CVSTOS SUPER GT 2026 GT300 CHAMPION WATCH",
-   "channel": "SUPER GT Official Channel",
-   "kind": "recent",
-   "date": "2026-12-14T09:00:19Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/qqsX6EWQ9Fw/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "rQ2_Tk9_SDM",
-   "title": "🙌 Chase Briscoe is excited for sprint car racing to have Dale Earnhardt Jr involved #HighLimitRacing",
-   "channel": "FloRacing",
-   "kind": "recent",
-   "date": "2026-12-13T22:54:41Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/rQ2_Tk9_SDM/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "dsb1xjKMy48",
-   "title": "FUNNY MOMENTS from the 2026 Repco Supercars Championship",
-   "channel": "Supercars",
-   "kind": "recent",
-   "date": "2026-12-13T22:00:38Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/dsb1xjKMy48/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
    "id": "-IQaTiYfF54",
    "title": "F1 2026 Season Montage",
    "channel": "FORMULA 1",
@@ -377,18 +173,6 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/-IQaTiYfF54/mqdefault.jpg",
    "trusted": true,
    "embed": false
-  },
-  {
-   "type": "video",
-   "id": "CrfV-YUxJ90",
-   "title": "Adrien Fourmaux Going on a Real Safari After Safari Rally Kenya",
-   "channel": "FIA World Rally Championship",
-   "kind": "recent",
-   "date": "2026-12-13T16:00:01Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/CrfV-YUxJ90/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
   },
   {
    "type": "video",
@@ -428,54 +212,6 @@ window.DG_RACING_AUTO = {
   },
   {
    "type": "video",
-   "id": "cFu8A0kY_V8",
-   "title": "WRC More Than Machine S3 E2: Mind Games | Rally Sweden & Safari Rally Kenya",
-   "channel": "FIA World Rally Championship",
-   "kind": "recent",
-   "date": "2026-12-13T10:00:09Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/cFu8A0kY_V8/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "VxqYodej9lA",
-   "title": "2026: A season to remember! | 2026 Supercars Championship",
-   "channel": "Supercars",
-   "kind": "recent",
-   "date": "2026-12-13T09:00:29Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/VxqYodej9lA/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "Jv4FC8jQf-U",
-   "title": "🏁 Devin Moran gives his thoughts on the announced #LucasDirt Charters coming in 2028. 👍",
-   "channel": "FloRacing",
-   "kind": "recent",
-   "date": "2026-12-13T00:45:11Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/Jv4FC8jQf-U/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "xAzFK23h7w8",
-   "title": "Texas NHRA FallNationals Full Broadcast",
-   "channel": "NHRA",
-   "kind": "recent",
-   "date": "2026-12-12T18:00:09Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/xAzFK23h7w8/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
    "id": "jVLBTdbMxzs",
    "title": "Kimi Antonelli’s Racing Story, Narrated By His Dad",
    "channel": "FORMULA 1",
@@ -488,18 +224,6 @@ window.DG_RACING_AUTO = {
   },
   {
    "type": "video",
-   "id": "ZpZnSczhNR0",
-   "title": "Taking my crew with me to NAPA Racing UK | Ash Sutton",
-   "channel": "BTCC",
-   "kind": "recent",
-   "date": "2026-12-12T13:00:24Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/ZpZnSczhNR0/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
    "id": "PXRIC5Op-60",
    "title": "P22 to Victory?! Chaos & Eifel Drama! | DTM Nürburgring 2022 – Race 1",
    "channel": "DTM",
@@ -507,18 +231,6 @@ window.DG_RACING_AUTO = {
    "date": "2026-12-12T13:00:11Z",
    "viewers": null,
    "thumb": "https://i.ytimg.com/vi/PXRIC5Op-60/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "-Sv5m7CZk94",
-   "title": "Reflecting On An Incredible 2026 ✨| FIA WEC",
-   "channel": "FIA World Endurance Championship",
-   "kind": "recent",
-   "date": "2026-12-12T11:00:32Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/-Sv5m7CZk94/mqdefault.jpg",
    "trusted": true,
    "embed": true
   },
@@ -536,13 +248,37 @@ window.DG_RACING_AUTO = {
   },
   {
    "type": "video",
-   "id": "sXRs6nO64sw",
-   "title": "🫡 Rico Abreu says he’s ready to leave his comfort zone to help promote the sport. 🏁 #HighLimitRacing",
-   "channel": "FloRacing",
+   "id": "1ceKqY1PZVQ",
+   "title": "Alles oder nichts im Titelkampf: DTM 2026 Behind the Grid | HIGHLIGHTS (Teil 2)",
+   "channel": "DTM",
    "kind": "recent",
-   "date": "2026-12-12T01:30:04Z",
+   "date": "2026-12-11T19:00:39Z",
    "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/sXRs6nO64sw/mqdefault.jpg",
+   "thumb": "https://i.ytimg.com/vi/1ceKqY1PZVQ/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "X1MCHg0QYsA",
+   "title": "All or Nothing: DTM 2026 Behind the Grid | HIGHLIGHTS (Part 2)",
+   "channel": "DTM",
+   "kind": "recent",
+   "date": "2026-12-11T19:00:29Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/X1MCHg0QYsA/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "BPCfG7YoqfQ",
+   "title": "Three-wide chaos and nobody backing down! 😱 #DTM #racing #shorts",
+   "channel": "DTM",
+   "kind": "recent",
+   "date": "2026-12-11T15:00:33Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/BPCfG7YoqfQ/mqdefault.jpg",
    "trusted": true,
    "embed": true
   }
