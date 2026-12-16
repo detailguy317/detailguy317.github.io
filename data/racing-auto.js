@@ -1,6 +1,6 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-15T23:30+00:00",
+ "updated": "2026-12-16T00:00+00:00",
  "slots": [
   {
    "type": "video",
@@ -9,8 +9,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "3",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=16f9",
+   "viewers": "4",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=16ff",
    "trusted": true,
    "embed": true
   },
@@ -21,7 +21,7 @@ window.DG_RACING_AUTO = {
    "channel": "NTT INDYCAR SERIES",
    "kind": "loop",
    "date": "2026-12-12T16:45:17Z",
-   "viewers": "140",
+   "viewers": "169",
    "thumb": "https://i.ytimg.com/vi/3_xoBp3wM5Y/mqdefault.jpg?v=6b1d75e2",
    "trusted": true,
    "embed": true
@@ -33,7 +33,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "15",
+   "viewers": "21",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
@@ -47,21 +47,9 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "3",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=16f9",
+   "viewers": "4",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=16ff",
    "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "ozt5m5c4qok",
-   "title": "Power Hour #296 - PRI Review Along With Ida Zetterstrom | Drag Racing",
-   "channel": "CompetitionPlusTV",
-   "kind": "live",
-   "date": "2026-12-15T22:32:12Z",
-   "viewers": "28",
-   "thumb": "https://i.ytimg.com/vi/ozt5m5c4qok/mqdefault.jpg?v=6b217c2b",
-   "trusted": false,
    "embed": true
   },
   {
@@ -71,8 +59,20 @@ window.DG_RACING_AUTO = {
    "channel": "Soo-Tv",
    "kind": "live",
    "date": "2026-12-15T21:54:07Z",
-   "viewers": "7",
+   "viewers": "5",
    "thumb": "https://i.ytimg.com/vi/O6E-hxTNZNk/mqdefault.jpg?v=6b21b666",
+   "trusted": false,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "Kz-vQgFwmzY",
+   "title": "#RPLivePodcast #drag #racing #chisme #dragracing",
+   "channel": "RPM Live Podcast",
+   "kind": "live",
+   "date": "2026-12-15T23:59:59Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/Kz-vQgFwmzY/mqdefault.jpg",
    "trusted": false,
    "embed": true
   },
@@ -97,21 +97,9 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "3",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=16f9",
+   "viewers": "4",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=16ff",
    "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "ozt5m5c4qok",
-   "title": "Power Hour #296 - PRI Review Along With Ida Zetterstrom | Drag Racing",
-   "channel": "CompetitionPlusTV",
-   "kind": "live",
-   "date": "2026-12-15T22:32:12Z",
-   "viewers": "28",
-   "thumb": "https://i.ytimg.com/vi/ozt5m5c4qok/mqdefault.jpg?v=6b217c2b",
-   "trusted": false,
    "embed": true
   },
   {
@@ -121,8 +109,20 @@ window.DG_RACING_AUTO = {
    "channel": "Soo-Tv",
    "kind": "live",
    "date": "2026-12-15T21:54:07Z",
-   "viewers": "7",
+   "viewers": "5",
    "thumb": "https://i.ytimg.com/vi/O6E-hxTNZNk/mqdefault.jpg?v=6b21b666",
+   "trusted": false,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "Kz-vQgFwmzY",
+   "title": "#RPLivePodcast #drag #racing #chisme #dragracing",
+   "channel": "RPM Live Podcast",
+   "kind": "live",
+   "date": "2026-12-15T23:59:59Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/Kz-vQgFwmzY/mqdefault.jpg",
    "trusted": false,
    "embed": true
   },
@@ -145,7 +145,7 @@ window.DG_RACING_AUTO = {
    "channel": "NTT INDYCAR SERIES",
    "kind": "loop",
    "date": "2026-12-12T16:45:17Z",
-   "viewers": "140",
+   "viewers": "169",
    "thumb": "https://i.ytimg.com/vi/3_xoBp3wM5Y/mqdefault.jpg?v=6b1d75e2",
    "trusted": true,
    "embed": true
@@ -157,7 +157,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "15",
+   "viewers": "21",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
