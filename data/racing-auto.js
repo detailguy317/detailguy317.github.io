@@ -1,6 +1,6 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-16T00:30+00:00",
+ "updated": "2026-12-16T01:00+00:00",
  "slots": [
   {
    "type": "video",
@@ -9,8 +9,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "3",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=1705",
+   "viewers": "5",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=170b",
    "trusted": true,
    "embed": true
   },
@@ -21,7 +21,7 @@ window.DG_RACING_AUTO = {
    "channel": "NTT INDYCAR SERIES",
    "kind": "loop",
    "date": "2026-12-12T16:45:17Z",
-   "viewers": "180",
+   "viewers": "211",
    "thumb": "https://i.ytimg.com/vi/3_xoBp3wM5Y/mqdefault.jpg?v=6b1d75e2",
    "trusted": true,
    "embed": true
@@ -33,7 +33,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "28",
+   "viewers": "45",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
@@ -47,8 +47,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "3",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=1705",
+   "viewers": "5",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=170b",
    "trusted": true,
    "embed": true
   },
@@ -59,8 +59,8 @@ window.DG_RACING_AUTO = {
    "channel": "RPM Live Podcast",
    "kind": "live",
    "date": "2026-12-15T23:59:59Z",
-   "viewers": "17",
-   "thumb": "https://i.ytimg.com/vi/Kz-vQgFwmzY/mqdefault.jpg?v=6",
+   "viewers": "13",
+   "thumb": "https://i.ytimg.com/vi/Kz-vQgFwmzY/mqdefault.jpg?v=c",
    "trusted": false,
    "embed": true
   },
@@ -71,7 +71,7 @@ window.DG_RACING_AUTO = {
    "channel": "Soo-Tv",
    "kind": "live",
    "date": "2026-12-15T21:54:07Z",
-   "viewers": "5",
+   "viewers": "3",
    "thumb": "https://i.ytimg.com/vi/O6E-hxTNZNk/mqdefault.jpg?v=6b21b666",
    "trusted": false,
    "embed": true
@@ -84,7 +84,7 @@ window.DG_RACING_AUTO = {
    "kind": "live",
    "date": "2026-12-15T23:59:08Z",
    "viewers": "1",
-   "thumb": "https://i.ytimg.com/vi/wMZajQ5GB0o/mqdefault.jpg?v=13",
+   "thumb": "https://i.ytimg.com/vi/wMZajQ5GB0o/mqdefault.jpg?v=25",
    "trusted": false,
    "embed": false
   },
@@ -109,8 +109,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "3",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=1705",
+   "viewers": "5",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=170b",
    "trusted": true,
    "embed": true
   },
@@ -121,8 +121,8 @@ window.DG_RACING_AUTO = {
    "channel": "RPM Live Podcast",
    "kind": "live",
    "date": "2026-12-15T23:59:59Z",
-   "viewers": "17",
-   "thumb": "https://i.ytimg.com/vi/Kz-vQgFwmzY/mqdefault.jpg?v=6",
+   "viewers": "13",
+   "thumb": "https://i.ytimg.com/vi/Kz-vQgFwmzY/mqdefault.jpg?v=c",
    "trusted": false,
    "embed": true
   },
@@ -133,7 +133,7 @@ window.DG_RACING_AUTO = {
    "channel": "Soo-Tv",
    "kind": "live",
    "date": "2026-12-15T21:54:07Z",
-   "viewers": "5",
+   "viewers": "3",
    "thumb": "https://i.ytimg.com/vi/O6E-hxTNZNk/mqdefault.jpg?v=6b21b666",
    "trusted": false,
    "embed": true
@@ -146,7 +146,7 @@ window.DG_RACING_AUTO = {
    "kind": "live",
    "date": "2026-12-15T23:59:08Z",
    "viewers": "1",
-   "thumb": "https://i.ytimg.com/vi/wMZajQ5GB0o/mqdefault.jpg?v=13",
+   "thumb": "https://i.ytimg.com/vi/wMZajQ5GB0o/mqdefault.jpg?v=25",
    "trusted": false,
    "embed": false
   },
@@ -169,7 +169,7 @@ window.DG_RACING_AUTO = {
    "channel": "NTT INDYCAR SERIES",
    "kind": "loop",
    "date": "2026-12-12T16:45:17Z",
-   "viewers": "180",
+   "viewers": "211",
    "thumb": "https://i.ytimg.com/vi/3_xoBp3wM5Y/mqdefault.jpg?v=6b1d75e2",
    "trusted": true,
    "embed": true
@@ -181,7 +181,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "28",
+   "viewers": "45",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
