@@ -1,6 +1,6 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-16T15:00+00:00",
+ "updated": "2026-12-16T15:30+00:00",
  "slots": [
   {
    "type": "video",
@@ -10,7 +10,7 @@ window.DG_RACING_AUTO = {
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
    "viewers": "12",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=17b4",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=17ba",
    "trusted": true,
    "embed": true
   },
@@ -21,7 +21,7 @@ window.DG_RACING_AUTO = {
    "channel": "NTT INDYCAR SERIES",
    "kind": "loop",
    "date": "2026-12-12T16:45:17Z",
-   "viewers": "119",
+   "viewers": "105",
    "thumb": "https://i.ytimg.com/vi/3_xoBp3wM5Y/mqdefault.jpg?v=6b1d75e2",
    "trusted": true,
    "embed": true
@@ -33,7 +33,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "21",
+   "viewers": "22",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
@@ -48,7 +48,7 @@ window.DG_RACING_AUTO = {
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
    "viewers": "12",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=17b4",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=17ba",
    "trusted": true,
    "embed": true
   },
@@ -74,7 +74,7 @@ window.DG_RACING_AUTO = {
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
    "viewers": "12",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=17b4",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=17ba",
    "trusted": true,
    "embed": true
   },
@@ -97,7 +97,7 @@ window.DG_RACING_AUTO = {
    "channel": "NTT INDYCAR SERIES",
    "kind": "loop",
    "date": "2026-12-12T16:45:17Z",
-   "viewers": "119",
+   "viewers": "105",
    "thumb": "https://i.ytimg.com/vi/3_xoBp3wM5Y/mqdefault.jpg?v=6b1d75e2",
    "trusted": true,
    "embed": true
@@ -109,8 +109,32 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "21",
+   "viewers": "22",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "MB6Eu5-taBI",
+   "title": "Right Trailers Outlaw Street to become official NHRA category in 2027",
+   "channel": "NHRA",
+   "kind": "recent",
+   "date": "2026-12-16T15:19:29Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/MB6Eu5-taBI/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "cIZOY33jvMg",
+   "title": "Late braking perfection! 💨 #DTM #racing #shorts",
+   "channel": "DTM",
+   "kind": "recent",
+   "date": "2026-12-16T15:00:34Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/cIZOY33jvMg/mqdefault.jpg",
    "trusted": true,
    "embed": true
   },
@@ -519,30 +543,6 @@ window.DG_RACING_AUTO = {
    "date": "2026-12-12T13:00:11Z",
    "viewers": null,
    "thumb": "https://i.ytimg.com/vi/PXRIC5Op-60/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "-Sv5m7CZk94",
-   "title": "Reflecting On An Incredible 2026 ✨| FIA WEC",
-   "channel": "FIA World Endurance Championship",
-   "kind": "recent",
-   "date": "2026-12-12T11:00:32Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/-Sv5m7CZk94/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "sa80JG2PTYU",
-   "title": "Pure Turn 1 chaos at the Nürburgring! 🤯 #DTM #racing #shorts",
-   "channel": "DTM",
-   "kind": "recent",
-   "date": "2026-12-12T11:00:09Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/sa80JG2PTYU/mqdefault.jpg",
    "trusted": true,
    "embed": true
   }
