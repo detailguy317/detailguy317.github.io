@@ -1,6 +1,6 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-16T20:30+00:00",
+ "updated": "2026-12-16T21:00+00:00",
  "slots": [
   {
    "type": "video",
@@ -9,8 +9,20 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "16",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=17f6",
+   "viewers": "11",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=17fc",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "tSMFX0IsvaA",
+   "title": "FULL RACE: Snowflake 125 at Five Flags Speedway 12/5/2026",
+   "channel": "FloRacing",
+   "kind": "upcoming",
+   "date": "2026-12-17T00:00:00Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/tSMFX0IsvaA/mqdefault.jpg",
    "trusted": true,
    "embed": true
   },
@@ -21,20 +33,8 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "33",
+   "viewers": "37",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "yWi7IEnk40o",
-   "title": "Every Race Start of the Season Part 2 🏎️.",
-   "channel": "FIA World Endurance Championship",
-   "kind": "recent",
-   "date": "2026-12-16T17:00:14Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/yWi7IEnk40o/mqdefault.jpg",
    "trusted": true,
    "embed": true
   }
@@ -47,8 +47,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "16",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=17f6",
+   "viewers": "11",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=17fc",
    "trusted": true,
    "embed": true
   },
@@ -73,8 +73,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "16",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=17f6",
+   "viewers": "11",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=17fc",
    "trusted": true,
    "embed": true
   },
@@ -92,12 +92,24 @@ window.DG_RACING_AUTO = {
   },
   {
    "type": "video",
+   "id": "tSMFX0IsvaA",
+   "title": "FULL RACE: Snowflake 125 at Five Flags Speedway 12/5/2026",
+   "channel": "FloRacing",
+   "kind": "upcoming",
+   "date": "2026-12-17T00:00:00Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/tSMFX0IsvaA/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
    "id": "YA1ruaeoZZY",
    "title": "LIVE NOW: FloRacing 24/7",
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "33",
+   "viewers": "37",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
@@ -531,18 +543,6 @@ window.DG_RACING_AUTO = {
    "date": "2026-12-12T13:00:24Z",
    "viewers": null,
    "thumb": "https://i.ytimg.com/vi/ZpZnSczhNR0/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "PXRIC5Op-60",
-   "title": "P22 to Victory?! Chaos & Eifel Drama! | DTM Nürburgring 2022 – Race 1",
-   "channel": "DTM",
-   "kind": "recent",
-   "date": "2026-12-12T13:00:11Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/PXRIC5Op-60/mqdefault.jpg",
    "trusted": true,
    "embed": true
   }
