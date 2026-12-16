@@ -1,6 +1,6 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-16T01:30+00:00",
+ "updated": "2026-12-16T02:00+00:00",
  "slots": [
   {
    "type": "video",
@@ -10,7 +10,7 @@ window.DG_RACING_AUTO = {
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
    "viewers": "4",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=1711",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=1717",
    "trusted": true,
    "embed": true
   },
@@ -21,7 +21,7 @@ window.DG_RACING_AUTO = {
    "channel": "NTT INDYCAR SERIES",
    "kind": "loop",
    "date": "2026-12-12T16:45:17Z",
-   "viewers": "309",
+   "viewers": "161",
    "thumb": "https://i.ytimg.com/vi/3_xoBp3wM5Y/mqdefault.jpg?v=6b1d75e2",
    "trusted": true,
    "embed": true
@@ -33,7 +33,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "48",
+   "viewers": "51",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
@@ -48,33 +48,9 @@ window.DG_RACING_AUTO = {
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
    "viewers": "4",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=1711",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=1717",
    "trusted": true,
    "embed": true
-  },
-  {
-   "type": "video",
-   "id": "O6E-hxTNZNk",
-   "title": "LS25  LIVE! - Drag racing im ls25 ! unglaublichen Traktor entdeckt! Mod I LIVE I sootv",
-   "channel": "Soo-Tv",
-   "kind": "live",
-   "date": "2026-12-15T21:54:07Z",
-   "viewers": "2",
-   "thumb": "https://i.ytimg.com/vi/O6E-hxTNZNk/mqdefault.jpg?v=6b21b666",
-   "trusted": false,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "wMZajQ5GB0o",
-   "title": "-RLS Career Mod | 0.41 Update Drag Racing",
-   "channel": "BustedPistons",
-   "kind": "live",
-   "date": "2026-12-15T23:59:08Z",
-   "viewers": "1",
-   "thumb": "https://i.ytimg.com/vi/wMZajQ5GB0o/mqdefault.jpg?v=37",
-   "trusted": false,
-   "embed": false
   },
   {
    "type": "video",
@@ -98,33 +74,9 @@ window.DG_RACING_AUTO = {
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
    "viewers": "4",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=1711",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=1717",
    "trusted": true,
    "embed": true
-  },
-  {
-   "type": "video",
-   "id": "O6E-hxTNZNk",
-   "title": "LS25  LIVE! - Drag racing im ls25 ! unglaublichen Traktor entdeckt! Mod I LIVE I sootv",
-   "channel": "Soo-Tv",
-   "kind": "live",
-   "date": "2026-12-15T21:54:07Z",
-   "viewers": "2",
-   "thumb": "https://i.ytimg.com/vi/O6E-hxTNZNk/mqdefault.jpg?v=6b21b666",
-   "trusted": false,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "wMZajQ5GB0o",
-   "title": "-RLS Career Mod | 0.41 Update Drag Racing",
-   "channel": "BustedPistons",
-   "kind": "live",
-   "date": "2026-12-15T23:59:08Z",
-   "viewers": "1",
-   "thumb": "https://i.ytimg.com/vi/wMZajQ5GB0o/mqdefault.jpg?v=37",
-   "trusted": false,
-   "embed": false
   },
   {
    "type": "video",
@@ -145,7 +97,7 @@ window.DG_RACING_AUTO = {
    "channel": "NTT INDYCAR SERIES",
    "kind": "loop",
    "date": "2026-12-12T16:45:17Z",
-   "viewers": "309",
+   "viewers": "161",
    "thumb": "https://i.ytimg.com/vi/3_xoBp3wM5Y/mqdefault.jpg?v=6b1d75e2",
    "trusted": true,
    "embed": true
@@ -157,7 +109,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "48",
+   "viewers": "51",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
@@ -567,6 +519,30 @@ window.DG_RACING_AUTO = {
    "date": "2026-12-12T11:00:32Z",
    "viewers": null,
    "thumb": "https://i.ytimg.com/vi/-Sv5m7CZk94/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "sa80JG2PTYU",
+   "title": "Pure Turn 1 chaos at the Nürburgring! 🤯 #DTM #racing #shorts",
+   "channel": "DTM",
+   "kind": "recent",
+   "date": "2026-12-12T11:00:09Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/sa80JG2PTYU/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "sXRs6nO64sw",
+   "title": "🫡 Rico Abreu says he’s ready to leave his comfort zone to help promote the sport. 🏁 #HighLimitRacing",
+   "channel": "FloRacing",
+   "kind": "recent",
+   "date": "2026-12-12T01:30:04Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/sXRs6nO64sw/mqdefault.jpg",
    "trusted": true,
    "embed": true
   }
