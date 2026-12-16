@@ -1,7 +1,19 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-16T04:30+00:00",
+ "updated": "2026-12-16T05:00+00:00",
  "slots": [
+  {
+   "type": "video",
+   "id": "3_xoBp3wM5Y",
+   "title": "🚨 Nonstop INDYCAR Racing! | Classic Full Race Marathon",
+   "channel": "NTT INDYCAR SERIES",
+   "kind": "loop",
+   "date": "2026-12-12T16:45:17Z",
+   "viewers": "161",
+   "thumb": "https://i.ytimg.com/vi/3_xoBp3wM5Y/mqdefault.jpg?v=6b1d75e2",
+   "trusted": true,
+   "embed": true
+  },
   {
    "type": "video",
    "id": "YA1ruaeoZZY",
@@ -9,32 +21,20 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "32",
+   "viewers": "30",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
   },
   {
    "type": "video",
-   "id": "BEW9kJv7I-Q",
-   "title": "GEN4 IN ACTION | Formula E Pre-Season Testing 2027",
-   "channel": "Formula E",
+   "id": "A0oTOj75QGo",
+   "title": "Beyond the Machine | A DESDER Motorsport Film - Indy 8 Hour",
+   "channel": "GTWorld",
    "kind": "recent",
-   "date": "2026-12-15T18:05:06Z",
+   "date": "2026-12-15T20:53:18Z",
    "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/BEW9kJv7I-Q/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "87r-VD36yyg",
-   "title": "International Highlights | DTM Nürburgring 2022",
-   "channel": "DTM",
-   "kind": "recent",
-   "date": "2026-12-15T17:00:35Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/87r-VD36yyg/mqdefault.jpg",
+   "thumb": "https://i.ytimg.com/vi/A0oTOj75QGo/mqdefault.jpg",
    "trusted": true,
    "embed": true
   }
@@ -68,27 +68,39 @@ window.DG_RACING_AUTO = {
   },
   {
    "type": "video",
+   "id": "3_xoBp3wM5Y",
+   "title": "🚨 Nonstop INDYCAR Racing! | Classic Full Race Marathon",
+   "channel": "NTT INDYCAR SERIES",
+   "kind": "loop",
+   "date": "2026-12-12T16:45:17Z",
+   "viewers": "161",
+   "thumb": "https://i.ytimg.com/vi/3_xoBp3wM5Y/mqdefault.jpg?v=6b1d75e2",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
    "id": "YA1ruaeoZZY",
    "title": "LIVE NOW: FloRacing 24/7",
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "32",
+   "viewers": "30",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
   },
   {
    "type": "video",
-   "id": "OM3Wa3fgQ0Q",
-   "title": "Every Winning Anthem Of The 2026 F1 Season! 🏆",
-   "channel": "FORMULA 1",
+   "id": "A0oTOj75QGo",
+   "title": "Beyond the Machine | A DESDER Motorsport Film - Indy 8 Hour",
+   "channel": "GTWorld",
    "kind": "recent",
-   "date": "2026-12-15T18:30:37Z",
+   "date": "2026-12-15T20:53:18Z",
    "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/OM3Wa3fgQ0Q/mqdefault.jpg",
+   "thumb": "https://i.ytimg.com/vi/A0oTOj75QGo/mqdefault.jpg",
    "trusted": true,
-   "embed": false
+   "embed": true
   },
   {
    "type": "video",
@@ -116,15 +128,27 @@ window.DG_RACING_AUTO = {
   },
   {
    "type": "video",
-   "id": "R4rFolPz_sc",
-   "title": "Alex Dunne's Best Moments | 2026 FIA Formula 2 Championship",
-   "channel": "FORMULA 1",
+   "id": "UQxRe7AHEtE",
+   "title": "Where INDYCAR Drivers Call Home",
+   "channel": "NTT INDYCAR SERIES",
    "kind": "recent",
-   "date": "2026-12-15T15:00:18Z",
+   "date": "2026-12-14T19:30:18Z",
    "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/R4rFolPz_sc/mqdefault.jpg",
+   "thumb": "https://i.ytimg.com/vi/UQxRe7AHEtE/mqdefault.jpg",
    "trusted": true,
-   "embed": false
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "kmuLSVHia8g",
+   "title": "A little bit of INDYCAR in every month 🫶 #indycar #racing #yearinreview",
+   "channel": "NTT INDYCAR SERIES",
+   "kind": "recent",
+   "date": "2026-12-14T18:00:05Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/kmuLSVHia8g/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
   },
   {
    "type": "video",
@@ -137,54 +161,6 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/bLcEcuxrwCE/mqdefault.jpg",
    "trusted": true,
    "embed": true
-  },
-  {
-   "type": "video",
-   "id": "1hAWuKaGkyI",
-   "title": "Fred Vasseur Resigns: What Next For Ferrari? | Official F1 Podcast",
-   "channel": "FORMULA 1",
-   "kind": "recent",
-   "date": "2026-12-14T14:15:35Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/1hAWuKaGkyI/mqdefault.jpg",
-   "trusted": true,
-   "embed": false
-  },
-  {
-   "type": "video",
-   "id": "8O9FVa-OE-s",
-   "title": "Ugo Ugochukwu's Road To Glory! | 2026 FIA Formula 3 Championship",
-   "channel": "FORMULA 1",
-   "kind": "recent",
-   "date": "2026-12-14T14:00:24Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/8O9FVa-OE-s/mqdefault.jpg",
-   "trusted": true,
-   "embed": false
-  },
-  {
-   "type": "video",
-   "id": "-IQaTiYfF54",
-   "title": "F1 2026 Season Montage",
-   "channel": "FORMULA 1",
-   "kind": "recent",
-   "date": "2026-12-13T17:00:24Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/-IQaTiYfF54/mqdefault.jpg",
-   "trusted": true,
-   "embed": false
-  },
-  {
-   "type": "video",
-   "id": "vEg5tEG0kSw",
-   "title": "EVERY Grand Prix Highlight Of The 2026 F1 Season",
-   "channel": "FORMULA 1",
-   "kind": "recent",
-   "date": "2026-12-13T15:00:34Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/vEg5tEG0kSw/mqdefault.jpg",
-   "trusted": true,
-   "embed": false
   },
   {
    "type": "video",
@@ -209,18 +185,6 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/2DEPxWW4EuQ/mqdefault.jpg",
    "trusted": true,
    "embed": true
-  },
-  {
-   "type": "video",
-   "id": "jVLBTdbMxzs",
-   "title": "Kimi Antonelli’s Racing Story, Narrated By His Dad",
-   "channel": "FORMULA 1",
-   "kind": "recent",
-   "date": "2026-12-12T17:00:08Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/jVLBTdbMxzs/mqdefault.jpg",
-   "trusted": true,
-   "embed": false
   },
   {
    "type": "video",
@@ -267,6 +231,18 @@ window.DG_RACING_AUTO = {
    "date": "2026-12-11T19:00:29Z",
    "viewers": null,
    "thumb": "https://i.ytimg.com/vi/X1MCHg0QYsA/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "3EwKxgkzt_w",
+   "title": "Definitely a memorable debut for Christian Lundgaard 😅 #indycar #racing",
+   "channel": "NTT INDYCAR SERIES",
+   "kind": "recent",
+   "date": "2026-12-11T17:00:33Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/3EwKxgkzt_w/mqdefault.jpg",
    "trusted": true,
    "embed": true
   },
