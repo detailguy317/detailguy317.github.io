@@ -1,6 +1,6 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-16T19:00+00:00",
+ "updated": "2026-12-16T19:30+00:00",
  "slots": [
   {
    "type": "video",
@@ -10,7 +10,7 @@ window.DG_RACING_AUTO = {
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
    "viewers": "9",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=17e4",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=17ea",
    "trusted": true,
    "embed": true
   },
@@ -21,7 +21,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "34",
+   "viewers": "32",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
@@ -48,7 +48,7 @@ window.DG_RACING_AUTO = {
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
    "viewers": "9",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=17e4",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=17ea",
    "trusted": true,
    "embed": true
   },
@@ -74,7 +74,7 @@ window.DG_RACING_AUTO = {
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
    "viewers": "9",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=17e4",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=17ea",
    "trusted": true,
    "embed": true
   },
@@ -97,7 +97,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "34",
+   "viewers": "32",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
@@ -524,18 +524,6 @@ window.DG_RACING_AUTO = {
   },
   {
    "type": "video",
-   "id": "jVLBTdbMxzs",
-   "title": "Kimi Antonelli’s Racing Story, Narrated By His Dad",
-   "channel": "FORMULA 1",
-   "kind": "recent",
-   "date": "2026-12-12T17:00:08Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/jVLBTdbMxzs/mqdefault.jpg",
-   "trusted": true,
-   "embed": false
-  },
-  {
-   "type": "video",
    "id": "ZpZnSczhNR0",
    "title": "Taking my crew with me to NAPA Racing UK | Ash Sutton",
    "channel": "BTCC",
@@ -543,6 +531,18 @@ window.DG_RACING_AUTO = {
    "date": "2026-12-12T13:00:24Z",
    "viewers": null,
    "thumb": "https://i.ytimg.com/vi/ZpZnSczhNR0/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "PXRIC5Op-60",
+   "title": "P22 to Victory?! Chaos & Eifel Drama! | DTM Nürburgring 2022 – Race 1",
+   "channel": "DTM",
+   "kind": "recent",
+   "date": "2026-12-12T13:00:11Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/PXRIC5Op-60/mqdefault.jpg",
    "trusted": true,
    "embed": true
   }
