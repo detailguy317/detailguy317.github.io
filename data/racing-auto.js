@@ -1,6 +1,6 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-16T17:00+00:00",
+ "updated": "2026-12-16T17:30+00:00",
  "slots": [
   {
    "type": "video",
@@ -9,8 +9,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "8",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=17cc",
+   "viewers": "9",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=17d2",
    "trusted": true,
    "embed": true
   },
@@ -21,20 +21,20 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "32",
+   "viewers": "35",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
   },
   {
    "type": "video",
-   "id": "MB6Eu5-taBI",
-   "title": "Right Trailers Outlaw Street to become official NHRA category in 2027",
-   "channel": "NHRA",
+   "id": "yWi7IEnk40o",
+   "title": "Every Race Start of the Season Part 2 🏎️.",
+   "channel": "FIA World Endurance Championship",
    "kind": "recent",
-   "date": "2026-12-16T15:19:29Z",
+   "date": "2026-12-16T17:00:14Z",
    "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/MB6Eu5-taBI/mqdefault.jpg",
+   "thumb": "https://i.ytimg.com/vi/yWi7IEnk40o/mqdefault.jpg",
    "trusted": true,
    "embed": true
   }
@@ -47,8 +47,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "8",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=17cc",
+   "viewers": "9",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=17d2",
    "trusted": true,
    "embed": true
   },
@@ -73,8 +73,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "8",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=17cc",
+   "viewers": "9",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=17d2",
    "trusted": true,
    "embed": true
   },
@@ -97,8 +97,20 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "32",
+   "viewers": "35",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "yWi7IEnk40o",
+   "title": "Every Race Start of the Season Part 2 🏎️.",
+   "channel": "FIA World Endurance Championship",
+   "kind": "recent",
+   "date": "2026-12-16T17:00:14Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/yWi7IEnk40o/mqdefault.jpg",
    "trusted": true,
    "embed": true
   },
@@ -531,18 +543,6 @@ window.DG_RACING_AUTO = {
    "date": "2026-12-12T13:00:11Z",
    "viewers": null,
    "thumb": "https://i.ytimg.com/vi/PXRIC5Op-60/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "-Sv5m7CZk94",
-   "title": "Reflecting On An Incredible 2026 ✨| FIA WEC",
-   "channel": "FIA World Endurance Championship",
-   "kind": "recent",
-   "date": "2026-12-12T11:00:32Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/-Sv5m7CZk94/mqdefault.jpg",
    "trusted": true,
    "embed": true
   }
