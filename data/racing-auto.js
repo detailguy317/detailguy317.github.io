@@ -1,6 +1,6 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-17T03:00+00:00",
+ "updated": "2026-12-17T03:30+00:00",
  "slots": [
   {
    "type": "video",
@@ -10,7 +10,7 @@ window.DG_RACING_AUTO = {
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
    "viewers": "9",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=1843",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=1849",
    "trusted": true,
    "embed": true
   },
@@ -21,20 +21,20 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "36",
+   "viewers": "41",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
   },
   {
    "type": "video",
-   "id": "wFmOjrI24rc",
-   "title": "Definitely one of the more messy celebrations 😳 #indycar #traditions #racing",
-   "channel": "NTT INDYCAR SERIES",
+   "id": "KY9oyizENpc",
+   "title": "MORIO NITTA Final run in SUPER GT",
+   "channel": "SUPER GT Official Channel",
    "kind": "recent",
-   "date": "2026-12-17T00:00:17Z",
+   "date": "2026-12-17T03:00:39Z",
    "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/wFmOjrI24rc/mqdefault.jpg",
+   "thumb": "https://i.ytimg.com/vi/KY9oyizENpc/mqdefault.jpg",
    "trusted": true,
    "embed": true
   }
@@ -48,7 +48,7 @@ window.DG_RACING_AUTO = {
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
    "viewers": "9",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=1843",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=1849",
    "trusted": true,
    "embed": true
   },
@@ -71,20 +71,8 @@ window.DG_RACING_AUTO = {
    "channel": "815 LSx Swaps",
    "kind": "live",
    "date": "2026-12-17T01:00:35Z",
-   "viewers": "3",
+   "viewers": "5",
    "thumb": "https://i.ytimg.com/vi/dUNjAbfzMqM/mqdefault.jpg?v=6b209ea0",
-   "trusted": false,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "fxCZirrQ8w0",
-   "title": "TOP FUEL Vs JET 🏁 Drag Racing 🏁 giggles 💜 #SecondLife",
-   "channel": "Layla Anis",
-   "kind": "live",
-   "date": "2026-12-17T02:26:12Z",
-   "viewers": "2",
-   "thumb": "https://i.ytimg.com/vi/fxCZirrQ8w0/mqdefault.jpg?v=6b234837",
    "trusted": false,
    "embed": true
   },
@@ -122,7 +110,7 @@ window.DG_RACING_AUTO = {
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
    "viewers": "9",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=1843",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=1849",
    "trusted": true,
    "embed": true
   },
@@ -145,20 +133,8 @@ window.DG_RACING_AUTO = {
    "channel": "815 LSx Swaps",
    "kind": "live",
    "date": "2026-12-17T01:00:35Z",
-   "viewers": "3",
+   "viewers": "5",
    "thumb": "https://i.ytimg.com/vi/dUNjAbfzMqM/mqdefault.jpg?v=6b209ea0",
-   "trusted": false,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "fxCZirrQ8w0",
-   "title": "TOP FUEL Vs JET 🏁 Drag Racing 🏁 giggles 💜 #SecondLife",
-   "channel": "Layla Anis",
-   "kind": "live",
-   "date": "2026-12-17T02:26:12Z",
-   "viewers": "2",
-   "thumb": "https://i.ytimg.com/vi/fxCZirrQ8w0/mqdefault.jpg?v=6b234837",
    "trusted": false,
    "embed": true
   },
@@ -193,8 +169,32 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "36",
+   "viewers": "41",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "KY9oyizENpc",
+   "title": "MORIO NITTA Final run in SUPER GT",
+   "channel": "SUPER GT Official Channel",
+   "kind": "recent",
+   "date": "2026-12-17T03:00:39Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/KY9oyizENpc/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "ZpcktQOQEnc",
+   "title": "FULL RACE: RACE 30 | 2019 Sandown | Supercars Throwback",
+   "channel": "Supercars",
+   "kind": "recent",
+   "date": "2026-12-17T03:00:37Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/ZpcktQOQEnc/mqdefault.jpg",
    "trusted": true,
    "embed": true
   },
@@ -581,18 +581,6 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/vEg5tEG0kSw/mqdefault.jpg",
    "trusted": true,
    "embed": false
-  },
-  {
-   "type": "video",
-   "id": "5d9Uz1goUkw",
-   "title": "Street fight at the Norisring! Auer vs. Preining 🧱🔥 #DTM #racing #shorts",
-   "channel": "DTM",
-   "kind": "recent",
-   "date": "2026-12-13T11:00:19Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/5d9Uz1goUkw/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
   }
  ],
  "reel": [
