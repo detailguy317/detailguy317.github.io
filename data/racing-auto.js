@@ -1,6 +1,6 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-17T03:30+00:00",
+ "updated": "2026-12-17T04:00+00:00",
  "slots": [
   {
    "type": "video",
@@ -10,7 +10,7 @@ window.DG_RACING_AUTO = {
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
    "viewers": "9",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=1849",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=184f",
    "trusted": true,
    "embed": true
   },
@@ -21,7 +21,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "41",
+   "viewers": "38",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
@@ -48,44 +48,8 @@ window.DG_RACING_AUTO = {
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
    "viewers": "9",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=1849",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=184f",
    "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "PU8zsFmMILc",
-   "title": "LAST Drag Drive Repeat Show for 2026 - EP 178 presented by Summit Racing - Mike Finnegan",
-   "channel": "DragDriveRepeat",
-   "kind": "live",
-   "date": "2026-12-17T01:00:37Z",
-   "viewers": "51",
-   "thumb": "https://i.ytimg.com/vi/PU8zsFmMILc/mqdefault.jpg?v=6b209ea0",
-   "trusted": false,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "dUNjAbfzMqM",
-   "title": "LAST Drag Drive Repeat Show for 2026 - EP 178 presented by Summit Racing - Mike Finnegan",
-   "channel": "815 LSx Swaps",
-   "kind": "live",
-   "date": "2026-12-17T01:00:35Z",
-   "viewers": "5",
-   "thumb": "https://i.ytimg.com/vi/dUNjAbfzMqM/mqdefault.jpg?v=6b209ea0",
-   "trusted": false,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "43ME5pFMsFI",
-   "title": "LAST Drag Drive Repeat Show for 2026 - EP 178 presented by Summit Racing - Mike Finnegan",
-   "channel": "Narxoleptic Customs",
-   "kind": "live",
-   "date": "2026-12-17T01:00:35Z",
-   "viewers": "2",
-   "thumb": "https://i.ytimg.com/vi/43ME5pFMsFI/mqdefault.jpg?v=6b209e9f",
-   "trusted": false,
    "embed": true
   },
   {
@@ -110,44 +74,8 @@ window.DG_RACING_AUTO = {
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
    "viewers": "9",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=1849",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=184f",
    "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "PU8zsFmMILc",
-   "title": "LAST Drag Drive Repeat Show for 2026 - EP 178 presented by Summit Racing - Mike Finnegan",
-   "channel": "DragDriveRepeat",
-   "kind": "live",
-   "date": "2026-12-17T01:00:37Z",
-   "viewers": "51",
-   "thumb": "https://i.ytimg.com/vi/PU8zsFmMILc/mqdefault.jpg?v=6b209ea0",
-   "trusted": false,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "dUNjAbfzMqM",
-   "title": "LAST Drag Drive Repeat Show for 2026 - EP 178 presented by Summit Racing - Mike Finnegan",
-   "channel": "815 LSx Swaps",
-   "kind": "live",
-   "date": "2026-12-17T01:00:35Z",
-   "viewers": "5",
-   "thumb": "https://i.ytimg.com/vi/dUNjAbfzMqM/mqdefault.jpg?v=6b209ea0",
-   "trusted": false,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "43ME5pFMsFI",
-   "title": "LAST Drag Drive Repeat Show for 2026 - EP 178 presented by Summit Racing - Mike Finnegan",
-   "channel": "Narxoleptic Customs",
-   "kind": "live",
-   "date": "2026-12-17T01:00:35Z",
-   "viewers": "2",
-   "thumb": "https://i.ytimg.com/vi/43ME5pFMsFI/mqdefault.jpg?v=6b209e9f",
-   "trusted": false,
    "embed": true
   },
   {
@@ -169,7 +97,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "41",
+   "viewers": "38",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
@@ -581,6 +509,42 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/vEg5tEG0kSw/mqdefault.jpg",
    "trusted": true,
    "embed": false
+  },
+  {
+   "type": "video",
+   "id": "5d9Uz1goUkw",
+   "title": "Street fight at the Norisring! Auer vs. Preining 🧱🔥 #DTM #racing #shorts",
+   "channel": "DTM",
+   "kind": "recent",
+   "date": "2026-12-13T11:00:19Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/5d9Uz1goUkw/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "2DEPxWW4EuQ",
+   "title": "Title Contenders Collide! Lead Crash & Pure Drama! | DTM Nürburgring 2022 – Race 2",
+   "channel": "DTM",
+   "kind": "recent",
+   "date": "2026-12-13T11:00:16Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/2DEPxWW4EuQ/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "cFu8A0kY_V8",
+   "title": "WRC More Than Machine S3 E2: Mind Games | Rally Sweden & Safari Rally Kenya",
+   "channel": "FIA World Rally Championship",
+   "kind": "recent",
+   "date": "2026-12-13T10:00:09Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/cFu8A0kY_V8/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
   }
  ],
  "reel": [
