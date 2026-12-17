@@ -265,6 +265,7 @@ def news(sid, name, limit=4):
             except Exception: d = NOW
             if src and t.endswith(" - " + src): t = t[: -len(src) - 3]
             if t and not kid_ok(html.unescape(t)): print(f"   kid-safe skip {sid}: {t[:80]}"); continue
+            if t and sid == "_stocks" and re.search(r"stock price|price, news|quote & history|quote and history|stock quote", t, re.I): continue   # quote pages, not news
             if t and not sid.startswith("_") and not on_topic(html.unescape(t), name): print(f"   off-topic skip {sid}: {t[:80]}"); continue
             if t and l: items.append({"t": html.unescape(t)[:150], "u": l, "s": src[:40], "d": d.date().isoformat(), "_ts": d.timestamp()})
         items.sort(key=lambda x: -x["_ts"])
