@@ -1,6 +1,6 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-17T10:30+00:00",
+ "updated": "2026-12-17T11:00+00:00",
  "slots": [
   {
    "type": "video",
@@ -9,8 +9,20 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "4",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=189c",
+   "viewers": "7",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=18a2",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "rUWa9tjaS94",
+   "title": "LIVE FULL SHOW: Snocross National at Mt. Zion - Friday",
+   "channel": "FloRacing",
+   "kind": "upcoming",
+   "date": "2026-12-18T23:00:00Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/rUWa9tjaS94/mqdefault.jpg?v=6b2190cb",
    "trusted": true,
    "embed": true
   },
@@ -21,20 +33,8 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "18",
+   "viewers": "21",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "KY9oyizENpc",
-   "title": "MORIO NITTA Final run in SUPER GT",
-   "channel": "SUPER GT Official Channel",
-   "kind": "recent",
-   "date": "2026-12-17T03:00:39Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/KY9oyizENpc/mqdefault.jpg",
    "trusted": true,
    "embed": true
   }
@@ -47,8 +47,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "4",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=189c",
+   "viewers": "7",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=18a2",
    "trusted": true,
    "embed": true
   },
@@ -85,8 +85,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "4",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=189c",
+   "viewers": "7",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=18a2",
    "trusted": true,
    "embed": true
   },
@@ -116,12 +116,24 @@ window.DG_RACING_AUTO = {
   },
   {
    "type": "video",
+   "id": "rUWa9tjaS94",
+   "title": "LIVE FULL SHOW: Snocross National at Mt. Zion - Friday",
+   "channel": "FloRacing",
+   "kind": "upcoming",
+   "date": "2026-12-18T23:00:00Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/rUWa9tjaS94/mqdefault.jpg?v=6b2190cb",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
    "id": "YA1ruaeoZZY",
    "title": "LIVE NOW: FloRacing 24/7",
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "18",
+   "viewers": "21",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
@@ -543,18 +555,6 @@ window.DG_RACING_AUTO = {
    "date": "2026-12-13T11:00:19Z",
    "viewers": null,
    "thumb": "https://i.ytimg.com/vi/5d9Uz1goUkw/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "2DEPxWW4EuQ",
-   "title": "Title Contenders Collide! Lead Crash & Pure Drama! | DTM Nürburgring 2022 – Race 2",
-   "channel": "DTM",
-   "kind": "recent",
-   "date": "2026-12-13T11:00:16Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/2DEPxWW4EuQ/mqdefault.jpg",
    "trusted": true,
    "embed": true
   }
