@@ -1,6 +1,6 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-17T01:00+00:00",
+ "updated": "2026-12-17T01:30+00:00",
  "slots": [
   {
    "type": "video",
@@ -9,20 +9,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "8",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=182b",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "tSMFX0IsvaA",
-   "title": "FULL RACE: Snowflake 125 at Five Flags Speedway 12/5/2026",
-   "channel": "FloRacing",
-   "kind": "live",
-   "date": "2026-12-17T00:00:06Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/tSMFX0IsvaA/mqdefault.jpg",
+   "viewers": "5",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=1831",
    "trusted": true,
    "embed": true
   },
@@ -33,119 +21,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "42",
-   "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
-   "trusted": true,
-   "embed": true
-  }
- ],
- "live": [
-  {
-   "type": "video",
-   "id": "1vaOnc8XbQU",
-   "title": "More Than Machine Seasons 1 and 2",
-   "channel": "FIA World Rally Championship",
-   "kind": "live",
-   "date": "2026-11-25T15:56:55Z",
-   "viewers": "8",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=182b",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "tSMFX0IsvaA",
-   "title": "FULL RACE: Snowflake 125 at Five Flags Speedway 12/5/2026",
-   "channel": "FloRacing",
-   "kind": "live",
-   "date": "2026-12-17T00:00:06Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/tSMFX0IsvaA/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "qtKX7sEqQNE",
-   "title": "LIVE | LEO KLEIN E MARCELO DRAG RACING",
-   "channel": "Fora das Pistas",
-   "kind": "live",
-   "date": "2026-12-16T22:50:10Z",
-   "viewers": "123",
-   "thumb": "https://i.ytimg.com/vi/qtKX7sEqQNE/mqdefault.jpg?v=6b22e249",
-   "trusted": false,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "eesYd1DlpvE",
-   "title": "Drag Racing — Muscle Cars, Imports & Exotics | Drag Strips",
-   "channel": "Mopar Bro",
-   "kind": "live",
-   "date": "2026-11-15T23:36:50Z",
-   "viewers": "1",
-   "thumb": "https://i.ytimg.com/vi/eesYd1DlpvE/mqdefault.jpg?v=6afa41bc",
-   "trusted": false,
-   "embed": true
-  }
- ],
- "found": [
-  {
-   "type": "video",
-   "id": "1vaOnc8XbQU",
-   "title": "More Than Machine Seasons 1 and 2",
-   "channel": "FIA World Rally Championship",
-   "kind": "live",
-   "date": "2026-11-25T15:56:55Z",
-   "viewers": "8",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=182b",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "tSMFX0IsvaA",
-   "title": "FULL RACE: Snowflake 125 at Five Flags Speedway 12/5/2026",
-   "channel": "FloRacing",
-   "kind": "live",
-   "date": "2026-12-17T00:00:06Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/tSMFX0IsvaA/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "qtKX7sEqQNE",
-   "title": "LIVE | LEO KLEIN E MARCELO DRAG RACING",
-   "channel": "Fora das Pistas",
-   "kind": "live",
-   "date": "2026-12-16T22:50:10Z",
-   "viewers": "123",
-   "thumb": "https://i.ytimg.com/vi/qtKX7sEqQNE/mqdefault.jpg?v=6b22e249",
-   "trusted": false,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "eesYd1DlpvE",
-   "title": "Drag Racing — Muscle Cars, Imports & Exotics | Drag Strips",
-   "channel": "Mopar Bro",
-   "kind": "live",
-   "date": "2026-11-15T23:36:50Z",
-   "viewers": "1",
-   "thumb": "https://i.ytimg.com/vi/eesYd1DlpvE/mqdefault.jpg?v=6afa41bc",
-   "trusted": false,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "YA1ruaeoZZY",
-   "title": "LIVE NOW: FloRacing 24/7",
-   "channel": "FloRacing",
-   "kind": "loop",
-   "date": "2025-10-14T14:49:37Z",
-   "viewers": "42",
+   "viewers": "57",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
@@ -159,6 +35,166 @@ window.DG_RACING_AUTO = {
    "date": "2026-12-17T00:00:17Z",
    "viewers": null,
    "thumb": "https://i.ytimg.com/vi/wFmOjrI24rc/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
+  }
+ ],
+ "live": [
+  {
+   "type": "video",
+   "id": "1vaOnc8XbQU",
+   "title": "More Than Machine Seasons 1 and 2",
+   "channel": "FIA World Rally Championship",
+   "kind": "live",
+   "date": "2026-11-25T15:56:55Z",
+   "viewers": "5",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=1831",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "qtKX7sEqQNE",
+   "title": "LIVE | LEO KLEIN E MARCELO DRAG RACING",
+   "channel": "Fora das Pistas",
+   "kind": "live",
+   "date": "2026-12-16T22:50:10Z",
+   "viewers": "140",
+   "thumb": "https://i.ytimg.com/vi/qtKX7sEqQNE/mqdefault.jpg?v=6b22e249",
+   "trusted": false,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "PU8zsFmMILc",
+   "title": "LAST Drag Drive Repeat Show for 2026 - EP 178 presented by Summit Racing - Mike Finnegan",
+   "channel": "DragDriveRepeat",
+   "kind": "live",
+   "date": "2026-12-17T01:00:37Z",
+   "viewers": "43",
+   "thumb": "https://i.ytimg.com/vi/PU8zsFmMILc/mqdefault.jpg?v=6b209ea0",
+   "trusted": false,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "43ME5pFMsFI",
+   "title": "LAST Drag Drive Repeat Show for 2026 - EP 178 presented by Summit Racing - Mike Finnegan",
+   "channel": "Narxoleptic Customs",
+   "kind": "live",
+   "date": "2026-12-17T01:00:35Z",
+   "viewers": "1",
+   "thumb": "https://i.ytimg.com/vi/43ME5pFMsFI/mqdefault.jpg?v=6b209e9f",
+   "trusted": false,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "eesYd1DlpvE",
+   "title": "Drag Racing — Muscle Cars, Imports & Exotics | Drag Strips",
+   "channel": "Mopar Bro",
+   "kind": "live",
+   "date": "2026-11-15T23:36:50Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/eesYd1DlpvE/mqdefault.jpg?v=6afa41bc",
+   "trusted": false,
+   "embed": true
+  }
+ ],
+ "found": [
+  {
+   "type": "video",
+   "id": "1vaOnc8XbQU",
+   "title": "More Than Machine Seasons 1 and 2",
+   "channel": "FIA World Rally Championship",
+   "kind": "live",
+   "date": "2026-11-25T15:56:55Z",
+   "viewers": "5",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=1831",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "qtKX7sEqQNE",
+   "title": "LIVE | LEO KLEIN E MARCELO DRAG RACING",
+   "channel": "Fora das Pistas",
+   "kind": "live",
+   "date": "2026-12-16T22:50:10Z",
+   "viewers": "140",
+   "thumb": "https://i.ytimg.com/vi/qtKX7sEqQNE/mqdefault.jpg?v=6b22e249",
+   "trusted": false,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "PU8zsFmMILc",
+   "title": "LAST Drag Drive Repeat Show for 2026 - EP 178 presented by Summit Racing - Mike Finnegan",
+   "channel": "DragDriveRepeat",
+   "kind": "live",
+   "date": "2026-12-17T01:00:37Z",
+   "viewers": "43",
+   "thumb": "https://i.ytimg.com/vi/PU8zsFmMILc/mqdefault.jpg?v=6b209ea0",
+   "trusted": false,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "43ME5pFMsFI",
+   "title": "LAST Drag Drive Repeat Show for 2026 - EP 178 presented by Summit Racing - Mike Finnegan",
+   "channel": "Narxoleptic Customs",
+   "kind": "live",
+   "date": "2026-12-17T01:00:35Z",
+   "viewers": "1",
+   "thumb": "https://i.ytimg.com/vi/43ME5pFMsFI/mqdefault.jpg?v=6b209e9f",
+   "trusted": false,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "eesYd1DlpvE",
+   "title": "Drag Racing — Muscle Cars, Imports & Exotics | Drag Strips",
+   "channel": "Mopar Bro",
+   "kind": "live",
+   "date": "2026-11-15T23:36:50Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/eesYd1DlpvE/mqdefault.jpg?v=6afa41bc",
+   "trusted": false,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "YA1ruaeoZZY",
+   "title": "LIVE NOW: FloRacing 24/7",
+   "channel": "FloRacing",
+   "kind": "loop",
+   "date": "2025-10-14T14:49:37Z",
+   "viewers": "57",
+   "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "wFmOjrI24rc",
+   "title": "Definitely one of the more messy celebrations 😳 #indycar #traditions #racing",
+   "channel": "NTT INDYCAR SERIES",
+   "kind": "recent",
+   "date": "2026-12-17T00:00:17Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/wFmOjrI24rc/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "tSMFX0IsvaA",
+   "title": "FULL RACE: Snowflake 125 at Five Flags Speedway 12/5/2026",
+   "channel": "FloRacing",
+   "kind": "recent",
+   "date": "2026-12-17T00:00:06Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/tSMFX0IsvaA/mqdefault.jpg",
    "trusted": true,
    "embed": true
   },
@@ -543,30 +579,6 @@ window.DG_RACING_AUTO = {
    "date": "2026-12-13T11:00:16Z",
    "viewers": null,
    "thumb": "https://i.ytimg.com/vi/2DEPxWW4EuQ/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "cFu8A0kY_V8",
-   "title": "WRC More Than Machine S3 E2: Mind Games | Rally Sweden & Safari Rally Kenya",
-   "channel": "FIA World Rally Championship",
-   "kind": "recent",
-   "date": "2026-12-13T10:00:09Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/cFu8A0kY_V8/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "VxqYodej9lA",
-   "title": "2026: A season to remember! | 2026 Supercars Championship",
-   "channel": "Supercars",
-   "kind": "recent",
-   "date": "2026-12-13T09:00:29Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/VxqYodej9lA/mqdefault.jpg",
    "trusted": true,
    "embed": true
   }
