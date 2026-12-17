@@ -1,6 +1,6 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-17T02:30+00:00",
+ "updated": "2026-12-17T03:00+00:00",
  "slots": [
   {
    "type": "video",
@@ -9,8 +9,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "4",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=183d",
+   "viewers": "9",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=1843",
    "trusted": true,
    "embed": true
   },
@@ -21,7 +21,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "43",
+   "viewers": "36",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
@@ -47,8 +47,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "4",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=183d",
+   "viewers": "9",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=1843",
    "trusted": true,
    "embed": true
   },
@@ -59,20 +59,8 @@ window.DG_RACING_AUTO = {
    "channel": "DragDriveRepeat",
    "kind": "live",
    "date": "2026-12-17T01:00:37Z",
-   "viewers": "49",
+   "viewers": "51",
    "thumb": "https://i.ytimg.com/vi/PU8zsFmMILc/mqdefault.jpg?v=6b209ea0",
-   "trusted": false,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "fxCZirrQ8w0",
-   "title": "TOP FUEL Vs JET 🏁 Drag Racing 🏁 giggles 💜 #SecondLife",
-   "channel": "Layla Anis",
-   "kind": "live",
-   "date": "2026-12-17T02:26:12Z",
-   "viewers": "3",
-   "thumb": "https://i.ytimg.com/vi/fxCZirrQ8w0/mqdefault.jpg?v=6b234837",
    "trusted": false,
    "embed": true
   },
@@ -83,8 +71,20 @@ window.DG_RACING_AUTO = {
    "channel": "815 LSx Swaps",
    "kind": "live",
    "date": "2026-12-17T01:00:35Z",
-   "viewers": "2",
+   "viewers": "3",
    "thumb": "https://i.ytimg.com/vi/dUNjAbfzMqM/mqdefault.jpg?v=6b209ea0",
+   "trusted": false,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "fxCZirrQ8w0",
+   "title": "TOP FUEL Vs JET 🏁 Drag Racing 🏁 giggles 💜 #SecondLife",
+   "channel": "Layla Anis",
+   "kind": "live",
+   "date": "2026-12-17T02:26:12Z",
+   "viewers": "2",
+   "thumb": "https://i.ytimg.com/vi/fxCZirrQ8w0/mqdefault.jpg?v=6b234837",
    "trusted": false,
    "embed": true
   },
@@ -95,7 +95,7 @@ window.DG_RACING_AUTO = {
    "channel": "Narxoleptic Customs",
    "kind": "live",
    "date": "2026-12-17T01:00:35Z",
-   "viewers": "1",
+   "viewers": "2",
    "thumb": "https://i.ytimg.com/vi/43ME5pFMsFI/mqdefault.jpg?v=6b209e9f",
    "trusted": false,
    "embed": true
@@ -121,8 +121,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "4",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=183d",
+   "viewers": "9",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=1843",
    "trusted": true,
    "embed": true
   },
@@ -133,20 +133,8 @@ window.DG_RACING_AUTO = {
    "channel": "DragDriveRepeat",
    "kind": "live",
    "date": "2026-12-17T01:00:37Z",
-   "viewers": "49",
+   "viewers": "51",
    "thumb": "https://i.ytimg.com/vi/PU8zsFmMILc/mqdefault.jpg?v=6b209ea0",
-   "trusted": false,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "fxCZirrQ8w0",
-   "title": "TOP FUEL Vs JET 🏁 Drag Racing 🏁 giggles 💜 #SecondLife",
-   "channel": "Layla Anis",
-   "kind": "live",
-   "date": "2026-12-17T02:26:12Z",
-   "viewers": "3",
-   "thumb": "https://i.ytimg.com/vi/fxCZirrQ8w0/mqdefault.jpg?v=6b234837",
    "trusted": false,
    "embed": true
   },
@@ -157,8 +145,20 @@ window.DG_RACING_AUTO = {
    "channel": "815 LSx Swaps",
    "kind": "live",
    "date": "2026-12-17T01:00:35Z",
-   "viewers": "2",
+   "viewers": "3",
    "thumb": "https://i.ytimg.com/vi/dUNjAbfzMqM/mqdefault.jpg?v=6b209ea0",
+   "trusted": false,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "fxCZirrQ8w0",
+   "title": "TOP FUEL Vs JET 🏁 Drag Racing 🏁 giggles 💜 #SecondLife",
+   "channel": "Layla Anis",
+   "kind": "live",
+   "date": "2026-12-17T02:26:12Z",
+   "viewers": "2",
+   "thumb": "https://i.ytimg.com/vi/fxCZirrQ8w0/mqdefault.jpg?v=6b234837",
    "trusted": false,
    "embed": true
   },
@@ -169,7 +169,7 @@ window.DG_RACING_AUTO = {
    "channel": "Narxoleptic Customs",
    "kind": "live",
    "date": "2026-12-17T01:00:35Z",
-   "viewers": "1",
+   "viewers": "2",
    "thumb": "https://i.ytimg.com/vi/43ME5pFMsFI/mqdefault.jpg?v=6b209e9f",
    "trusted": false,
    "embed": true
@@ -193,7 +193,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "43",
+   "viewers": "36",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
