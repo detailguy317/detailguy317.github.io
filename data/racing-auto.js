@@ -1,6 +1,6 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-17T17:00+00:00",
+ "updated": "2026-12-17T17:30+00:00",
  "slots": [
   {
    "type": "video",
@@ -10,7 +10,7 @@ window.DG_RACING_AUTO = {
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
    "viewers": "7",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=18ea",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=18f0",
    "trusted": true,
    "embed": true
   },
@@ -48,7 +48,7 @@ window.DG_RACING_AUTO = {
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
    "viewers": "7",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=18ea",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=18f0",
    "trusted": true,
    "embed": true
   },
@@ -86,7 +86,7 @@ window.DG_RACING_AUTO = {
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
    "viewers": "7",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=18ea",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=18f0",
    "trusted": true,
    "embed": true
   },
@@ -145,8 +145,20 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "38",
+   "viewers": "32",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "PNGJGc1m1qc",
+   "title": "Every Race Start of the Season Part 3 🔥",
+   "channel": "FIA World Endurance Championship",
+   "kind": "recent",
+   "date": "2026-12-17T17:00:22Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/PNGJGc1m1qc/mqdefault.jpg",
    "trusted": true,
    "embed": true
   },
@@ -545,18 +557,6 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/dsb1xjKMy48/mqdefault.jpg",
    "trusted": true,
    "embed": true
-  },
-  {
-   "type": "video",
-   "id": "-IQaTiYfF54",
-   "title": "F1 2026 Season Montage",
-   "channel": "FORMULA 1",
-   "kind": "recent",
-   "date": "2026-12-13T17:00:24Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/-IQaTiYfF54/mqdefault.jpg",
-   "trusted": true,
-   "embed": false
   }
  ],
  "reel": [
