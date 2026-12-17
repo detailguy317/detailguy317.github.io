@@ -1,6 +1,6 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-17T05:30+00:00",
+ "updated": "2026-12-17T06:00+00:00",
  "slots": [
   {
    "type": "video",
@@ -9,8 +9,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "7",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=1861",
+   "viewers": "9",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=1866",
    "trusted": true,
    "embed": true
   },
@@ -28,13 +28,13 @@ window.DG_RACING_AUTO = {
   },
   {
    "type": "video",
-   "id": "KY9oyizENpc",
-   "title": "MORIO NITTA Final run in SUPER GT",
-   "channel": "SUPER GT Official Channel",
+   "id": "ZpcktQOQEnc",
+   "title": "FULL RACE: RACE 30 | 2019 Sandown | Supercars Throwback",
+   "channel": "Supercars",
    "kind": "recent",
-   "date": "2026-12-17T03:00:39Z",
+   "date": "2026-12-17T03:00:37Z",
    "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/KY9oyizENpc/mqdefault.jpg",
+   "thumb": "https://i.ytimg.com/vi/ZpcktQOQEnc/mqdefault.jpg",
    "trusted": true,
    "embed": true
   }
@@ -47,8 +47,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "7",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=1861",
+   "viewers": "9",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=1866",
    "trusted": true,
    "embed": true
   },
@@ -73,8 +73,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "7",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=1861",
+   "viewers": "9",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=1866",
    "trusted": true,
    "embed": true
   },
@@ -99,18 +99,6 @@ window.DG_RACING_AUTO = {
    "date": "2025-10-14T14:49:37Z",
    "viewers": "36",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "KY9oyizENpc",
-   "title": "MORIO NITTA Final run in SUPER GT",
-   "channel": "SUPER GT Official Channel",
-   "kind": "recent",
-   "date": "2026-12-17T03:00:39Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/KY9oyizENpc/mqdefault.jpg",
    "trusted": true,
    "embed": true
   },
@@ -200,30 +188,6 @@ window.DG_RACING_AUTO = {
   },
   {
    "type": "video",
-   "id": "cIZOY33jvMg",
-   "title": "Late braking perfection! 💨 #DTM #racing #shorts",
-   "channel": "DTM",
-   "kind": "recent",
-   "date": "2026-12-16T15:00:34Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/cIZOY33jvMg/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "O4Ay9SwGF4s",
-   "title": "SUPER GT HEROES 2026 100戦 ドライバー＆スポンサー表彰",
-   "channel": "SUPER GT Official Channel",
-   "kind": "recent",
-   "date": "2026-12-16T09:00:26Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/O4Ay9SwGF4s/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
    "id": "di0KjMmZE3A",
    "title": "Hunt the Front’s Joseph Joiner can’t get enough of that Crown Vic racing! 😀",
    "channel": "FloRacing",
@@ -279,18 +243,6 @@ window.DG_RACING_AUTO = {
    "date": "2026-12-15T18:05:06Z",
    "viewers": null,
    "thumb": "https://i.ytimg.com/vi/BEW9kJv7I-Q/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "87r-VD36yyg",
-   "title": "International Highlights | DTM Nürburgring 2022",
-   "channel": "DTM",
-   "kind": "recent",
-   "date": "2026-12-15T17:00:35Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/87r-VD36yyg/mqdefault.jpg",
    "trusted": true,
    "embed": true
   },
@@ -392,18 +344,6 @@ window.DG_RACING_AUTO = {
   },
   {
    "type": "video",
-   "id": "bLcEcuxrwCE",
-   "title": "Mustang teammates going at it! No team orders here 👀 #DTM #racing #shorts",
-   "channel": "DTM",
-   "kind": "recent",
-   "date": "2026-12-14T15:00:06Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/bLcEcuxrwCE/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
    "id": "1hAWuKaGkyI",
    "title": "Fred Vasseur Resigns: What Next For Ferrari? | Official F1 Podcast",
    "channel": "FORMULA 1",
@@ -425,30 +365,6 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/8O9FVa-OE-s/mqdefault.jpg",
    "trusted": true,
    "embed": false
-  },
-  {
-   "type": "video",
-   "id": "bVTmGuqWRmg",
-   "title": "CVSTOS SUPER GT 2026 GT500 CHAMPION WATCH",
-   "channel": "SUPER GT Official Channel",
-   "kind": "recent",
-   "date": "2026-12-14T09:00:36Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/bVTmGuqWRmg/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "qqsX6EWQ9Fw",
-   "title": "CVSTOS SUPER GT 2026 GT300 CHAMPION WATCH",
-   "channel": "SUPER GT Official Channel",
-   "kind": "recent",
-   "date": "2026-12-14T09:00:19Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/qqsX6EWQ9Fw/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
   },
   {
    "type": "video",
@@ -512,30 +428,6 @@ window.DG_RACING_AUTO = {
   },
   {
    "type": "video",
-   "id": "5d9Uz1goUkw",
-   "title": "Street fight at the Norisring! Auer vs. Preining 🧱🔥 #DTM #racing #shorts",
-   "channel": "DTM",
-   "kind": "recent",
-   "date": "2026-12-13T11:00:19Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/5d9Uz1goUkw/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "2DEPxWW4EuQ",
-   "title": "Title Contenders Collide! Lead Crash & Pure Drama! | DTM Nürburgring 2022 – Race 2",
-   "channel": "DTM",
-   "kind": "recent",
-   "date": "2026-12-13T11:00:16Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/2DEPxWW4EuQ/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
    "id": "cFu8A0kY_V8",
    "title": "WRC More Than Machine S3 E2: Mind Games | Rally Sweden & Safari Rally Kenya",
    "channel": "FIA World Rally Championship",
@@ -543,6 +435,66 @@ window.DG_RACING_AUTO = {
    "date": "2026-12-13T10:00:09Z",
    "viewers": null,
    "thumb": "https://i.ytimg.com/vi/cFu8A0kY_V8/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "VxqYodej9lA",
+   "title": "2026: A season to remember! | 2026 Supercars Championship",
+   "channel": "Supercars",
+   "kind": "recent",
+   "date": "2026-12-13T09:00:29Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/VxqYodej9lA/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "Jv4FC8jQf-U",
+   "title": "🏁 Devin Moran gives his thoughts on the announced #LucasDirt Charters coming in 2028. 👍",
+   "channel": "FloRacing",
+   "kind": "recent",
+   "date": "2026-12-13T00:45:11Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/Jv4FC8jQf-U/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "xAzFK23h7w8",
+   "title": "Texas NHRA FallNationals Full Broadcast",
+   "channel": "NHRA",
+   "kind": "recent",
+   "date": "2026-12-12T18:00:09Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/xAzFK23h7w8/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "ZpZnSczhNR0",
+   "title": "Taking my crew with me to NAPA Racing UK | Ash Sutton",
+   "channel": "BTCC",
+   "kind": "recent",
+   "date": "2026-12-12T13:00:24Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/ZpZnSczhNR0/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "-Sv5m7CZk94",
+   "title": "Reflecting On An Incredible 2026 ✨| FIA WEC",
+   "channel": "FIA World Endurance Championship",
+   "kind": "recent",
+   "date": "2026-12-12T11:00:32Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/-Sv5m7CZk94/mqdefault.jpg",
    "trusted": true,
    "embed": true
   }
