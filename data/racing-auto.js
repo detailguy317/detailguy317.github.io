@@ -1,6 +1,6 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-17T16:30+00:00",
+ "updated": "2026-12-17T17:00+00:00",
  "slots": [
   {
    "type": "video",
@@ -9,8 +9,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "10",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=18e4",
+   "viewers": "7",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=18ea",
    "trusted": true,
    "embed": true
   },
@@ -28,13 +28,13 @@ window.DG_RACING_AUTO = {
   },
   {
    "type": "video",
-   "id": "YA1ruaeoZZY",
-   "title": "LIVE NOW: FloRacing 24/7",
-   "channel": "FloRacing",
-   "kind": "loop",
-   "date": "2025-10-14T14:49:37Z",
-   "viewers": "31",
-   "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
+   "id": "QyYAco9ZOlM",
+   "title": "🔴 Watch Full INDYCAR Races Live | Classic Race Marathon",
+   "channel": "NTT INDYCAR SERIES",
+   "kind": "upcoming",
+   "date": "2026-12-17T20:00:00Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/QyYAco9ZOlM/mqdefault.jpg?v=6b240fee",
    "trusted": true,
    "embed": true
   }
@@ -47,8 +47,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "10",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=18e4",
+   "viewers": "7",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=18ea",
    "trusted": true,
    "embed": true
   },
@@ -59,7 +59,7 @@ window.DG_RACING_AUTO = {
    "channel": "MRP Lordco TV",
    "kind": "live",
    "date": "2026-12-17T00:59:08Z",
-   "viewers": "6",
+   "viewers": "5",
    "thumb": "https://i.ytimg.com/vi/W-USUz96rQ8/mqdefault.jpg?v=6b233773",
    "trusted": false,
    "embed": true
@@ -85,8 +85,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "10",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=18e4",
+   "viewers": "7",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=18ea",
    "trusted": true,
    "embed": true
   },
@@ -97,7 +97,7 @@ window.DG_RACING_AUTO = {
    "channel": "MRP Lordco TV",
    "kind": "live",
    "date": "2026-12-17T00:59:08Z",
-   "viewers": "6",
+   "viewers": "5",
    "thumb": "https://i.ytimg.com/vi/W-USUz96rQ8/mqdefault.jpg?v=6b233773",
    "trusted": false,
    "embed": true
@@ -128,13 +128,37 @@ window.DG_RACING_AUTO = {
   },
   {
    "type": "video",
+   "id": "QyYAco9ZOlM",
+   "title": "🔴 Watch Full INDYCAR Races Live | Classic Race Marathon",
+   "channel": "NTT INDYCAR SERIES",
+   "kind": "upcoming",
+   "date": "2026-12-17T20:00:00Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/QyYAco9ZOlM/mqdefault.jpg?v=6b240fee",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
    "id": "YA1ruaeoZZY",
    "title": "LIVE NOW: FloRacing 24/7",
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "31",
+   "viewers": "38",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "YtvFvNZMj1I",
+   "title": "MotoGP HIGHLIGHTS ⚽ 2026 British GP",
+   "channel": "MotoGP",
+   "kind": "recent",
+   "date": "2026-12-17T16:30:04Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/YtvFvNZMj1I/mqdefault.jpg",
    "trusted": true,
    "embed": true
   },
@@ -531,30 +555,6 @@ window.DG_RACING_AUTO = {
    "date": "2026-12-13T17:00:24Z",
    "viewers": null,
    "thumb": "https://i.ytimg.com/vi/-IQaTiYfF54/mqdefault.jpg",
-   "trusted": true,
-   "embed": false
-  },
-  {
-   "type": "video",
-   "id": "CrfV-YUxJ90",
-   "title": "Adrien Fourmaux Going on a Real Safari After Safari Rally Kenya",
-   "channel": "FIA World Rally Championship",
-   "kind": "recent",
-   "date": "2026-12-13T16:00:01Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/CrfV-YUxJ90/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "vEg5tEG0kSw",
-   "title": "EVERY Grand Prix Highlight Of The 2026 F1 Season",
-   "channel": "FORMULA 1",
-   "kind": "recent",
-   "date": "2026-12-13T15:00:34Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/vEg5tEG0kSw/mqdefault.jpg",
    "trusted": true,
    "embed": false
   }
