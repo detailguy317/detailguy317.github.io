@@ -1,6 +1,6 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-17T00:00+00:00",
+ "updated": "2026-12-17T00:30+00:00",
  "slots": [
   {
    "type": "video",
@@ -9,8 +9,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "12",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=181f",
+   "viewers": "8",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=1825",
    "trusted": true,
    "embed": true
   },
@@ -33,7 +33,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "51",
+   "viewers": "36",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
@@ -47,8 +47,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "12",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=181f",
+   "viewers": "8",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=1825",
    "trusted": true,
    "embed": true
   },
@@ -71,7 +71,7 @@ window.DG_RACING_AUTO = {
    "channel": "Fora das Pistas",
    "kind": "live",
    "date": "2026-12-16T22:50:10Z",
-   "viewers": "128",
+   "viewers": "158",
    "thumb": "https://i.ytimg.com/vi/qtKX7sEqQNE/mqdefault.jpg?v=6b22e249",
    "trusted": false,
    "embed": true
@@ -109,8 +109,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "12",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=181f",
+   "viewers": "8",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=1825",
    "trusted": true,
    "embed": true
   },
@@ -133,7 +133,7 @@ window.DG_RACING_AUTO = {
    "channel": "Fora das Pistas",
    "kind": "live",
    "date": "2026-12-16T22:50:10Z",
-   "viewers": "128",
+   "viewers": "158",
    "thumb": "https://i.ytimg.com/vi/qtKX7sEqQNE/mqdefault.jpg?v=6b22e249",
    "trusted": false,
    "embed": true
@@ -169,8 +169,20 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "51",
+   "viewers": "36",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "wFmOjrI24rc",
+   "title": "Definitely one of the more messy celebrations 😳 #indycar #traditions #racing",
+   "channel": "NTT INDYCAR SERIES",
+   "kind": "recent",
+   "date": "2026-12-17T00:00:17Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/wFmOjrI24rc/mqdefault.jpg",
    "trusted": true,
    "embed": true
   },
@@ -567,18 +579,6 @@ window.DG_RACING_AUTO = {
    "date": "2026-12-13T10:00:09Z",
    "viewers": null,
    "thumb": "https://i.ytimg.com/vi/cFu8A0kY_V8/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "VxqYodej9lA",
-   "title": "2026: A season to remember! | 2026 Supercars Championship",
-   "channel": "Supercars",
-   "kind": "recent",
-   "date": "2026-12-13T09:00:29Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/VxqYodej9lA/mqdefault.jpg",
    "trusted": true,
    "embed": true
   }
