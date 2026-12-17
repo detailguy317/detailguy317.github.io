@@ -756,10 +756,10 @@ footer{margin-top:.5em;font-size:.72em;color:#aaa;text-align:right}
              oninput="dgFilter()" onkeydown="if(event.key==='Enter') dgSearchTicker()">
       <datalist id="dgTickerList"></datalist>
       <button onclick="dgSearchTicker()">CHART ➜</button>
+      <button class="dgViewBtn" id="dgBtnNews" onclick="dgSetView('news')">📰 STOCK NEWS</button>
       <button class="dgViewBtn on" id="dgBtnCards" onclick="dgSetView('cards')">▦ CARDS</button>
       <button class="dgViewBtn" id="dgBtnRanks" onclick="dgSetView('ranks')">🏆 MARKET CAP RANKS</button>
       <button class="dgViewBtn" id="dgBtnSales" onclick="dgSetView('sales')">🚗 SALES RACE</button>
-      <button class="dgViewBtn" id="dgBtnNews" onclick="dgSetView('news')">📰 STOCK NEWS</button>
       <button class="dgViewBtn" id="dgBtnFunds" onclick="dgSetView('funds')">💼 AUTO FUNDS &amp; RETIREMENT</button>
       <div class="dgCount" id="dgCount"></div>
     </div>
@@ -1012,9 +1012,10 @@ function stockNewsRender(){
   const el=document.getElementById('dgNews'); if(!el) return;
   const SL=(window.DG_SERIES_LIVE||{}).s||{}, A=(SL._stocks||{}).news||[], B=(SL._sales||{}).news||[];
   const tick=t=>{ const out=[]; SN_TICK.forEach(([rx,k])=>{ if(rx.test(t)&&DG_BY_T[k]&&!out.includes(k)) out.push(k); }); return out.slice(0,3); };
-  const row=n=>{ const ks=tick(n.t); return `<div class="snRow"><a class="slNews" href="${esc2(n.u)}" target="_blank" rel="noopener">${esc2(n.t)} <small>· ${esc2(n.s)} · ${esc2(n.d)}</small></a>${ks.length?`<div class="snBtns">${ks.map(k=>{ const st=DG_BY_T[k]; return `<button class="fdBtn" title="${k} chart" onclick="openStockChartPopup('${st.x}:${st.t}')">📈 ${k}</button>`; }).join('')}</div>`:''}</div>`; };
+  const md=d=>{ const x=new Date(String(d||'')+'T12:00:00'); return isNaN(x)?esc2(d||''):x.toLocaleDateString('en-US',{month:'short',day:'numeric'}); };
+  const row=n=>{ const ks=tick(n.t); return `<div class="snRow"><a class="snT" href="${esc2(n.u)}" target="_blank" rel="noopener">${esc2(n.t)}<small>${esc2(n.s)} · ${md(n.d)}</small></a><div class="snBtns">${ks.map(k=>{ const st=DG_BY_T[k]; return `<button type="button" class="snTk" title="Open the ${k} chart" aria-label="Open the ${k} stock chart" onclick="openStockChartPopup('${st.x}:${st.t}')">${k}</button>`; }).join('')}</div></div>`; };
   const at=(SL._stocks||{}).news_at;
-  el.innerHTML=`<div class="fdIntro"><b>📰 Auto stock news</b> - automakers, EV makers, dealers and parts suppliers. Tap 📈 to pull up that company's chart. <small style="color:#999">${at?'Updated '+esc2(csAgo(at))+' · ':''}auto-updated every few hours · same story shown twice at most.</small></div>
+  el.innerHTML=`<div class="fdIntro"><b>📰 Auto stock news</b> - automakers, EV makers, dealers and parts suppliers. Tap a ticker on the right to pull up that company's live chart. <small style="color:#999">${at?'Updated '+esc2(csAgo(at))+' · ':''}auto-updated every few hours · same story shown twice at most.</small></div>
     <div class="slCard"><h4>📈 Stocks &amp; earnings</h4>${A.length?A.map(row).join(''):'<div class="slNote">Headlines show up after the next robot run (update-series).</div>'}</div>
     ${B.length?`<div class="slCard"><h4>🚗 Sales headlines</h4>${B.map(row).join('')}</div>`:''}
     <div class="fdDisc">Headlines link to the outlets that wrote them. Education only - not investment advice.</div>`;
@@ -2558,7 +2559,13 @@ body.dashOpen #dgDash{display:block}
 .t-wx .radar{position:relative;flex:1;min-height:0;border-radius:8px;overflow:hidden;background:#13202b}
 .t-wx .radar img{width:100%;height:100%;object-fit:cover;display:block}
 .t-wx .radar span{position:absolute;left:8px;bottom:6px;font-size:10.5px;color:#e6edf2;text-shadow:0 1px 3px #000}
-#dgNews .snRow{border-bottom:1px solid #222;padding:4px 0}#dgNews .snRow .slNews{border:0}#dgNews .snBtns{display:flex;gap:6px;flex-wrap:wrap;margin:2px 0 4px}
+#dgNews .snRow{display:flex;align-items:center;gap:14px;padding:9px 0;border-bottom:1px solid #222}#dgNews .snRow:last-child{border-bottom:0}
+#dgNews .snT{flex:1;min-width:0;color:#f2f2f2;text-decoration:none;font-size:14.5px;line-height:1.35}#dgNews .snT:hover{color:#ff9a4d}
+#dgNews .snT small{display:block;color:#888;font-size:11.5px;margin-top:2px}
+#dgNews .snBtns{display:flex;gap:6px;flex:none}
+#dgNews .snTk{border:1.5px solid #ff6600;color:#ff9a4d;background:transparent;border-radius:7px;padding:3px 10px;font:700 12px Poppins,system-ui,sans-serif;cursor:pointer;white-space:nowrap}
+#dgNews .snTk:hover{background:rgba(255,102,0,.15);color:#ffe6cc}
+@media(max-width:600px){#dgNews .snT{font-size:13.5px}#dgNews .snTk{padding:3px 7px}}
 .t-wx .fc{font-size:12px;color:#ddd;line-height:1.3;max-height:2.7em;overflow:hidden}
 .t-mk .tvq{overflow:hidden}.t-mk .mk2>.tvq{height:100%;margin:0}
 .t-wx .tipline{font-size:11.5px;color:#ffcf99}

@@ -103,7 +103,7 @@
   const spots = {}; let entering0 = false;
   const boxOf = k => ({ race: '#racingModal', car: '#autoInfoModal', stock: '#dgStockModal' })[k];
   function scrollers(k){
-    if (k === 'dash') return [document.querySelector('#dgDash')].filter(Boolean);
+    if (k === 'dash') return [document.querySelector('#dgDash .dscroll'), document.querySelector('#dgDash')].filter(Boolean);
     const b = boxOf(k); if (!b) return [];
     return Array.from(document.querySelectorAll(b + ' .appMain, ' + b + ' .appRail, ' + b + ' .appMain > #dgResults, ' + b + ' .appMain > #dgRanks, ' + b + ' .appMain > #dgSales, ' + b + ' .appMain > #dgNews, ' + b + ' .appMain > #dgFunds'));
   }
@@ -111,6 +111,28 @@
   let spotT = 0;   // note the spot as you scroll (a hidden page can't be measured afterwards)
   document.addEventListener('scroll', () => { if (!cur || entering0) return; clearTimeout(spotT); const k = cur; spotT = setTimeout(() => { if (cur === k) saveSpot(k); }, 120); }, true);
   function restoreSpot(k){ const v = spots[k]; if (!v) return; scrollers(k).forEach((e, i) => { if (v[i]) { e.scrollTop = v[i][0]; e.scrollLeft = v[i][1]; } }); }
+  /* keyboard: ↓ ↑ PgDn PgUp Space Home End scroll the open page straight away - no need to click into it first (Dec 16) */
+  function keyScroller(){
+    if (!cur) return null;
+    const list = scrollers(cur).filter(e => e && e.offsetParent !== null && e.scrollHeight > e.clientHeight + 2 && getComputedStyle(e).overflowY !== 'visible');
+    return list.sort((a, b) => b.clientHeight * b.clientWidth - a.clientHeight * a.clientWidth)[0] || null;   // the big content area
+  }
+  document.addEventListener('keydown', e => {
+    if (e.defaultPrevented || e.altKey || e.ctrlKey || e.metaKey) return;
+    const k = e.key; if (!/^(ArrowDown|ArrowUp|PageDown|PageUp|Home|End| )$/.test(k)) return;
+    const t = e.target, tag = (t && t.tagName) || '';
+    if (/^(INPUT|TEXTAREA|SELECT)$/.test(tag) || (t && t.isContentEditable)) return;      // typing in a box
+    if (k === ' ' && /^(BUTTON|A|SUMMARY)$/.test(tag)) return;                                // space = press that button
+    const sc = keyScroller(); if (!sc) return;
+    if (t && t !== document.body && sc.contains(t) && t !== sc) return;                      // already inside it: the browser scrolls it
+    if (document.querySelector('#dgBigMap.show, .stock-chart-popup.active:hover')) return;
+    const h = sc.clientHeight;
+    const dy = k === 'ArrowDown' ? 60 : k === 'ArrowUp' ? -60 : k === 'PageDown' || (k === ' ' && !e.shiftKey) ? h * 0.85 :
+               k === 'PageUp' || k === ' ' ? -h * 0.85 : k === 'Home' ? -sc.scrollTop : sc.scrollHeight;
+    e.preventDefault();
+    sc.scrollBy({ top: dy, behavior: /^Arrow/.test(k) ? 'auto' : 'smooth' });
+  });
+
   function measure(){                                 // how tall are the tickers that are showing?
     let h = 0;
     ['.ticker-container', '.auto-news-ticker', '#raceTicker'].forEach(q => {
@@ -281,6 +303,7 @@
     // heatmap view button goes first
     const cards = $('dgBtnCards');
     if (cards && !$('dgBtnHeat')){ const hb = el('button', 'dgViewBtn', '🟩 HEATMAP'); hb.id = 'dgBtnHeat'; hb.type = 'button'; hb.onclick = () => dgSetView('heat'); cards.parentNode.insertBefore(hb, cards); }
+    const nb = $('dgBtnNews'); if (nb && nb.parentNode) nb.parentNode.insertBefore(nb, nb.parentNode.querySelector('.dgViewBtn'));   // Stock News = top of the list
     if (tb && !tb.querySelector('.dgViews')){ const vw = el('div', 'dgViews'); tb.querySelectorAll('.dgViewBtn').forEach(b => vw.appendChild(b)); tb.appendChild(vw); }   // phones: views get their own swipe row
     if (count){ count.classList.add('dgCountApp'); main.appendChild(count); }
     const tape = $('dgModalTape'); if (tape) main.appendChild(tape);
