@@ -1,6 +1,6 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-17T01:30+00:00",
+ "updated": "2026-12-17T02:00+00:00",
  "slots": [
   {
    "type": "video",
@@ -9,8 +9,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "5",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=1831",
+   "viewers": "3",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=1837",
    "trusted": true,
    "embed": true
   },
@@ -21,7 +21,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "57",
+   "viewers": "47",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
@@ -47,8 +47,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "5",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=1831",
+   "viewers": "3",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=1837",
    "trusted": true,
    "embed": true
   },
@@ -59,7 +59,7 @@ window.DG_RACING_AUTO = {
    "channel": "Fora das Pistas",
    "kind": "live",
    "date": "2026-12-16T22:50:10Z",
-   "viewers": "140",
+   "viewers": "88",
    "thumb": "https://i.ytimg.com/vi/qtKX7sEqQNE/mqdefault.jpg?v=6b22e249",
    "trusted": false,
    "embed": true
@@ -71,7 +71,7 @@ window.DG_RACING_AUTO = {
    "channel": "DragDriveRepeat",
    "kind": "live",
    "date": "2026-12-17T01:00:37Z",
-   "viewers": "43",
+   "viewers": "42",
    "thumb": "https://i.ytimg.com/vi/PU8zsFmMILc/mqdefault.jpg?v=6b209ea0",
    "trusted": false,
    "embed": true
@@ -85,6 +85,18 @@ window.DG_RACING_AUTO = {
    "date": "2026-12-17T01:00:35Z",
    "viewers": "1",
    "thumb": "https://i.ytimg.com/vi/43ME5pFMsFI/mqdefault.jpg?v=6b209e9f",
+   "trusted": false,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "dUNjAbfzMqM",
+   "title": "LAST Drag Drive Repeat Show for 2026 - EP 178 presented by Summit Racing - Mike Finnegan",
+   "channel": "815 LSx Swaps",
+   "kind": "live",
+   "date": "2026-12-17T01:00:35Z",
+   "viewers": "1",
+   "thumb": "https://i.ytimg.com/vi/dUNjAbfzMqM/mqdefault.jpg?v=6b209ea0",
    "trusted": false,
    "embed": true
   },
@@ -109,8 +121,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "5",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=1831",
+   "viewers": "3",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=1837",
    "trusted": true,
    "embed": true
   },
@@ -121,7 +133,7 @@ window.DG_RACING_AUTO = {
    "channel": "Fora das Pistas",
    "kind": "live",
    "date": "2026-12-16T22:50:10Z",
-   "viewers": "140",
+   "viewers": "88",
    "thumb": "https://i.ytimg.com/vi/qtKX7sEqQNE/mqdefault.jpg?v=6b22e249",
    "trusted": false,
    "embed": true
@@ -133,7 +145,7 @@ window.DG_RACING_AUTO = {
    "channel": "DragDriveRepeat",
    "kind": "live",
    "date": "2026-12-17T01:00:37Z",
-   "viewers": "43",
+   "viewers": "42",
    "thumb": "https://i.ytimg.com/vi/PU8zsFmMILc/mqdefault.jpg?v=6b209ea0",
    "trusted": false,
    "embed": true
@@ -147,6 +159,18 @@ window.DG_RACING_AUTO = {
    "date": "2026-12-17T01:00:35Z",
    "viewers": "1",
    "thumb": "https://i.ytimg.com/vi/43ME5pFMsFI/mqdefault.jpg?v=6b209e9f",
+   "trusted": false,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "dUNjAbfzMqM",
+   "title": "LAST Drag Drive Repeat Show for 2026 - EP 178 presented by Summit Racing - Mike Finnegan",
+   "channel": "815 LSx Swaps",
+   "kind": "live",
+   "date": "2026-12-17T01:00:35Z",
+   "viewers": "1",
+   "thumb": "https://i.ytimg.com/vi/dUNjAbfzMqM/mqdefault.jpg?v=6b209ea0",
    "trusted": false,
    "embed": true
   },
@@ -169,7 +193,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "57",
+   "viewers": "47",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
@@ -567,18 +591,6 @@ window.DG_RACING_AUTO = {
    "date": "2026-12-13T11:00:19Z",
    "viewers": null,
    "thumb": "https://i.ytimg.com/vi/5d9Uz1goUkw/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "2DEPxWW4EuQ",
-   "title": "Title Contenders Collide! Lead Crash & Pure Drama! | DTM Nürburgring 2022 – Race 2",
-   "channel": "DTM",
-   "kind": "recent",
-   "date": "2026-12-13T11:00:16Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/2DEPxWW4EuQ/mqdefault.jpg",
    "trusted": true,
    "embed": true
   }
