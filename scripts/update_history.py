@@ -3,7 +3,9 @@ Pulls Wikipedia's "On this day" list for today + the next 2 days (Mountain time)
 car / racing / industry items, and saves them in data/onthisday.js. Days pile up, so after a year
 every date of the calendar is filled. The page also has a hand-picked list built in, so a day is never empty.
 Runs inside the update-feeds robot. Standard library only."""
-import json, os, re, urllib.request, datetime as dt
+import json, os, re, sys, urllib.request, datetime as dt
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from kid_safe import why_blocked     # crime / violence filter - see scripts/kid_safe.py
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 OUT = os.path.join(ROOT, "data", "onthisday.js")
@@ -14,7 +16,7 @@ STRONG = re.compile(r"\b(automobiles?|automotive|automakers?|carmakers?|car (?:m
                     r"racing drivers?|race car|stock car|Formula (?:One|1)|Grand Prix|NASCAR|IndyCar|Indianapolis 500|Indy 500|Le Mans|Daytona 500|"
                     r"World Rally|rally driver|motorsports?|motor racing|drag racing|land speed record|speed record|hot rod|"
                     r"Model T|Henry Ford|Ford Motor|Edsel Ford|General Motors|Chrysler|Chevrolet|Toyota|Volkswagen|Porsche|Ferrari|Lamborghini|"
-                    r"Mercedes-Benz|Karl Benz|Daimler|BMW|Cadillac|Pontiac|Oldsmobile|Buick|Jeep|Tesla, Inc|Tesla Motors|Harley-Davidson|"
+                    r"Mercedes-Benz|Karl Benz|Daimler|BMW|Cadillac|Pontiac|Oldsmobile|Buick|Jeep|Tesla, Inc|Tesla Motors|Tesla Model|Cybertruck|Harley-Davidson|"
                     r"motorcycles?|Honda Motor|Nissan|Mazda|Subaru|Hyundai|Kia Motors|Rolls-Royce Motor|Bentley|Aston Martin|Jaguar Cars|Land Rover|"
                     r"Interstate Highway|Federal-Aid Highway|highway system|seat belts?|airbags?|traffic lights?|driver'?s licen[cs]e|speed limit|"
                     r"gasoline|petrol|diesel engine|internal combustion|pickup truck|electric vehicles?|electric cars?|assembly line)\b", re.I)
@@ -48,7 +50,9 @@ def pick(day):
             if kind in ("births", "deaths"):
                 d0 = (pages[0].get("description") or "") if pages else ""
                 if not STRONG.search(d0 + " " + text) or NOT.search(d0): continue
-            elif NOT.search(text) and not STRONG.search(text): continue
+            elif not STRONG.search(text): continue          # events: the event itself must be about cars/racing (Dec 16)
+            w = why_blocked(text)                              # kid-safe: no crime / violence
+            if w and (kind == "events" or kind == "selected" or w.startswith("crime")): continue
             key = (year, text[:40])
             if key in seen: continue
             seen.add(key)
@@ -76,9 +80,11 @@ def main():
     except Exception:
         old = {"days": {}}
     days = old.get("days", {})
-    for k in days:  # older entries saved before the wording change
+    for k in days:  # older entries saved before the wording change / kid-safe filter
         for it in days[k]:
             it["t"] = passed(it.get("t", ""))
+        days[k] = [it for it in days[k] if not (why_blocked(it["t"]) and (it.get("k") not in ("births", "deaths") or why_blocked(it["t"]).startswith("crime")))
+                   and not (it.get("k") == "events" and not STRONG.search(it["t"]))]
     today = dt.datetime.now(MT).date()
     for i in range(3):
         d = today + dt.timedelta(days=i)

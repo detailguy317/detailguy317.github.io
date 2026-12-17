@@ -2,7 +2,7 @@
    Refresh once a month after automakers report (U.S. ~1st-5th, China ~1st, quarterlies ~2nd of Jan/Apr/Jul/Oct).
    Headlines under the board update by themselves (update-series robot). */
 window.DG_SALES = {
-  updated: "2026-11-18",
+  updated: "2026-12-16",
   global: {
     title: "🌍 World's biggest automakers - 2025 full year",
     note: "Toyota #1 for the 6th straight year. BYD passed Ford - the first Chinese automaker in the global top six.",
@@ -19,7 +19,7 @@ window.DG_SALES = {
           ["ChinaEVHome", "https://chinaevhome.com/2026/02/12/byd-overtakes-ford-in-2025-global-sales-ranks-sixth-among-automakers/"]]
   },
   us: {
-    title: "🇺🇸 U.S. sales race - Q3 2026 (Jul-Sep)",
+    title: "🇺🇸 U.S. sales race - Q3 2026 (Jul-Sep) · every automaker",
     note: "GM still #1, but Toyota cut the gap to 37,751. Ford held #3 over Hyundai Group by under 1,200 vehicles.",
     rows: [
       ["General Motors", 670974, "-5.5%", "GM"],
@@ -32,27 +32,28 @@ window.DG_SALES = {
           ["Ford Authority", "https://fordauthority.com/2026/10/ford-gets-third-place-narrowly-holds-off-hyundai-in-q3-2026-sales/"]]
   },
   month: {
-    title: "📅 Latest month - October 2026",
+    title: "📅 Latest month - November 2026",
     items: [
-      "🇺🇸 U.S. new-vehicle sales about <b>1.3 million</b>, up about 4% from a year ago (GlobalData). Selling pace: <b>15.64 million</b> a year (SAAR, Autodata).",
-      "🌍 Toyota sold a record <b>1 million</b> vehicles worldwide in one month - U.S. demand made up for China and Japan.",
-      "🇨🇳 China EV makers: <b>BYD 483,125</b> · Geely 214,996 · Leapmotor 106,127 · Xpeng 50,237."
+      "🇺🇸 U.S. new-vehicle sales about <b>1.19 million</b>, down 8% from a year ago (2 fewer selling days). Selling pace: <b>15.79 million</b> a year (SAAR). Average price a November record <b>$47,154</b>, average payment <b>$840</b>.",
+      "🇺🇸 Monthly reporters: Toyota Motor <b>195,508</b> (-8.1%) · Ford brand <b>142,473</b> (-8.8%) · Honda brand <b>97,156</b> (+6.1%) · Kia record <b>72,727</b> (+1%) · Hyundai <b>66,226</b> (-11%) · Subaru <b>52,293</b> (+0.4%) · Mazda <b>27,676</b> (-16%). GM, Stellantis, Nissan and VW only report every quarter.",
+      "🔋 Hybrids were <b>18.3%</b> of U.S. sales, EVs <b>6.7%</b>.",
+      "🇨🇳 China EV makers: <b>BYD 493,087</b> · Geely 220,992 · Leapmotor 111,823 (record) · Xpeng 60,041 (record)."
     ],
-    src: [["CarPro", "https://www.carpro.com/blog/october-2026-national-auto-sales"],
-          ["Haver / Autodata", "https://haver.com/articles/u-s-light-vehicle-sales-dip-in-october"],
-          ["CBT News", "https://www.cbtnews.com/?p=231397"],
-          ["CarNewsChina", "https://carnewschina.com/2026/11/02/china-ev-sales-in-october-byd-483125-geely-214996-leapmotor-106127-xpeng-50237/"]]
+    src: [["CarPro", "https://www.carpro.com/blog/november-2026-national-auto-sales"],
+          ["CBT News / NADA", "https://www.cbtnews.com/nov-auto-sales-15-7-m-saar/"],
+          ["CarNewsChina", "https://carnewschina.com/2026/12/01/china-ev-sales-in-november-byd-493087-geely-220992-leapmotor-111823-xpeng-60041/"]]
   },
-  /* 🥧 Dashboard pie - U.S. sales SHARE for one quarter. Put in the units each quarter; the page works out the %.
+  /* 🥧 Dashboard pie - U.S. sales SHARE for one quarter. (Q4 2026 numbers come out the first days of January 2027.)
+     The Sales Race page also uses this list to show EVERY automaker in the U.S. race, not just the top 4. Put in the units each quarter; the page works out the %.
      Everyone not listed goes in "Others". Colors stay with the brand. */
   share: {
     title: "Q3 2026",
     rows: [
-      ["GM", 670413, "#ff6600"], ["Toyota", 633223, "#ffd2a8"], ["Ford", 507395, "#c2410c"],
-      ["Hyundai/Kia", 506200, "#fbbf24"], ["Honda", 392341, "#7c2d12"], ["Stellantis", 324774, "#ea580c"],
-      ["Nissan", 226474, "#b45309"], ["Subaru", 168538, "#fdba74"], ["Tesla", 144300, "#9ca3af"],
-      ["VW Group", 134591, "#d1d5db"], ["Mazda", 108434, "#e5e7eb"], ["BMW", 106999, "#6b7280"],
-      ["Mercedes", 85800, "#fde68a"],
+      ["GM", 670413, "#ff6600", "GM"], ["Toyota", 633223, "#ffd2a8", "TM"], ["Ford", 507395, "#c2410c", "F"],
+      ["Hyundai/Kia", 506200, "#fbbf24", "HYMTF"], ["Honda", 392341, "#7c2d12", "HMC"], ["Stellantis", 324774, "#ea580c", "STLA"],
+      ["Nissan", 226474, "#b45309", "NSANY"], ["Subaru", 168538, "#fdba74", "FUJHY"], ["Tesla", 144300, "#9ca3af", "TSLA"],
+      ["VW Group", 134591, "#d1d5db", "VWAGY"], ["Mazda", 108434, "#e5e7eb", "MZDAY"], ["BMW", 106999, "#6b7280", "BMWYY"],
+      ["Mercedes", 85800, "#fde68a", "MBGYY"],
       ["Others", 23766 + 21204 + 18543 + 18284 + 2160 + 1900 + 355 + 140 + 110, "#374151"]   // Volvo, JLR, Mitsubishi, Rivian, Polestar, INEOS, Geely, Aston, Ferrari
     ],
     note: "Some automakers (Tesla, Mercedes) don't report U.S. numbers - those are estimates.",

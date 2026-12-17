@@ -12,6 +12,8 @@ import json, os, re, sys, time, html, urllib.request, urllib.error, urllib.parse
 from html.parser import HTMLParser
 from email.utils import parsedate_to_datetime
 import xml.etree.ElementTree as ET
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from kid_safe import ok as kid_ok     # crime / violence filter - see scripts/kid_safe.py
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 OUT = os.path.join(ROOT, "data", "series-live.js")
@@ -190,6 +192,24 @@ def standings_from_html(page_html):
         if score >= 3: break   # first driver table under a standings heading wins
     return (best[1], best[2]) if best else (None, None)
 
+# Season champion from the page's info box ("Drivers' champion: ..."). Wikipedia only fills this in once the
+# title is decided, so it's a facts-only signal that the season is over. (added 2026-12-16)
+CHAMP_TH = re.compile(r"^(drivers'?|riders'?|driver|rider|overall|series)?\s*champions?\b", re.I)
+def infobox_champ(page_html):
+    m = re.search(r'<table[^>]*class="[^"]*infobox[^"]*"[^>]*>(.*?)</table>', page_html or "", re.S)
+    if not m: return None
+    for tr in re.findall(r"<tr[^>]*>(.*?)</tr>", m.group(1), re.S):
+        th = re.search(r"<th[^>]*>(.*?)</th>", tr, re.S); td = re.search(r"<td[^>]*>(.*?)</td>", tr, re.S)
+        if not th or not td: continue
+        label = html.unescape(re.sub(r"<[^>]+>", "", th.group(1))).strip()
+        if not CHAMP_TH.match(label) or re.search(r"team|manufacturer|constructor|owner|rookie|nation", label, re.I): continue
+        cell = re.sub(r"<sup.*?</sup>", "", td.group(1), flags=re.S)
+        cell = re.sub(r"<br\s*/?>|</li>|</p>", "\n", cell)
+        lines = [html.unescape(re.sub(r"<[^>]+>", "", x)).strip() for x in cell.split("\n")]
+        lines = [re.sub(r"\s+", " ", x) for x in lines if x and not re.fullmatch(r"[\W\d]*", x)]
+        if lines: return lines[0][:70]
+    return None
+
 def wiki_titles(sid):
     y = NOW.year
     sub = {"{Y}": str(y), "{PY}": str(y - 1), "{NY}": str(y + 1), "{YY}": str(y)[-2:], "{NYY}": str(y + 1)[-2:]}
@@ -212,16 +232,29 @@ def standings(sid):
             if "error" in data: continue
             top, head = standings_from_html(data["parse"]["text"])
             if top:
-                return {"top": top, "title": data["parse"]["title"], "table": head,
-                        "src": "https://en.wikipedia.org/wiki/" + urllib.parse.quote(data["parse"]["title"].replace(" ", "_"))}
+                out = {"top": top, "title": data["parse"]["title"], "table": head,
+                       "src": "https://en.wikipedia.org/wiki/" + urllib.parse.quote(data["parse"]["title"].replace(" ", "_"))}
+                ch = infobox_champ(data["parse"]["text"])
+                out["champ"] = ch or ""            # "" = not decided yet (clears an old one when a new season page takes over)
+                return out
         except Exception as e:
             print(f"   wiki {title}: {e}")
         time.sleep(1.2)
     return None
 
-def news(sid, name):
+# a series headline must actually be about racing (vague searches pull in soccer, MMA, obituaries...)
+RACEY = re.compile(r"\b(rac(e|es|ed|er|ers|ing)|driver|rider|motorsports?|grand prix|\bgp\b|speedway|raceway|circuit|track|lap|pole|podium|"
+                   r"champion\w*|title|standings|season|schedule|calendar|round|series|team|car|cars|truck|tractor|pull\w*|sprint|midget|"
+                   r"rally|drift\w*|kart\w*|bike|moto\w*|superbike|supercross|dragster|funny car|nhra|nascar|indycar|f1|formula|imsa|wec|le mans|"
+                   r"endurance|engine|horsepower|chassis|tire|tyre|win|wins|won|victory|qualif\w*|test(ing)?|testing|hypercar|gt\d?)\b", re.I)
+def on_topic(t, name):
+    if RACEY.search(t): return True
+    words = [w for w in re.findall(r"[A-Za-z0-9]{3,}", name) if w.lower() not in ("the", "and", "series", "championship")]
+    return any(re.search(r"\b" + re.escape(w) + r"\b", t, re.I) for w in words[:3])
+
+def news(sid, name, limit=4):
     q = NEWSQ.get(sid) or '"' + re.sub(r"\s*\(.*?\)|\s+-\s+.*$", "", name).strip() + '"'
-    url = "https://news.google.com/rss/search?" + urllib.parse.urlencode({"q": q + " when:14d", "hl": "en-US", "gl": "US", "ceid": "US:en"})
+    url = "https://news.google.com/rss/search?" + urllib.parse.urlencode({"q": q + (" when:3d" if sid == "_stocks" else " when:14d"), "hl": "en-US", "gl": "US", "ceid": "US:en"})
     items = []
     try:
         root = ET.fromstring(get(url))
@@ -231,10 +264,19 @@ def news(sid, name):
             try: d = parsedate_to_datetime(it.findtext("pubDate"))
             except Exception: d = NOW
             if src and t.endswith(" - " + src): t = t[: -len(src) - 3]
+            if t and not kid_ok(html.unescape(t)): print(f"   kid-safe skip {sid}: {t[:80]}"); continue
+            if t and not sid.startswith("_") and not on_topic(html.unescape(t), name): print(f"   off-topic skip {sid}: {t[:80]}"); continue
             if t and l: items.append({"t": html.unescape(t)[:150], "u": l, "s": src[:40], "d": d.date().isoformat(), "_ts": d.timestamp()})
         items.sort(key=lambda x: -x["_ts"])
         for x in items: x.pop("_ts")
-        return items[:4]
+        if limit > 4:                               # bigger lists: same story from many outlets -> 2 copies max
+            try:
+                from update_feeds import cap_same_story
+                tmp = [{"title": x["t"], "source": x["s"], "_x": x} for x in items]
+                items = [y["_x"] for y in cap_same_story(tmp)]
+            except Exception as e:
+                print("   same-story cap skipped:", e)
+        return items[:limit]
     except Exception as e:
         print(f"   news {sid}: {e}")
         return None
@@ -276,6 +318,12 @@ def main():
             NEWSQ["_sales"] = q; n = news("_sales", "sales")
         except Exception: n = None
         if n: live["_sales"] = {"news": n, "news_at": NOW.isoformat(timespec="minutes")}
+        # Stocks page "📰 Stock News" view: automaker / EV / dealer / supplier stock headlines (Dec 16)
+        NEWSQ["_stocks"] = ('(automaker OR "auto stocks" OR "car stocks" OR "EV stocks" OR "auto supplier" OR "car dealer") '
+                            '(shares OR stock OR earnings OR analyst OR downgrade OR upgrade OR "price target")')
+        try: n = news("_stocks", "stocks", limit=14)
+        except Exception: n = None
+        if n: live["_stocks"] = {"news": n, "news_at": NOW.isoformat(timespec="minutes")}
     out = {"updated": NOW.isoformat(timespec="minutes"), "stats": stats, "s": live}
     with open(OUT, "w", encoding="utf-8") as f:
         f.write("/* written by scripts/update_series.py - do not hand edit */\nwindow.DG_SERIES_LIVE = " + json.dumps(out, ensure_ascii=False) + ";\n")

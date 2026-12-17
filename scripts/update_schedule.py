@@ -48,9 +48,17 @@ WIKI = {
     "indynxt":  ("Indy NXT", ["{Y} Indy NXT"]),
     "gtwc":     ("GT World Challenge", ["{Y} GT World Challenge America"]),
     "dakar":    ("Dakar Rally", ["{Y} Dakar Rally"]),
+    "arca":     ("ARCA", ["{Y} ARCA Menards Series"]),
+    "chili":    ("Chili Bowl", ["{Y} Chili Bowl Nationals", "{Y} Chili Bowl"]),
+    "b12":      ("Bathurst 12 Hour", ["{Y} Bathurst 12 Hour"]),
+    "koh":      ("King of the Hammers", ["{Y} King of the Hammers"]),
 }
+# Supercross: Wikipedia has used a few page names over the years - try each
+WIKI["sx"] = ("Supercross", ["{Y} AMA Supercross Championship", "{Y} Monster Energy AMA Supercross Championship", "{Y} SuperMotocross World Championship"])
+# One-off events (no round-by-round calendar): read the "Date(s)" line in the page's info box instead
+ONE_EVENT = {"dakar", "chili", "b12", "koh"}
 NASCAR = {"1": ("nascar", "NASCAR Cup"), "2": ("nos", "NASCAR O'Reilly"), "3": ("trucks", "NASCAR Trucks")}
-NON_POINTS = re.compile(r"clash|all-?star|duel|open\b|qualif|exhibition", re.I)
+NON_POINTS = re.compile(r"clash|all-?star|duel|open\b|qualif|exhibition", re.I)   # shown on the schedule, NOT counted as season rounds
 
 MONTHS = {m: i + 1 for i, m in enumerate(["jan", "feb", "mar", "apr", "may", "jun", "jul", "aug", "sep", "oct", "nov", "dec"])}
 MON = r"(jan(?:uary)?|feb(?:ruary)?|mar(?:ch)?|apr(?:il)?|may|june?|july?|aug(?:ust)?|sep(?:t(?:ember)?)?|oct(?:ober)?|nov(?:ember)?|dec(?:ember)?)\.?"
@@ -97,7 +105,8 @@ def parse_dates(txt, year):
         return a, b
     return None
 
-DATE_COL = re.compile(r"^\W*(race |event )?dates?(\s*\(s\))?\W*$", re.I)
+DATE_COL = re.compile(r"^\W*((race |event |start )?dates?(\s*\(s\))?|race 1|sprint race)\W*$", re.I)
+END_COL = re.compile(r"^\W*(finish date|end date|race 2|feature race(\(s\))?)\W*$", re.I)
 NAME_COLS = [re.compile(r"^(race name|grand prix|event|event name|race|rally|e-prix|name|round name)$", re.I),
              re.compile(r"^(circuit|track|venue|location|circuit name)$", re.I)]
 STAND_HDR = re.compile(r"^(pos\.?|pts\.?|points|driver|drivers|rider|team|no\.)$", re.I)   # standings / entry tables, not calendars
@@ -116,6 +125,7 @@ def calendar_from_html(page_html, year, split=False):
         hdr = g[hi]; g = g[hi:]
         if sum(1 for v in hdr if STAND_HDR.match(v.strip())) >= 2: continue
         di = next((i for i, v in enumerate(hdr) if DATE_COL.match(v.strip())), None)
+        ei = next((i for i, v in enumerate(hdr) if i != di and END_COL.match(v.strip())), None)
         ni = None
         for rx in NAME_COLS:                               # first name-ish column whose cells aren't just numbers
             for i, v in enumerate(hdr):
@@ -128,7 +138,10 @@ def calendar_from_html(page_html, year, split=False):
             if len(r) <= max(di, ni): continue
             d = parse_dates(r[di], year)
             if not d: continue
-            if split and d[0].month < 7: d = (d[0].replace(year=year + 1), d[1].replace(year=year + 1))   # "2026–27" season pages
+            if ei is not None and len(r) > ei:                 # separate finish-date / race-2 column
+                e = parse_dates(r[ei], year)
+                if e and e[1] >= d[0] and (e[1] - d[0]).days < 10: d = (d[0], e[1])
+            if split and d[0].month < 7: d = (d[0].replace(year=year + 1), d[1].replace(year=year + 1))   # "2026–27" season pages (year = first year in the title)
             name = re.sub(r"\[[^\]]*\]", "", r[ni]).strip()
             name = re.sub(r"^[A-Z]{3}\s+(?=[A-Z])", "", name)    # drop leftover flag codes like "QAT "
             if not name or (name, d) in seen: continue
@@ -158,12 +171,19 @@ def wiki_series(sid, name, pats):
     rows = []
     if BLOCKED["on"]:
         WHY[sid] = ["skipped this run - Wikipedia asked us to slow down; using the last good copy"]; return rows
+    read = set()
     for year in (TODAY.year, TODAY.year + 1):              # next year too: in the off-season that's what's coming up
         for title in titles(pats, year):
+            if title in read: continue                      # "2026–27" comes up for both years - read it once
+            read.add(title)
             try:
                 page = wiki_page(title)
                 if not page: WHY.setdefault(sid, []).append(f"{title}: no page"); continue
-                cal = calendar_from_html(page, year, split="–" in title)
+                y0 = int(title[:4]) if title[:4].isdigit() else year
+                cal = calendar_from_html(page, y0, split="–" in title)
+                if not cal and sid in ONE_EVENT:
+                    one = infobox_dates(page, y0)
+                    if one: cal = [(one[0], one[1], name)]
                 if not cal: WHY.setdefault(sid, []).append(f"{title}: no calendar table; first table headers: {getattr(calendar_from_html, 'debug', [])}")
                 if cal:
                     src = "https://en.wikipedia.org/wiki/" + urllib.parse.quote(title.replace(" ", "_"))
@@ -176,6 +196,15 @@ def wiki_series(sid, name, pats):
                 if "429" in str(e): BLOCKED["on"] = True; return rows
             time.sleep(1.5)
     return rows
+
+INFO_DATE = re.compile(r'<th[^>]*>\s*(?:<[^>]+>\s*)*Dates?\s*(?:<[^>]+>\s*)*</th>\s*<td[^>]*>(.*?)</td>', re.I | re.S)
+def infobox_dates(page_html, year):
+    """One-off events (Dakar, Chili Bowl...): 'Date: 3–17 January 2027' in the info box -> (first, last)"""
+    m = INFO_DATE.search(page_html or "")
+    if not m: return None
+    txt = re.sub(r"<[^>]+>", " ", m.group(1))
+    y = re.search(r"\b(20\d\d)\b", txt)
+    return parse_dates(txt, int(y.group(1)) if y else year)
 
 def f1():
     rows = []
@@ -217,15 +246,19 @@ def nascar():
             for r in races:
                 ds = r.get("date_scheduled") or r.get("race_date")
                 if not ds: continue
-                if NON_POINTS.search(r.get("race_name") or ""): continue   # Clash, All-Star, Duels = not championship races
+                exh = bool(NON_POINTS.search(r.get("race_name") or ""))   # Clash, All-Star, Duels: on the schedule, not a points round
                 try:
                     t = dt.datetime.fromisoformat(ds.replace("Z", "+00:00"))
                     if not t.tzinfo: t = t.replace(tzinfo=ET_)   # nascar.com times are Eastern
                 except Exception:
                     continue
-                rows.append({"sid": sid, "series": name, "season": str(year), "event": (r.get("race_name") or "Race").strip()[:80] + (f" · {r['track_name']}" if r.get("track_name") else ""),
-                             "start": t.astimezone(MT).date().isoformat(), "end": t.astimezone(MT).date().isoformat(),
-                             "exact": True, "race_utc": t.astimezone(dt.timezone.utc).isoformat(), "src": "https://www.nascar.com/nascar-cup-series/schedule/"})
+                tbd = t.astimezone(ET_).strftime("%H:%M") == "00:00"   # midnight = start time not announced yet
+                day = (t.astimezone(ET_) if tbd else t.astimezone(MT)).date().isoformat()
+                row = {"sid": sid, "series": name, "season": str(year), "event": (r.get("race_name") or "Race").strip()[:80] + (f" · {r['track_name']}" if r.get("track_name") else ""),
+                       "start": day, "end": day, "exact": not tbd, "src": "https://www.nascar.com/nascar-cup-series/schedule/"}
+                if not tbd: row["race_utc"] = t.astimezone(dt.timezone.utc).isoformat()
+                if exh: row["exh"] = True
+                rows.append(row)
     return rows
 
 def load_old():
@@ -262,12 +295,15 @@ def main():
     fresh_sids = {r["sid"] for rows in groups.values() for r in rows if r.get("season")} - set(stats["kept_old"])
     for rows in groups.values():
         for r in rows:
-            if not r.get("season") or r["sid"] not in fresh_sids: continue
+            if not r.get("season") or r["sid"] not in fresh_sids or r.get("exh"): continue
             x = seasons.setdefault(r["sid"], {}).setdefault(r["season"], {"total": 0, "last": r["end"], "left": 0})
             x["total"] += 1; x["last"] = max(x["last"], r["end"])
             if dt.date.fromisoformat(r["end"]) >= TODAY: x["left"] += 1
     for sid, v in (old.get("seasons") or {}).items():       # reused copy this run -> keep its last summary
-        if sid not in seasons: seasons[sid] = v
+        if sid not in seasons: seasons[sid] = v; continue
+        for yr, info in v.items():                            # a finished season whose rows were trimmed off: keep it
+            if yr not in seasons[sid] and info.get("last", "9999") < TODAY.isoformat():
+                seasons[sid][yr] = dict(info, left=0)
     keep_all = [r for rows in groups.values() for r in rows if dt.date.fromisoformat(r["end"]) >= TODAY - dt.timedelta(days=KEEP_PAST_DAYS)]
     lo, hi = TODAY - dt.timedelta(days=KEEP_PAST_DAYS), TODAY + dt.timedelta(days=AHEAD_DAYS)
     allrows = [r for rows in groups.values() for r in rows

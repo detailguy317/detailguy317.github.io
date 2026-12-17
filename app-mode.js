@@ -21,7 +21,10 @@
   const $ = id => document.getElementById(id);
   const H = s => String(s == null ? '' : s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
   let cur = null, syncing = false;
-  let last = (() => { try { return localStorage.getItem('dgLastPage') || 'dash'; } catch(e) { return 'dash'; } })();
+  /* the last page is remembered for TODAY only: the first visit of each day the DG face says DASHBOARD again
+     (same daily reset as the lightning intro) - added 2026-12-16 */
+  const dayKey = () => { const d = new Date(); return d.getFullYear() + '-' + (d.getMonth() + 1) + '-' + d.getDate(); };
+  let last = (() => { try { return localStorage.getItem('dgLastDay') === dayKey() ? (localStorage.getItem('dgLastPage') || 'dash') : 'dash'; } catch(e) { return 'dash'; } })();
   if (!SECS[last]) last = 'dash';
 
   /* ---------- which page is open right now ---------- */
@@ -79,7 +82,7 @@
       if (s){
         document.documentElement.classList.remove('appBoot'); document.documentElement.classList.add('appSeen');
         if (s !== cur) layout(s);
-        last = s; try { localStorage.setItem('dgLastPage', s); } catch(e) {}
+        last = s; try { localStorage.setItem('dgLastPage', s); localStorage.setItem('dgLastDay', dayKey()); } catch(e) {}
         const want = '#' + SECS[s].hash;
         if (location.hash !== want) history.replaceState(null, '', location.pathname + location.search.replace(/[?&](autoOpenStocks=true|rc=1)/g, '').replace(/^&/, '?') + want);
       } else if (/^#(dashboard|racing|carstuff|stocks)$/i.test(location.hash)) {
@@ -102,7 +105,7 @@
   function scrollers(k){
     if (k === 'dash') return [document.querySelector('#dgDash')].filter(Boolean);
     const b = boxOf(k); if (!b) return [];
-    return Array.from(document.querySelectorAll(b + ' .appMain, ' + b + ' .appRail, ' + b + ' .appMain > #dgResults, ' + b + ' .appMain > #dgRanks, ' + b + ' .appMain > #dgSales, ' + b + ' .appMain > #dgFunds'));
+    return Array.from(document.querySelectorAll(b + ' .appMain, ' + b + ' .appRail, ' + b + ' .appMain > #dgResults, ' + b + ' .appMain > #dgRanks, ' + b + ' .appMain > #dgSales, ' + b + ' .appMain > #dgNews, ' + b + ' .appMain > #dgFunds'));
   }
   function saveSpot(k){ spots[k] = scrollers(k).map(e => [e.scrollTop, e.scrollLeft]); }
   let spotT = 0;   // note the spot as you scroll (a hidden page can't be measured afterwards)
@@ -139,6 +142,7 @@
     const f = $('dgFace'), l = $('dgFaceLbl'); if (!f) return;
     if (f.hasAttribute('onclick')) f.removeAttribute('onclick');   // remove the old one FIRST (removing it later would wipe ours too)
     f.onclick = appFace;
+    if (!s) { try { if (localStorage.getItem('dgLastDay') !== dayKey()) last = 'dash'; } catch(e) {} }   // tab left open overnight: new day = Dashboard again
     if (l) l.textContent = s ? '✖ CLOSE' : SECS[last].label;
     f.setAttribute('aria-label', s ? 'Close this page and go to the homepage' : 'Open ' + SECS[last].name);
     f.setAttribute('aria-expanded', !!s);
@@ -196,7 +200,7 @@
   function railBar(rail, main){
     const bar = el('button', 'railBar', '☰ Search & filters <span>▾</span>'); bar.type = 'button';
     bar.onclick = () => { rail.classList.remove('mini'); rail._hold = Date.now();
-      [main].concat(Array.from(main.querySelectorAll('#dgResults,#dgRanks,#dgSales,#dgFunds'))).forEach(x => { try { x.scrollTo({ top: 0, behavior: 'smooth' }); } catch (e) { x.scrollTop = 0; } }); };
+      [main].concat(Array.from(main.querySelectorAll('#dgResults,#dgRanks,#dgSales,#dgNews,#dgFunds'))).forEach(x => { try { x.scrollTo({ top: 0, behavior: 'smooth' }); } catch (e) { x.scrollTop = 0; } }); };
     rail.insertBefore(bar, rail.firstChild);
     main.addEventListener('scroll', e => {
       if (!PHONE.matches) { rail.classList.remove('mini'); return; }

@@ -6,6 +6,8 @@ Standard library only. Any feed that fails is skipped, the site keeps the last g
 import json, os, re, sys, time, html, urllib.request, urllib.parse, datetime as dt
 from email.utils import parsedate_to_datetime
 import xml.etree.ElementTree as ET
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from kid_safe import ok as kid_ok, why_blocked     # crime / violence filter - see scripts/kid_safe.py
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 FEEDS = [  # (tag, source name, url) - add/remove freely. A feed that fails is skipped (see the robot log).
@@ -154,6 +156,51 @@ def dedupe(items):
         seen.add(k); out.append(x)
     return out
 
+# ---- same story from several outlets -> show it at most SAME_STORY_MAX times (added 2026-12-16) ----
+SAME_STORY_MAX = 2
+SYN = [(r"\bsue[sd]?\b|\blawsuits?\b|\bsuits?\b|class[- ]action|\blitigation\b", " lawsuit "),
+       (r"carbon monoxide|\bco\b|exhaust", " colead "), (r"\bdeaths?\b|\bdeadly\b|\bfatal\w*", " death "),
+       (r"catalytic converters?", " catcon "), (r"\btwo\b", " 2 "), (r"\bthree\b", " 3 "),
+       (r"\btransmissions?\b", " trans "), (r"\bfires?\b", " fire "), (r"\bairbags?\b", " airbag ")]
+GENERIC = set(("recall recalls recalled recalling risk risks vehicle vehicles suv suvs truck trucks car cars issue issues over more than "
+               "faces face another latest new nearly about million billion after amid hit hits massive major potential report says "
+               "could may first look update news model models owners").split())
+def _num(m):
+    n = float(m.group(0).replace(",", ""))
+    if n < 1000: return f" {m.group(0).replace(',', '')} "
+    e = len(str(int(n))) - 2                       # 704,152 -> 700000 ; 56,000 -> 56000
+    return f" {int(round(n / 10 ** e) * 10 ** e)} "
+def story_tokens(t):
+    t = t.lower()
+    for rx, rp in SYN: t = re.sub(rx, rp, t)
+    t = re.sub(r"\d[\d,]*(\.\d+)?", _num, t)
+    out = set()
+    for w in re.findall(r"[a-z0-9]+", t):
+        if len(w) > 2 and w.endswith("s") and not w.endswith("ss"): w = w[:-1]
+        if w in STOP or w in GENERIC or (len(w) < 3 and not w.isdigit()): continue
+        if any(BRX[m].fullmatch(w) or BRX[m].fullmatch(w + "s") for m in MAKES): continue   # the maker name alone isn't "the same story"
+        out.add(w)
+    return out
+def maker(x):
+    return next((b for b in x.get("b", []) if b in MAKES), None) or next((b for b, rx in BRX.items() if b in MAKES and rx.search(x["title"])), "")
+def same_story(a, b):
+    ta, tb = a["_tok"], b["_tok"]
+    if not ta or not tb: return False
+    both = len(ta & tb)
+    if maker(a) != maker(b): return both >= 3 and both / min(len(ta), len(tb)) >= 0.6
+    return both >= 2 or both / min(len(ta), len(tb)) >= 0.5
+def cap_same_story(items, limit=SAME_STORY_MAX):
+    """items best-first -> keeps at most `limit` copies of each story (prefers different outlets)"""
+    for x in items: x["_tok"] = story_tokens(x["title"])
+    kept, groups = [], []                     # groups: list of kept items for each story
+    for x in items:
+        g = next((g for g in groups if any(same_story(x, y) for y in g)), None)   # compared with the copies we KEEP only (no chain reactions)
+        if g is None: groups.append([x]); kept.append(x); continue
+        if len(g) >= limit or any(y["source"] == x["source"] for y in g): continue   # 3rd+ copy (or same outlet twice): dropped
+        g.append(x); kept.append(x)
+    for x in items: x.pop("_tok", None)
+    return kept
+
 MAKES = {b[0] for b in BUBBLES if b[2] == "make"}
 CAT = {"ford": "FORD", "gm": "GM", "stellantis": "STELLANTIS", "toyota": "TOYOTA", "honda": "HONDA", "hyundai": "HYUNDAI·KIA",
        "nissan": "NISSAN", "subaru": "SUBARU·MAZDA", "vw": "VW GROUP", "bmw": "BMW·MERCEDES", "tesla": "TESLA",
@@ -186,6 +233,9 @@ def news():
     wants = {}                                    # which bubble searches found each story
     for x in extra: wants.setdefault(key(x["title"]), set()).add(x["_want"])
     allx = dedupe(sorted(main + extra, key=lambda x: -x["_dt"].timestamp()))
+    bad = [x for x in allx if not kid_ok(x["title"])]
+    for x in bad: print(f"kid-safe skip ({why_blocked(x['title'])}): {x['title'][:90]}")
+    allx = [x for x in allx if kid_ok(x["title"])]
     tag_and_score(allx)
     for x in allx:                                # a Google News find lands in the bubble that searched for it,
         x.pop("_want", None)                      # unless the headline is clearly about a different maker
@@ -193,6 +243,8 @@ def news():
             if w not in x["b"] and (BRX[w].search(x["title"]) or not any(bb in MAKES for bb in x["b"]) or w not in MAKES):
                 x["b"].append(w)
     ranked = sorted(allx, key=lambda x: -x["score"])
+    n0 = len(ranked); ranked = cap_same_story(ranked)          # same story from many outlets -> best 2 only
+    print(f"same-story cap: {n0} -> {len(ranked)} headlines")
     pool = [x for x in ranked if x["_main"]] or ranked
     top, cats = [], set()                         # top 3 cards: best story from 3 different categories
     for x in pool:
@@ -224,9 +276,17 @@ def history(ranked):
         if d > today: continue
         best = {}
         for x in old[d]:                          # same story seen in several runs -> keep the best copy
+            if not kid_ok(x["title"]): continue   # also clears out anything saved before the kid-safe filter
             k = re.sub(r"[^a-z0-9]", "", x["title"].lower())[:55]
             if k not in best or x.get("score", 0) > best[k].get("score", 0): best[k] = x
-        days[d] = sorted(best.values(), key=lambda x: -x.get("score", 0))[:PER_DAY]
+        days[d] = sorted(best.values(), key=lambda x: -x.get("score", 0))
+    # same story across the whole week -> at most 2 copies in the History tab
+    flat = sorted(((d, x) for d in days for x in days[d]), key=lambda p: -p[1].get("score", 0))
+    for p in flat: p[1]["_d"] = p[0]
+    keepset = {id(x) for x in cap_same_story([p[1] for p in flat])}
+    for d in days:
+        days[d] = [x for x in days[d] if id(x) in keepset][:PER_DAY]
+        for x in days[d]: x.pop("_d", None)
     js = ("/* Written automatically by scripts/update_feeds.py - the last 7 days of CarStuff stories. Don't edit by hand. */\n"
           "window.DG_NEWS_HISTORY = " + json.dumps({"updated": now.isoformat(), "days": days}, ensure_ascii=False) + ";\n")
     open(path, "w", encoding="utf-8").write(js)

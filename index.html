@@ -536,6 +536,8 @@ footer{margin-top:.5em;font-size:.72em;color:#aaa;text-align:right}
 .rcThumb .pl{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:54px;height:54px;border-radius:50%;background:rgba(255,102,0,.92);color:#fff;display:flex;align-items:center;justify-content:center;font-size:22px}
 .rcThumb .cap{position:absolute;left:0;right:0;bottom:0;padding:8px 10px;background:linear-gradient(0deg,rgba(0,0,0,.9),transparent);color:#fff;font-size:12.5px;font-weight:600;text-align:left}
 .rcTiming{background:#141414;border:1px solid #333;border-radius:10px;padding:12px;margin-bottom:10px}
+.rcSeason{margin:6px 0 2px;padding:6px 8px;border-radius:7px;background:#1d1208;border:1px solid #663300;color:#ffcc80;font-size:12.5px;font-weight:600}.rcSeason.fin{border-color:#ff6600;color:#ffe6cc}.rcNext{font-size:12px;color:#ccc;margin:4px 0 2px}.rcNext b{color:#ffb380}
+.rcRow.champ{background:linear-gradient(90deg,rgba(255,179,0,.18),transparent);border-radius:6px}.rcRow.champ em{font-style:normal;font-size:10px;font-weight:800;background:linear-gradient(90deg,#ffb300,#ff6600);color:#000;padding:1px 6px;border-radius:9px;margin-left:4px;vertical-align:1px}
 .rcTimHead{display:flex;justify-content:space-between;align-items:center;gap:6px;color:#ffe6cc;font-size:14px}
 .rcTimHead span{font-size:11px;color:#ffb380}
 .rcTabs{display:flex;flex-wrap:wrap;gap:5px;margin:9px 0}
@@ -757,6 +759,7 @@ footer{margin-top:.5em;font-size:.72em;color:#aaa;text-align:right}
       <button class="dgViewBtn on" id="dgBtnCards" onclick="dgSetView('cards')">▦ CARDS</button>
       <button class="dgViewBtn" id="dgBtnRanks" onclick="dgSetView('ranks')">🏆 MARKET CAP RANKS</button>
       <button class="dgViewBtn" id="dgBtnSales" onclick="dgSetView('sales')">🚗 SALES RACE</button>
+      <button class="dgViewBtn" id="dgBtnNews" onclick="dgSetView('news')">📰 STOCK NEWS</button>
       <button class="dgViewBtn" id="dgBtnFunds" onclick="dgSetView('funds')">💼 AUTO FUNDS &amp; RETIREMENT</button>
       <div class="dgCount" id="dgCount"></div>
     </div>
@@ -766,6 +769,7 @@ footer{margin-top:.5em;font-size:.72em;color:#aaa;text-align:right}
     <div id="dgResults"></div>
     <div id="dgRanks"></div>
     <div id="dgSales" style="display:none"></div>
+    <div id="dgNews" style="display:none"></div>
     <div id="dgFunds" style="display:none"></div>
   </div>
 </div>
@@ -986,11 +990,34 @@ function salesRender(){
       <div class="slMain"><div class="slName">${esc2(r[0])}</div><div class="slBarWrap"><div class="slBar" style="width:${(r[1]/max*100).toFixed(1)}%"></div></div></div>
       <div class="slNum">${fmt(r[1])}<small class="${String(r[2]).startsWith('-')?'dn':'up'}">${r[2]||''}</small></div><div class="slBtn">${chart(r[3])}</div></div>`).join('')+
       `<div class="slNote">${B.note}</div>${src(B.src)}</div>`; };
+  // U.S. race: the checked top rows (with % change) + everyone else from the quarterly share list (Dec 16)
+  let US=S.us;
+  if(S.share&&S.share.rows){ const key=n=>String(n).toLowerCase().replace(/general motors/,'gm').replace(/motor group|motor|\(.*?\)/g,'').split(/[\s\/]+/)[0];
+    const have=new Set(S.us.rows.map(r=>key(r[0])));
+    const more=S.share.rows.filter(r=>!/^others/i.test(r[0])&&!have.has(key(r[0]))).map(r=>[r[0],r[1],'',r[3]||'']);
+    US=Object.assign({},S.us,{rows:S.us.rows.concat(more).sort((x,y)=>y[1]-x[1]),note:S.us.note+(more.length?' '+(S.share.note||''):''),src:S.us.src.concat(S.share.src||[])}); }
   const L=((window.DG_SERIES_LIVE||{}).s||{})._sales||{}, news=(L.news||[]).slice(0,5);
   el.innerHTML=`<div class="fdIntro"><b>Who's selling the most cars?</b> The automaker sales race - tap 📈 to see how each one's stock is doing. <small style="color:#999">Numbers checked ${esc2(S.updated)}.</small></div>
-   <div class="slGrid">${board(S.global,v=>v.toFixed(2)+'M')}${board(S.us,v=>v.toLocaleString())}</div>
+   <div class="slGrid">${board(S.global,v=>v.toFixed(2)+'M')}${board(US,v=>v.toLocaleString())}</div>
    <div class="slCard"><h4>${S.month.title}</h4><ul class="slList">${S.month.items.map(x=>`<li>${x}</li>`).join('')}</ul>${src(S.month.src)}</div>
    ${news.length?`<div class="slCard"><h4>📰 Latest sales headlines <small style="color:#999;font-weight:400">auto-updated</small></h4>${news.map(n=>`<a class="slNews" href="${esc2(n.u)}" target="_blank" rel="noopener">${esc2(n.t)} <small>· ${esc2(n.s)} · ${esc2(n.d)}</small></a>`).join('')}</div>`:''}`;
+}
+/* ============ STOCK NEWS (update-series robot: auto stock headlines + sales headlines, kid-safe, same story max 2) ============ */
+const SN_TICK=[[/\bford\b/i,'F'],[/\b(gm|general motors|chevrolet|chevy|cadillac)\b/i,'GM'],[/\bstellantis|\bjeep\b|\bram\b|chrysler|dodge/i,'STLA'],[/\btesla\b/i,'TSLA'],
+  [/\btoyota|lexus/i,'TM'],[/\bhonda|acura/i,'HMC'],[/\brivian\b/i,'RIVN'],[/\blucid\b/i,'LCID'],[/\bferrari\b/i,'RACE'],[/\bbyd\b/i,'BYDDY'],[/\bnio\b/i,'NIO'],[/\bxpeng\b/i,'XPEV'],
+  [/\bli auto\b/i,'LI'],[/\bcarvana\b/i,'CVNA'],[/\bautonation\b/i,'AN'],[/\blithia\b/i,'LAD'],[/\bpenske\b/i,'PAG'],[/\bcarmax\b/i,'KMX'],[/\bautozone\b/i,'AZO'],[/o'?reilly auto/i,'ORLY'],
+  [/\badvance auto\b/i,'AAP'],[/\baptiv\b/i,'APTV'],[/\bborgwarner\b/i,'BWA'],[/\bmagna\b/i,'MGA'],[/\blear\b/i,'LEA'],[/\bgoodyear\b/i,'GT'],[/\bharley/i,'HOG'],[/\bpolaris\b/i,'PII'],
+  [/\bvolkswagen|\bvw\b|porsche|audi/i,'VWAGY'],[/\bmercedes/i,'MBGYY'],[/\bbmw\b/i,'BMWYY'],[/\bnissan\b/i,'NSANY'],[/\bhyundai|\bkia\b/i,'HYMTF'],[/\bpaccar\b/i,'PCAR'],[/\bcummins\b/i,'CMI']];
+function stockNewsRender(){
+  const el=document.getElementById('dgNews'); if(!el) return;
+  const SL=(window.DG_SERIES_LIVE||{}).s||{}, A=(SL._stocks||{}).news||[], B=(SL._sales||{}).news||[];
+  const tick=t=>{ const out=[]; SN_TICK.forEach(([rx,k])=>{ if(rx.test(t)&&DG_BY_T[k]&&!out.includes(k)) out.push(k); }); return out.slice(0,3); };
+  const row=n=>{ const ks=tick(n.t); return `<div class="snRow"><a class="slNews" href="${esc2(n.u)}" target="_blank" rel="noopener">${esc2(n.t)} <small>· ${esc2(n.s)} · ${esc2(n.d)}</small></a>${ks.length?`<div class="snBtns">${ks.map(k=>{ const st=DG_BY_T[k]; return `<button class="fdBtn" title="${k} chart" onclick="openStockChartPopup('${st.x}:${st.t}')">📈 ${k}</button>`; }).join('')}</div>`:''}</div>`; };
+  const at=(SL._stocks||{}).news_at;
+  el.innerHTML=`<div class="fdIntro"><b>📰 Auto stock news</b> - automakers, EV makers, dealers and parts suppliers. Tap 📈 to pull up that company's chart. <small style="color:#999">${at?'Updated '+esc2(csAgo(at))+' · ':''}auto-updated every few hours · same story shown twice at most.</small></div>
+    <div class="slCard"><h4>📈 Stocks &amp; earnings</h4>${A.length?A.map(row).join(''):'<div class="slNote">Headlines show up after the next robot run (update-series).</div>'}</div>
+    ${B.length?`<div class="slCard"><h4>🚗 Sales headlines</h4>${B.map(row).join('')}</div>`:''}
+    <div class="fdDisc">Headlines link to the outlets that wrote them. Education only - not investment advice.</div>`;
 }
 function dgSetView(v){
   dgView=v;
@@ -1003,6 +1030,9 @@ function dgSetView(v){
   if(v==='ranks') rkRender(true);
   if(v==='funds') fundsRender();
   document.getElementById('dgSales').style.display  = v==='sales'?'block':'none';
+  document.getElementById('dgNews').style.display  = v==='news'?'block':'none';
+  document.getElementById('dgBtnNews').classList.toggle('on',v==='news');
+  if(v==='news') stockNewsRender();
   document.getElementById('dgBtnSales').classList.toggle('on',v==='sales');
   if(v==='sales') salesRender();
 }
@@ -1574,11 +1604,21 @@ const DG_OTD_CLASSICS={
 };
 let otdOff=0;
 function otdKey(d){ return String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0'); }
+/* births / passings: name first, then what happened - "Karl Benz, German engineer · 🎂 Born (1844-1929)"
+   and "Graham Hill, racing driver · 🕯️ In memory (1929-1975)" - no "died" / "passed away" wording (Dec 16) */
+function otdFmt(y,t){
+  const m=String(t||'').match(/^(Born|Passed away|Died):\s*(.+)$/i); if(!m) return t;
+  const born=/^born$/i.test(m[1]); let body=m[2].trim(), other='';
+  body=body.replace(/\s*\((?:passed away|died|d\.|born|b\.)\s*(\d{3,4})\)\s*$/i,(_,yy)=>{ other=yy; return ''; });
+  if(!born) body=body.replace(/\s+(?:plane |car |road )?crash$/i,'');   // the person, not how
+  const life=born?(other?` (${y}–${other})`:''):(other?` (${other}–${y})`:'');
+  return `${body} · ${born?'🎂 Born':'🕯️ In memory'}${life}`;
+}
 function otdItems(key){
   const out=(DG_OTD_CLASSICS[key]||[]).map(([y,t])=>({y,t,u:'',c:1}));
   const W=((window.DG_ONTHISDAY||{}).days||{})[key]||[];
   W.forEach(w=>{ if(!out.some(o=>o.y===w.y)) out.push(w); });
-  return out.slice(0,5);
+  return out.slice(0,5).map(x=>({...x,t:otdFmt(x.y,x.t)}));
 }
 function otdRender(){
   const el=document.getElementById('otdBox'); if(!el) return;
@@ -2154,8 +2194,23 @@ function rcTimingRender(){
   document.getElementById('rcTabs').innerHTML=ids.map(id=>`<button class="${id===cur?'on':''}" onclick="RC.follow=false;RC.timing='${id}';rcTimingRender()">${esc(RC_SHORT[id]||id)}</button>`).join('');
   const d=D[cur];
   if(!d){ document.getElementById('rcTimTitle').textContent='Standings load once the series robot runs.'; document.getElementById('rcTimRows').innerHTML=''; document.getElementById('rcTimLinks').innerHTML=''; return; }
-  document.getElementById('rcTimTitle').innerHTML=`${esc(d.title)}${d.at?` <small>· updated ${esc(csAgo(d.at))}</small>`:''}`;
-  document.getElementById('rcTimRows').innerHTML=d.rows.map(r=>`<div class="rcRow"><span class="p">${esc(r[0])}</span><span class="n">${esc(r[1])}</span><span class="g">${esc(r[2]??'')}</span></div>`).join('');
+  // season status (Dec 16): champion + final points once it's over, races left + next race otherwise
+  let si=null; try{ si=typeof hqSeasonInfo==='function'?hqSeasonInfo(cur):null; }catch(e){}
+  const nmz=x=>String(x||'').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[^a-z ]/g,'').trim();
+  const isChamp=r=>si&&si.kind==='final'&&si.champ&&(nmz(r[1])===nmz(si.champ)||nmz(r[1]).split(' ').pop()===nmz(si.champ).split(' ').pop()&&nmz(si.champ).split(' ').pop().length>3);
+  let status='';
+  if(si){
+    const nx=si.nextTxt?`<div class="rcNext">📅 Next race: <b>${esc(si.nextTxt)}</b></div>`:'';
+    const ptsTxt=p=>p?` · ${esc(p)}${/^\d[\d,.]*$/.test(p)?' pts':''}`:'';
+    if(si.kind==='final') status=`<div class="rcSeason fin">🏆 <b>${esc(si.season)} CHAMPION: ${esc(si.champ)}</b>${ptsTxt(si.pts)}<br>✅ Season finished</div>${nx}`;
+    else if(si.kind==='finale') status=`<div class="rcSeason">🏁 Season finale done - final standings updating</div>${nx}`;
+    else if(si.kind==='running') status=`<div class="rcSeason">🏁 ${si.left===1?'Final race next':si.left+(si.rounds?' rounds':' races')+' left this season'}</div>${nx}`;
+    else if(nx) status=nx;
+  }
+  document.getElementById('rcTimTitle').innerHTML=`${esc(d.title)}${d.at?` <small>· updated ${esc(csAgo(d.at))}</small>`:''}${status}`;
+  let champShown=false;
+  document.getElementById('rcTimRows').innerHTML=d.rows.map(r=>{ const c=!champShown&&isChamp(r); if(c) champShown=true;
+    return `<div class="rcRow${c?' champ':''}"><span class="p">${c?'🏆':esc(r[0])}</span><span class="n">${esc(r[1])}${c?' <em>CHAMPION</em>':''}</span><span class="g">${esc(r[2]??'')}</span></div>`; }).join('');
   const lt=RC_LIVETIMING[cur], m=d.meta||{};
   document.getElementById('rcTimLinks').innerHTML=(lt?`<a href="${esc(lt[1])}" target="_blank" rel="noopener">⏱ ${esc(lt[0])}</a>`:'')+(m.standings?`<a href="${esc(m.standings)}" target="_blank" rel="noopener">📋 Official standings</a>`:'')+(m.site?`<a href="${esc(m.site)}" target="_blank" rel="noopener">🏁 ${esc(RC_SHORT[cur]||'Series')} site</a>`:'');
 }
@@ -2228,14 +2283,17 @@ function rcButtons(){
     if(m.standings) out.push({label:'📋 '+r.series.toUpperCase()+' STANDINGS',url:m.standings,style:'tracking'});
     out._next=nx; return out;
   }
-  const nx=S.find(r=>r.exact&&r.race_utc&&Date.parse(r.race_utc)>now-3*3600e3)||S.find(r=>r.end>=today); if(!nx) return [];
+  // the race that comes FIRST on the calendar (timed or date-only) - not just the first one with an exact start time
+  const rT=r=>r.race_utc?Date.parse(r.race_utc):Date.parse(r.start+'T08:00:00-07:00'), rEnd=r=>r.race_utc?Date.parse(r.race_utc)+3*3600e3:Date.parse((r.end||r.start)+'T23:59:00-07:00');
+  const nx=S.filter(r=>rEnd(r)>now).sort((a,b)=>rT(a)-rT(b)||rcBig(b)-rcBig(a))[0]; if(!nx) return [];
   const m=meta.find(x=>x.id===nx.sid)||{}, t=nx.race_utc?Date.parse(nx.race_utc):0, live=t&&now>=t-10*6e4&&now<t+3*3600e3;
-  const out=[{label:`${live?'🔴 LIVE':'🏁 NEXT'}: ${nx.series} · ${nx.event.split(' · ')[0]}${nx.race_utc&&!live?' · '+rcMT(nx.race_utc)+' MT':''}`,url:m.watchUrl||m.site||nx.src||'#',style:'main'}];
+  const out=[{label:`${live?'🔴 LIVE':'🏁 NEXT'}: ${nx.series} · ${nx.event.split(' · ')[0]}${nx.race_utc&&!live?' · '+rcMT(nx.race_utc)+' MT':!nx.race_utc?' · '+new Date(nx.start+'T12:00:00').toLocaleDateString([], {weekday:'short',month:'numeric',day:'numeric'}):''}`,url:m.watchUrl||m.site||nx.src||'#',style:'main'}];
   const lt=RC_LIVETIMING[nx.sid];
   if(lt&&live) out.push({label:'⏱ '+lt[0].toUpperCase(),url:lt[1],style:'tracking'});           // live timing only while it's actually on
   else if(m.standings) out.push({label:'📋 '+nx.series.toUpperCase()+' STANDINGS',url:m.standings,style:'tracking'});
   return out;
 }
+function rcBig(r){ return ({f1:100,nascar:95,indycar:90,motogp:86,wec:85,imsa:84,nhra:75,supercars:72,fe:70,wsbk:68,wrc:68,nos:66,trucks:64,arca:62,dakar:60,f2:60,sx:58})[r.sid]||40; }
 /* a timed race that ended earlier today (Mountain time) - winner from the results robot when it has it (F1 for now) */
 function rcJustFinished(){
   const S=((window.DG_SCHEDULE||{}).rows)||[], now=Date.now(), today=new Date().toLocaleDateString('en-CA',{timeZone:'America/Denver'});
@@ -2476,7 +2534,9 @@ body.dashOpen #dgDash{display:block}
 #dgDash .fuel b{color:#ffe6cc}#dgDash .fuel small{font-size:10.5px;font-weight:500;color:#999;animation:none}
 #dgDash .dscroll{flex:1 1 auto;overflow-y:auto;padding:0 22px 12px;scrollbar-color:#ff6600 transparent}
 #dgDash .dscroll::-webkit-scrollbar{width:8px}#dgDash .dscroll::-webkit-scrollbar-thumb{background:#ff6600;border-radius:8px}
-#dgDash .grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));grid-template-rows:146px 146px 196px 200px;gap:12px}
+/* Dec 16 layout v2: weather (3/4 the height of the stack on its right) over a wide 2-column Markets box;
+   Our Top 5 Stories + Recalls stacked in col 3, newsletter col 4; Next Race + Live Now side by side */
+#dgDash .grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));grid-template-rows:175px 85px 78px 222px 200px 150px;gap:12px}
 .dt{position:relative;padding:11px 14px;border-radius:14px;background:rgba(14,14,14,.94);border:1.5px solid #ff6600;display:flex;flex-direction:column;gap:5px;overflow:hidden;min-width:0;animation:dgPop .45s ease-out both}
 .dt .h{display:flex;justify-content:space-between;align-items:center;gap:6px}
 .dt .h b{color:#ff7f2a;font-size:15px;white-space:nowrap}
@@ -2491,23 +2551,26 @@ body.dashOpen #dgDash{display:block}
 .dt .btn{padding:7px 11px;border-radius:7px;border:0;background:#ff6600;color:#111;font:800 12px Poppins,system-ui,sans-serif;cursor:pointer;white-space:nowrap}
 .dt .btn:hover{background:#ffaa44}
 .dt .row{display:flex;gap:6px}
-.t-mk{grid-column:1;grid-row:1/span 2;padding:9px 6px 4px}.t-mk .h{padding:0 8px}
+.t-mk{grid-column:1/span 2;grid-row:3/span 2;padding:9px 6px 4px}
+.t-mk .mk2{flex:1;min-height:0;display:grid;grid-template-columns:1fr 1fr;gap:8px}.t-mk .mk2>div{min-width:0;min-height:0}.t-mk .h{padding:0 8px}
 .t-mk .tvq{flex:1;min-height:0;margin:0 -2px}
-.t-wx{grid-column:2;grid-row:1/span 2}
+.t-wx{grid-column:1/span 2;grid-row:1/span 2}
 .t-wx .radar{position:relative;flex:1;min-height:0;border-radius:8px;overflow:hidden;background:#13202b}
 .t-wx .radar img{width:100%;height:100%;object-fit:cover;display:block}
 .t-wx .radar span{position:absolute;left:8px;bottom:6px;font-size:10.5px;color:#e6edf2;text-shadow:0 1px 3px #000}
+#dgNews .snRow{border-bottom:1px solid #222;padding:4px 0}#dgNews .snRow .slNews{border:0}#dgNews .snBtns{display:flex;gap:6px;flex-wrap:wrap;margin:2px 0 4px}
 .t-wx .fc{font-size:12px;color:#ddd;line-height:1.3;max-height:2.7em;overflow:hidden}
+.t-mk .tvq{overflow:hidden}.t-mk .mk2>.tvq{height:100%;margin:0}
 .t-wx .tipline{font-size:11.5px;color:#ffcf99}
-.t-race{grid-column:3;grid-row:1;background:linear-gradient(160deg,#2a160a,rgba(14,14,14,.94));gap:2px}
+.t-race{grid-column:3;grid-row:4;background:linear-gradient(160deg,#2a160a,rgba(14,14,14,.94));gap:2px}
 .t-race .ev{font-size:15px;font-weight:700;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .t-race .cd{font-size:21px;font-weight:800;color:#ffe6cc;letter-spacing:1px}
 .t-race .dtv{display:none;font-size:12.5px;color:#ddd;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}#dgDash .t-race .dtv a{all:unset;color:#ffcf99;cursor:pointer;text-decoration:underline}
 #dRaceLive{display:none}
 #dMmForm{width:100%}#dMmForm iframe,#dMmForm form,#dMmForm>div{width:100%!important;max-width:100%!important;min-width:0!important}
-.t-top{grid-column:3;grid-row:2;gap:3px}
+.t-top{grid-column:3;grid-row:1;gap:3px}
 .t-top .ln{font-size:12px;border:0;padding:0}.t-top .ln:before{content:"⚡ ";color:#ff7f2a}
-.t-mm{grid-column:4;grid-row:1/span 2;gap:8px}
+.t-mm{grid-column:4;grid-row:1/span 3;gap:8px}
 .t-mm img{width:100%;flex:1;min-height:0;object-fit:cover;border-radius:9px;border:1px solid #333;background:#1a1a1a}
 .t-mm .tt,.t-mm .m,.t-mm .ft,#dMmForm{flex:none}
 #dMmLink{min-height:95px!important;flex:1 1 auto!important}   /* cover always keeps its spot, even when the sign-up form is tall */
@@ -2515,11 +2578,11 @@ body.dashOpen #dgDash{display:block}
 .t-mm iframe{width:100%;border:0;background:transparent}
 .t-mm .ft{font-size:10.5px;color:#aaa;text-align:center}
 .t-mm .ft button{padding:0;border:0;background:none;color:#ff7f2a;font:700 10.5px Poppins,system-ui,sans-serif;cursor:pointer}
-.t-pie{grid-column:1;grid-row:3;padding:9px 6px}.t-pie .h{padding:0 6px}
+.t-pie{grid-column:2;grid-row:5;padding:9px 6px}.t-pie .h{padding:0 6px}
 .t-pie .pie{position:relative;flex:1}
 .t-pie .pie>div,.t-pie .pie>div>*{position:absolute}
 .t-pie .pl{font-size:9px;line-height:10px;white-space:nowrap;color:#e6e6e6}
-.t-tr{grid-column:2;grid-row:3;padding:0;background:#1a1a1a}
+.t-tr{grid-column:1;grid-row:5;padding:0;background:#1a1a1a}
 .t-tr iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
 .t-tr .top{position:absolute;top:0;left:0;right:0;display:flex;justify-content:space-between;align-items:center;padding:6px 9px;background:linear-gradient(180deg,rgba(10,10,10,.92),rgba(10,10,10,.6));pointer-events:none;z-index:2}
 .t-tr .top b{color:#ff7f2a;font-size:14px}.t-tr .top small{font-size:9.5px;color:#bbb}
@@ -2529,19 +2592,19 @@ body.dashOpen #dgDash{display:block}
 .t-tr .bar a:hover{color:#ff7f2a}
 .t-tr .bar button{padding:3px 6px;border-radius:6px;border:1px solid #555;background:#181818;color:#ddd;font:10px Poppins,system-ui,sans-serif;cursor:pointer}
 .t-tr .bar button.big{border:0;background:#ff6600;color:#111;font-weight:700}
-.t-hist{grid-column:3;grid-row:3;gap:4px}
+.t-hist{grid-column:3;grid-row:5;gap:4px}
 .t-hist .yr{color:#ff7f2a;font-weight:800}
 .t-hist .tx{font-size:12.5px;line-height:1.35;display:-webkit-box;-webkit-line-clamp:4;-webkit-box-orient:vertical;overflow:hidden}
-.t-tip{grid-column:4;grid-row:3;flex-direction:row;gap:10px;align-items:flex-start}
+.t-tip{grid-column:1/span 2;grid-row:6;flex-direction:row;gap:10px;align-items:flex-start}
 .t-tip img{flex:0 0 50px;width:50px;height:50px;border-radius:50%;border:2px solid #ff6600;object-fit:cover;background:#f3ead8}
 .t-tip .tx{font-size:12.5px;color:#e6e6e6;line-height:1.35}
-.t-rc{grid-column:1;grid-row:4;gap:4px}
-.t-ev{grid-column:2;grid-row:4;gap:6px}
+.t-rc{grid-column:3;grid-row:2/span 2;gap:4px}
+.t-ev{grid-column:3/span 2;grid-row:6;gap:6px}
 .t-ev .ln{font-size:12px}
-.t-live{grid-column:3;grid-row:4;gap:5px}
+.t-live{grid-column:4;grid-row:4;gap:5px}
 .t-live .badge{padding:1px 7px;border-radius:5px;background:#d32f2f;color:#fff;font-size:10.5px;font-weight:800;animation:lnPulse 1.6s infinite}
 .t-live .ln{cursor:pointer}
-.t-auc{grid-column:4;grid-row:4;gap:3px}
+.t-auc{grid-column:4;grid-row:5;gap:3px}
 .t-auc .ln{font-size:11.5px}.t-auc .ln b{color:#ffe6cc;font-weight:700}.t-auc .ln span{color:#999}
 #dgFollow{display:none;position:fixed;left:0;right:calc(120 * var(--px));bottom:calc(76 * var(--px));z-index:60;justify-content:center;align-items:center;gap:8px;font-family:Poppins,system-ui,sans-serif}
 body.dashOpen #dgFollow{display:flex}
@@ -2599,7 +2662,7 @@ body.dashOpen #dgFollow{display:flex}
   <div class="dTitle"><div class="bk"><span>⚡ DG317 DASHBOARD ⚡</span></div></div>
   <div class="fuel" id="dFuel"></div>
   <div class="dscroll"><div class="grid">
-    <div class="dt t-mk"><div class="h"><b>📈 Markets</b><small id="dMkStat">TradingView</small></div><div class="tvq" id="dMk"></div></div>
+    <div class="dt t-mk"><div class="h"><b>📈 Markets</b><small id="dMkStat">TradingView</small></div><div class="mk2" id="dMk"><div class="tvq" id="dMkA"></div><div class="tvq" id="dMkB"></div></div></div>
     <div class="dt t-wx" style="animation-delay:.06s">
       <div class="h"><b>🌦 Weather</b><small id="dWxSrc">NWS radar · live loop</small></div>
       <div class="radar"><img id="dRadar" alt="Weather radar loop" loading="lazy"><span id="dRadarLbl">U.S. radar</span></div>
@@ -2607,7 +2670,7 @@ body.dashOpen #dgFollow{display:flex}
       <div class="fc" id="dFc"></div><div class="tipline" id="dWxTip"></div>
     </div>
     <div class="dt t-race" style="animation-delay:.12s"><div class="h"><b>🏁 Next Race</b><small>countdown</small></div><div id="dRace"></div><div id="dRaceLive"></div><button class="go" onclick="dashGo('racingModal')">▶ Watch in the Race Center</button></div>
-    <div class="dt t-top" style="animation-delay:.18s"><div class="h"><b>📰 Top 5</b><button class="go" style="font-size:11px" onclick="dashGo('autoInfoModal')">All news in CarStuff →</button></div><div id="dTop" style="display:flex;flex-direction:column;gap:3px"></div></div>
+    <div class="dt t-top" style="animation-delay:.18s"><div class="h"><b>📰 Our Top 5 Stories</b><button class="go" style="font-size:11px" onclick="dashGo('autoInfoModal')" title="All news in CarStuff">All news →</button></div><div id="dTop" style="display:flex;flex-direction:column;gap:3px"></div></div>
     <div class="dt t-mm" style="animation-delay:.24s">
       <div class="h"><b>📧 Market Mechanics</b><small id="dMmWhen">this week</small></div>
       <a id="dMmLink" href="https://themarketmechanics.beehiiv.com/" target="_blank" rel="noopener" style="flex:1;min-height:0;display:flex"><img id="dMmImg" alt="This week's Market Mechanics cover"></a>
@@ -2745,9 +2808,11 @@ function dashBuild(){
   const MK=[['FOREXCOM:SPXUSD','S&P 500'],['FOREXCOM:NSXUSD','Nasdaq 100'],['FOREXCOM:DJI','Dow 30'],['AMEX:IWM','Small caps (IWM)'],
     ['AMEX:VIXY','Volatility (VIXY)'],['AMEX:UUP','U.S. dollar (UUP)'],['TVC:USOIL','Crude oil'],['TVC:GOLD','Gold'],
     ['TVC:US10Y','10-yr Treasury'],['BITSTAMP:BTCUSD','Bitcoin']];
-  dgEmbed(document.getElementById('dMk'),'market-overview',{colorTheme:'dark',dateRange:'1D',showChart:false,locale:'en',
-    width:'100%',height:'100%',largeChartUrl:'',isTransparent:true,showSymbolLogo:false,showFloatingTooltip:false,
-    tabs:[{title:'Today',symbols:MK.map(([s,d])=>({s,d}))}]});
+  // computers: two side-by-side lists of 5 (all 10 show, no scrolling); phones: one list of all 10
+  const mkCfg=list=>({colorTheme:'dark',dateRange:'1D',showChart:false,locale:'en',width:'100%',height:'100%',largeChartUrl:'',isTransparent:true,showSymbolLogo:false,showFloatingTooltip:false,
+    tabs:[{title:'Today',symbols:list.map(([s,d])=>({s,d}))}]});
+  if(dMQ.matches){ document.getElementById('dMkB').style.display='none'; document.getElementById('dMk').style.gridTemplateColumns='1fr'; dgEmbed(document.getElementById('dMkA'),'market-overview',mkCfg(MK)); }
+  else { dgEmbed(document.getElementById('dMkA'),'market-overview',mkCfg(MK.slice(0,5))); dgEmbed(document.getElementById('dMkB'),'market-overview',mkCfg(MK.slice(5))); }
   // weather
   const zip=(()=>{ try{ return localStorage.getItem('dgZip')||''; }catch(e){ return ''; } })();
   document.getElementById('dRadar').src='https://radar.weather.gov/ridge/standard/CONUS_loop.gif';
@@ -2839,19 +2904,24 @@ function dRaceLive(){
 }
 /* ---- live now (video robot) ---- */
 function dLive(){
-  const A=window.DG_RACING_AUTO||{}; const seen={}; const L=(A.live||[]).concat(A.slots||[]).filter(v=>v&&v.trusted&&v.embed!==false&&(v.kind==='live'||v.kind==='loop')&&!seen[v.id]&&(seen[v.id]=1));
-  L.sort((a,b)=>(b.kind==='live')-(a.kind==='live')||(+b.viewers||0)-(+a.viewers||0));
-  const n=L.filter(v=>v.kind==='live').length;
+  const A=window.DG_RACING_AUTO||{}; const seen={};
+  let F=[]; try{ F=(typeof rcFeatured==='function'?rcFeatured().act:[]).map(v=>Object.assign({},v,{kind:'featured'})); }catch(e){}   // your GO LIVE / Feature-now pick shows first (Dec 16)
+  const L=F.filter(v=>v.id&&!seen[v.id]&&(seen[v.id]=1)).concat((A.live||[]).concat(A.slots||[]).filter(v=>v&&v.trusted&&v.embed!==false&&(v.kind==='live'||v.kind==='loop')&&!seen[v.id]&&(seen[v.id]=1))
+    .sort((a,b)=>(b.kind==='live')-(a.kind==='live')||(+b.viewers||0)-(+a.viewers||0)));
+  const n=L.filter(v=>v.kind==='live'||v.kind==='featured').length;
   document.getElementById('dLiveN').innerHTML=n?`<span class="badge">LIVE · ${n}</span>`:'<small style="font-size:10.5px;color:#aaa">streams</small>';
-  document.getElementById('dLive').innerHTML=L.length?L.slice(0,3).map(v=>`<div class="ln" onclick="dPlay('${dEsc(v.id)}')" title="${dEsc(v.title)}">${v.kind==='live'?'🔴':'📺'} <b>${dEsc(v.channel||'')}</b> · ${dEsc(v.title)}${v.viewers?` <span style="color:#aaa">· ${Number(v.viewers).toLocaleString()} watching</span>`:''}</div>`).join('')
+  document.getElementById('dLive').innerHTML=L.length?L.slice(0,3).map(v=>`<div class="ln" onclick="dPlay('${dEsc(v.id)}')" title="${dEsc(v.title)}">${v.kind==='featured'?'⭐':v.kind==='live'?'🔴':'📺'} <b>${dEsc(v.kind==='featured'?'DG317 pick':(v.channel||''))}</b> · ${dEsc(v.title)}${v.viewers?` <span style="color:#aaa">· ${Number(v.viewers).toLocaleString()} watching</span>`:''}</div>`).join('')
     :'<span class="ln" style="color:#aaa;white-space:normal">Nothing live right now - the best replays are rolling in the Race Center.</span>';
 }
 function dPlay(id){ openModal('racingModal'); setTimeout(()=>{ try{ const j=RC.list.findIndex(x=>x.id===id); if(j>=0) rcSwap(j); }catch(e){} },350); }
 /* ---- top 5 ---- */
-function dTop(){ const it=((window.DG_NEWS||{}).items||[]).slice(0,5);
+/* same story from several outlets: show it once here (the news robot also caps it at 2 site-wide) */
+function dOneEach(list,n){ const W=t=>new Set(String(t).toLowerCase().replace(/\d[\d,]*/g,m=>m.replace(/,/g,'').slice(0,2)).split(/[^a-z0-9]+/).filter(w=>w.length>2&&!/^(the|and|for|with|over|more|than|recall|recalls|vehicles|after|new)$/.test(w)));
+  const out=[]; for(const x of list){ const a=W(x.title); if(out.some(y=>{ const b=y._w; let c=0; a.forEach(w=>{ if(b.has(w)) c++; }); return c/Math.max(1,Math.min(a.size,b.size))>=0.5; })) continue; x._w=a; out.push(x); if(out.length>=n) break; } return out; }
+function dTop(){ const it=dOneEach((window.DG_NEWS||{}).items||[],5);
   document.getElementById('dTop').innerHTML=it.length?it.map(x=>`<a class="ln" href="${dEsc(x.url)}" target="_blank" rel="noopener" title="${dEsc(x.title)}">${dEsc(x.title)}</a>`).join(''):'<span class="ln" style="color:#aaa">Headlines loading…</span>'; }
 /* ---- recalls (news robot "recalls" bubble) ---- */
-function dRecalls(){ const it=((((window.DG_NEWS||{}).bubbles||{}).recalls||{}).items||[]).slice(0,3);
+function dRecalls(){ const it=dOneEach(((((window.DG_NEWS||{}).bubbles||{}).recalls||{}).items||[]),3);
   document.getElementById('dRc').innerHTML=it.length?it.map(x=>`<a class="ln" href="${dEsc(x.url)}" target="_blank" rel="noopener" title="${dEsc(x.title)}">${dEsc(x.title)} <span style="color:#888;font-size:10.5px">${dEsc(x.source||'')}</span></a>`).join('')
     :'<a class="ln" href="https://www.nhtsa.gov/recalls" target="_blank" rel="noopener">See the latest on NHTSA.gov</a>'; }
 /* ---- today in car history ---- */
@@ -2928,9 +2998,9 @@ addEventListener('keydown',e=>{ if(e.key==='Escape'){ if(document.getElementById
 </script>
 
 <!-- Racing HQ: grouped series, CHAMPION / races-to-go labels, scroll arrows on chip rows (Dec 7) -->
-<script src="racing-hq.js"></script>
+<script src="racing-hq.js?v=20261216"></script>
 <!-- DG317 app mode (tab bar, side menus, heatmap, pop out to a new tab) - keep this LAST -->
 <link rel="stylesheet" href="app-mode.css">
-<script src="app-mode.js"></script>
+<script src="app-mode.js?v=20261216"></script>
 </body>
 </html>

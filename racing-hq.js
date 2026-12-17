@@ -3,6 +3,8 @@
      "🏆 CHAMPION" next to the leader once a season's last race is done, "🏁 N to go" when 10 or fewer races are left.
    - Every sideways chip row (.dgChipsLite) gets ‹ › arrow buttons + a fade so people know there's more to the right,
      plus a little nudge the first time it shows. Mouse wheel scrolls the row sideways on computers.
+   Dec 16: CHAMPION also shows when the season's Wikipedia page names the champion in its info box (the
+   standings robot reads it) + "Season finished" + the next race. window.hqSeasonInfo(id) feeds the Race Center.
    Facts only: CHAMPION shows only when the schedule robot says that season's last race is over AND the standings
    were refreshed after it. If we can't tell, it shows nothing extra (never guesses).
    Loaded from index.html right before app-mode.js. Overrides hqGlance / hqGlanceLine / hqCard from index.html. */
@@ -61,10 +63,32 @@ function leader(s){
   return w;
 }
 
-/* where the season stands: {kind:'final'|'finale'|'running'|'none', left, season} */
+/* the champion's name/points: Wikipedia's info box names the champion once the title is decided (Dec 16 upgrade) */
+function nm(x){ return String(x||'').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[^a-z ]/g,'').trim(); }
+function champPts(L, ld, champ){
+  if(!champ) return ld&&ld.pts;
+  var c=nm(champ), last=c.split(' ').pop();
+  if(ld && nm(ld.name)===c) return ld.pts;
+  var r=(L.top||[]).find(function(x){ var n=nm(x[1]); return n===c || n.indexOf(c)>=0 || c.indexOf(n)>=0 || (last.length>3 && n.split(' ').pop()===last); });
+  return r ? r[2] : '';
+}
+/* next race on the calendar for this series (next season's opener once this one is done) */
+function nextRace(id){
+  var D=window.DG_SCHEDULE||{}, t=todayMT();
+  return (D.all||D.rows||[]).filter(function(r){ return r.sid===id && r.end>=t; })
+    .sort(function(a,b){ return (a.start<b.start?-1:a.start>b.start?1:0) || String(a.race_utc||'').localeCompare(String(b.race_utc||'')); })[0] || null;
+}
+function nextTxt(r){
+  if(!r) return '';
+  var d=new Date(r.start+'T12:00:00');
+  return d.toLocaleDateString('en-US',{weekday:'short',month:'short',day:'numeric'})+' · '+String(r.event||'').split(' · ')[0];
+}
+/* where the season stands: {kind:'final'|'finale'|'running'|'none', left, season, champ} */
 function seasonState(s, ld){
   if(!ld||!ld.season) return {kind:'none'};
+  var L0=(typeof hqLive==='function')?hqLive(s.id):{};
   if(s.final && String(s.final)===ld.season) return {kind:'final', season:ld.season};   // hand override in series.js: final:"2026"
+  if(L0.champ && seasonOfTitle(L0.title)===ld.season) return {kind:'final', season:ld.season, champ:L0.champ};   // Wikipedia names the champion
   var D=window.DG_SCHEDULE||{}, info=((D.seasons||{})[s.id]||{})[ld.season];
   if(!info) return {kind:'none'};
   var t=todayMT(), left=(D.all||[]).filter(function(r){ return r.sid===s.id && seasonOfRow(r)===ld.season && r.end>=t; }).length;
@@ -80,11 +104,20 @@ function toGo(s,st){
 }
 function pts(p){ return p ? ' · '+e(p)+(/^\d[\d,.]*$/.test(p)?' pts':'') : ''; }
 
+/* one place for everything about a series' season - Racing HQ and the Race Center standings screen both use it */
+window.hqSeasonInfo = function(id){
+  var s=(((window.DG_SERIES||{}).series)||[]).find(function(x){ return x.id===id; }) || {id:id};
+  var L=(typeof hqLive==='function')?hqLive(id):{}, ld=leader(s); if(!ld) return null;
+  var st=seasonState(s,ld), champ=st.kind==='final'?(st.champ||ld.name):'';
+  return {kind:st.kind, season:st.season||ld.season, left:st.left||0, champ:champ, pts:champ?champPts(L,ld,champ):ld.pts,
+          leader:ld.name, next:nextRace(id), nextTxt:nextTxt(nextRace(id)), rounds:!!ROUNDS[id]};
+};
+function nextBit(id){ var n=nextRace(id); return n ? ' <span style="color:#aaa;font-size:12px">· next: '+e(nextTxt(n))+'</span>' : ''; }
 window.hqGlanceLine = function(s){
   var L=(typeof hqLive==='function')?hqLive(s.id):{}, ld=leader(s);
   if(ld){
     var st=seasonState(s,ld);
-    if(st.kind==='final') return '🏆 <b>'+e(ld.name)+'</b> <span class="hqChamp">'+e(st.season)+' CHAMPION</span>'+pts(ld.pts);
+    if(st.kind==='final'){ var cn=st.champ||ld.name; return '🏆 <b>'+e(cn)+'</b> <span class="hqChamp">'+e(st.season)+' CHAMPION</span>'+pts(champPts(L,ld,cn))+' <span class="hqGo">✅ Season finished</span>'+nextBit(s.id); }
     if(st.kind==='finale') return '🥇 '+e(ld.name)+pts(ld.pts)+' <span class="hqGo">🏁 Season finale done · final standings updating</span>';
     var extra = ld.src==='f1' && ld.round ? ' · after rd '+ld.round : '';
     return '🥇 '+e(ld.name)+' leads'+pts(ld.pts)+extra+toGo(s,st)+' <span style="color:#888">· '+ago(ld.at)+'</span>';
@@ -117,7 +150,8 @@ if(typeof baseCard==='function'){
   window.hqCard = function(s){
     var h=baseCard(s); if(!s) return h;
     var ld=leader(s), st=ld?seasonState(s,ld):{kind:'none'}, b='';
-    if(st.kind==='final') b='<div class="hqBanner">🏆 <b>'+e(st.season)+' Champion: '+e(ld.name)+'</b>'+pts(ld.pts)+'</div>';
+    if(st.kind==='final'){ var cn=st.champ||ld.name, L1=(typeof hqLive==='function')?hqLive(s.id):{}, nx=nextRace(s.id);
+      b='<div class="hqBanner">🏆 <b>'+e(st.season)+' Champion: '+e(cn)+'</b>'+pts(champPts(L1,ld,cn))+' · ✅ Season finished'+(nx?'<br><span style="color:#ffcc80">📅 Next race: '+e(nextTxt(nx))+'</span>':'')+'</div>'; }
     else if(st.kind==='finale') b='<div class="hqBanner">🏁 Season finale done - final standings are updating. '+e(ld.name)+' was on top going in.</div>';
     else if(st.kind==='running'&&st.left<=10) b='<div class="hqBanner">🥇 '+e(ld.name)+' leads'+pts(ld.pts)+' ·'+toGo(s,st)+'</div>';
     var at=h.indexOf('<div class="btnrow">');
