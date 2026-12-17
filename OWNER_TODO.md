@@ -8,9 +8,9 @@ The Sunday **Garage Report** (emailed to you) always shows the next unchecked it
 ---
 
 ## 🆕 DEC 12 - Jr Mechanics coloring pages (about 5 min)
-- [ ] Unzip **DG317-dec12-coloring.zip** → repo page → **Add file → Upload files** → drag in `index.html`, `sitemap.xml`, `OWNER_TODO.md` and the `coloring` folder (all together) → **Commit changes**.
-- [ ] Delete the old stencil (uploads can't delete): repo → `guides` folder → `DG317-Kids-Coloring-Race-Car.pdf` → **•••** (top right) → **Delete file** → **Commit changes**.
-- [ ] Hard-refresh the site → **Jr Mechanics** → scroll to **🖍️ Coloring pages**: 8 pictures, each opens a letter-size page ready to print, plus **📚 the whole book** (all 8). The free guides list now shows "Kids Coloring Book - 8 pages" instead of the old race car page.
+- [x] Unzip **DG317-dec12-coloring.zip** → repo page → **Add file → Upload files** → drag in `index.html`, `sitemap.xml`, `OWNER_TODO.md` and the `coloring` folder (all together) → **Commit changes**.
+- [x] Delete the old stencil (uploads can't delete): repo → `guides` folder → `DG317-Kids-Coloring-Race-Car.pdf` → **•••** (top right) → **Delete file** → **Commit changes**.
+- [x] Hard-refresh the site → **Jr Mechanics** → scroll to **🖍️ Coloring pages**: 8 pictures, each opens a letter-size page ready to print, plus **📚 the whole book** (all 8). The free guides list now shows "Kids Coloring Book - 8 pages" instead of the old race car page.
 - New pages later: send Claude the pictures (black-and-white line art, your own or AI-made - no cartoon characters, brands or team logos) and they get added the same way.
 
 ---
@@ -19,7 +19,7 @@ The Sunday **Garage Report** (emailed to you) always shows the next unchecked it
 - [x] Unzip **DG317-dec7-racing-hq.zip** → repo page → **Add file → Upload files** → drag in `index.html`, `racing-hq.js`, `OWNER_TODO.md`, the 6 icon files (`favicon.ico`, `favicon-32.png`, `favicon-192.png`, `favicon-512.png`, `apple-touch-icon.png`, `site.webmanifest`), the `data` folder and the `scripts` folder → **Commit changes**. (No `.github` files this time - nothing to make by hand.)
 - [x] **Actions → update-series → Run workflow** → green ✅. This teaches the schedule robot how many races each season has, which turns on the 🏆 CHAMPION and 🏁 "to go" labels.
 - [x] **Actions → update-feeds → Run workflow** → green ✅. If the F1 line in its log says `skip F1 (Jolpica ...)`, the free F1 data service is still down - nothing to fix on our end, Racing HQ uses Wikipedia's F1 table until it's back.
-- [ ] Hard-refresh detailguy317.com (Ctrl+Shift+R / pull down on phone) → **Racing HQ** and check:
+- [x] Hard-refresh detailguy317.com (Ctrl+Shift+R / pull down on phone) → **Racing HQ** and check:
   - The series row has an orange **›** arrow on the right (+ "more ›"). Tap it → slides over, a **‹** shows up on the left. Mouse wheel over the row slides it too.
   - The series buttons and the **All series** table are in the same family order. Table: no "Since" column. Series are grouped - 🏁 NASCAR (Cup → O'Reilly → Trucks → ARCA → Mexico → Canada → Euro), IndyCar, Formula, Sports cars, Touring cars, Drag, Dirt, Motorcycles, Rally, Drifting, Big rigs, Club & karting.
   - Finished seasons say **🏆 Kyle Larson `2026 CHAMPION` · 2501 pts**. Seasons with 10 or fewer races left say **🏁 4 races to go** (Supercars/BTCC/DTM/F2/MotoGP/WSBK say "rounds"). Right after a finale: "Season finale done · final standings updating" until the standings catch up.
@@ -30,7 +30,7 @@ The Sunday **Garage Report** (emailed to you) always shows the next unchecked it
   - ⚠️ *Market-cap ranks (2 days ago)* - false alarm. It's Friday's close; the market robot doesn't run weekends. Mondays before the market opens no longer count as stale.
   - *Series robot couldn't read ~13 series* - Wikipedia was telling the robot "slow down". It now waits and retries instead of skipping (those cards kept their last good info the whole time).
   - *47 dead links* - fixed Nitro Rally → **Nitrocross** (renamed), Dodge Direct Connection, Toyota GR, Nissan + Hyundai recall lookups, Pro Pulling source. The link checker now skips API addresses and half-built links (formspree `/f/`, zippopotam) and retries "no answer" sites before calling them dead - those go in a separate "🤷 didn't answer the robot" line (usually big sites that block robots but work fine in a browser). It also lists up to 40 dead links instead of 15. **Next Sunday's report = the real list → send it to Claude.**
-- [ ] **DG face bookmark/tab icon** (looking right, orange lenses) replaces the blank globe - on every page of the site, bookmarks bar, browser tabs, and phone home-screen shortcuts. Browsers remember the old blank icon for a while: after uploading, open detailguy317.com once, hard-refresh (Ctrl+Shift+R), then **delete the old bookmark and bookmark it again**. Still blank? Close and reopen the browser. Phones: remove the home-screen shortcut and add it again.
+- [x] **DG face bookmark/tab icon** (looking right, orange lenses) replaces the blank globe - on every page of the site, bookmarks bar, browser tabs, and phone home-screen shortcuts. Browsers remember the old blank icon for a while: after uploading, open detailguy317.com once, hard-refresh (Ctrl+Shift+R), then **delete the old bookmark and bookmark it again**. Still blank? Close and reopen the browser. Phones: remove the home-screen shortcut and add it again.
 - [ ] Optional: tap **Nitrocross** in Racing → make sure nitrocross.com opens (the robot couldn't double-check it).
 
 ---
@@ -56,9 +56,9 @@ The Sunday **Garage Report** (emailed to you) always shows the next unchecked it
 ### Nov 29 (afternoon) - race buttons, dashboard title, video robot alarm clock (about 15 min)
 - [x] Unzip **DG317-nov29-race-alarm.zip** → upload `index.html`, `scripts/update_feeds.py`, `worker/go-live-worker.js` → **Commit**.
 - [x] **update-videos.yml** (by hand - uploader skips `.github`): repo → `.github/workflows/update-videos.yml` → pencil ✏️ → select all → paste the `update-videos.yml` from the zip → **Commit**. (Gives the video robot its own line so other robots can't bump it.)
-- [ ] **(Probably done? tick if so)** **GitHub token** (the GO LIVE one): github.com → Settings → Developer settings → Fine-grained tokens → click it → **Edit** → Permissions → **Actions: Read and write** (keep Contents: Read and write) → **Update**.
-- [ ] **Cloudflare** → Workers → **dg317-golive** → Edit code → select all → paste ALL of `worker/go-live-worker.js` → **Deploy**. Then Settings → **Triggers / Trigger Events** → Add → **Cron Triggers** → `0,30 * * * *` → Add.
-- [ ] Check in an hour: Actions → **update-videos** should show runs every ~30 min ("workflow_dispatch").
+- [x] **(Probably done? tick if so)** **GitHub token** (the GO LIVE one): github.com → Settings → Developer settings → Fine-grained tokens → click it → **Edit** → Permissions → **Actions: Read and write** (keep Contents: Read and write) → **Update**.
+- [x] **Cloudflare** → Workers → **dg317-golive** → Edit code → select all → paste ALL of `worker/go-live-worker.js` → **Deploy**. Then Settings → **Triggers / Trigger Events** → Add → **Cron Triggers** → `0,30 * * * *` → Add.
+- [x] Check in an hour: Actions → **update-videos** should show runs every ~30 min ("workflow_dispatch").
 - What changed: race buttons show the winner after a race (F1 now; others say FINISHED · RESULTS), live timing only while a race is actually on, the 3rd button says what's next. Dashboard title has no dark box. Markets box uses ETFs for the rows TradingView left blank. Fuel strip shows last week's prices.
 
 ### 🔑 Keys that expire (renew a week early)
@@ -116,9 +116,9 @@ Do STEP 1 below first and make sure the site looks right. Then:
 
 ### S. Little extras (optional, any time)
 - [x] **Follow DG317 buttons:** in index.html find `socials:` and paste your YouTube and X links (DG317 accounts only). Blank ones show as grey "soon".
-- [ ] **Sharper gas/diesel numbers:** free key at eia.gov/opendata/register.php → GitHub **Settings → Secrets and variables → Actions → New repository secret** → name `EIA_API_KEY`, paste the key. (Without it the robot reads EIA's public feed, which can run a week or more behind - the Dashboard shows "week of" so you can tell.)
-- [ ] **EV charger finder:** works now on the shared DEMO_KEY. If it gets busy, get a free key at developer.nrel.gov/signup and paste it into `nrelKey:` in index.html.
-- [ ] **Quarterly:** after automakers report (early Jan/Apr/Jul/Oct), update the units in `data/sales.js` → `share:` (the pie works out the %). **When new dates come out:** add them in `data/events.js` (old ones drop off by themselves).
+- [x] **Sharper gas/diesel numbers:** free key at eia.gov/opendata/register.php → GitHub **Settings → Secrets and variables → Actions → New repository secret** → name `EIA_API_KEY`, paste the key. (Without it the robot reads EIA's public feed, which can run a week or more behind - the Dashboard shows "week of" so you can tell.)
+- [x] **EV charger finder:** works now on the shared DEMO_KEY. If it gets busy, get a free key at developer.nrel.gov/signup and paste it into `nrelKey:` in index.html.
+- [x] **Quarterly:** after automakers report (early Jan/Apr/Jul/Oct), update the units in `data/sales.js` → `share:` (the pie works out the %). **When new dates come out:** add them in `data/events.js` (old ones drop off by themselves).
 
 ---
 
@@ -181,7 +181,7 @@ Do STEP 1 below first and make sure the site looks right. Then:
 - [x] Visitors, top pages, countries and phone vs computer show up in Cloudflare within a few minutes. No cookie banner needed.
 
 ### D. Get the Garage Report email (5 min)
-- [ ] Repo page → **Watch → All Activity**.
+- [x] Repo page → **Watch → All Activity**.
 - [x] GitHub → Settings → Notifications → default email = your DG317 (Proton) email. (Done - custom routing not needed.)
 - [x] After garage-report runs: **Issues** tab → open "📌 DG317 Garage Report" → right side **Pin issue**. Bookmark it on your phone.
 
@@ -199,30 +199,30 @@ Do STEP 1 below first and make sure the site looks right. Then:
   - Add bank (LLC business account if you have one) → Review and submit
   - If ID check fails because of the recent move: upload a driver's license photo / recent bill
   - Back in Ko-fi → Settings → Payment → Stripe should say **Connected**
-- [ ] Ko-fi Settings → Payment: confirm location (US) · tip mode Coffee ($3) or Simple (min $2) · wording **Tip** · thank-you message
-- [ ] ko-fi.com → sign up with the DG317 email → page name **DG317 Garage** → connect **Stripe** and/or **PayPal** (Settings → Payments). Payment apps need your real name for taxes, which is normal and private. Set every PUBLIC name to "DG317 Garage".
+- [x] Ko-fi Settings → Payment: confirm location (US) · tip mode Coffee ($3) or Simple (min $2) · wording **Tip** · thank-you message
+- [x] ko-fi.com → sign up with the DG317 email → page name **DG317 Garage** → connect **Stripe** and/or **PayPal** (Settings → Payments). Payment apps need your real name for taxes, which is normal and private. Set every PUBLIC name to "DG317 Garage".
 - [x] **PICK UP HERE (Nov 22):** Shop setup page is filled out. Finish adding the 4 products - each needs: name, description, **price** (watch it - it defaults to $0), Pay what you want ON, the PDF, the **cover image** (Claude made 4: DG317-cover-*.png - download to your computer first, then click the Preview images box and pick the file), the rights checkbox → Save and publish. Descriptions are in the chat (matched to what's in each PDF).
-- [ ] Members get guides free: Shop → **Discounts** → make a **100% off** code for all 4 products → put the code in the Garage Member **welcome message** (Memberships → Edit tier).
+- [x] Members get guides free: Shop → **Discounts** → make a **100% off** code for all 4 products → put the code in the Garage Member **welcome message** (Memberships → Edit tier).
 - [x] **Shop → Add product** (Digital) for each paid guide. The PDFs are in your separate `premium` folder, NOT the website:
   - Voice Start Guide - **$1.99** minimum, turn ON **Pay what you want**
   - DIY Diagnostics Toolkit - **$1.99**, Pay what you want
   - AGM Battery & Sensor Guide - **$1.99**, Pay what you want
   - Bundle (all 3 in one zip) - **$2.99**, Pay what you want
 - [x] **Memberships → Garage Member, $4.20/month.** Benefit: ALL guides included - post the 3 guides as members-only posts, and add each new guide there too. (Single guides stay $1.99 each in the Shop.)
-- [ ] Later: edit the Garage Member **benefits** from the generic labels to custom text (remove each with ×, then + Add benefit → type in the top box):
+- [x] Later: edit the Garage Member **benefits** from the generic labels to custom text (remove each with ×, then + Add benefit → type in the top box):
   - All DG317 guides included: Voice Start, DIY Diagnostics, AGM Battery & Sensor
   - Every new guide free for members as it's released
   - Members-only how-tos & Market Mechanics extras
-- [ ] Later (optional): add a 2:1 tier image / banner for Garage Member (ask Claude to make one).
+- [x] Later (optional): add a 2:1 tier image / banner for Garage Member (ask Claude to make one).
 - [x] Copy each Ko-fi link into index.html (DG_CONFIG): the guides' `link:""`, the Garage Member `link:""`, and your Ko-fi page URL in `support` (the ☕ button). Commit. The "Coming soon" buttons switch on by themselves.
-- [ ] **Special codes for people you like:** Ko-fi → Shop → ••• on a product → **Create a discount**. 100% off = a free download. You can make one per person.
+- [x] **Special codes for people you like:** Ko-fi → Shop → ••• on a product → **Create a discount**. 100% off = a free download. You can make one per person.
 - [ ] Optional: PayPal business account → ask PayPal for **micropayments pricing** (cheaper on $1-3 sales).
 
 ### F. YouTube key - turns on the live race-video robot (15 min)
 - [x] console.cloud.google.com (DG317 Google account) → New project "DG317" → APIs & Services → Library → **YouTube Data API v3** → Enable → Credentials → **Create API key** → Restrict key → YouTube Data API v3.
 - [x] GitHub repo → Settings → Secrets and variables → Actions → **New repository secret** → name `YOUTUBE_API_KEY` → paste.
 - [x] Actions → **update-videos** → Run workflow → green ✅ (the robot has been posting race videos since Nov 25). From now on it checks for live racing every 30 minutes.
-- [ ] Also paste the key once into yoursite/admin.html (it stays only in that browser) so you can hand-pick videos.
+- [x] Also paste the key once into yoursite/admin.html (it stays only in that browser) so you can hand-pick videos.
 
 ### G. ~~AI answers~~ → now part of **step T** (top of this list). Skip G - step T sets up the AI answers AND the question tracker in one go.
 
@@ -234,7 +234,7 @@ Do STEP 1 below first and make sure the site looks right. Then:
 - [x] **Bing Webmaster Tools** → "Import from Google Search Console".
 - [ ] Claim **DG317 / DetailGuy317** everywhere, even if you don't post yet: YouTube, TikTok, Instagram, Facebook Page, X, Threads, Bluesky, Reddit, Pinterest, Rumble, Twitch. Paste each link into `socials` in index.html - blank ones stay hidden.
 - [ ] Put the site link in the bio of every one of those, plus your beehiiv newsletter footer.
-- [ ] Before posting any photo: no plates, shop signs, uniforms or street signs; phone camera location OFF.
+- [x] Before posting any photo: no plates, shop signs, uniforms or street signs; phone camera location OFF.
 
 ---
 
@@ -250,10 +250,10 @@ NHTSA updates its recall file every day. Keeping copies builds the data for the 
 ### N. Race videos - the robot does it, you can take over any time
 - The **Race Center** picks the big player by itself: your Feature This pick > real live races > races starting soon > 24/7 channels > newest. When nothing is live it flips to **🎬 REPLAY THEATER** (the most-watched replays + your favorites, playing one after another), and it flips back by itself when a race goes live.
 - [x] **Feature a race:** see "How to feature a video" above (admin.html → Feature This → GO LIVE).
-- [ ] **A channel you always want covered:** admin.html → "Channels the robot watches" → add its @handle → GO LIVE / Copy. The robot checks it every 30 minutes.
+- [x] **A channel you always want covered:** admin.html → "Channels the robot watches" → add its @handle → GO LIVE / Copy. The robot checks it every 30 minutes.
 - Heads-up: a video only plays on the site if its channel allows sharing (F1's doesn't - those show as "Watch on YouTube" cards). Only use official/licensed channels - no "free stream" sites (copyright takedowns, malware ads, and affiliates/Ko-fi ban them).
 - **This Weekend & Coming Up list + race buttons fill themselves.** The schedule robot (runs with update-series every few hours) pulls F1 and NASCAR with exact times, plus IndyCar, IMSA, WEC, MotoGP, WSBK, WRC, Formula E, NHRA, Supercross, Pro Motocross, Supercars, BTCC, DTM, Super GT, F2, Indy NXT, GT World Challenge America and Dakar dates from their Wikipedia calendars (this year + next year, so the off-season shows next season's openers). Past races drop off by themselves. Leave the buttons and weekend list in admin.html blank. Only add a row for a race the robot misses (put the date in the Day box, like `Sat 11/28`, so it hides itself after).
-- [ ] After the upload: Actions → **update-series** → Run workflow → open the log. `ok supercars: N dates` = working. `miss ...` = that series' Wikipedia page had no calendar table yet (normal for some), so it's skipped.
+- [x] After the upload: Actions → **update-series** → Run workflow → open the log. `ok supercars: N dates` = working. `miss ...` = that series' Wikipedia page had no calendar table yet (normal for some), so it's skipped.
 - Standings panel: shows the latest standings for the series in the big player (refreshed every few hours by the series robot) plus official timing/standings links. True lap-by-lap timing inside the page isn't available free from F1/NASCAR/IMSA/WEC.
 
 ---
