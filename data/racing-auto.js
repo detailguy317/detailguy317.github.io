@@ -1,6 +1,6 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-18T23:00+00:00",
+ "updated": "2026-12-18T23:30+00:00",
  "slots": [
   {
    "type": "video",
@@ -33,7 +33,7 @@ window.DG_RACING_AUTO = {
    "channel": "NTT INDYCAR SERIES",
    "kind": "loop",
    "date": "2026-12-17T20:00:19Z",
-   "viewers": "235",
+   "viewers": "209",
    "thumb": "https://i.ytimg.com/vi/QyYAco9ZOlM/mqdefault.jpg?v=6b240fee",
    "trusted": true,
    "embed": true
@@ -121,7 +121,7 @@ window.DG_RACING_AUTO = {
    "channel": "NTT INDYCAR SERIES",
    "kind": "loop",
    "date": "2026-12-17T20:00:19Z",
-   "viewers": "235",
+   "viewers": "209",
    "thumb": "https://i.ytimg.com/vi/QyYAco9ZOlM/mqdefault.jpg?v=6b240fee",
    "trusted": true,
    "embed": true
@@ -133,8 +133,20 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "74",
+   "viewers": "67",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "H9fOe4jmhxk",
+   "title": "🏁 Tanner Holmes says the future is bright with #HighLimitRacing and he’s glad to be apart of it. 👍",
+   "channel": "FloRacing",
+   "kind": "recent",
+   "date": "2026-12-18T23:15:25Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/H9fOe4jmhxk/mqdefault.jpg",
    "trusted": true,
    "embed": true
   },
@@ -533,18 +545,6 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/R4rFolPz_sc/mqdefault.jpg",
    "trusted": true,
    "embed": false
-  },
-  {
-   "type": "video",
-   "id": "0I8BEs616dc",
-   "title": "🚜 The dirt has entered the building. 😎  Soon it will be #TulsaShootout and #ChiliBowl time. 🏁",
-   "channel": "FloRacing",
-   "kind": "recent",
-   "date": "2026-12-15T01:00:47Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/0I8BEs616dc/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
   }
  ],
  "reel": [
