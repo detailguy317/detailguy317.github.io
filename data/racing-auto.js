@@ -1,6 +1,6 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-18T04:00+00:00",
+ "updated": "2026-12-18T04:30+00:00",
  "slots": [
   {
    "type": "video",
@@ -9,8 +9,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "13",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=196d",
+   "viewers": "9",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=1973",
    "trusted": true,
    "embed": true
   },
@@ -33,7 +33,7 @@ window.DG_RACING_AUTO = {
    "channel": "NTT INDYCAR SERIES",
    "kind": "loop",
    "date": "2026-12-17T20:00:19Z",
-   "viewers": "270",
+   "viewers": "241",
    "thumb": "https://i.ytimg.com/vi/QyYAco9ZOlM/mqdefault.jpg?v=6b240fee",
    "trusted": true,
    "embed": true
@@ -47,8 +47,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "13",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=196d",
+   "viewers": "9",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=1973",
    "trusted": true,
    "embed": true
   },
@@ -59,7 +59,7 @@ window.DG_RACING_AUTO = {
    "channel": "MRP Lordco TV",
    "kind": "live",
    "date": "2026-12-17T00:59:08Z",
-   "viewers": "5",
+   "viewers": "3",
    "thumb": "https://i.ytimg.com/vi/W-USUz96rQ8/mqdefault.jpg?v=6b233773",
    "trusted": false,
    "embed": true
@@ -85,8 +85,8 @@ window.DG_RACING_AUTO = {
    "channel": "FIA World Rally Championship",
    "kind": "live",
    "date": "2026-11-25T15:56:55Z",
-   "viewers": "13",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=196d",
+   "viewers": "9",
+   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=1973",
    "trusted": true,
    "embed": true
   },
@@ -97,7 +97,7 @@ window.DG_RACING_AUTO = {
    "channel": "MRP Lordco TV",
    "kind": "live",
    "date": "2026-12-17T00:59:08Z",
-   "viewers": "5",
+   "viewers": "3",
    "thumb": "https://i.ytimg.com/vi/W-USUz96rQ8/mqdefault.jpg?v=6b233773",
    "trusted": false,
    "embed": true
@@ -133,7 +133,7 @@ window.DG_RACING_AUTO = {
    "channel": "NTT INDYCAR SERIES",
    "kind": "loop",
    "date": "2026-12-17T20:00:19Z",
-   "viewers": "270",
+   "viewers": "241",
    "thumb": "https://i.ytimg.com/vi/QyYAco9ZOlM/mqdefault.jpg?v=6b240fee",
    "trusted": true,
    "embed": true
@@ -145,7 +145,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "34",
+   "viewers": "31",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
@@ -571,7 +571,7 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/ys_o9q_swa8/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 2164485
+   "views": 2170688
   },
   {
    "type": "video",
@@ -584,7 +584,7 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/lgO-lYHe2Oc/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 1699200
+   "views": 1705168
   },
   {
    "type": "video",
@@ -597,7 +597,7 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/AKPTv_wZepY/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 839622
+   "views": 840460
   },
   {
    "type": "video",
@@ -610,7 +610,7 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/31e7EOvEBU4/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 706210
+   "views": 711002
   },
   {
    "type": "video",
@@ -623,7 +623,7 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/LjZesf_XlFg/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 554530
+   "views": 554601
   },
   {
    "type": "video",
@@ -636,7 +636,7 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/s3l5PoEnotA/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 552555
+   "views": 552908
   },
   {
    "type": "video",
@@ -649,7 +649,7 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/7UQZagV0TVk/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 536690
+   "views": 536830
   },
   {
    "type": "video",
@@ -662,7 +662,7 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/uo7kW6MY7IU/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 381810
+   "views": 381834
   },
   {
    "type": "video",
@@ -675,7 +675,7 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/nwKQc9eLdII/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 356039
+   "views": 356204
   },
   {
    "type": "video",
@@ -688,189 +688,7 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/8vuhYERNz6s/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 294251
-  },
-  {
-   "type": "video",
-   "id": "SrjHq0NwtPA",
-   "title": "NHRA Potomac Nationals presented by JEGS Full Broadcast",
-   "channel": "NHRA",
-   "kind": "reel",
-   "date": "2026-08-01T17:00:06Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/SrjHq0NwtPA/mqdefault.jpg",
-   "trusted": true,
-   "embed": true,
-   "views": 133389
-  },
-  {
-   "type": "video",
-   "id": "Kck98BkbNMo",
-   "title": "Race Highlights | 2026 TDK Tokyo E-Prix Round 15 Highlights | Formula E",
-   "channel": "Formula E",
-   "kind": "reel",
-   "date": "2026-07-26T14:09:15Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/Kck98BkbNMo/mqdefault.jpg",
-   "trusted": true,
-   "embed": true,
-   "views": 119535
-  },
-  {
-   "type": "video",
-   "id": "W7VE6CyayRc",
-   "title": "2026 BFGoodrich 59th SCORE Baja 1000 Presented by Sylvania Off Road — Finish Line Cam, Part 4",
-   "channel": "SCORE International Off-Road Racing",
-   "kind": "reel",
-   "date": "2026-11-14T14:29:29Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/W7VE6CyayRc/mqdefault.jpg",
-   "trusted": true,
-   "embed": true,
-   "views": 70815
-  },
-  {
-   "type": "video",
-   "id": "XQik0crDeSQ",
-   "title": "Highlights Rennen 2 DTM Nürburgring 2026 | DTM 2026",
-   "channel": "DTM",
-   "kind": "reel",
-   "date": "2026-08-16T14:25:02Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/XQik0crDeSQ/mqdefault.jpg",
-   "trusted": true,
-   "embed": true,
-   "views": 64928
-  },
-  {
-   "type": "video",
-   "id": "0LjMyEys340",
-   "title": "Silverstone Race 1 (Full Race) | BTCC 2026 | Round 25",
-   "channel": "BTCC",
-   "kind": "reel",
-   "date": "2026-10-05T16:15:11Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/0LjMyEys340/mqdefault.jpg",
-   "trusted": true,
-   "embed": true,
-   "views": 36209
-  },
-  {
-   "type": "video",
-   "id": "wxfBR3cesis",
-   "title": "MotoGP HIGHLIGHTS 🧊 2026 Dutch GP",
-   "channel": "MotoGP",
-   "kind": "reel",
-   "date": "2026-07-29T15:00:15Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/wxfBR3cesis/mqdefault.jpg",
-   "trusted": true,
-   "embed": true,
-   "views": 1500717
-  },
-  {
-   "type": "video",
-   "id": "c07cPE-xUxk",
-   "title": "NASCAR Cup Series Highlights | 2026 Kansas Speedway",
-   "channel": "NASCAR",
-   "kind": "reel",
-   "date": "2026-09-27T22:31:02Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/c07cPE-xUxk/mqdefault.jpg",
-   "trusted": true,
-   "embed": true,
-   "views": 803621
-  },
-  {
-   "type": "video",
-   "id": "9UCklJGdvxc",
-   "title": "Extended Highlights: Repco Bathurst 1000 | 2026 Repco Supercars Championship",
-   "channel": "Supercars",
-   "kind": "reel",
-   "date": "2026-10-11T09:22:19Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/9UCklJGdvxc/mqdefault.jpg",
-   "trusted": true,
-   "embed": true,
-   "views": 675162
-  },
-  {
-   "type": "video",
-   "id": "9Bw8W_LuGYc",
-   "title": "Final Day Highlights | WRC Rally Italia Sardegna 2026",
-   "channel": "FIA World Rally Championship",
-   "kind": "reel",
-   "date": "2026-10-04T19:58:32Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/9Bw8W_LuGYc/mqdefault.jpg",
-   "trusted": true,
-   "embed": true,
-   "views": 448713
-  },
-  {
-   "type": "video",
-   "id": "RZx0wH9tTRc",
-   "title": "【FULL RACE】2026 AUTOBACS SUPER GT Round6 SUGO GT 300km RACE",
-   "channel": "SUPER GT Official Channel",
-   "kind": "reel",
-   "date": "2026-09-25T09:00:00Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/RZx0wH9tTRc/mqdefault.jpg",
-   "trusted": true,
-   "embed": true,
-   "views": 516415
-  },
-  {
-   "type": "video",
-   "id": "NzwInFiJnM4",
-   "title": "Full Race | 6 Hours of COTA 2026 | FIA WEC",
-   "channel": "FIA World Endurance Championship",
-   "kind": "reel",
-   "date": "2026-10-04T16:00:09Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/NzwInFiJnM4/mqdefault.jpg",
-   "trusted": true,
-   "embed": true,
-   "views": 535954
-  },
-  {
-   "type": "video",
-   "id": "SgNlZa0mgX4",
-   "title": "Day 5 - HOT ROD Drag Week 2026 Livestream REPLAY",
-   "channel": "MotorTrend Channel",
-   "kind": "reel",
-   "date": "2026-09-18T13:57:06Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/SgNlZa0mgX4/mqdefault.jpg",
-   "trusted": true,
-   "embed": true,
-   "views": 227938
-  },
-  {
-   "type": "video",
-   "id": "BYbLlrHg0Fs",
-   "title": "$75,000-to-Win Late Model Finale | Eibach Gateway Dirt Nationals 12/5/26 | Highlights",
-   "channel": "FloRacing",
-   "kind": "reel",
-   "date": "2026-12-06T04:11:07Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/BYbLlrHg0Fs/mqdefault.jpg",
-   "trusted": true,
-   "embed": true,
-   "views": 176873
-  },
-  {
-   "type": "video",
-   "id": "eFf-MlHak6E",
-   "title": "Race Highlights | 2026 INDYCAR at Laguna Seca",
-   "channel": "NTT INDYCAR SERIES",
-   "kind": "reel",
-   "date": "2026-09-06T21:57:10Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/eFf-MlHak6E/mqdefault.jpg",
-   "trusted": true,
-   "embed": true,
-   "views": 267330
+   "views": 294341
   },
   {
    "type": "video",
@@ -883,7 +701,189 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/iSJu_6wSELU/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 133346
+   "views": 133548
+  },
+  {
+   "type": "video",
+   "id": "Kck98BkbNMo",
+   "title": "Race Highlights | 2026 TDK Tokyo E-Prix Round 15 Highlights | Formula E",
+   "channel": "Formula E",
+   "kind": "reel",
+   "date": "2026-07-26T14:09:15Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/Kck98BkbNMo/mqdefault.jpg",
+   "trusted": true,
+   "embed": true,
+   "views": 119677
+  },
+  {
+   "type": "video",
+   "id": "W7VE6CyayRc",
+   "title": "2026 BFGoodrich 59th SCORE Baja 1000 Presented by Sylvania Off Road — Finish Line Cam, Part 4",
+   "channel": "SCORE International Off-Road Racing",
+   "kind": "reel",
+   "date": "2026-11-14T14:29:29Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/W7VE6CyayRc/mqdefault.jpg",
+   "trusted": true,
+   "embed": true,
+   "views": 70817
+  },
+  {
+   "type": "video",
+   "id": "XQik0crDeSQ",
+   "title": "Highlights Rennen 2 DTM Nürburgring 2026 | DTM 2026",
+   "channel": "DTM",
+   "kind": "reel",
+   "date": "2026-08-16T14:25:02Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/XQik0crDeSQ/mqdefault.jpg",
+   "trusted": true,
+   "embed": true,
+   "views": 65006
+  },
+  {
+   "type": "video",
+   "id": "0LjMyEys340",
+   "title": "Silverstone Race 1 (Full Race) | BTCC 2026 | Round 25",
+   "channel": "BTCC",
+   "kind": "reel",
+   "date": "2026-10-05T16:15:11Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/0LjMyEys340/mqdefault.jpg",
+   "trusted": true,
+   "embed": true,
+   "views": 36306
+  },
+  {
+   "type": "video",
+   "id": "wxfBR3cesis",
+   "title": "MotoGP HIGHLIGHTS 🧊 2026 Dutch GP",
+   "channel": "MotoGP",
+   "kind": "reel",
+   "date": "2026-07-29T15:00:15Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/wxfBR3cesis/mqdefault.jpg",
+   "trusted": true,
+   "embed": true,
+   "views": 1503264
+  },
+  {
+   "type": "video",
+   "id": "c07cPE-xUxk",
+   "title": "NASCAR Cup Series Highlights | 2026 Kansas Speedway",
+   "channel": "NASCAR",
+   "kind": "reel",
+   "date": "2026-09-27T22:31:02Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/c07cPE-xUxk/mqdefault.jpg",
+   "trusted": true,
+   "embed": true,
+   "views": 803702
+  },
+  {
+   "type": "video",
+   "id": "9UCklJGdvxc",
+   "title": "Extended Highlights: Repco Bathurst 1000 | 2026 Repco Supercars Championship",
+   "channel": "Supercars",
+   "kind": "reel",
+   "date": "2026-10-11T09:22:19Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/9UCklJGdvxc/mqdefault.jpg",
+   "trusted": true,
+   "embed": true,
+   "views": 676127
+  },
+  {
+   "type": "video",
+   "id": "9Bw8W_LuGYc",
+   "title": "Final Day Highlights | WRC Rally Italia Sardegna 2026",
+   "channel": "FIA World Rally Championship",
+   "kind": "reel",
+   "date": "2026-10-04T19:58:32Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/9Bw8W_LuGYc/mqdefault.jpg",
+   "trusted": true,
+   "embed": true,
+   "views": 449001
+  },
+  {
+   "type": "video",
+   "id": "RZx0wH9tTRc",
+   "title": "【FULL RACE】2026 AUTOBACS SUPER GT Round6 SUGO GT 300km RACE",
+   "channel": "SUPER GT Official Channel",
+   "kind": "reel",
+   "date": "2026-09-25T09:00:00Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/RZx0wH9tTRc/mqdefault.jpg",
+   "trusted": true,
+   "embed": true,
+   "views": 516708
+  },
+  {
+   "type": "video",
+   "id": "NzwInFiJnM4",
+   "title": "Full Race | 6 Hours of COTA 2026 | FIA WEC",
+   "channel": "FIA World Endurance Championship",
+   "kind": "reel",
+   "date": "2026-10-04T16:00:09Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/NzwInFiJnM4/mqdefault.jpg",
+   "trusted": true,
+   "embed": true,
+   "views": 536407
+  },
+  {
+   "type": "video",
+   "id": "SgNlZa0mgX4",
+   "title": "Day 5 - HOT ROD Drag Week 2026 Livestream REPLAY",
+   "channel": "MotorTrend Channel",
+   "kind": "reel",
+   "date": "2026-09-18T13:57:06Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/SgNlZa0mgX4/mqdefault.jpg",
+   "trusted": true,
+   "embed": true,
+   "views": 227950
+  },
+  {
+   "type": "video",
+   "id": "BYbLlrHg0Fs",
+   "title": "$75,000-to-Win Late Model Finale | Eibach Gateway Dirt Nationals 12/5/26 | Highlights",
+   "channel": "FloRacing",
+   "kind": "reel",
+   "date": "2026-12-06T04:11:07Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/BYbLlrHg0Fs/mqdefault.jpg",
+   "trusted": true,
+   "embed": true,
+   "views": 177156
+  },
+  {
+   "type": "video",
+   "id": "eFf-MlHak6E",
+   "title": "Race Highlights | 2026 INDYCAR at Laguna Seca",
+   "channel": "NTT INDYCAR SERIES",
+   "kind": "reel",
+   "date": "2026-09-06T21:57:10Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/eFf-MlHak6E/mqdefault.jpg",
+   "trusted": true,
+   "embed": true,
+   "views": 267685
+  },
+  {
+   "type": "video",
+   "id": "SrjHq0NwtPA",
+   "title": "NHRA Potomac Nationals presented by JEGS Full Broadcast",
+   "channel": "NHRA",
+   "kind": "reel",
+   "date": "2026-08-01T17:00:06Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/SrjHq0NwtPA/mqdefault.jpg",
+   "trusted": true,
+   "embed": true,
+   "views": 133433
   },
   {
    "type": "video",
@@ -896,7 +896,7 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/b0hPiakCUHI/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 97723
+   "views": 97949
   },
   {
    "type": "video",
@@ -909,7 +909,7 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/uzA35UfOyxY/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 58352
+   "views": 58356
   },
   {
    "type": "video",
@@ -922,7 +922,7 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/pQUF9vbcZcQ/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 59083
+   "views": 59109
   },
   {
    "type": "video",
@@ -935,7 +935,7 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/-j6neuJiokg/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 34601
+   "views": 34609
   },
   {
    "type": "video",
@@ -948,8 +948,8 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/_LxhNkPpR8o/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 604660
+   "views": 606108
   }
  ],
- "reel_at": "2026-12-17T08:30+00:00"
+ "reel_at": "2026-12-18T04:30+00:00"
 };
