@@ -1,21 +1,9 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-18T05:31+00:00",
+ "updated": "2026-12-18T06:00+00:00",
  "slots": [
   {
    "type": "video",
-   "id": "1vaOnc8XbQU",
-   "title": "More Than Machine Seasons 1 and 2",
-   "channel": "FIA World Rally Championship",
-   "kind": "live",
-   "date": "2026-11-25T15:56:55Z",
-   "viewers": "7",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=197f",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
    "id": "rUWa9tjaS94",
    "title": "LIVE FULL SHOW: Snocross National at Mt. Zion - Friday",
    "channel": "FloRacing",
@@ -33,107 +21,7 @@ window.DG_RACING_AUTO = {
    "channel": "NTT INDYCAR SERIES",
    "kind": "loop",
    "date": "2026-12-17T20:00:19Z",
-   "viewers": "243",
-   "thumb": "https://i.ytimg.com/vi/QyYAco9ZOlM/mqdefault.jpg?v=6b240fee",
-   "trusted": true,
-   "embed": true
-  }
- ],
- "live": [
-  {
-   "type": "video",
-   "id": "1vaOnc8XbQU",
-   "title": "More Than Machine Seasons 1 and 2",
-   "channel": "FIA World Rally Championship",
-   "kind": "live",
-   "date": "2026-11-25T15:56:55Z",
-   "viewers": "7",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=197f",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "W-USUz96rQ8",
-   "title": "Mission Raceway Drag Racer Christmas \"Fireplace\" Channel",
-   "channel": "MRP Lordco TV",
-   "kind": "live",
-   "date": "2026-12-17T00:59:08Z",
-   "viewers": "6",
-   "thumb": "https://i.ytimg.com/vi/W-USUz96rQ8/mqdefault.jpg?v=6b233773",
-   "trusted": false,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "eesYd1DlpvE",
-   "title": "Drag Racing — Muscle Cars, Imports & Exotics | Drag Strips",
-   "channel": "Mopar Bro",
-   "kind": "live",
-   "date": "2026-11-15T23:36:50Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/eesYd1DlpvE/mqdefault.jpg?v=6afa41bc",
-   "trusted": false,
-   "embed": true
-  }
- ],
- "found": [
-  {
-   "type": "video",
-   "id": "1vaOnc8XbQU",
-   "title": "More Than Machine Seasons 1 and 2",
-   "channel": "FIA World Rally Championship",
-   "kind": "live",
-   "date": "2026-11-25T15:56:55Z",
-   "viewers": "7",
-   "thumb": "https://i.ytimg.com/vi/1vaOnc8XbQU/mqdefault.jpg?v=197f",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "W-USUz96rQ8",
-   "title": "Mission Raceway Drag Racer Christmas \"Fireplace\" Channel",
-   "channel": "MRP Lordco TV",
-   "kind": "live",
-   "date": "2026-12-17T00:59:08Z",
-   "viewers": "6",
-   "thumb": "https://i.ytimg.com/vi/W-USUz96rQ8/mqdefault.jpg?v=6b233773",
-   "trusted": false,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "eesYd1DlpvE",
-   "title": "Drag Racing — Muscle Cars, Imports & Exotics | Drag Strips",
-   "channel": "Mopar Bro",
-   "kind": "live",
-   "date": "2026-11-15T23:36:50Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/eesYd1DlpvE/mqdefault.jpg?v=6afa41bc",
-   "trusted": false,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "rUWa9tjaS94",
-   "title": "LIVE FULL SHOW: Snocross National at Mt. Zion - Friday",
-   "channel": "FloRacing",
-   "kind": "upcoming",
-   "date": "2026-12-18T23:00:00Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/rUWa9tjaS94/mqdefault.jpg?v=6b2190cb",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "QyYAco9ZOlM",
-   "title": "🔴 Watch Full INDYCAR Races Live | Classic Race Marathon",
-   "channel": "NTT INDYCAR SERIES",
-   "kind": "loop",
-   "date": "2026-12-17T20:00:19Z",
-   "viewers": "243",
+   "viewers": "225",
    "thumb": "https://i.ytimg.com/vi/QyYAco9ZOlM/mqdefault.jpg?v=6b240fee",
    "trusted": true,
    "embed": true
@@ -145,7 +33,95 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "31",
+   "viewers": "32",
+   "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
+   "trusted": true,
+   "embed": true
+  }
+ ],
+ "live": [
+  {
+   "type": "video",
+   "id": "W-USUz96rQ8",
+   "title": "Mission Raceway Drag Racer Christmas \"Fireplace\" Channel",
+   "channel": "MRP Lordco TV",
+   "kind": "live",
+   "date": "2026-12-17T00:59:08Z",
+   "viewers": "3",
+   "thumb": "https://i.ytimg.com/vi/W-USUz96rQ8/mqdefault.jpg?v=6b233773",
+   "trusted": false,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "eesYd1DlpvE",
+   "title": "Drag Racing — Muscle Cars, Imports & Exotics | Drag Strips",
+   "channel": "Mopar Bro",
+   "kind": "live",
+   "date": "2026-11-15T23:36:50Z",
+   "viewers": "1",
+   "thumb": "https://i.ytimg.com/vi/eesYd1DlpvE/mqdefault.jpg?v=6afa41bc",
+   "trusted": false,
+   "embed": true
+  }
+ ],
+ "found": [
+  {
+   "type": "video",
+   "id": "W-USUz96rQ8",
+   "title": "Mission Raceway Drag Racer Christmas \"Fireplace\" Channel",
+   "channel": "MRP Lordco TV",
+   "kind": "live",
+   "date": "2026-12-17T00:59:08Z",
+   "viewers": "3",
+   "thumb": "https://i.ytimg.com/vi/W-USUz96rQ8/mqdefault.jpg?v=6b233773",
+   "trusted": false,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "eesYd1DlpvE",
+   "title": "Drag Racing — Muscle Cars, Imports & Exotics | Drag Strips",
+   "channel": "Mopar Bro",
+   "kind": "live",
+   "date": "2026-11-15T23:36:50Z",
+   "viewers": "1",
+   "thumb": "https://i.ytimg.com/vi/eesYd1DlpvE/mqdefault.jpg?v=6afa41bc",
+   "trusted": false,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "rUWa9tjaS94",
+   "title": "LIVE FULL SHOW: Snocross National at Mt. Zion - Friday",
+   "channel": "FloRacing",
+   "kind": "upcoming",
+   "date": "2026-12-18T23:00:00Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/rUWa9tjaS94/mqdefault.jpg?v=6b2190cb",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "QyYAco9ZOlM",
+   "title": "🔴 Watch Full INDYCAR Races Live | Classic Race Marathon",
+   "channel": "NTT INDYCAR SERIES",
+   "kind": "loop",
+   "date": "2026-12-17T20:00:19Z",
+   "viewers": "225",
+   "thumb": "https://i.ytimg.com/vi/QyYAco9ZOlM/mqdefault.jpg?v=6b240fee",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "YA1ruaeoZZY",
+   "title": "LIVE NOW: FloRacing 24/7",
+   "channel": "FloRacing",
+   "kind": "loop",
+   "date": "2025-10-14T14:49:37Z",
+   "viewers": "32",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
@@ -188,18 +164,6 @@ window.DG_RACING_AUTO = {
   },
   {
    "type": "video",
-   "id": "KleNX8rybPY",
-   "title": "Tell us about the first NHRA event you ever attended! #FanPoll powered by @AMKUSRescueSystems",
-   "channel": "NHRA",
-   "kind": "recent",
-   "date": "2026-12-17T20:51:20Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/KleNX8rybPY/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
    "id": "PNGJGc1m1qc",
    "title": "Every Race Start of the Season Part 3 🔥",
    "channel": "FIA World Endurance Championship",
@@ -207,18 +171,6 @@ window.DG_RACING_AUTO = {
    "date": "2026-12-17T17:00:22Z",
    "viewers": null,
    "thumb": "https://i.ytimg.com/vi/PNGJGc1m1qc/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "YtvFvNZMj1I",
-   "title": "MotoGP HIGHLIGHTS ⚽ 2026 British GP",
-   "channel": "MotoGP",
-   "kind": "recent",
-   "date": "2026-12-17T16:30:04Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/YtvFvNZMj1I/mqdefault.jpg",
    "trusted": true,
    "embed": true
   },
@@ -284,18 +236,6 @@ window.DG_RACING_AUTO = {
   },
   {
    "type": "video",
-   "id": "lxp3-pcvzWU",
-   "title": "The Wildest NASCAR Crashes of 2026",
-   "channel": "NASCAR",
-   "kind": "recent",
-   "date": "2026-12-16T22:00:29Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/lxp3-pcvzWU/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
    "id": "qh_ThKx5EZE",
    "title": "Kimi Antonelli: ‘Winning Is The Best Feeling’ | F1 Beyond The Grid Podcast",
    "channel": "FORMULA 1",
@@ -315,18 +255,6 @@ window.DG_RACING_AUTO = {
    "date": "2026-12-16T17:00:14Z",
    "viewers": null,
    "thumb": "https://i.ytimg.com/vi/yWi7IEnk40o/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "MB6Eu5-taBI",
-   "title": "Right Trailers Outlaw Street to become official NHRA category in 2027",
-   "channel": "NHRA",
-   "kind": "recent",
-   "date": "2026-12-16T15:19:29Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/MB6Eu5-taBI/mqdefault.jpg",
    "trusted": true,
    "embed": true
   },
@@ -380,18 +308,6 @@ window.DG_RACING_AUTO = {
   },
   {
    "type": "video",
-   "id": "A0oTOj75QGo",
-   "title": "Beyond the Machine | A DESDER Motorsport Film - Indy 8 Hour",
-   "channel": "GTWorld",
-   "kind": "recent",
-   "date": "2026-12-15T20:53:18Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/A0oTOj75QGo/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
    "id": "OM3Wa3fgQ0Q",
    "title": "Every Winning Anthem Of The 2026 F1 Season! 🏆",
    "channel": "FORMULA 1",
@@ -435,18 +351,6 @@ window.DG_RACING_AUTO = {
    "date": "2026-12-15T17:00:24Z",
    "viewers": null,
    "thumb": "https://i.ytimg.com/vi/Xg6x-IL4Vh4/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "ISLZ9JHxJ_0",
-   "title": "2019 Thai GP | MotoGP™ Full Race",
-   "channel": "MotoGP",
-   "kind": "recent",
-   "date": "2026-12-15T16:00:12Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/ISLZ9JHxJ_0/mqdefault.jpg",
    "trusted": true,
    "embed": true
   },
@@ -557,6 +461,90 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/8O9FVa-OE-s/mqdefault.jpg",
    "trusted": true,
    "embed": false
+  },
+  {
+   "type": "video",
+   "id": "bVTmGuqWRmg",
+   "title": "CVSTOS SUPER GT 2026 GT500 CHAMPION WATCH",
+   "channel": "SUPER GT Official Channel",
+   "kind": "recent",
+   "date": "2026-12-14T09:00:36Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/bVTmGuqWRmg/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "qqsX6EWQ9Fw",
+   "title": "CVSTOS SUPER GT 2026 GT300 CHAMPION WATCH",
+   "channel": "SUPER GT Official Channel",
+   "kind": "recent",
+   "date": "2026-12-14T09:00:19Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/qqsX6EWQ9Fw/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "rQ2_Tk9_SDM",
+   "title": "🙌 Chase Briscoe is excited for sprint car racing to have Dale Earnhardt Jr involved #HighLimitRacing",
+   "channel": "FloRacing",
+   "kind": "recent",
+   "date": "2026-12-13T22:54:41Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/rQ2_Tk9_SDM/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "dsb1xjKMy48",
+   "title": "FUNNY MOMENTS from the 2026 Repco Supercars Championship",
+   "channel": "Supercars",
+   "kind": "recent",
+   "date": "2026-12-13T22:00:38Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/dsb1xjKMy48/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "-IQaTiYfF54",
+   "title": "F1 2026 Season Montage",
+   "channel": "FORMULA 1",
+   "kind": "recent",
+   "date": "2026-12-13T17:00:24Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/-IQaTiYfF54/mqdefault.jpg",
+   "trusted": true,
+   "embed": false
+  },
+  {
+   "type": "video",
+   "id": "vEg5tEG0kSw",
+   "title": "EVERY Grand Prix Highlight Of The 2026 F1 Season",
+   "channel": "FORMULA 1",
+   "kind": "recent",
+   "date": "2026-12-13T15:00:34Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/vEg5tEG0kSw/mqdefault.jpg",
+   "trusted": true,
+   "embed": false
+  },
+  {
+   "type": "video",
+   "id": "5d9Uz1goUkw",
+   "title": "Street fight at the Norisring! Auer vs. Preining 🧱🔥 #DTM #racing #shorts",
+   "channel": "DTM",
+   "kind": "recent",
+   "date": "2026-12-13T11:00:19Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/5d9Uz1goUkw/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
   }
  ],
  "reel": [
