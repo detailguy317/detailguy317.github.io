@@ -1,6 +1,6 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-18T14:30+00:00",
+ "updated": "2026-12-18T15:00+00:00",
  "slots": [
   {
    "type": "video",
@@ -33,7 +33,7 @@ window.DG_RACING_AUTO = {
    "channel": "NTT INDYCAR SERIES",
    "kind": "loop",
    "date": "2026-12-17T20:00:19Z",
-   "viewers": "121",
+   "viewers": "134",
    "thumb": "https://i.ytimg.com/vi/QyYAco9ZOlM/mqdefault.jpg?v=6b240fee",
    "trusted": true,
    "embed": true
@@ -121,7 +121,7 @@ window.DG_RACING_AUTO = {
    "channel": "NTT INDYCAR SERIES",
    "kind": "loop",
    "date": "2026-12-17T20:00:19Z",
-   "viewers": "121",
+   "viewers": "134",
    "thumb": "https://i.ytimg.com/vi/QyYAco9ZOlM/mqdefault.jpg?v=6b240fee",
    "trusted": true,
    "embed": true
@@ -133,8 +133,20 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "19",
+   "viewers": "22",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "rj95sti8uUU",
+   "title": "Every second of the weekend counts ⏰ #indycar #racing #leavingwork",
+   "channel": "NTT INDYCAR SERIES",
+   "kind": "recent",
+   "date": "2026-12-18T14:30:14Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/rj95sti8uUU/mqdefault.jpg",
    "trusted": true,
    "embed": true
   },
@@ -533,18 +545,6 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/bLcEcuxrwCE/mqdefault.jpg",
    "trusted": true,
    "embed": true
-  },
-  {
-   "type": "video",
-   "id": "1hAWuKaGkyI",
-   "title": "Fred Vasseur Resigns: What Next For Ferrari? | Official F1 Podcast",
-   "channel": "FORMULA 1",
-   "kind": "recent",
-   "date": "2026-12-14T14:15:35Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/1hAWuKaGkyI/mqdefault.jpg",
-   "trusted": true,
-   "embed": false
   }
  ],
  "reel": [
