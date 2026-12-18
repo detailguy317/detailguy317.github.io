@@ -1,6 +1,6 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-18T10:30+00:00",
+ "updated": "2026-12-18T11:00+00:00",
  "slots": [
   {
    "type": "video",
@@ -16,6 +16,18 @@ window.DG_RACING_AUTO = {
   },
   {
    "type": "video",
+   "id": "Z_Q_gL2jOtc",
+   "title": "LIVE PREVIEW: Snocross National at Mt. Zion - Saturday",
+   "channel": "FloRacing",
+   "kind": "upcoming",
+   "date": "2026-12-19T23:00:00Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/Z_Q_gL2jOtc/mqdefault.jpg?v=6b219124",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
    "id": "rUWa9tjaS94",
    "title": "LIVE FULL SHOW: Snocross National at Mt. Zion - Friday",
    "channel": "FloRacing",
@@ -23,18 +35,6 @@ window.DG_RACING_AUTO = {
    "date": "2026-12-18T23:00:00Z",
    "viewers": null,
    "thumb": "https://i.ytimg.com/vi/rUWa9tjaS94/mqdefault.jpg?v=6b2190cb",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "QyYAco9ZOlM",
-   "title": "🔴 Watch Full INDYCAR Races Live | Classic Race Marathon",
-   "channel": "NTT INDYCAR SERIES",
-   "kind": "loop",
-   "date": "2026-12-17T20:00:19Z",
-   "viewers": "109",
-   "thumb": "https://i.ytimg.com/vi/QyYAco9ZOlM/mqdefault.jpg?v=6b240fee",
    "trusted": true,
    "embed": true
   }
@@ -59,7 +59,7 @@ window.DG_RACING_AUTO = {
    "channel": "MRP Lordco TV",
    "kind": "live",
    "date": "2026-12-17T00:59:08Z",
-   "viewers": "1",
+   "viewers": "3",
    "thumb": "https://i.ytimg.com/vi/W-USUz96rQ8/mqdefault.jpg?v=6b233773",
    "trusted": false,
    "embed": true
@@ -97,7 +97,7 @@ window.DG_RACING_AUTO = {
    "channel": "MRP Lordco TV",
    "kind": "live",
    "date": "2026-12-17T00:59:08Z",
-   "viewers": "1",
+   "viewers": "3",
    "thumb": "https://i.ytimg.com/vi/W-USUz96rQ8/mqdefault.jpg?v=6b233773",
    "trusted": false,
    "embed": true
@@ -112,6 +112,18 @@ window.DG_RACING_AUTO = {
    "viewers": null,
    "thumb": "https://i.ytimg.com/vi/eesYd1DlpvE/mqdefault.jpg?v=6afa41bc",
    "trusted": false,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "Z_Q_gL2jOtc",
+   "title": "LIVE PREVIEW: Snocross National at Mt. Zion - Saturday",
+   "channel": "FloRacing",
+   "kind": "upcoming",
+   "date": "2026-12-19T23:00:00Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/Z_Q_gL2jOtc/mqdefault.jpg?v=6b219124",
+   "trusted": true,
    "embed": true
   },
   {
@@ -133,7 +145,7 @@ window.DG_RACING_AUTO = {
    "channel": "NTT INDYCAR SERIES",
    "kind": "loop",
    "date": "2026-12-17T20:00:19Z",
-   "viewers": "109",
+   "viewers": "115",
    "thumb": "https://i.ytimg.com/vi/QyYAco9ZOlM/mqdefault.jpg?v=6b240fee",
    "trusted": true,
    "embed": true
@@ -145,7 +157,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "27",
+   "viewers": "23",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
@@ -545,18 +557,6 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/bLcEcuxrwCE/mqdefault.jpg",
    "trusted": true,
    "embed": true
-  },
-  {
-   "type": "video",
-   "id": "1hAWuKaGkyI",
-   "title": "Fred Vasseur Resigns: What Next For Ferrari? | Official F1 Podcast",
-   "channel": "FORMULA 1",
-   "kind": "recent",
-   "date": "2026-12-14T14:15:35Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/1hAWuKaGkyI/mqdefault.jpg",
-   "trusted": true,
-   "embed": false
   }
  ],
  "reel": [
