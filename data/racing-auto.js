@@ -1,6 +1,6 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-18T15:04+00:00",
+ "updated": "2026-12-18T15:30+00:00",
  "slots": [
   {
    "type": "video",
@@ -33,7 +33,7 @@ window.DG_RACING_AUTO = {
    "channel": "NTT INDYCAR SERIES",
    "kind": "loop",
    "date": "2026-12-17T20:00:19Z",
-   "viewers": "161",
+   "viewers": "175",
    "thumb": "https://i.ytimg.com/vi/QyYAco9ZOlM/mqdefault.jpg?v=6b240fee",
    "trusted": true,
    "embed": true
@@ -121,7 +121,7 @@ window.DG_RACING_AUTO = {
    "channel": "NTT INDYCAR SERIES",
    "kind": "loop",
    "date": "2026-12-17T20:00:19Z",
-   "viewers": "161",
+   "viewers": "175",
    "thumb": "https://i.ytimg.com/vi/QyYAco9ZOlM/mqdefault.jpg?v=6b240fee",
    "trusted": true,
    "embed": true
@@ -133,8 +133,20 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "22",
+   "viewers": "21",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "dY0AE2wC1ss",
+   "title": "Ferrari vs. McLaren going at it in Zandvoort 🚀🏁 #DTM #racing #shorts",
+   "channel": "DTM",
+   "kind": "recent",
+   "date": "2026-12-18T15:00:04Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/dY0AE2wC1ss/mqdefault.jpg",
    "trusted": true,
    "embed": true
   },
@@ -531,18 +543,6 @@ window.DG_RACING_AUTO = {
    "date": "2026-12-14T17:00:10Z",
    "viewers": null,
    "thumb": "https://i.ytimg.com/vi/sGImU-sZYn8/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "bLcEcuxrwCE",
-   "title": "Mustang teammates going at it! No team orders here 👀 #DTM #racing #shorts",
-   "channel": "DTM",
-   "kind": "recent",
-   "date": "2026-12-14T15:00:06Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/bLcEcuxrwCE/mqdefault.jpg",
    "trusted": true,
    "embed": true
   }
