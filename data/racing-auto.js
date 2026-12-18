@@ -1,6 +1,6 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-18T17:00+00:00",
+ "updated": "2026-12-18T17:31+00:00",
  "slots": [
   {
    "type": "video",
@@ -28,13 +28,13 @@ window.DG_RACING_AUTO = {
   },
   {
    "type": "video",
-   "id": "QyYAco9ZOlM",
-   "title": "🔴 Watch Full INDYCAR Races Live | Classic Race Marathon",
-   "channel": "NTT INDYCAR SERIES",
+   "id": "YA1ruaeoZZY",
+   "title": "LIVE NOW: FloRacing 24/7",
+   "channel": "FloRacing",
    "kind": "loop",
-   "date": "2026-12-17T20:00:19Z",
-   "viewers": "179",
-   "thumb": "https://i.ytimg.com/vi/QyYAco9ZOlM/mqdefault.jpg?v=6b240fee",
+   "date": "2025-10-14T14:49:37Z",
+   "viewers": "33",
+   "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
   }
@@ -47,7 +47,7 @@ window.DG_RACING_AUTO = {
    "channel": "MRP Lordco TV",
    "kind": "live",
    "date": "2026-12-17T00:59:08Z",
-   "viewers": "3",
+   "viewers": "1",
    "thumb": "https://i.ytimg.com/vi/W-USUz96rQ8/mqdefault.jpg?v=6b233773",
    "trusted": false,
    "embed": true
@@ -73,7 +73,7 @@ window.DG_RACING_AUTO = {
    "channel": "MRP Lordco TV",
    "kind": "live",
    "date": "2026-12-17T00:59:08Z",
-   "viewers": "3",
+   "viewers": "1",
    "thumb": "https://i.ytimg.com/vi/W-USUz96rQ8/mqdefault.jpg?v=6b233773",
    "trusted": false,
    "embed": true
@@ -116,25 +116,49 @@ window.DG_RACING_AUTO = {
   },
   {
    "type": "video",
-   "id": "QyYAco9ZOlM",
-   "title": "🔴 Watch Full INDYCAR Races Live | Classic Race Marathon",
-   "channel": "NTT INDYCAR SERIES",
-   "kind": "loop",
-   "date": "2026-12-17T20:00:19Z",
-   "viewers": "179",
-   "thumb": "https://i.ytimg.com/vi/QyYAco9ZOlM/mqdefault.jpg?v=6b240fee",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
    "id": "YA1ruaeoZZY",
    "title": "LIVE NOW: FloRacing 24/7",
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "40",
+   "viewers": "33",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "1_QDZU_scos",
+   "title": "The Most Dramatic Moments Of The 2026 F1 Season",
+   "channel": "FORMULA 1",
+   "kind": "recent",
+   "date": "2026-12-18T17:00:43Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/1_QDZU_scos/mqdefault.jpg",
+   "trusted": true,
+   "embed": false
+  },
+  {
+   "type": "video",
+   "id": "wJ6ngjKMEVI",
+   "title": "Max Verstappen's BEST GT Racing Moments of 2026 | GT World",
+   "channel": "GTWorld",
+   "kind": "recent",
+   "date": "2026-12-18T17:00:36Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/wJ6ngjKMEVI/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "eLfvK3EAvCw",
+   "title": "Every Race Start of the 2026 Season | FIA WEC",
+   "channel": "FIA World Endurance Championship",
+   "kind": "recent",
+   "date": "2026-12-18T17:00:27Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/eLfvK3EAvCw/mqdefault.jpg",
    "trusted": true,
    "embed": true
   },
@@ -147,18 +171,6 @@ window.DG_RACING_AUTO = {
    "date": "2026-12-18T15:00:04Z",
    "viewers": null,
    "thumb": "https://i.ytimg.com/vi/dY0AE2wC1ss/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "rj95sti8uUU",
-   "title": "Every second of the weekend counts ⏰ #indycar #racing #leavingwork",
-   "channel": "NTT INDYCAR SERIES",
-   "kind": "recent",
-   "date": "2026-12-18T14:30:14Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/rj95sti8uUU/mqdefault.jpg",
    "trusted": true,
    "embed": true
   },
@@ -200,18 +212,6 @@ window.DG_RACING_AUTO = {
   },
   {
    "type": "video",
-   "id": "eD-YB7eaIVU",
-   "title": "This is a safe space 😌  #indycar #dune3 #avengersdoomsday",
-   "channel": "NTT INDYCAR SERIES",
-   "kind": "recent",
-   "date": "2026-12-17T22:00:00Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/eD-YB7eaIVU/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
    "id": "KleNX8rybPY",
    "title": "Tell us about the first NHRA event you ever attended! #FanPoll powered by @AMKUSRescueSystems",
    "channel": "NHRA",
@@ -248,18 +248,6 @@ window.DG_RACING_AUTO = {
   },
   {
    "type": "video",
-   "id": "EeWHMu9o72o",
-   "title": "Teammate vs. Teammate for the WIN | INDYCAR Film Room",
-   "channel": "NTT INDYCAR SERIES",
-   "kind": "recent",
-   "date": "2026-12-17T15:26:39Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/EeWHMu9o72o/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
    "id": "KY9oyizENpc",
    "title": "MORIO NITTA Final run in SUPER GT",
    "channel": "SUPER GT Official Channel",
@@ -279,18 +267,6 @@ window.DG_RACING_AUTO = {
    "date": "2026-12-17T03:00:37Z",
    "viewers": null,
    "thumb": "https://i.ytimg.com/vi/ZpcktQOQEnc/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "wFmOjrI24rc",
-   "title": "Definitely one of the more messy celebrations 😳 #indycar #traditions #racing",
-   "channel": "NTT INDYCAR SERIES",
-   "kind": "recent",
-   "date": "2026-12-17T00:00:17Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/wFmOjrI24rc/mqdefault.jpg",
    "trusted": true,
    "embed": true
   },
@@ -512,30 +488,6 @@ window.DG_RACING_AUTO = {
   },
   {
    "type": "video",
-   "id": "UQxRe7AHEtE",
-   "title": "Where INDYCAR Drivers Call Home",
-   "channel": "NTT INDYCAR SERIES",
-   "kind": "recent",
-   "date": "2026-12-14T19:30:18Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/UQxRe7AHEtE/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "kmuLSVHia8g",
-   "title": "A little bit of INDYCAR in every month 🫶 #indycar #racing #yearinreview",
-   "channel": "NTT INDYCAR SERIES",
-   "kind": "recent",
-   "date": "2026-12-14T18:00:05Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/kmuLSVHia8g/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
    "id": "sGImU-sZYn8",
    "title": "Every Race Start of the Season Part 1 🚦",
    "channel": "FIA World Endurance Championship",
@@ -543,6 +495,54 @@ window.DG_RACING_AUTO = {
    "date": "2026-12-14T17:00:10Z",
    "viewers": null,
    "thumb": "https://i.ytimg.com/vi/sGImU-sZYn8/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "bLcEcuxrwCE",
+   "title": "Mustang teammates going at it! No team orders here 👀 #DTM #racing #shorts",
+   "channel": "DTM",
+   "kind": "recent",
+   "date": "2026-12-14T15:00:06Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/bLcEcuxrwCE/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "1hAWuKaGkyI",
+   "title": "Fred Vasseur Resigns: What Next For Ferrari? | Official F1 Podcast",
+   "channel": "FORMULA 1",
+   "kind": "recent",
+   "date": "2026-12-14T14:15:35Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/1hAWuKaGkyI/mqdefault.jpg",
+   "trusted": true,
+   "embed": false
+  },
+  {
+   "type": "video",
+   "id": "8O9FVa-OE-s",
+   "title": "Ugo Ugochukwu's Road To Glory! | 2026 FIA Formula 3 Championship",
+   "channel": "FORMULA 1",
+   "kind": "recent",
+   "date": "2026-12-14T14:00:24Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/8O9FVa-OE-s/mqdefault.jpg",
+   "trusted": true,
+   "embed": false
+  },
+  {
+   "type": "video",
+   "id": "bVTmGuqWRmg",
+   "title": "CVSTOS SUPER GT 2026 GT500 CHAMPION WATCH",
+   "channel": "SUPER GT Official Channel",
+   "kind": "recent",
+   "date": "2026-12-14T09:00:36Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/bVTmGuqWRmg/mqdefault.jpg",
    "trusted": true,
    "embed": true
   }
