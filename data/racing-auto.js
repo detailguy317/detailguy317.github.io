@@ -1,6 +1,6 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-18T18:00+00:00",
+ "updated": "2026-12-18T18:30+00:00",
  "slots": [
   {
    "type": "video",
@@ -33,7 +33,7 @@ window.DG_RACING_AUTO = {
    "channel": "NTT INDYCAR SERIES",
    "kind": "loop",
    "date": "2026-12-17T20:00:19Z",
-   "viewers": "175",
+   "viewers": "188",
    "thumb": "https://i.ytimg.com/vi/QyYAco9ZOlM/mqdefault.jpg?v=6b240fee",
    "trusted": true,
    "embed": true
@@ -47,8 +47,20 @@ window.DG_RACING_AUTO = {
    "channel": "MRP Lordco TV",
    "kind": "live",
    "date": "2026-12-17T00:59:08Z",
-   "viewers": "2",
+   "viewers": "1",
    "thumb": "https://i.ytimg.com/vi/W-USUz96rQ8/mqdefault.jpg?v=6b233773",
+   "trusted": false,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "sEYFQML0pf4",
+   "title": "*LIVE* DRAG RACING ON GTA 6 🏁",
+   "channel": "Shiestkid",
+   "kind": "live",
+   "date": "2026-12-18T18:21:42Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/sEYFQML0pf4/mqdefault.jpg?v=6b20ffc5",
    "trusted": false,
    "embed": true
   },
@@ -73,8 +85,20 @@ window.DG_RACING_AUTO = {
    "channel": "MRP Lordco TV",
    "kind": "live",
    "date": "2026-12-17T00:59:08Z",
-   "viewers": "2",
+   "viewers": "1",
    "thumb": "https://i.ytimg.com/vi/W-USUz96rQ8/mqdefault.jpg?v=6b233773",
+   "trusted": false,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "sEYFQML0pf4",
+   "title": "*LIVE* DRAG RACING ON GTA 6 🏁",
+   "channel": "Shiestkid",
+   "kind": "live",
+   "date": "2026-12-18T18:21:42Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/sEYFQML0pf4/mqdefault.jpg?v=6b20ffc5",
    "trusted": false,
    "embed": true
   },
@@ -121,7 +145,7 @@ window.DG_RACING_AUTO = {
    "channel": "NTT INDYCAR SERIES",
    "kind": "loop",
    "date": "2026-12-17T20:00:19Z",
-   "viewers": "175",
+   "viewers": "188",
    "thumb": "https://i.ytimg.com/vi/QyYAco9ZOlM/mqdefault.jpg?v=6b240fee",
    "trusted": true,
    "embed": true
@@ -133,7 +157,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "35",
+   "viewers": "46",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
@@ -531,18 +555,6 @@ window.DG_RACING_AUTO = {
    "date": "2026-12-15T01:00:47Z",
    "viewers": null,
    "thumb": "https://i.ytimg.com/vi/0I8BEs616dc/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "m97Rm3nVTsw",
-   "title": "Top 10 Dramatic Moments | 2026 Repco Supercars Championship",
-   "channel": "Supercars",
-   "kind": "recent",
-   "date": "2026-12-14T22:00:20Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/m97Rm3nVTsw/mqdefault.jpg",
    "trusted": true,
    "embed": true
   }
