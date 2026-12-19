@@ -1,6 +1,6 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-19T03:31+00:00",
+ "updated": "2026-12-19T04:00+00:00",
  "slots": [
   {
    "type": "video",
@@ -21,7 +21,7 @@ window.DG_RACING_AUTO = {
    "channel": "NTT INDYCAR SERIES",
    "kind": "loop",
    "date": "2026-12-17T20:00:19Z",
-   "viewers": "198",
+   "viewers": "242",
    "thumb": "https://i.ytimg.com/vi/QyYAco9ZOlM/mqdefault.jpg?v=6b240fee",
    "trusted": true,
    "embed": true
@@ -42,24 +42,12 @@ window.DG_RACING_AUTO = {
  "live": [
   {
    "type": "video",
-   "id": "mLJ-0XWEQNw",
-   "title": "DRAG RACING 🏁 7 SISTERS  🏁 giggles 💜 #SecondLife",
-   "channel": "Layla Anis",
-   "kind": "live",
-   "date": "2026-12-19T02:22:47Z",
-   "viewers": "2",
-   "thumb": "https://i.ytimg.com/vi/mLJ-0XWEQNw/mqdefault.jpg?v=6b25ea6e",
-   "trusted": false,
-   "embed": true
-  },
-  {
-   "type": "video",
    "id": "W-USUz96rQ8",
    "title": "Mission Raceway Drag Racer Christmas \"Fireplace\" Channel",
    "channel": "MRP Lordco TV",
    "kind": "live",
    "date": "2026-12-17T00:59:08Z",
-   "viewers": "1",
+   "viewers": null,
    "thumb": "https://i.ytimg.com/vi/W-USUz96rQ8/mqdefault.jpg?v=6b233773",
    "trusted": false,
    "embed": true
@@ -80,24 +68,12 @@ window.DG_RACING_AUTO = {
  "found": [
   {
    "type": "video",
-   "id": "mLJ-0XWEQNw",
-   "title": "DRAG RACING 🏁 7 SISTERS  🏁 giggles 💜 #SecondLife",
-   "channel": "Layla Anis",
-   "kind": "live",
-   "date": "2026-12-19T02:22:47Z",
-   "viewers": "2",
-   "thumb": "https://i.ytimg.com/vi/mLJ-0XWEQNw/mqdefault.jpg?v=6b25ea6e",
-   "trusted": false,
-   "embed": true
-  },
-  {
-   "type": "video",
    "id": "W-USUz96rQ8",
    "title": "Mission Raceway Drag Racer Christmas \"Fireplace\" Channel",
    "channel": "MRP Lordco TV",
    "kind": "live",
    "date": "2026-12-17T00:59:08Z",
-   "viewers": "1",
+   "viewers": null,
    "thumb": "https://i.ytimg.com/vi/W-USUz96rQ8/mqdefault.jpg?v=6b233773",
    "trusted": false,
    "embed": true
@@ -133,7 +109,7 @@ window.DG_RACING_AUTO = {
    "channel": "NTT INDYCAR SERIES",
    "kind": "loop",
    "date": "2026-12-17T20:00:19Z",
-   "viewers": "198",
+   "viewers": "242",
    "thumb": "https://i.ytimg.com/vi/QyYAco9ZOlM/mqdefault.jpg?v=6b240fee",
    "trusted": true,
    "embed": true
@@ -557,6 +533,18 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/R4rFolPz_sc/mqdefault.jpg",
    "trusted": true,
    "embed": false
+  },
+  {
+   "type": "video",
+   "id": "0I8BEs616dc",
+   "title": "🚜 The dirt has entered the building. 😎  Soon it will be #TulsaShootout and #ChiliBowl time. 🏁",
+   "channel": "FloRacing",
+   "kind": "recent",
+   "date": "2026-12-15T01:00:47Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/0I8BEs616dc/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
   }
  ],
  "reel": [
