@@ -1,7 +1,19 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-19T18:00+00:00",
+ "updated": "2026-12-19T18:30+00:00",
  "slots": [
+  {
+   "type": "video",
+   "id": "WPD2ZmcvPbg",
+   "title": "MOPAR NHRA Las Vegas Nationals powered by Dodge Full Braodcast",
+   "channel": "NHRA",
+   "kind": "live",
+   "date": "2026-12-19T18:00:06Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/WPD2ZmcvPbg/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
+  },
   {
    "type": "video",
    "id": "Z_Q_gL2jOtc",
@@ -21,20 +33,8 @@ window.DG_RACING_AUTO = {
    "channel": "NTT INDYCAR SERIES",
    "kind": "loop",
    "date": "2026-12-17T20:00:19Z",
-   "viewers": "258",
+   "viewers": "276",
    "thumb": "https://i.ytimg.com/vi/QyYAco9ZOlM/mqdefault.jpg?v=6b240fee",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "YA1ruaeoZZY",
-   "title": "LIVE NOW: FloRacing 24/7",
-   "channel": "FloRacing",
-   "kind": "loop",
-   "date": "2025-10-14T14:49:37Z",
-   "viewers": "62",
-   "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
   }
@@ -42,12 +42,24 @@ window.DG_RACING_AUTO = {
  "live": [
   {
    "type": "video",
+   "id": "WPD2ZmcvPbg",
+   "title": "MOPAR NHRA Las Vegas Nationals powered by Dodge Full Braodcast",
+   "channel": "NHRA",
+   "kind": "live",
+   "date": "2026-12-19T18:00:06Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/WPD2ZmcvPbg/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
    "id": "W-USUz96rQ8",
    "title": "Mission Raceway Drag Racer Christmas \"Fireplace\" Channel",
    "channel": "MRP Lordco TV",
    "kind": "live",
    "date": "2026-12-17T00:59:08Z",
-   "viewers": "6",
+   "viewers": "3",
    "thumb": "https://i.ytimg.com/vi/W-USUz96rQ8/mqdefault.jpg?v=6b233773",
    "trusted": false,
    "embed": true
@@ -68,12 +80,24 @@ window.DG_RACING_AUTO = {
  "found": [
   {
    "type": "video",
+   "id": "WPD2ZmcvPbg",
+   "title": "MOPAR NHRA Las Vegas Nationals powered by Dodge Full Braodcast",
+   "channel": "NHRA",
+   "kind": "live",
+   "date": "2026-12-19T18:00:06Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/WPD2ZmcvPbg/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
    "id": "W-USUz96rQ8",
    "title": "Mission Raceway Drag Racer Christmas \"Fireplace\" Channel",
    "channel": "MRP Lordco TV",
    "kind": "live",
    "date": "2026-12-17T00:59:08Z",
-   "viewers": "6",
+   "viewers": "3",
    "thumb": "https://i.ytimg.com/vi/W-USUz96rQ8/mqdefault.jpg?v=6b233773",
    "trusted": false,
    "embed": true
@@ -109,7 +133,7 @@ window.DG_RACING_AUTO = {
    "channel": "NTT INDYCAR SERIES",
    "kind": "loop",
    "date": "2026-12-17T20:00:19Z",
-   "viewers": "258",
+   "viewers": "276",
    "thumb": "https://i.ytimg.com/vi/QyYAco9ZOlM/mqdefault.jpg?v=6b240fee",
    "trusted": true,
    "embed": true
@@ -121,7 +145,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "62",
+   "viewers": "59",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
@@ -531,18 +555,6 @@ window.DG_RACING_AUTO = {
    "date": "2026-12-15T22:28:41Z",
    "viewers": null,
    "thumb": "https://i.ytimg.com/vi/di0KjMmZE3A/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "TtFmhbR43zQ",
-   "title": "BEST OF RADIO | 2026 Supercars Championship",
-   "channel": "Supercars",
-   "kind": "recent",
-   "date": "2026-12-15T22:00:28Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/TtFmhbR43zQ/mqdefault.jpg",
    "trusted": true,
    "embed": true
   }
