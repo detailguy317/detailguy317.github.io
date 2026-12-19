@@ -1,7 +1,19 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-19T06:30+00:00",
+ "updated": "2026-12-19T07:00+00:00",
  "slots": [
+  {
+   "type": "video",
+   "id": "QyYAco9ZOlM",
+   "title": "🔴 Watch Full INDYCAR Races Live | Classic Race Marathon",
+   "channel": "NTT INDYCAR SERIES",
+   "kind": "loop",
+   "date": "2026-12-17T20:00:19Z",
+   "viewers": "142",
+   "thumb": "https://i.ytimg.com/vi/QyYAco9ZOlM/mqdefault.jpg?v=6b240fee",
+   "trusted": true,
+   "embed": true
+  },
   {
    "type": "video",
    "id": "YA1ruaeoZZY",
@@ -9,32 +21,20 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "29",
+   "viewers": "33",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
   },
   {
    "type": "video",
-   "id": "eLfvK3EAvCw",
-   "title": "Every Race Start of the 2026 Season | FIA WEC",
-   "channel": "FIA World Endurance Championship",
+   "id": "rj95sti8uUU",
+   "title": "Every second of the weekend counts ⏰ #indycar #racing #leavingwork",
+   "channel": "NTT INDYCAR SERIES",
    "kind": "recent",
-   "date": "2026-12-18T17:00:27Z",
+   "date": "2026-12-18T14:30:14Z",
    "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/eLfvK3EAvCw/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "PNGJGc1m1qc",
-   "title": "Every Race Start of the Season Part 3 🔥",
-   "channel": "FIA World Endurance Championship",
-   "kind": "recent",
-   "date": "2026-12-17T17:00:22Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/PNGJGc1m1qc/mqdefault.jpg",
+   "thumb": "https://i.ytimg.com/vi/rj95sti8uUU/mqdefault.jpg",
    "trusted": true,
    "embed": true
   }
@@ -47,7 +47,7 @@ window.DG_RACING_AUTO = {
    "channel": "MRP Lordco TV",
    "kind": "live",
    "date": "2026-12-17T00:59:08Z",
-   "viewers": "1",
+   "viewers": "2",
    "thumb": "https://i.ytimg.com/vi/W-USUz96rQ8/mqdefault.jpg?v=6b233773",
    "trusted": false,
    "embed": true
@@ -59,7 +59,7 @@ window.DG_RACING_AUTO = {
    "channel": "Mopar Bro",
    "kind": "live",
    "date": "2026-11-15T23:36:50Z",
-   "viewers": "1",
+   "viewers": "2",
    "thumb": "https://i.ytimg.com/vi/eesYd1DlpvE/mqdefault.jpg?v=6afa41bc",
    "trusted": false,
    "embed": true
@@ -73,7 +73,7 @@ window.DG_RACING_AUTO = {
    "channel": "MRP Lordco TV",
    "kind": "live",
    "date": "2026-12-17T00:59:08Z",
-   "viewers": "1",
+   "viewers": "2",
    "thumb": "https://i.ytimg.com/vi/W-USUz96rQ8/mqdefault.jpg?v=6b233773",
    "trusted": false,
    "embed": true
@@ -85,9 +85,21 @@ window.DG_RACING_AUTO = {
    "channel": "Mopar Bro",
    "kind": "live",
    "date": "2026-11-15T23:36:50Z",
-   "viewers": "1",
+   "viewers": "2",
    "thumb": "https://i.ytimg.com/vi/eesYd1DlpvE/mqdefault.jpg?v=6afa41bc",
    "trusted": false,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "QyYAco9ZOlM",
+   "title": "🔴 Watch Full INDYCAR Races Live | Classic Race Marathon",
+   "channel": "NTT INDYCAR SERIES",
+   "kind": "loop",
+   "date": "2026-12-17T20:00:19Z",
+   "viewers": "142",
+   "thumb": "https://i.ytimg.com/vi/QyYAco9ZOlM/mqdefault.jpg?v=6b240fee",
+   "trusted": true,
    "embed": true
   },
   {
@@ -97,7 +109,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "29",
+   "viewers": "33",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
@@ -128,25 +140,49 @@ window.DG_RACING_AUTO = {
   },
   {
    "type": "video",
-   "id": "eLfvK3EAvCw",
-   "title": "Every Race Start of the 2026 Season | FIA WEC",
-   "channel": "FIA World Endurance Championship",
+   "id": "rj95sti8uUU",
+   "title": "Every second of the weekend counts ⏰ #indycar #racing #leavingwork",
+   "channel": "NTT INDYCAR SERIES",
    "kind": "recent",
-   "date": "2026-12-18T17:00:27Z",
+   "date": "2026-12-18T14:30:14Z",
    "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/eLfvK3EAvCw/mqdefault.jpg",
+   "thumb": "https://i.ytimg.com/vi/rj95sti8uUU/mqdefault.jpg",
    "trusted": true,
    "embed": true
   },
   {
    "type": "video",
-   "id": "PNGJGc1m1qc",
-   "title": "Every Race Start of the Season Part 3 🔥",
-   "channel": "FIA World Endurance Championship",
+   "id": "eD-YB7eaIVU",
+   "title": "This is a safe space 😌  #indycar #dune3 #avengersdoomsday",
+   "channel": "NTT INDYCAR SERIES",
    "kind": "recent",
-   "date": "2026-12-17T17:00:22Z",
+   "date": "2026-12-17T22:00:00Z",
    "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/PNGJGc1m1qc/mqdefault.jpg",
+   "thumb": "https://i.ytimg.com/vi/eD-YB7eaIVU/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "EeWHMu9o72o",
+   "title": "Teammate vs. Teammate for the WIN | INDYCAR Film Room",
+   "channel": "NTT INDYCAR SERIES",
+   "kind": "recent",
+   "date": "2026-12-17T15:26:39Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/EeWHMu9o72o/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "wFmOjrI24rc",
+   "title": "Definitely one of the more messy celebrations 😳 #indycar #traditions #racing",
+   "channel": "NTT INDYCAR SERIES",
+   "kind": "recent",
+   "date": "2026-12-17T00:00:17Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/wFmOjrI24rc/mqdefault.jpg",
    "trusted": true,
    "embed": true
   },
@@ -164,18 +200,6 @@ window.DG_RACING_AUTO = {
   },
   {
    "type": "video",
-   "id": "yWi7IEnk40o",
-   "title": "Every Race Start of the Season Part 2 🏎️.",
-   "channel": "FIA World Endurance Championship",
-   "kind": "recent",
-   "date": "2026-12-16T17:00:14Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/yWi7IEnk40o/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
    "id": "OM3Wa3fgQ0Q",
    "title": "Every Winning Anthem Of The 2026 F1 Season! 🏆",
    "channel": "FORMULA 1",
@@ -188,13 +212,13 @@ window.DG_RACING_AUTO = {
   },
   {
    "type": "video",
-   "id": "Xg6x-IL4Vh4",
-   "title": "(Driver ok) Ford GT's Terrifying High-Speed Crash at Eau Rouge! | 6 Hours of Spa 2016 | FIA WEC",
-   "channel": "FIA World Endurance Championship",
+   "id": "BEW9kJv7I-Q",
+   "title": "GEN4 IN ACTION | Formula E Pre-Season Testing 2027",
+   "channel": "Formula E",
    "kind": "recent",
-   "date": "2026-12-15T17:00:24Z",
+   "date": "2026-12-15T18:05:06Z",
    "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/Xg6x-IL4Vh4/mqdefault.jpg",
+   "thumb": "https://i.ytimg.com/vi/BEW9kJv7I-Q/mqdefault.jpg",
    "trusted": true,
    "embed": true
   },
@@ -212,13 +236,25 @@ window.DG_RACING_AUTO = {
   },
   {
    "type": "video",
-   "id": "sGImU-sZYn8",
-   "title": "Every Race Start of the Season Part 1 🚦",
-   "channel": "FIA World Endurance Championship",
+   "id": "UQxRe7AHEtE",
+   "title": "Where INDYCAR Drivers Call Home",
+   "channel": "NTT INDYCAR SERIES",
    "kind": "recent",
-   "date": "2026-12-14T17:00:10Z",
+   "date": "2026-12-14T19:30:18Z",
    "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/sGImU-sZYn8/mqdefault.jpg",
+   "thumb": "https://i.ytimg.com/vi/UQxRe7AHEtE/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "kmuLSVHia8g",
+   "title": "A little bit of INDYCAR in every month 🫶 #indycar #racing #yearinreview",
+   "channel": "NTT INDYCAR SERIES",
+   "kind": "recent",
+   "date": "2026-12-14T18:00:05Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/kmuLSVHia8g/mqdefault.jpg",
    "trusted": true,
    "embed": true
   }
