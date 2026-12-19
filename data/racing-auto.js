@@ -1,6 +1,6 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-19T13:00+00:00",
+ "updated": "2026-12-19T13:30+00:00",
  "slots": [
   {
    "type": "video",
@@ -21,7 +21,7 @@ window.DG_RACING_AUTO = {
    "channel": "NTT INDYCAR SERIES",
    "kind": "loop",
    "date": "2026-12-17T20:00:19Z",
-   "viewers": "157",
+   "viewers": "163",
    "thumb": "https://i.ytimg.com/vi/QyYAco9ZOlM/mqdefault.jpg?v=6b240fee",
    "trusted": true,
    "embed": true
@@ -33,7 +33,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "28",
+   "viewers": "25",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
@@ -47,7 +47,7 @@ window.DG_RACING_AUTO = {
    "channel": "MRP Lordco TV",
    "kind": "live",
    "date": "2026-12-17T00:59:08Z",
-   "viewers": null,
+   "viewers": "1",
    "thumb": "https://i.ytimg.com/vi/W-USUz96rQ8/mqdefault.jpg?v=6b233773",
    "trusted": false,
    "embed": true
@@ -73,7 +73,7 @@ window.DG_RACING_AUTO = {
    "channel": "MRP Lordco TV",
    "kind": "live",
    "date": "2026-12-17T00:59:08Z",
-   "viewers": null,
+   "viewers": "1",
    "thumb": "https://i.ytimg.com/vi/W-USUz96rQ8/mqdefault.jpg?v=6b233773",
    "trusted": false,
    "embed": true
@@ -109,7 +109,7 @@ window.DG_RACING_AUTO = {
    "channel": "NTT INDYCAR SERIES",
    "kind": "loop",
    "date": "2026-12-17T20:00:19Z",
-   "viewers": "157",
+   "viewers": "163",
    "thumb": "https://i.ytimg.com/vi/QyYAco9ZOlM/mqdefault.jpg?v=6b240fee",
    "trusted": true,
    "embed": true
@@ -121,8 +121,32 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "28",
+   "viewers": "25",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "eFeqpSTpNCA",
+   "title": "The Best Moves Of The 2026 F3 Season!",
+   "channel": "FORMULA 1",
+   "kind": "recent",
+   "date": "2026-12-19T13:00:34Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/eFeqpSTpNCA/mqdefault.jpg",
+   "trusted": true,
+   "embed": false
+  },
+  {
+   "type": "video",
+   "id": "dgMJ0NdHgzM",
+   "title": "Eau Rouge Duel & Pit Stop Drama in Changeable Weather! | DTM 2022 Spa-Francorchamps – Race 1",
+   "channel": "DTM",
+   "kind": "recent",
+   "date": "2026-12-19T13:00:05Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/dgMJ0NdHgzM/mqdefault.jpg",
    "trusted": true,
    "embed": true
   },
@@ -519,30 +543,6 @@ window.DG_RACING_AUTO = {
    "date": "2026-12-15T18:05:06Z",
    "viewers": null,
    "thumb": "https://i.ytimg.com/vi/BEW9kJv7I-Q/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "87r-VD36yyg",
-   "title": "International Highlights | DTM Nürburgring 2022",
-   "channel": "DTM",
-   "kind": "recent",
-   "date": "2026-12-15T17:00:35Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/87r-VD36yyg/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "Xg6x-IL4Vh4",
-   "title": "(Driver ok) Ford GT's Terrifying High-Speed Crash at Eau Rouge! | 6 Hours of Spa 2016 | FIA WEC",
-   "channel": "FIA World Endurance Championship",
-   "kind": "recent",
-   "date": "2026-12-15T17:00:24Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/Xg6x-IL4Vh4/mqdefault.jpg",
    "trusted": true,
    "embed": true
   }
