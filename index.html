@@ -2637,7 +2637,7 @@ body.dashOpen #dgDash{display:block}
 #dgDash .dscroll::-webkit-scrollbar{width:8px}#dgDash .dscroll::-webkit-scrollbar-thumb{background:#ff6600;border-radius:8px}
 /* Dec 16 layout v2: weather (3/4 the height of the stack on its right) over a wide 2-column Markets box;
    Our Top 5 Stories + Recalls stacked in col 3, newsletter col 4; Next Race + Live Now side by side */
-#dgDash .grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));grid-template-rows:175px 85px 78px 222px 200px 150px;gap:12px}
+#dgDash .grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));grid-template-rows:200px 105px 81px 300px 200px 150px;gap:12px}
 .dt{position:relative;padding:11px 14px;border-radius:14px;background:rgba(14,14,14,.94);border:1.5px solid #ff6600;display:flex;flex-direction:column;gap:5px;overflow:hidden;min-width:0;animation:dgPop .45s ease-out both}
 .dt .h{display:flex;justify-content:space-between;align-items:center;gap:6px}
 .dt .h b{color:#ff7f2a;font-size:15px;white-space:nowrap}
@@ -2649,16 +2649,18 @@ body.dashOpen #dgDash{display:block}
 .dt .ln:last-of-type{border-bottom:0}
 .dt input{flex:1;min-width:0;padding:7px 9px;border-radius:7px;background:#0e0e0e;border:1px solid #444;color:#fff;font:12px Poppins,system-ui,sans-serif;outline:none}
 .dt input:focus{border-color:#ff6600}
-.dt .btn{padding:7px 11px;border-radius:7px;border:0;background:#ff6600;color:#111;font:800 12px Poppins,system-ui,sans-serif;cursor:pointer;white-space:nowrap}
-.dt .btn:hover{background:#ffaa44}
+.dt .btn{padding:6px 11px;border-radius:7px;border:1.5px solid #ff6600;background:transparent;color:#ff9a4d;font:800 12px Poppins,system-ui,sans-serif;cursor:pointer;white-space:nowrap}
+.dt .btn:hover{background:rgba(255,102,0,.16);color:#ffe6cc}
 .dt .row{display:flex;gap:6px}
-.t-mk{grid-column:1/span 2;grid-row:3/span 2;padding:9px 6px 4px}
+.t-mk{grid-column:1/span 2;grid-row:4;padding:9px 6px 4px}
 .t-mk .mk2{flex:1;min-height:0;display:grid;grid-template-columns:1fr 1fr;gap:8px}.t-mk .mk2>div{min-width:0;min-height:0}.t-mk .h{padding:0 8px}
 .t-mk .tvq{flex:1;min-height:0;margin:0 -2px}
-.t-wx{grid-column:1/span 2;grid-row:1/span 2}
+.t-wx{grid-column:1/span 2;grid-row:1/span 3}
 .t-wx .radar{position:relative;flex:1;min-height:0;border-radius:8px;overflow:hidden;background:#13202b}
-.t-wx .radar img{width:100%;height:100%;object-fit:cover;display:block}
-.t-wx .radar span{position:absolute;left:8px;bottom:6px;font-size:10.5px;color:#e6edf2;text-shadow:0 1px 3px #000}
+#dWxMap{position:absolute;inset:0;background:#0e1822}
+#dRadarLbl{position:absolute;left:8px;bottom:6px;font-size:10.5px;color:#e6edf2;text-shadow:0 1px 3px #000;z-index:500;pointer-events:none}
+#dWxMap .leaflet-control-attribution{font-size:9px;background:rgba(0,0,0,.55);color:#aaa}#dWxMap .leaflet-control-attribution a{color:#ffb380}
+#dWxMap .leaflet-bar a,#dWxMap .leaflet-bar a:hover{background:#1b1b1b;color:#ff9a4d;border-bottom-color:#444}#dWxMap .leaflet-bar{border:1px solid #444!important;box-shadow:none}
 #dgNews .snRow{display:flex;align-items:center;gap:14px;padding:9px 0;border-bottom:1px solid #222}#dgNews .snRow:last-child{border-bottom:0}
 #dgNews .snT{flex:1;min-width:0;color:#f2f2f2;text-decoration:none;font-size:14.5px;line-height:1.35}#dgNews .snT:hover{color:#ff9a4d}
 #dgNews .snT small{display:block;color:#888;font-size:11.5px;margin-top:2px}
@@ -2771,8 +2773,8 @@ body.dashOpen #dgFollow{display:flex}
   <div class="dscroll"><div class="grid">
     <div class="dt t-mk"><div class="h"><b>📈 Markets</b><small id="dMkStat">TradingView</small></div><div class="mk2" id="dMk"><div class="tvq" id="dMkA"></div><div class="tvq" id="dMkB"></div></div></div>
     <div class="dt t-wx" style="animation-delay:.06s">
-      <div class="h"><b>🌦 Weather</b><small id="dWxSrc">NWS radar · live loop</small></div>
-      <div class="radar"><img id="dRadar" alt="Weather radar loop" loading="lazy"><span id="dRadarLbl">U.S. radar</span></div>
+      <div class="h"><b>🌦 Weather</b><small id="dWxSrc">live radar · drag / zoom</small></div>
+      <div class="radar"><div id="dWxMap" role="img" aria-label="Live weather radar map - drag or zoom"></div><span id="dRadarLbl">Live radar</span></div>
       <div class="row"><input id="dZip" inputmode="numeric" maxlength="5" placeholder="Your ZIP" aria-label="ZIP code for the forecast" onkeydown="if(event.key==='Enter')dWx()"><button class="btn" onclick="dWx()">Forecast</button></div>
       <div class="fc" id="dFc"></div><div class="tipline" id="dWxTip"></div>
     </div>
@@ -2922,7 +2924,7 @@ function dashBuild(){
   else { dgEmbed(document.getElementById('dMkA'),'market-overview',mkCfg(MK.slice(0,5))); dgEmbed(document.getElementById('dMkB'),'market-overview',mkCfg(MK.slice(5))); }
   // weather
   const zip=(()=>{ try{ return localStorage.getItem('dgZip')||''; }catch(e){ return ''; } })();
-  document.getElementById('dRadar').src='https://radar.weather.gov/ridge/standard/CONUS_loop.gif';
+  dWxMapInit();
   if(zip){ document.getElementById('dZip').value=zip; document.getElementById('dEvZip').value=zip; dWx(true); }
   else dWxTipDefault();
   // newsletter
@@ -2949,6 +2951,39 @@ function dMmFallback(){ return `<div class="row"><input id="dMmEmail" type="emai
 function dashTick(){ dRace(); dLive(); }
 /* ---- weather: free NWS (no key) + ZIP lookup ---- */
 function dWxTipDefault(){ const m=new Date().getMonth(); document.getElementById('dWxTip').textContent=(m>=10||m<=2)?'🔋 Cold mornings are hard on weak batteries - enter your ZIP for tonight\'s low':'🌡 Enter your ZIP for your local forecast + radar'; }
+/* ---- live radar map (Dec 19): Leaflet + our own border map (data/wx-map.json) + RainViewer radar, last ~2 hrs looping.
+   Opens on North America; drag/zoom anywhere in the world; a ZIP zooms to that town. Free radar API - credit shown on the map. ---- */
+let WXM=null;
+function dWxMapInit(){
+  const el=document.getElementById('dWxMap'); if(!el||WXM) return;
+  WXM={};
+  const start=()=>{
+    const m=L.map(el,{zoomSnap:.25,minZoom:1.5,maxZoom:10,worldCopyJump:true,attributionControl:true,scrollWheelZoom:'center'});
+    m.attributionControl.setPrefix(false);
+    m.fitBounds([[14,-128],[58,-58]]);
+    m.createPane('land'); m.getPane('land').style.zIndex=200;
+    fetch('data/wx-map.json').then(r=>r.json()).then(g=>L.geoJSON(g,{pane:'land',interactive:false,style:f=>f.properties.k==='s'?{color:'#3a4350',weight:.7,fill:false}:{color:'#56606e',weight:1,fillColor:'#1d2127',fillOpacity:1}}).addTo(m)).catch(()=>{});
+    WXM.m=m; WXM.layers=[]; WXM.i=0;
+    new ResizeObserver(()=>m.invalidateSize()).observe(el);
+    const lbl=document.getElementById('dRadarLbl');
+    const load=()=>fetch('https://api.rainviewer.com/public/weather-maps.json').then(r=>r.json()).then(d=>{
+      const fr=(d.radar&&d.radar.past)||[]; if(!fr.length) throw 0;
+      WXM.layers.forEach(l=>m.removeLayer(l));
+      WXM.frames=fr; WXM.layers=fr.map(f=>L.tileLayer(d.host+f.path+'/256/{z}/{x}/{y}/2/1_1.png',{opacity:0,maxNativeZoom:7,maxZoom:10,attribution:'Radar &copy; <a href="https://www.rainviewer.com/" target="_blank" rel="noopener">RainViewer</a>'}).addTo(m));
+      WXM.i=fr.length-1;
+    }).catch(()=>{ lbl.textContent='Radar unavailable right now'; });
+    load(); setInterval(load,10*60*1000);                                        // new radar frames every 10 min
+    setInterval(()=>{ if(!WXM.layers.length||document.hidden||!el.clientWidth) return;   // only animate while you can see it
+      WXM.i=(WXM.i+1)%WXM.layers.length; WXM.layers.forEach((l,k)=>l.setOpacity(k===WXM.i?.75:0));
+      const t=new Date(WXM.frames[WXM.i].time*1000); lbl.textContent=(WXM.place?WXM.place+' · ':'')+'Radar '+t.toLocaleTimeString([],{hour:'numeric',minute:'2-digit'})+(WXM.i===WXM.layers.length-1?' · latest':''); },700);
+    if(WXM.go) dWxMapGo(...WXM.go);
+  };
+  if(window.L) return start();
+  const css=document.createElement('link'); css.rel='stylesheet'; css.href='https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css'; document.head.appendChild(css);
+  const js=document.createElement('script'); js.src='https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js'; js.onload=start;
+  js.onerror=()=>{ document.getElementById('dRadarLbl').textContent='Map unavailable right now'; }; document.head.appendChild(js);
+}
+function dWxMapGo(lat,lon){ if(!WXM) return; if(!WXM.m){ WXM.go=[lat,lon]; return; } WXM.m.setView([lat,lon],7); }
 async function dWx(quiet){
   const z=(document.getElementById('dZip').value||'').trim(); const fc=document.getElementById('dFc');
   if(!/^\d{5}$/.test(z)){ if(!quiet) fc.textContent='Type a 5-digit ZIP code.'; return; }
@@ -2961,8 +2996,9 @@ async function dWx(quiet){
     const pr=await (await fetch(`https://api.weather.gov/points/${lat},${lon}`)).json(); const P=pr.properties;
     const per=(await (await fetch(P.forecast)).json()).properties.periods;
     const a=per[0], b=per[1]||{};
+    if(WXM) WXM.place=p['place name']+', '+p['state abbreviation'];
     fc.innerHTML=`<b>${dEsc(p['place name'])}, ${dEsc(p['state abbreviation'])}</b> · ${dEsc(a.name)} ${a.temperature}°${a.temperatureUnit} ${dEsc(a.shortForecast)}${b.name?` · ${dEsc(b.name)} ${b.temperature}° ${dEsc(b.shortForecast)}`:''}`;
-    if(P.radarStation){ document.getElementById('dRadar').src=`https://radar.weather.gov/ridge/standard/${P.radarStation}_loop.gif`; document.getElementById('dRadarLbl').textContent='Local radar · '+P.radarStation; }
+    dWxMapGo(+p.latitude,+p.longitude);
     const lows=per.slice(0,4).filter(x=>!x.isDaytime).map(x=>x.temperature), low=lows.length?Math.min(...lows):null;
     const txt=per.slice(0,3).map(x=>x.shortForecast).join(' ').toLowerCase();
     document.getElementById('dWxTip').textContent=low!=null&&low<=10?`🥶 ${low}° tonight - weak batteries won't like it. Plug in the block heater if you have one.`
