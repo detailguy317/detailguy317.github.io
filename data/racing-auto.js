@@ -1,6 +1,6 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-19T05:00+00:00",
+ "updated": "2026-12-19T05:23+00:00",
  "slots": [
   {
    "type": "video",
@@ -21,7 +21,7 @@ window.DG_RACING_AUTO = {
    "channel": "NTT INDYCAR SERIES",
    "kind": "loop",
    "date": "2026-12-17T20:00:19Z",
-   "viewers": "190",
+   "viewers": "163",
    "thumb": "https://i.ytimg.com/vi/QyYAco9ZOlM/mqdefault.jpg?v=6b240fee",
    "trusted": true,
    "embed": true
@@ -33,7 +33,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "33",
+   "viewers": "29",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
@@ -47,7 +47,7 @@ window.DG_RACING_AUTO = {
    "channel": "MRP Lordco TV",
    "kind": "live",
    "date": "2026-12-17T00:59:08Z",
-   "viewers": null,
+   "viewers": "1",
    "thumb": "https://i.ytimg.com/vi/W-USUz96rQ8/mqdefault.jpg?v=6b233773",
    "trusted": false,
    "embed": true
@@ -73,7 +73,7 @@ window.DG_RACING_AUTO = {
    "channel": "MRP Lordco TV",
    "kind": "live",
    "date": "2026-12-17T00:59:08Z",
-   "viewers": null,
+   "viewers": "1",
    "thumb": "https://i.ytimg.com/vi/W-USUz96rQ8/mqdefault.jpg?v=6b233773",
    "trusted": false,
    "embed": true
@@ -109,7 +109,7 @@ window.DG_RACING_AUTO = {
    "channel": "NTT INDYCAR SERIES",
    "kind": "loop",
    "date": "2026-12-17T20:00:19Z",
-   "viewers": "190",
+   "viewers": "163",
    "thumb": "https://i.ytimg.com/vi/QyYAco9ZOlM/mqdefault.jpg?v=6b240fee",
    "trusted": true,
    "embed": true
@@ -121,7 +121,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "33",
+   "viewers": "29",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
@@ -152,30 +152,6 @@ window.DG_RACING_AUTO = {
   },
   {
    "type": "video",
-   "id": "BsLbTRojpmo",
-   "title": "F1 Animated 2026 - Part One 🤩",
-   "channel": "FORMULA 1",
-   "kind": "recent",
-   "date": "2026-12-18T19:00:39Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/BsLbTRojpmo/mqdefault.jpg",
-   "trusted": true,
-   "embed": false
-  },
-  {
-   "type": "video",
-   "id": "1_QDZU_scos",
-   "title": "The Most Dramatic Moments Of The 2026 F1 Season",
-   "channel": "FORMULA 1",
-   "kind": "recent",
-   "date": "2026-12-18T17:00:43Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/1_QDZU_scos/mqdefault.jpg",
-   "trusted": true,
-   "embed": false
-  },
-  {
-   "type": "video",
    "id": "wJ6ngjKMEVI",
    "title": "Max Verstappen's BEST GT Racing Moments of 2026 | GT World",
    "channel": "GTWorld",
@@ -200,18 +176,6 @@ window.DG_RACING_AUTO = {
   },
   {
    "type": "video",
-   "id": "dY0AE2wC1ss",
-   "title": "Ferrari vs. McLaren going at it in Zandvoort 🚀🏁 #DTM #racing #shorts",
-   "channel": "DTM",
-   "kind": "recent",
-   "date": "2026-12-18T15:00:04Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/dY0AE2wC1ss/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
    "id": "rj95sti8uUU",
    "title": "Every second of the weekend counts ⏰ #indycar #racing #leavingwork",
    "channel": "NTT INDYCAR SERIES",
@@ -219,42 +183,6 @@ window.DG_RACING_AUTO = {
    "date": "2026-12-18T14:30:14Z",
    "viewers": null,
    "thumb": "https://i.ytimg.com/vi/rj95sti8uUU/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "6G3K0NzQnBA",
-   "title": "【SUPER GT HEROES 2026】ダイジェスト",
-   "channel": "SUPER GT Official Channel",
-   "kind": "recent",
-   "date": "2026-12-18T09:00:28Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/6G3K0NzQnBA/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "t6qCHuEgTXo",
-   "title": "MANABU ORIDO Final run in SUPER GT",
-   "channel": "SUPER GT Official Channel",
-   "kind": "recent",
-   "date": "2026-12-18T03:00:31Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/t6qCHuEgTXo/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "N77mSf8a2bo",
-   "title": "Top 10 Best Battles | 2026 Repco Supercars Championship",
-   "channel": "Supercars",
-   "kind": "recent",
-   "date": "2026-12-17T22:00:38Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/N77mSf8a2bo/mqdefault.jpg",
    "trusted": true,
    "embed": true
   },
@@ -272,18 +200,6 @@ window.DG_RACING_AUTO = {
   },
   {
    "type": "video",
-   "id": "KleNX8rybPY",
-   "title": "Tell us about the first NHRA event you ever attended! #FanPoll powered by @AMKUSRescueSystems",
-   "channel": "NHRA",
-   "kind": "recent",
-   "date": "2026-12-17T20:51:20Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/KleNX8rybPY/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
    "id": "PNGJGc1m1qc",
    "title": "Every Race Start of the Season Part 3 🔥",
    "channel": "FIA World Endurance Championship",
@@ -296,18 +212,6 @@ window.DG_RACING_AUTO = {
   },
   {
    "type": "video",
-   "id": "YtvFvNZMj1I",
-   "title": "MotoGP HIGHLIGHTS ⚽ 2026 British GP",
-   "channel": "MotoGP",
-   "kind": "recent",
-   "date": "2026-12-17T16:30:04Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/YtvFvNZMj1I/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
    "id": "EeWHMu9o72o",
    "title": "Teammate vs. Teammate for the WIN | INDYCAR Film Room",
    "channel": "NTT INDYCAR SERIES",
@@ -315,30 +219,6 @@ window.DG_RACING_AUTO = {
    "date": "2026-12-17T15:26:39Z",
    "viewers": null,
    "thumb": "https://i.ytimg.com/vi/EeWHMu9o72o/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "KY9oyizENpc",
-   "title": "MORIO NITTA Final run in SUPER GT",
-   "channel": "SUPER GT Official Channel",
-   "kind": "recent",
-   "date": "2026-12-17T03:00:39Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/KY9oyizENpc/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "ZpcktQOQEnc",
-   "title": "FULL RACE: RACE 30 | 2019 Sandown | Supercars Throwback",
-   "channel": "Supercars",
-   "kind": "recent",
-   "date": "2026-12-17T03:00:37Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/ZpcktQOQEnc/mqdefault.jpg",
    "trusted": true,
    "embed": true
   },
@@ -368,30 +248,6 @@ window.DG_RACING_AUTO = {
   },
   {
    "type": "video",
-   "id": "lxp3-pcvzWU",
-   "title": "The Wildest NASCAR Crashes of 2026",
-   "channel": "NASCAR",
-   "kind": "recent",
-   "date": "2026-12-16T22:00:29Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/lxp3-pcvzWU/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "qh_ThKx5EZE",
-   "title": "Kimi Antonelli: ‘Winning Is The Best Feeling’ | F1 Beyond The Grid Podcast",
-   "channel": "FORMULA 1",
-   "kind": "recent",
-   "date": "2026-12-16T17:30:32Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/qh_ThKx5EZE/mqdefault.jpg",
-   "trusted": true,
-   "embed": false
-  },
-  {
-   "type": "video",
    "id": "yWi7IEnk40o",
    "title": "Every Race Start of the Season Part 2 🏎️.",
    "channel": "FIA World Endurance Championship",
@@ -399,42 +255,6 @@ window.DG_RACING_AUTO = {
    "date": "2026-12-16T17:00:14Z",
    "viewers": null,
    "thumb": "https://i.ytimg.com/vi/yWi7IEnk40o/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "MB6Eu5-taBI",
-   "title": "Right Trailers Outlaw Street to become official NHRA category in 2027",
-   "channel": "NHRA",
-   "kind": "recent",
-   "date": "2026-12-16T15:19:29Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/MB6Eu5-taBI/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "cIZOY33jvMg",
-   "title": "Late braking perfection! 💨 #DTM #racing #shorts",
-   "channel": "DTM",
-   "kind": "recent",
-   "date": "2026-12-16T15:00:34Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/cIZOY33jvMg/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "O4Ay9SwGF4s",
-   "title": "SUPER GT HEROES 2026 100戦 ドライバー＆スポンサー表彰",
-   "channel": "SUPER GT Official Channel",
-   "kind": "recent",
-   "date": "2026-12-16T09:00:26Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/O4Ay9SwGF4s/mqdefault.jpg",
    "trusted": true,
    "embed": true
   },
@@ -452,18 +272,6 @@ window.DG_RACING_AUTO = {
   },
   {
    "type": "video",
-   "id": "TtFmhbR43zQ",
-   "title": "BEST OF RADIO | 2026 Supercars Championship",
-   "channel": "Supercars",
-   "kind": "recent",
-   "date": "2026-12-15T22:00:28Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/TtFmhbR43zQ/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
    "id": "A0oTOj75QGo",
    "title": "Beyond the Machine | A DESDER Motorsport Film - Indy 8 Hour",
    "channel": "GTWorld",
@@ -471,42 +279,6 @@ window.DG_RACING_AUTO = {
    "date": "2026-12-15T20:53:18Z",
    "viewers": null,
    "thumb": "https://i.ytimg.com/vi/A0oTOj75QGo/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "OM3Wa3fgQ0Q",
-   "title": "Every Winning Anthem Of The 2026 F1 Season! 🏆",
-   "channel": "FORMULA 1",
-   "kind": "recent",
-   "date": "2026-12-15T18:30:37Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/OM3Wa3fgQ0Q/mqdefault.jpg",
-   "trusted": true,
-   "embed": false
-  },
-  {
-   "type": "video",
-   "id": "BEW9kJv7I-Q",
-   "title": "GEN4 IN ACTION | Formula E Pre-Season Testing 2027",
-   "channel": "Formula E",
-   "kind": "recent",
-   "date": "2026-12-15T18:05:06Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/BEW9kJv7I-Q/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "87r-VD36yyg",
-   "title": "International Highlights | DTM Nürburgring 2022",
-   "channel": "DTM",
-   "kind": "recent",
-   "date": "2026-12-15T17:00:35Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/87r-VD36yyg/mqdefault.jpg",
    "trusted": true,
    "embed": true
   },
@@ -524,27 +296,51 @@ window.DG_RACING_AUTO = {
   },
   {
    "type": "video",
-   "id": "ISLZ9JHxJ_0",
-   "title": "2019 Thai GP | MotoGP™ Full Race",
-   "channel": "MotoGP",
+   "id": "0I8BEs616dc",
+   "title": "🚜 The dirt has entered the building. 😎  Soon it will be #TulsaShootout and #ChiliBowl time. 🏁",
+   "channel": "FloRacing",
    "kind": "recent",
-   "date": "2026-12-15T16:00:12Z",
+   "date": "2026-12-15T01:00:47Z",
    "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/ISLZ9JHxJ_0/mqdefault.jpg",
+   "thumb": "https://i.ytimg.com/vi/0I8BEs616dc/mqdefault.jpg",
    "trusted": true,
    "embed": true
   },
   {
    "type": "video",
-   "id": "R4rFolPz_sc",
-   "title": "Alex Dunne's Best Moments | 2026 FIA Formula 2 Championship",
-   "channel": "FORMULA 1",
+   "id": "UQxRe7AHEtE",
+   "title": "Where INDYCAR Drivers Call Home",
+   "channel": "NTT INDYCAR SERIES",
    "kind": "recent",
-   "date": "2026-12-15T15:00:18Z",
+   "date": "2026-12-14T19:30:18Z",
    "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/R4rFolPz_sc/mqdefault.jpg",
+   "thumb": "https://i.ytimg.com/vi/UQxRe7AHEtE/mqdefault.jpg",
    "trusted": true,
-   "embed": false
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "kmuLSVHia8g",
+   "title": "A little bit of INDYCAR in every month 🫶 #indycar #racing #yearinreview",
+   "channel": "NTT INDYCAR SERIES",
+   "kind": "recent",
+   "date": "2026-12-14T18:00:05Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/kmuLSVHia8g/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "sGImU-sZYn8",
+   "title": "Every Race Start of the Season Part 1 🚦",
+   "channel": "FIA World Endurance Championship",
+   "kind": "recent",
+   "date": "2026-12-14T17:00:10Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/sGImU-sZYn8/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
   }
  ],
  "reel": [
