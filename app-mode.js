@@ -113,6 +113,13 @@
   function restoreSpot(k){ const v = spots[k]; if (!v) return; scrollers(k).forEach((e, i) => { if (v[i]) { e.scrollTop = v[i][0]; e.scrollLeft = v[i][1]; } }); }
   /* keyboard: ↓ ↑ PgDn PgUp Space Home End scroll the open page straight away - no need to click into it first (Dec 16) */
   function keyScroller(){
+    // a pop-up window on top (Jr Mechanics, Join the Garage, Racing HQ, Ask A Mechanic...) scrolls first (Dec 19)
+    const pops = [...document.querySelectorAll('.stock-modal.show')].filter(m => !/^(racingModal|autoInfoModal|dgStockModal)$/.test(m.id) && m.getClientRects().length);
+    if (pops.length){
+      const top = pops[pops.length - 1];
+      const cands = [top, ...top.querySelectorAll('*')].filter(e => e.scrollHeight > e.clientHeight + 2 && /auto|scroll/.test(getComputedStyle(e).overflowY));
+      return cands.sort((a, b) => b.clientHeight * b.clientWidth - a.clientHeight * a.clientWidth)[0] || null;
+    }
     if (!cur) return null;
     const list = scrollers(cur).filter(e => e && e.offsetParent !== null && e.scrollHeight > e.clientHeight + 2 && getComputedStyle(e).overflowY !== 'visible');
     return list.sort((a, b) => b.clientHeight * b.clientWidth - a.clientHeight * a.clientWidth)[0] || null;   // the big content area

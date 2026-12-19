@@ -113,8 +113,15 @@ a{color:inherit}
 .search-bar input,.vin-box input{width:100%;padding:.62em;font-size:.85em;border-radius:.5em;background:#111;color:#fff;border:1px solid #555;margin-bottom:.5em;outline:none}
 .search-bar input:focus,.vin-box input:focus{border-color:#ff6600}
 .vin-box input{text-transform:uppercase}
-.search-bar button,.vin-box button{width:100%;padding:.62em;border-radius:.5em;border:none;background:#ff6600;color:#fff;cursor:pointer;font-size:1.05em;font-weight:600;transition:.3s}
-.search-bar button:hover,.vin-box button:hover{background:#ff7f2a;box-shadow:0 0 20px rgba(255,102,0,0.6)}
+@media screen and (min-width:901px) and (min-aspect-ratio:4/5){.right-stack .vin-box label{margin-bottom:.4em}.right-stack .vin-box #vinInput{margin-bottom:.4em}.right-stack .vin-box .ymmOr{display:none}}
+.vin-box .ymmOr{text-align:center;font-size:.66em;color:#aaa;margin:-.25em 0 .25em;display:flex;align-items:center;gap:.5em}
+.vin-box .ymmOr::before,.vin-box .ymmOr::after{content:"";flex:1;height:1px;background:#444}
+.vin-box .ymmRow{display:grid;grid-template-columns:.8fr 1.1fr 1.3fr;gap:.4em;margin-bottom:.45em}
+.vin-box .ymmRow select{width:100%;min-width:0;padding:.38em .3em;font-size:.78em;border-radius:.5em;background:#111;color:#fff;border:1px solid #555;outline:none}
+.vin-box .ymmRow select:focus{border-color:#ff6600}
+
+.search-bar button,.vin-box button{width:100%;padding:.62em;border-radius:.5em;border:1.5px solid #ff6600;background:rgba(12,12,12,.55);color:#ff9a4d;cursor:pointer;font-size:1.05em;font-weight:700;transition:.25s}
+.search-bar button:hover,.vin-box button:hover{background:rgba(255,102,0,.16);color:#ffe6cc;box-shadow:0 0 16px rgba(255,102,0,.45)}
 .vin-hint{font-size:.72em;min-height:1.2em;margin:-.3em 0 .4em;text-align:center;color:#888}
 .vin-hint.ok{color:#4ade80}.vin-hint.bad{color:#fbbf24}
 
@@ -132,6 +139,7 @@ a{color:inherit}
 .vin-close-btn{position:sticky;float:right;top:0;background:#ff6600;color:#fff;width:24px;height:24px;border-radius:50%;display:flex;align-items:center;justify-content:center;cursor:pointer;font-size:16px;font-weight:bold;z-index:10}
 .vin-response.collapsed .vin-close-btn{display:none}
 .vin-response h3{color:#ff7f2a;margin-bottom:8px;font-size:1.05em}
+.vin-box.hasSide{position:relative!important}.vin-response.side{position:absolute;right:calc(100% + 14px);bottom:0;width:max(330px,calc(380 * var(--px)));margin:0;border:1px solid #ff6600;box-shadow:0 0 25px rgba(255,102,0,.3);background:rgba(20,20,20,.97);z-index:6}
 .vin-response .vehicle-info{background:#1a1a1a;padding:10px;border-left:3px solid #4ade80;margin-bottom:10px;border-radius:4px;line-height:1.5}
 .vin-response .vehicle-info strong{color:#4ade80}
 .vin-response .button-row{display:flex;gap:8px;margin-top:8px}
@@ -608,9 +616,15 @@ footer{margin-top:.5em;font-size:.72em;color:#aaa;text-align:right}
     <button class="scan-vin-btn" onclick="triggerVINScan()">📷 Scan VIN with Camera</button>
     <input type="file" accept="image/*" capture="environment" class="camera-input" id="cameraInput" onchange="processVINImage(event)">
     <div class="scan-status" id="scanStatus"></div>
-    <input type="text" placeholder="Enter 17-digit VIN..." id="vinInput" maxlength="17" autocomplete="off" spellcheck="false" oninput="vinLive()" onkeydown="if(event.key==='Enter')handleVIN()" />
+    <input type="text" placeholder="17-digit VIN - or pick below" id="vinInput" maxlength="17" autocomplete="off" spellcheck="false" oninput="vinLive()" onkeydown="if(event.key==='Enter')handleVIN()" />
     <div class="vin-hint" id="vinHint"></div>
-    <button onclick="handleVIN()">Check Vehicle + Recalls</button>
+    <div class="ymmOr">no VIN handy? pick year / make / model</div>
+    <div class="ymmRow" id="ymmRow">
+      <select id="ymmY" aria-label="Year" onchange="ymmModels()"><option value="">Year</option></select>
+      <select id="ymmM" aria-label="Make" onchange="ymmModels()"><option value="">Make</option></select>
+      <select id="ymmD" aria-label="Model"><option value="">Model</option></select>
+    </div>
+    <button onclick="checkVehicle()">Check Vehicle + Recalls</button>
     <div class="vin-response" id="vin-response"></div>
   </div>
 
@@ -708,6 +722,7 @@ footer{margin-top:.5em;font-size:.72em;color:#aaa;text-align:right}
 .rkLegend i{width:12px;height:12px;border-radius:3px;display:inline-block}
 .rkTable{width:100%;border-collapse:collapse;margin-top:12px;font-size:14px}
 .rkTable th{color:#ff6600;text-align:left;padding:8px 6px;border-bottom:2px solid #ff6600;position:sticky;top:0;background:#0f0f0f}
+.rkTable thead th,table.mini thead th{cursor:pointer;user-select:none}.rkTable thead th:hover,table.mini thead th:hover{color:#ffb380}.rkTable thead th:empty,table.mini thead th:empty{cursor:default}th.dgSorted{color:#ffe6cc!important}.dgSa{font-size:.8em}
 .rkTable td{padding:7px 6px;border-bottom:1px solid #222}
 .rkTable td.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
 .rkTable tr{cursor:pointer;transition:background .4s}
@@ -1085,6 +1100,35 @@ function rkRender(force){
   box.innerHTML=html;
   if(rkMode==='map') rkMap(items);
 }
+/* ===== click a column title to sort: numbers biggest→smallest first, click again smallest→biggest;
+   words A→Z first. Works on the stock tables and Racing HQ tables; sort sticks when the table refreshes (Dec 19) ===== */
+const DG_SORT={};
+function dgSortSig(t){ const r=t.tHead&&t.tHead.rows[0]; return r?[...r.cells].map(c=>(c.dataset.lbl||c.textContent).trim()).join('|'):''; }
+function dgCellVal(td){ if(!td) return null; let s=(td.textContent||'').trim(); if(!s||/^[–—-]$/.test(s)) return null;
+  const mv=s.match(/^([▲▼])\s*(\d+)/); if(mv) return (mv[1]==='▲'?1:-1)*(+mv[2]);
+  const m=s.replace(/,/g,'').replace(/−/g,'-').match(/^([+-]?)\$?\s*([+-]?)(\d+(?:\.\d+)?)\s*([TBMK])?(%)?/i);
+  if(m){ const v=parseFloat(m[3])*({T:1e12,B:1e9,M:1e6,K:1e3}[(m[4]||'').toUpperCase()]||1)*((m[1]+m[2]).includes('-')?-1:1); if(!isNaN(v)) return v; }
+  return s.toLowerCase(); }
+function dgSortApply(t,col,dir){
+  const tb=t.tBodies[0]; if(!tb) return;
+  const isMove=/^move/i.test(((t.tHead.rows[0].cells[col]||{}).dataset||{}).lbl||t.tHead.rows[0].cells[col].textContent);
+  const rows=[...tb.rows], vals=rows.map(r=>{ const v=dgCellVal(r.cells[col]); return v===null&&isMove?0:v; });   // Move: '–' = no change = 0
+  const idx=rows.map((_,i)=>i).sort((a,b)=>{ const x=vals[a],y=vals[b]; if(x===null&&y===null) return a-b; if(x===null) return 1; if(y===null) return -1;
+    const c=(typeof x==='number'&&typeof y==='number')?x-y:String(x).localeCompare(String(y),undefined,{numeric:true}); return (dir==='asc'?c:-c)||a-b; });
+  idx.forEach(i=>tb.appendChild(rows[i]));
+  [...t.tHead.rows[0].cells].forEach((c,i)=>{ if(!c.dataset.lbl) c.dataset.lbl=c.textContent.trim(); c.classList.toggle('dgSorted',i===col); c.setAttribute('aria-sort',i===col?(dir==='asc'?'ascending':'descending'):'none');
+    let a=c.querySelector('.dgSa'); if(i===col){ if(!a){ a=document.createElement('span'); a.className='dgSa'; c.appendChild(a); } a.textContent=dir==='asc'?' ▲':' ▼'; } else if(a) a.remove(); });
+}
+document.addEventListener('click',e=>{
+  const th=e.target.closest('table.rkTable thead th, table.mini thead th'); if(!th) return;
+  const t=th.closest('table'), col=th.cellIndex, lbl=(th.dataset.lbl||th.textContent).trim(); if(!lbl) return;
+  const vals=[...(t.tBodies[0]||{rows:[]}).rows].map(r=>dgCellVal(r.cells[col])).filter(v=>v!==null);
+  const numeric=vals.length&&vals.filter(v=>typeof v==='number').length>=vals.length/2, rankCol=/^(#|pos|rank)$/i.test(lbl);
+  const first=(numeric&&!rankCol)?'desc':'asc', sig=dgSortSig(t), cur=DG_SORT[sig];
+  const dir=cur&&cur.col===col?(cur.dir===first?(first==='desc'?'asc':'desc'):first):first;
+  DG_SORT[sig]={col,dir}; dgSortApply(t,col,dir);
+},true);   // capture: the stock window stops clicks from bubbling up
+new MutationObserver(()=>{ document.querySelectorAll('table.rkTable, table.mini').forEach(t=>{ const st=DG_SORT[dgSortSig(t)]; if(st&&!t.dataset.dgSorted){ t.dataset.dgSorted=1; dgSortApply(t,st.col,st.dir); } }); }).observe(document.body,{childList:true,subtree:true});
 function esc2(s){return String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));}
 function rkMap(items){
   const el=document.getElementById('rkMap'); if(!el) return;
@@ -1769,14 +1813,70 @@ async function handleVIN(){
   try{navigator.clipboard.writeText(vin).catch(()=>{});}catch(e){}
   const box=document.getElementById('recallBox');
   if(!(d.Make&&d.Model&&d.ModelYear)){ box.innerHTML=`<b>⚠️ RECALLS:</b> couldn't read year/make/model - use "Open recalls on MY VIN".`; return; }
+  recallList(d.ModelYear,d.Make,d.Model,box,true);
+}
+/* recall list for a year/make/model (used by the VIN check and the no-VIN lookup) */
+async function recallList(y,mk,md,box,haveVin){
+  const name=esc(y+' '+mk+' '+md), tip=haveVin?'"Open recalls on MY VIN" shows which are still open on yours.':'Your VIN tells you which are still open on <i>your</i> vehicle - check it at NHTSA or with any dealer.';
   try{
-    const r=await getJSON(`https://api.nhtsa.gov/recalls/recallsByVehicle?make=${encodeURIComponent(d.Make)}&model=${encodeURIComponent(d.Model)}&modelYear=${d.ModelYear}`);
+    const r=await getJSON(`https://api.nhtsa.gov/recalls/recallsByVehicle?make=${encodeURIComponent(mk)}&model=${encodeURIComponent(md)}&modelYear=${encodeURIComponent(y)}`);
     const list=r.results||[];
-    if(!list.length){ box.innerHTML=`<b>✅ No NHTSA recalls listed for ${esc(d.ModelYear+' '+d.Make+' '+d.Model)}.</b><div style="font-size:.85em;color:#ccc;margin-top:4px">Still tap "Open recalls on MY VIN" - some campaigns are VIN-specific.</div>`; return; }
-    box.innerHTML=`<b>⚠️ ${list.length} recall${list.length>1?'s':''} for ${esc(d.ModelYear+' '+d.Make+' '+d.Model)}</b>
-      <div style="font-size:.82em;color:#ccc;margin:4px 0">Not all apply to every VIN. "Open recalls on MY VIN" shows which are still open on yours.</div>`+
-      list.map(x=>`<details class="recall-item"><summary><b style="color:#ffe6cc">${esc(x.Component||'Recall')}</b> · #${esc(x.NHTSACampaignNumber)} · ${esc(x.ReportReceivedDate||'')}</summary><p>${esc(x.Summary||'')}</p><p><b>Fix:</b> ${esc(x.Remedy||'See dealer')}</p></details>`).join('');
-  }catch(e){ box.innerHTML=`<b>⚠️ RECALLS:</b> couldn't load the list right now - tap "Open recalls on MY VIN".`; }
+    if(!list.length){ box.innerHTML=`<b>✅ No NHTSA recalls listed for ${name}.</b><div style="font-size:.85em;color:#ccc;margin-top:4px">${haveVin?'Still tap "Open recalls on MY VIN" - some campaigns are VIN-specific.':'Some campaigns only show up by VIN - double-check with your VIN when you have it.'}</div>`; return; }
+    box.innerHTML=`<b>⚠️ ${list.length} recall${list.length>1?'s':''} for ${name}</b>
+      <div style="font-size:.82em;color:#ccc;margin:4px 0">Not all apply to every vehicle. ${tip}</div>`+
+      list.map(x=>`<details class="recall-item"><summary><b style="color:#ffe6cc">${esc(x.Component||'Recall')}</b> · #${esc(x.NHTSACampaignNumber)} · ${esc(x.ReportReceivedDate||'')}${x.parkIt?' · <b style="color:#f87171">PARK IT - don\'t drive</b>':''}</summary><p>${esc(x.Summary||'')}</p><p><b>Fix:</b> ${esc(x.Remedy||'See dealer')}</p></details>`).join('');
+  }catch(e){ box.innerHTML=`<b>⚠️ RECALLS:</b> couldn't load the list right now - try NHTSA.gov/recalls.`; }
+}
+/* keep the VIN box below the top tickers on laptops: the results panel only gets the room that's left (Dec 19) */
+function fitVinResp(){
+  const box=document.querySelector('.vin-box'), r=document.getElementById('vin-response'); if(!box||!r) return;
+  r.classList.remove('side'); r.style.maxHeight=''; box.classList.remove('hasSide');
+  if(innerWidth<=900||innerWidth/innerHeight<0.8||!r.innerHTML.trim()) return;      // phones/tablets: stacked layout, scrolls normally
+  const tick=[...document.querySelectorAll('.ticker-container,.auto-news-ticker')].reduce((m,e)=>{ const b=e.getBoundingClientRect(); return b.height&&b.top<200?Math.max(m,b.bottom):m; },60);
+  if(box.getBoundingClientRect().top>=tick+8) return;                 // fits: leave it as it always was
+  r.classList.add('side'); box.classList.add('hasSide');                                             // short laptop screen: open the results beside the box
+  r.style.maxHeight=Math.max(200,box.getBoundingClientRect().bottom-tick-16)+'px';
+}
+addEventListener('resize',()=>fitVinResp());
+new MutationObserver(()=>fitVinResp()).observe(document.getElementById('vin-response'),{childList:true});
+/* ---------- no VIN? year / make / model recall lookup (Dec 19) ---------- */
+const YMM_MAKES=['Acura','Alfa Romeo','Audi','BMW','Buick','Cadillac','Chevrolet','Chrysler','Dodge','Fiat','Ford','Genesis','GMC','Harley-Davidson','Honda','Hummer','Hyundai','Infiniti','Isuzu','Jaguar','Jeep','Kia','Land Rover','Lexus','Lincoln','Lucid','Mazda','Mercedes-Benz','Mercury','Mini','Mitsubishi','Nissan','Oldsmobile','Plymouth','Polestar','Pontiac','Porsche','Ram','Rivian','Saab','Saturn','Scion','Subaru','Suzuki','Tesla','Toyota','Volkswagen','Volvo'];
+function ymmInit(){
+  const Y=document.getElementById('ymmY'); if(!Y||Y.options.length>1) return;
+  const now=new Date().getFullYear()+1; let h='<option value="">Year</option>'; for(let y=now;y>=1981;y--) h+=`<option>${y}</option>`; Y.innerHTML=h;
+  document.getElementById('ymmM').innerHTML='<option value="">Make</option>'+YMM_MAKES.map(m=>`<option>${m}</option>`).join('');
+}
+ymmInit();
+/* one button for both: a typed VIN wins, otherwise the year / make / model picks */
+function checkVehicle(){
+  const v=cleanVIN(document.getElementById('vinInput').value);
+  if(v) return handleVIN();
+  const y=document.getElementById('ymmY').value, mk=document.getElementById('ymmM').value, md=document.getElementById('ymmD').value;
+  if(y||mk||md) return handleYMM();
+  const out=document.getElementById('vin-response'); out.classList.remove('collapsed');
+  out.innerHTML="<div style='text-align:center'>Type your 17-digit VIN - or pick a year, make and model.</div>";
+}
+async function ymmModels(){
+  const y=document.getElementById('ymmY').value, mk=document.getElementById('ymmM').value, D=document.getElementById('ymmD');
+  if(!y||!mk){ D.innerHTML='<option value="">Model</option>'; return; }
+  D.innerHTML='<option value="">Loading…</option>';
+  try{
+    const j=await getJSON(`https://vpic.nhtsa.dot.gov/api/vehicles/GetModelsForMakeYear/make/${encodeURIComponent(mk)}/modelyear/${y}?format=json`);
+    const ms=[...new Set((j.Results||[]).map(r=>String(r.Model_Name||'').trim()).filter(Boolean))].sort((a,b)=>a.localeCompare(b));
+    D.innerHTML=ms.length?'<option value="">Model</option>'+ms.map(m=>`<option>${esc(m)}</option>`).join(''):'<option value="">No models found</option>';
+  }catch(e){ D.innerHTML='<option value="">Couldn\'t load models</option>'; }
+}
+function handleYMM(){
+  const y=document.getElementById('ymmY').value, mk=document.getElementById('ymmM').value, md=document.getElementById('ymmD').value;
+  const out=document.getElementById('vin-response'); out.classList.remove('collapsed');
+  if(!y||!mk||!md){ out.innerHTML=`<div style='text-align:center'>Pick the ${[!y&&'year',!mk&&'make',!md&&'model'].filter(Boolean).join(', ')} too - or type your VIN.</div>`; return; }
+  out.innerHTML=`<div class="vin-close-btn" onclick="event.stopPropagation();document.getElementById('vin-response').classList.add('collapsed')">✕</div>
+   <h3>🚗 ${esc(y+' '+mk+' '+md)}</h3>
+   <div class="recall-box" id="recallBox"><b>⚠️ Checking NHTSA recalls...</b></div>
+   <div class="button-row"><button onclick="openLink('https://www.nhtsa.gov/recalls')">🔍 Check MY VIN at NHTSA</button></div>
+   <div style="margin-top:8px;font-size:.7em;color:#888;text-align:center">Recall data: NHTSA · lists recalls for this model year, not one specific vehicle</div>`;
+  out.onclick=()=>out.classList.remove('collapsed');
+  recallList(y,mk,md,document.getElementById('recallBox'),false);
 }
 function copyVIN(v){ navigator.clipboard.writeText(v).then(()=>flash('✅ VIN copied')).catch(()=>flash('VIN: '+v)); }
 function flash(t){ const h=document.getElementById('vinHint'); h.textContent=t; h.className='vin-hint ok'; }
