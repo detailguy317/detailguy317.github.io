@@ -1,6 +1,6 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-19T02:30+00:00",
+ "updated": "2026-12-19T03:00+00:00",
  "slots": [
   {
    "type": "video",
@@ -9,7 +9,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "live",
    "date": "2026-12-18T23:57:26Z",
-   "viewers": "992",
+   "viewers": "799",
    "thumb": "https://i.ytimg.com/vi/rUWa9tjaS94/mqdefault.jpg?v=6b2190cb",
    "trusted": true,
    "embed": true
@@ -33,7 +33,7 @@ window.DG_RACING_AUTO = {
    "channel": "NTT INDYCAR SERIES",
    "kind": "loop",
    "date": "2026-12-17T20:00:19Z",
-   "viewers": "164",
+   "viewers": "172",
    "thumb": "https://i.ytimg.com/vi/QyYAco9ZOlM/mqdefault.jpg?v=6b240fee",
    "trusted": true,
    "embed": true
@@ -47,20 +47,20 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "live",
    "date": "2026-12-18T23:57:26Z",
-   "viewers": "992",
+   "viewers": "799",
    "thumb": "https://i.ytimg.com/vi/rUWa9tjaS94/mqdefault.jpg?v=6b2190cb",
    "trusted": true,
    "embed": true
   },
   {
    "type": "video",
-   "id": "W-USUz96rQ8",
-   "title": "Mission Raceway Drag Racer Christmas \"Fireplace\" Channel",
-   "channel": "MRP Lordco TV",
+   "id": "bvbg5wCnr5w",
+   "title": "Woodbine Mohawk Park Racetrack - Friday, December 18, 2026",
+   "channel": "Woodbine Mohawk Park Live",
    "kind": "live",
-   "date": "2026-12-17T00:59:08Z",
-   "viewers": "3",
-   "thumb": "https://i.ytimg.com/vi/W-USUz96rQ8/mqdefault.jpg?v=6b233773",
+   "date": "2026-12-18T21:15:31Z",
+   "viewers": "953",
+   "thumb": "https://i.ytimg.com/vi/bvbg5wCnr5w/mqdefault.jpg?v=6b259c06",
    "trusted": false,
    "embed": true
   },
@@ -71,8 +71,20 @@ window.DG_RACING_AUTO = {
    "channel": "Layla Anis",
    "kind": "live",
    "date": "2026-12-19T02:22:47Z",
-   "viewers": "2",
+   "viewers": "3",
    "thumb": "https://i.ytimg.com/vi/mLJ-0XWEQNw/mqdefault.jpg?v=6b25ea6e",
+   "trusted": false,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "W-USUz96rQ8",
+   "title": "Mission Raceway Drag Racer Christmas \"Fireplace\" Channel",
+   "channel": "MRP Lordco TV",
+   "kind": "live",
+   "date": "2026-12-17T00:59:08Z",
+   "viewers": "1",
+   "thumb": "https://i.ytimg.com/vi/W-USUz96rQ8/mqdefault.jpg?v=6b233773",
    "trusted": false,
    "embed": true
   },
@@ -97,20 +109,20 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "live",
    "date": "2026-12-18T23:57:26Z",
-   "viewers": "992",
+   "viewers": "799",
    "thumb": "https://i.ytimg.com/vi/rUWa9tjaS94/mqdefault.jpg?v=6b2190cb",
    "trusted": true,
    "embed": true
   },
   {
    "type": "video",
-   "id": "W-USUz96rQ8",
-   "title": "Mission Raceway Drag Racer Christmas \"Fireplace\" Channel",
-   "channel": "MRP Lordco TV",
+   "id": "bvbg5wCnr5w",
+   "title": "Woodbine Mohawk Park Racetrack - Friday, December 18, 2026",
+   "channel": "Woodbine Mohawk Park Live",
    "kind": "live",
-   "date": "2026-12-17T00:59:08Z",
-   "viewers": "3",
-   "thumb": "https://i.ytimg.com/vi/W-USUz96rQ8/mqdefault.jpg?v=6b233773",
+   "date": "2026-12-18T21:15:31Z",
+   "viewers": "953",
+   "thumb": "https://i.ytimg.com/vi/bvbg5wCnr5w/mqdefault.jpg?v=6b259c06",
    "trusted": false,
    "embed": true
   },
@@ -121,8 +133,20 @@ window.DG_RACING_AUTO = {
    "channel": "Layla Anis",
    "kind": "live",
    "date": "2026-12-19T02:22:47Z",
-   "viewers": "2",
+   "viewers": "3",
    "thumb": "https://i.ytimg.com/vi/mLJ-0XWEQNw/mqdefault.jpg?v=6b25ea6e",
+   "trusted": false,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "W-USUz96rQ8",
+   "title": "Mission Raceway Drag Racer Christmas \"Fireplace\" Channel",
+   "channel": "MRP Lordco TV",
+   "kind": "live",
+   "date": "2026-12-17T00:59:08Z",
+   "viewers": "1",
+   "thumb": "https://i.ytimg.com/vi/W-USUz96rQ8/mqdefault.jpg?v=6b233773",
    "trusted": false,
    "embed": true
   },
@@ -157,7 +181,7 @@ window.DG_RACING_AUTO = {
    "channel": "NTT INDYCAR SERIES",
    "kind": "loop",
    "date": "2026-12-17T20:00:19Z",
-   "viewers": "164",
+   "viewers": "172",
    "thumb": "https://i.ytimg.com/vi/QyYAco9ZOlM/mqdefault.jpg?v=6b240fee",
    "trusted": true,
    "embed": true
@@ -169,7 +193,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "53",
+   "viewers": "34",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
@@ -555,18 +579,6 @@ window.DG_RACING_AUTO = {
    "date": "2026-12-15T17:00:24Z",
    "viewers": null,
    "thumb": "https://i.ytimg.com/vi/Xg6x-IL4Vh4/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "ISLZ9JHxJ_0",
-   "title": "2019 Thai GP | MotoGP™ Full Race",
-   "channel": "MotoGP",
-   "kind": "recent",
-   "date": "2026-12-15T16:00:12Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/ISLZ9JHxJ_0/mqdefault.jpg",
    "trusted": true,
    "embed": true
   }
