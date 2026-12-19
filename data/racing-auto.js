@@ -1,6 +1,6 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-19T00:31+00:00",
+ "updated": "2026-12-19T01:00+00:00",
  "slots": [
   {
    "type": "video",
@@ -9,7 +9,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "live",
    "date": "2026-12-18T23:57:26Z",
-   "viewers": "623",
+   "viewers": "787",
    "thumb": "https://i.ytimg.com/vi/rUWa9tjaS94/mqdefault.jpg?v=6b2190cb",
    "trusted": true,
    "embed": true
@@ -33,7 +33,7 @@ window.DG_RACING_AUTO = {
    "channel": "NTT INDYCAR SERIES",
    "kind": "loop",
    "date": "2026-12-17T20:00:19Z",
-   "viewers": "138",
+   "viewers": "163",
    "thumb": "https://i.ytimg.com/vi/QyYAco9ZOlM/mqdefault.jpg?v=6b240fee",
    "trusted": true,
    "embed": true
@@ -47,7 +47,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "live",
    "date": "2026-12-18T23:57:26Z",
-   "viewers": "623",
+   "viewers": "787",
    "thumb": "https://i.ytimg.com/vi/rUWa9tjaS94/mqdefault.jpg?v=6b2190cb",
    "trusted": true,
    "embed": true
@@ -85,7 +85,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "live",
    "date": "2026-12-18T23:57:26Z",
-   "viewers": "623",
+   "viewers": "787",
    "thumb": "https://i.ytimg.com/vi/rUWa9tjaS94/mqdefault.jpg?v=6b2190cb",
    "trusted": true,
    "embed": true
@@ -133,7 +133,7 @@ window.DG_RACING_AUTO = {
    "channel": "NTT INDYCAR SERIES",
    "kind": "loop",
    "date": "2026-12-17T20:00:19Z",
-   "viewers": "138",
+   "viewers": "163",
    "thumb": "https://i.ytimg.com/vi/QyYAco9ZOlM/mqdefault.jpg?v=6b240fee",
    "trusted": true,
    "embed": true
@@ -145,7 +145,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "67",
+   "viewers": "52",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
