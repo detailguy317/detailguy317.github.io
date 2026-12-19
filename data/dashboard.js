@@ -9,7 +9,7 @@ window.DG_DASH = {
    "v": 87.8,
    "chg": 0.1
   },
-  "crude_at": "2026-12-19T14:01Z",
+  "crude_at": "2026-12-19T15:01Z",
   "gas": {
    "v": 3.393,
    "prev": 3.464,
@@ -22,12 +22,12 @@ window.DG_DASH = {
   }
  },
  "newsletter": {
-  "url": "https://themarketmechanics.beehiiv.com/p/dc-almost-stalls-fed-raises-brampton-deal-hits-the-brakes",
-  "title": "DC Almost Stalls...Fed Raises...Brampton Deal Hits the Brakes",
-  "image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/ef7e9956-6438-4ef9-b3e2-9168edc0a428/Snowy_Market_Mechanics__Racing_to_2026.png?t=1797050136",
-  "desc": "Vol. 1 · No. 40 · Saturday, December 12, 2026",
-  "date": "2026-12-12",
-  "issue": 40
+  "url": "https://themarketmechanics.beehiiv.com/p/more-fuel-dear-oil-swerves-to-90-stellantis-stalls-and-congress-parks-china-for-15-years",
+  "title": "More Fuel Dear! Oil swerves to $90, Stellantis stalls and Congress parks China for 15 years",
+  "image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/065b12c5-f27a-46f6-bf64-b7a7406a4fe1/The_Market_Mechanics_Holiday_Edition.png?t=1797654521",
+  "desc": "Vol. 1 · No. 41 · Saturday, December 19, 2026",
+  "date": "2026-12-19",
+  "issue": 41
  },
- "updated": "2026-12-19T14:01+00:00"
+ "updated": "2026-12-19T15:01+00:00"
 };
