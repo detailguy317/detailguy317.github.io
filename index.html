@@ -2669,7 +2669,8 @@ body.dashOpen #dgDash{display:block}
 #dgNews .snTk:hover{background:rgba(255,102,0,.15);color:#ffe6cc}
 @media(max-width:600px){#dgNews .snT{font-size:13.5px}#dgNews .snTk{padding:3px 7px}}
 .t-wx .fc{font-size:12px;color:#ddd;line-height:1.3;max-height:2.7em;overflow:hidden}
-.t-mk .tvq{overflow:hidden}.t-mk .mk2>.tvq{height:100%;margin:0}
+.t-mk .tvq{overflow:hidden}.t-mk .mk2{grid-template-rows:minmax(0,1fr)}.t-mk .mk2>.tvq{height:100%;margin:0;position:relative}
+.t-mk .tvq .tradingview-widget-container,.t-mk .tvq .tradingview-widget-container__widget{position:absolute;inset:0;height:100%;width:100%}.t-mk .tvq iframe{height:100%!important;width:100%!important}
 .t-wx .tipline{font-size:11.5px;color:#ffcf99}
 .t-race{grid-column:3;grid-row:4;background:linear-gradient(160deg,#2a160a,rgba(14,14,14,.94));gap:2px}
 .t-race .ev{font-size:15px;font-weight:700;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
@@ -2961,8 +2962,13 @@ function dWxMapInit(){
     const m=L.map(el,{zoomSnap:.25,minZoom:1.5,maxZoom:10,worldCopyJump:true,attributionControl:true,scrollWheelZoom:'center'});
     m.attributionControl.setPrefix(false);
     m.fitBounds([[14,-128],[58,-58]]);
-    m.createPane('land'); m.getPane('land').style.zIndex=200;
-    fetch('data/wx-map.json').then(r=>r.json()).then(g=>L.geoJSON(g,{pane:'land',interactive:false,style:f=>f.properties.k==='s'?{color:'#3a4350',weight:.7,fill:false}:{color:'#56606e',weight:1,fillColor:'#1d2127',fillOpacity:1}}).addTo(m)).catch(()=>{});
+    // land UNDER the radar, border + state lines ON TOP of it so the weather shows bright and you still know where you are
+    m.createPane('land'); m.getPane('land').style.zIndex=150;
+    m.createPane('lines'); m.getPane('lines').style.zIndex=420; m.getPane('lines').style.pointerEvents='none';
+    fetch('data/wx-map.json').then(r=>r.json()).then(g=>{
+      L.geoJSON({type:'FeatureCollection',features:g.features.filter(f=>f.properties.k!=='s')},{pane:'land',interactive:false,style:{stroke:false,fillColor:'#1d2127',fillOpacity:1}}).addTo(m);
+      L.geoJSON(g,{pane:'lines',interactive:false,style:f=>f.properties.k==='s'?{color:'#8a94a3',weight:.6,opacity:.55,fill:false}:{color:'#9aa4b2',weight:.9,opacity:.75,fill:false}}).addTo(m);
+    }).catch(()=>{});
     WXM.m=m; WXM.layers=[]; WXM.i=0;
     new ResizeObserver(()=>m.invalidateSize()).observe(el);
     const lbl=document.getElementById('dRadarLbl');
@@ -2974,7 +2980,7 @@ function dWxMapInit(){
     }).catch(()=>{ lbl.textContent='Radar unavailable right now'; });
     load(); setInterval(load,10*60*1000);                                        // new radar frames every 10 min
     setInterval(()=>{ if(!WXM.layers.length||document.hidden||!el.clientWidth) return;   // only animate while you can see it
-      WXM.i=(WXM.i+1)%WXM.layers.length; WXM.layers.forEach((l,k)=>l.setOpacity(k===WXM.i?.75:0));
+      WXM.i=(WXM.i+1)%WXM.layers.length; WXM.layers.forEach((l,k)=>l.setOpacity(k===WXM.i?.9:0));
       const t=new Date(WXM.frames[WXM.i].time*1000); lbl.textContent=(WXM.place?WXM.place+' · ':'')+'Radar '+t.toLocaleTimeString([],{hour:'numeric',minute:'2-digit'})+(WXM.i===WXM.layers.length-1?' · latest':''); },700);
     if(WXM.go) dWxMapGo(...WXM.go);
   };
