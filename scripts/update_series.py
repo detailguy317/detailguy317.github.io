@@ -194,7 +194,7 @@ def standings_from_html(page_html):
 
 # Season champion from the page's info box ("Drivers' champion: ..."). Wikipedia only fills this in once the
 # title is decided, so it's a facts-only signal that the season is over. (added 2026-12-16)
-CHAMP_TH = re.compile(r"^(drivers'?|riders'?|driver|rider|overall|series)?\s*champions?\b", re.I)
+CHAMP_TH = re.compile(r"^(?:[\w\s]*?(?:cup series|series|overall))?\s*(drivers['’]?|riders['’]?|driver|rider|overall|series)?\s*champions?\b", re.I)   # ’ = curly apostrophe Wikipedia uses
 def infobox_champ(page_html):
     m = re.search(r'<table[^>]*class="[^"]*infobox[^"]*"[^>]*>(.*?)</table>', page_html or "", re.S)
     if not m: return None
