@@ -1,6 +1,6 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-19T10:00+00:00",
+ "updated": "2026-12-19T10:30+00:00",
  "slots": [
   {
    "type": "video",
@@ -21,7 +21,7 @@ window.DG_RACING_AUTO = {
    "channel": "NTT INDYCAR SERIES",
    "kind": "loop",
    "date": "2026-12-17T20:00:19Z",
-   "viewers": "146",
+   "viewers": "159",
    "thumb": "https://i.ytimg.com/vi/QyYAco9ZOlM/mqdefault.jpg?v=6b240fee",
    "trusted": true,
    "embed": true
@@ -33,7 +33,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "29",
+   "viewers": "27",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
@@ -47,7 +47,7 @@ window.DG_RACING_AUTO = {
    "channel": "MRP Lordco TV",
    "kind": "live",
    "date": "2026-12-17T00:59:08Z",
-   "viewers": "1",
+   "viewers": "2",
    "thumb": "https://i.ytimg.com/vi/W-USUz96rQ8/mqdefault.jpg?v=6b233773",
    "trusted": false,
    "embed": true
@@ -59,7 +59,7 @@ window.DG_RACING_AUTO = {
    "channel": "Mopar Bro",
    "kind": "live",
    "date": "2026-11-15T23:36:50Z",
-   "viewers": "1",
+   "viewers": "2",
    "thumb": "https://i.ytimg.com/vi/eesYd1DlpvE/mqdefault.jpg?v=6afa41bc",
    "trusted": false,
    "embed": true
@@ -73,7 +73,7 @@ window.DG_RACING_AUTO = {
    "channel": "MRP Lordco TV",
    "kind": "live",
    "date": "2026-12-17T00:59:08Z",
-   "viewers": "1",
+   "viewers": "2",
    "thumb": "https://i.ytimg.com/vi/W-USUz96rQ8/mqdefault.jpg?v=6b233773",
    "trusted": false,
    "embed": true
@@ -85,7 +85,7 @@ window.DG_RACING_AUTO = {
    "channel": "Mopar Bro",
    "kind": "live",
    "date": "2026-11-15T23:36:50Z",
-   "viewers": "1",
+   "viewers": "2",
    "thumb": "https://i.ytimg.com/vi/eesYd1DlpvE/mqdefault.jpg?v=6afa41bc",
    "trusted": false,
    "embed": true
@@ -109,7 +109,7 @@ window.DG_RACING_AUTO = {
    "channel": "NTT INDYCAR SERIES",
    "kind": "loop",
    "date": "2026-12-17T20:00:19Z",
-   "viewers": "146",
+   "viewers": "159",
    "thumb": "https://i.ytimg.com/vi/QyYAco9ZOlM/mqdefault.jpg?v=6b240fee",
    "trusted": true,
    "embed": true
@@ -121,8 +121,20 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "29",
+   "viewers": "27",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "CkNjXrB1_ls",
+   "title": "【R.R.D.】2026 Rd.3/Rd.8 MOTEGI GT 250km RACE",
+   "channel": "SUPER GT Official Channel",
+   "kind": "recent",
+   "date": "2026-12-19T10:00:14Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/CkNjXrB1_ls/mqdefault.jpg",
    "trusted": true,
    "embed": true
   },
@@ -531,18 +543,6 @@ window.DG_RACING_AUTO = {
    "date": "2026-12-15T17:00:24Z",
    "viewers": null,
    "thumb": "https://i.ytimg.com/vi/Xg6x-IL4Vh4/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "ISLZ9JHxJ_0",
-   "title": "2019 Thai GP | MotoGP™ Full Race",
-   "channel": "MotoGP",
-   "kind": "recent",
-   "date": "2026-12-15T16:00:12Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/ISLZ9JHxJ_0/mqdefault.jpg",
    "trusted": true,
    "embed": true
   }
