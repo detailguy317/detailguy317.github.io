@@ -1,31 +1,7 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-19T05:23+00:00",
+ "updated": "2026-12-19T05:30+00:00",
  "slots": [
-  {
-   "type": "video",
-   "id": "Z_Q_gL2jOtc",
-   "title": "LIVE PREVIEW: Snocross National at Mt. Zion - Saturday",
-   "channel": "FloRacing",
-   "kind": "upcoming",
-   "date": "2026-12-20T00:00:00Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/Z_Q_gL2jOtc/mqdefault.jpg?v=6b219124",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "QyYAco9ZOlM",
-   "title": "🔴 Watch Full INDYCAR Races Live | Classic Race Marathon",
-   "channel": "NTT INDYCAR SERIES",
-   "kind": "loop",
-   "date": "2026-12-17T20:00:19Z",
-   "viewers": "163",
-   "thumb": "https://i.ytimg.com/vi/QyYAco9ZOlM/mqdefault.jpg?v=6b240fee",
-   "trusted": true,
-   "embed": true
-  },
   {
    "type": "video",
    "id": "YA1ruaeoZZY",
@@ -35,6 +11,30 @@ window.DG_RACING_AUTO = {
    "date": "2025-10-14T14:49:37Z",
    "viewers": "29",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "wJ6ngjKMEVI",
+   "title": "Max Verstappen's BEST GT Racing Moments of 2026 | GT World",
+   "channel": "GTWorld",
+   "kind": "recent",
+   "date": "2026-12-18T17:00:36Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/wJ6ngjKMEVI/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "A0oTOj75QGo",
+   "title": "Beyond the Machine | A DESDER Motorsport Film - Indy 8 Hour",
+   "channel": "GTWorld",
+   "kind": "recent",
+   "date": "2026-12-15T20:53:18Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/A0oTOj75QGo/mqdefault.jpg",
    "trusted": true,
    "embed": true
   }
@@ -92,30 +92,6 @@ window.DG_RACING_AUTO = {
   },
   {
    "type": "video",
-   "id": "Z_Q_gL2jOtc",
-   "title": "LIVE PREVIEW: Snocross National at Mt. Zion - Saturday",
-   "channel": "FloRacing",
-   "kind": "upcoming",
-   "date": "2026-12-20T00:00:00Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/Z_Q_gL2jOtc/mqdefault.jpg?v=6b219124",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "QyYAco9ZOlM",
-   "title": "🔴 Watch Full INDYCAR Races Live | Classic Race Marathon",
-   "channel": "NTT INDYCAR SERIES",
-   "kind": "loop",
-   "date": "2026-12-17T20:00:19Z",
-   "viewers": "163",
-   "thumb": "https://i.ytimg.com/vi/QyYAco9ZOlM/mqdefault.jpg?v=6b240fee",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
    "id": "YA1ruaeoZZY",
    "title": "LIVE NOW: FloRacing 24/7",
    "channel": "FloRacing",
@@ -128,27 +104,27 @@ window.DG_RACING_AUTO = {
   },
   {
    "type": "video",
-   "id": "HN4qSPSgW1I",
-   "title": "Mt. Zion Snocross National | Pro Final Round 1 | AMSOIL Championship Snocross 12/18/26 | Highlights",
-   "channel": "FloRacing",
+   "id": "BsLbTRojpmo",
+   "title": "F1 Animated 2026 - Part One 🤩",
+   "channel": "FORMULA 1",
    "kind": "recent",
-   "date": "2026-12-19T04:55:09Z",
+   "date": "2026-12-18T19:00:39Z",
    "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/HN4qSPSgW1I/mqdefault.jpg",
+   "thumb": "https://i.ytimg.com/vi/BsLbTRojpmo/mqdefault.jpg",
    "trusted": true,
-   "embed": true
+   "embed": false
   },
   {
    "type": "video",
-   "id": "H9fOe4jmhxk",
-   "title": "🏁 Tanner Holmes says the future is bright with #HighLimitRacing and he’s glad to be apart of it. 👍",
-   "channel": "FloRacing",
+   "id": "1_QDZU_scos",
+   "title": "The Most Dramatic Moments Of The 2026 F1 Season",
+   "channel": "FORMULA 1",
    "kind": "recent",
-   "date": "2026-12-18T23:15:25Z",
+   "date": "2026-12-18T17:00:43Z",
    "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/H9fOe4jmhxk/mqdefault.jpg",
+   "thumb": "https://i.ytimg.com/vi/1_QDZU_scos/mqdefault.jpg",
    "trusted": true,
-   "embed": true
+   "embed": false
   },
   {
    "type": "video",
@@ -164,111 +140,15 @@ window.DG_RACING_AUTO = {
   },
   {
    "type": "video",
-   "id": "eLfvK3EAvCw",
-   "title": "Every Race Start of the 2026 Season | FIA WEC",
-   "channel": "FIA World Endurance Championship",
+   "id": "qh_ThKx5EZE",
+   "title": "Kimi Antonelli: ‘Winning Is The Best Feeling’ | F1 Beyond The Grid Podcast",
+   "channel": "FORMULA 1",
    "kind": "recent",
-   "date": "2026-12-18T17:00:27Z",
+   "date": "2026-12-16T17:30:32Z",
    "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/eLfvK3EAvCw/mqdefault.jpg",
+   "thumb": "https://i.ytimg.com/vi/qh_ThKx5EZE/mqdefault.jpg",
    "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "rj95sti8uUU",
-   "title": "Every second of the weekend counts ⏰ #indycar #racing #leavingwork",
-   "channel": "NTT INDYCAR SERIES",
-   "kind": "recent",
-   "date": "2026-12-18T14:30:14Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/rj95sti8uUU/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "eD-YB7eaIVU",
-   "title": "This is a safe space 😌  #indycar #dune3 #avengersdoomsday",
-   "channel": "NTT INDYCAR SERIES",
-   "kind": "recent",
-   "date": "2026-12-17T22:00:00Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/eD-YB7eaIVU/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "PNGJGc1m1qc",
-   "title": "Every Race Start of the Season Part 3 🔥",
-   "channel": "FIA World Endurance Championship",
-   "kind": "recent",
-   "date": "2026-12-17T17:00:22Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/PNGJGc1m1qc/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "EeWHMu9o72o",
-   "title": "Teammate vs. Teammate for the WIN | INDYCAR Film Room",
-   "channel": "NTT INDYCAR SERIES",
-   "kind": "recent",
-   "date": "2026-12-17T15:26:39Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/EeWHMu9o72o/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "wFmOjrI24rc",
-   "title": "Definitely one of the more messy celebrations 😳 #indycar #traditions #racing",
-   "channel": "NTT INDYCAR SERIES",
-   "kind": "recent",
-   "date": "2026-12-17T00:00:17Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/wFmOjrI24rc/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "tSMFX0IsvaA",
-   "title": "FULL RACE: Snowflake 125 at Five Flags Speedway 12/5/2026",
-   "channel": "FloRacing",
-   "kind": "recent",
-   "date": "2026-12-17T00:00:06Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/tSMFX0IsvaA/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "yWi7IEnk40o",
-   "title": "Every Race Start of the Season Part 2 🏎️.",
-   "channel": "FIA World Endurance Championship",
-   "kind": "recent",
-   "date": "2026-12-16T17:00:14Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/yWi7IEnk40o/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "di0KjMmZE3A",
-   "title": "Hunt the Front’s Joseph Joiner can’t get enough of that Crown Vic racing! 😀",
-   "channel": "FloRacing",
-   "kind": "recent",
-   "date": "2026-12-15T22:28:41Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/di0KjMmZE3A/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
+   "embed": false
   },
   {
    "type": "video",
@@ -284,63 +164,27 @@ window.DG_RACING_AUTO = {
   },
   {
    "type": "video",
-   "id": "Xg6x-IL4Vh4",
-   "title": "(Driver ok) Ford GT's Terrifying High-Speed Crash at Eau Rouge! | 6 Hours of Spa 2016 | FIA WEC",
-   "channel": "FIA World Endurance Championship",
+   "id": "OM3Wa3fgQ0Q",
+   "title": "Every Winning Anthem Of The 2026 F1 Season! 🏆",
+   "channel": "FORMULA 1",
    "kind": "recent",
-   "date": "2026-12-15T17:00:24Z",
+   "date": "2026-12-15T18:30:37Z",
    "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/Xg6x-IL4Vh4/mqdefault.jpg",
+   "thumb": "https://i.ytimg.com/vi/OM3Wa3fgQ0Q/mqdefault.jpg",
    "trusted": true,
-   "embed": true
+   "embed": false
   },
   {
    "type": "video",
-   "id": "0I8BEs616dc",
-   "title": "🚜 The dirt has entered the building. 😎  Soon it will be #TulsaShootout and #ChiliBowl time. 🏁",
-   "channel": "FloRacing",
+   "id": "R4rFolPz_sc",
+   "title": "Alex Dunne's Best Moments | 2026 FIA Formula 2 Championship",
+   "channel": "FORMULA 1",
    "kind": "recent",
-   "date": "2026-12-15T01:00:47Z",
+   "date": "2026-12-15T15:00:18Z",
    "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/0I8BEs616dc/mqdefault.jpg",
+   "thumb": "https://i.ytimg.com/vi/R4rFolPz_sc/mqdefault.jpg",
    "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "UQxRe7AHEtE",
-   "title": "Where INDYCAR Drivers Call Home",
-   "channel": "NTT INDYCAR SERIES",
-   "kind": "recent",
-   "date": "2026-12-14T19:30:18Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/UQxRe7AHEtE/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "kmuLSVHia8g",
-   "title": "A little bit of INDYCAR in every month 🫶 #indycar #racing #yearinreview",
-   "channel": "NTT INDYCAR SERIES",
-   "kind": "recent",
-   "date": "2026-12-14T18:00:05Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/kmuLSVHia8g/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "sGImU-sZYn8",
-   "title": "Every Race Start of the Season Part 1 🚦",
-   "channel": "FIA World Endurance Championship",
-   "kind": "recent",
-   "date": "2026-12-14T17:00:10Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/sGImU-sZYn8/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
+   "embed": false
   }
  ],
  "reel": [
