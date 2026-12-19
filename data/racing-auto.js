@@ -1,7 +1,19 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-18T23:30+00:00",
+ "updated": "2026-12-19T00:00+00:00",
  "slots": [
+  {
+   "type": "video",
+   "id": "rUWa9tjaS94",
+   "title": "LIVE FULL SHOW: Snocross National at Mt. Zion - Friday",
+   "channel": "FloRacing",
+   "kind": "live",
+   "date": "2026-12-18T23:57:26Z",
+   "viewers": "151",
+   "thumb": "https://i.ytimg.com/vi/rUWa9tjaS94/mqdefault.jpg?v=6b2190cb",
+   "trusted": true,
+   "embed": true
+  },
   {
    "type": "video",
    "id": "Z_Q_gL2jOtc",
@@ -16,30 +28,30 @@ window.DG_RACING_AUTO = {
   },
   {
    "type": "video",
-   "id": "rUWa9tjaS94",
-   "title": "LIVE FULL SHOW: Snocross National at Mt. Zion - Friday",
-   "channel": "FloRacing",
-   "kind": "upcoming",
-   "date": "2026-12-19T00:00:00Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/rUWa9tjaS94/mqdefault.jpg?v=6b2190cb",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
    "id": "QyYAco9ZOlM",
    "title": "🔴 Watch Full INDYCAR Races Live | Classic Race Marathon",
    "channel": "NTT INDYCAR SERIES",
    "kind": "loop",
    "date": "2026-12-17T20:00:19Z",
-   "viewers": "209",
+   "viewers": "196",
    "thumb": "https://i.ytimg.com/vi/QyYAco9ZOlM/mqdefault.jpg?v=6b240fee",
    "trusted": true,
    "embed": true
   }
  ],
  "live": [
+  {
+   "type": "video",
+   "id": "rUWa9tjaS94",
+   "title": "LIVE FULL SHOW: Snocross National at Mt. Zion - Friday",
+   "channel": "FloRacing",
+   "kind": "live",
+   "date": "2026-12-18T23:57:26Z",
+   "viewers": "151",
+   "thumb": "https://i.ytimg.com/vi/rUWa9tjaS94/mqdefault.jpg?v=6b2190cb",
+   "trusted": true,
+   "embed": true
+  },
   {
    "type": "video",
    "id": "W-USUz96rQ8",
@@ -68,6 +80,18 @@ window.DG_RACING_AUTO = {
  "found": [
   {
    "type": "video",
+   "id": "rUWa9tjaS94",
+   "title": "LIVE FULL SHOW: Snocross National at Mt. Zion - Friday",
+   "channel": "FloRacing",
+   "kind": "live",
+   "date": "2026-12-18T23:57:26Z",
+   "viewers": "151",
+   "thumb": "https://i.ytimg.com/vi/rUWa9tjaS94/mqdefault.jpg?v=6b2190cb",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
    "id": "W-USUz96rQ8",
    "title": "Mission Raceway Drag Racer Christmas \"Fireplace\" Channel",
    "channel": "MRP Lordco TV",
@@ -104,24 +128,12 @@ window.DG_RACING_AUTO = {
   },
   {
    "type": "video",
-   "id": "rUWa9tjaS94",
-   "title": "LIVE FULL SHOW: Snocross National at Mt. Zion - Friday",
-   "channel": "FloRacing",
-   "kind": "upcoming",
-   "date": "2026-12-19T00:00:00Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/rUWa9tjaS94/mqdefault.jpg?v=6b2190cb",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
    "id": "QyYAco9ZOlM",
    "title": "🔴 Watch Full INDYCAR Races Live | Classic Race Marathon",
    "channel": "NTT INDYCAR SERIES",
    "kind": "loop",
    "date": "2026-12-17T20:00:19Z",
-   "viewers": "209",
+   "viewers": "196",
    "thumb": "https://i.ytimg.com/vi/QyYAco9ZOlM/mqdefault.jpg?v=6b240fee",
    "trusted": true,
    "embed": true
@@ -133,7 +145,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "67",
+   "viewers": "69",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
