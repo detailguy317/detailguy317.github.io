@@ -193,9 +193,11 @@ footer{margin-top:.5em;font-size:.72em;color:#aaa;text-align:right}
 .brown-btn:hover{transform:translateY(-3px) scale(1.03)!important;box-shadow:0 0 25px rgba(255,102,0,0.8)!important}
 .weekend{width:100%;border-collapse:collapse;font-size:14px}
 .weekend td{padding:8px 6px;border-bottom:1px solid #333;vertical-align:top}
-.weekend td:first-child{color:#ff7f2a;font-weight:700;white-space:nowrap}
-.weekend td.t{white-space:nowrap;color:#ffe6cc}
-.weekend a{color:#ff7f2a}
+.weekend td.ev b{display:block;color:#ff7f2a;font-size:15px;line-height:1.25}
+.weekend td.ev span{display:block;color:#f2f2f2;font-size:13px;margin-top:2px}.weekend td.ev i{font-style:normal;color:#9a9a9a}
+.weekend td.when{text-align:right;white-space:nowrap;color:#f2f2f2}.weekend td.when b{display:block;font-size:14px;color:#fff}
+.weekend td.when span,.weekend td.when a{display:block;font-size:12.5px;color:#e6e6e6;margin-top:2px}.weekend td.when a{text-decoration:none}.weekend td.when a:hover{color:#ff9a4d;text-decoration:underline}
+@media(max-width:600px){.weekend td.when{white-space:normal;max-width:42vw}}
 .chips{display:flex;flex-wrap:wrap;gap:6px}
 .chip{padding:7px 12px;border-radius:20px;border:1px solid #ff6600;background:#161616;color:#ffe6cc;font-size:13px;font-weight:600;text-decoration:none;white-space:nowrap}
 .chip:hover{background:#ff6600;color:#000}
@@ -2343,7 +2345,9 @@ function buildRacing(keepList){
     +(()=>{ const n=(rcButtons()._next); const lbl=n?`📅 NEXT: ${n.series} · ${n.event.split(' · ')[0]}${n.race_utc?' · '+rcMT(n.race_utc)+' MT':''}`:'📅 SCHEDULE';
       return `<button class="brown-btn" onclick="document.getElementById('rcWeekend').scrollIntoView({behavior:'smooth'})">${esc(lbl)}</button>`; })();
   rcTimingRender();
-  document.getElementById('weekendTable').innerHTML=rcScheduleRows().map(w=>`<tr><td>${esc(w.day)}</td><td><b>${esc(w.series)}</b><br><span style="color:#aaa">${esc(w.event)}</span></td><td class="t">${esc(w.time)}</td><td>${w.url?`<a href="${esc(w.url)}" target="_blank" rel="noopener">${esc(w.watch||'Info')}</a>`:esc(w.watch)}</td></tr>`).join('')||'<tr><td>No races on the calendar right now - the schedule robot checks every few hours.</td></tr>';
+  // Dec 19 layout: race name (orange) over the series (white) on the left; date, time and channel on the right
+  document.getElementById('weekendTable').innerHTML=rcScheduleRows().map(w=>{ const ev=String(w.event||''), cut=ev.indexOf(' · '), name=cut>0?ev.slice(0,cut):ev, track=cut>0?ev.slice(cut+3):'';
+    return `<tr><td class="ev"><b>${esc(name||w.series)}</b><span>${esc(w.series)}${track?` <i>· ${esc(track)}</i>`:''}</span></td><td class="when"><b>${esc(w.day)}</b><span>${esc(w.time)}</span>${w.url?`<a href="${esc(w.url)}" target="_blank" rel="noopener">📺 ${esc(w.watch||'Info')}</a>`:w.watch?`<span>📺 ${esc(w.watch)}</span>`:''}</td></tr>`; }).join('')||'<tr><td>No races on the calendar right now - the schedule robot checks every few hours.</td></tr>';
   document.getElementById('liveChips').innerHTML=(L.channels||[]).map(h=>`<a class="chip" href="https://www.youtube.com/${esc(h)}/live" target="_blank" rel="noopener">🔴 ${esc(h.replace('@',''))}</a>`).join('');
   document.getElementById('raceUpdated').textContent=`Lineup updated ${L.updated||'-'}${A.updated?' · video robot checked '+new Date(A.updated).toLocaleString():''}`;
 }
