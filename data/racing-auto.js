@@ -1,6 +1,6 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-19T16:00+00:00",
+ "updated": "2026-12-19T16:30+00:00",
  "slots": [
   {
    "type": "video",
@@ -21,7 +21,7 @@ window.DG_RACING_AUTO = {
    "channel": "NTT INDYCAR SERIES",
    "kind": "loop",
    "date": "2026-12-17T20:00:19Z",
-   "viewers": "279",
+   "viewers": "262",
    "thumb": "https://i.ytimg.com/vi/QyYAco9ZOlM/mqdefault.jpg?v=6b240fee",
    "trusted": true,
    "embed": true
@@ -33,7 +33,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "40",
+   "viewers": "44",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
@@ -42,48 +42,12 @@ window.DG_RACING_AUTO = {
  "live": [
   {
    "type": "video",
-   "id": "Zfqwyzy0ZT0",
-   "title": "LAST Drag Drive Repeat News of 2026 - presented by Summit Racing",
-   "channel": "DragDriveRepeat",
-   "kind": "live",
-   "date": "2026-12-19T15:01:16Z",
-   "viewers": "17",
-   "thumb": "https://i.ytimg.com/vi/Zfqwyzy0ZT0/mqdefault.jpg?v=6b268759",
-   "trusted": false,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "bSXptwEYUKc",
-   "title": "LAST Drag Drive Repeat News of 2026 - presented by Summit Racing",
-   "channel": "815 LSx Swaps",
-   "kind": "live",
-   "date": "2026-12-19T15:01:15Z",
-   "viewers": "1",
-   "thumb": "https://i.ytimg.com/vi/bSXptwEYUKc/mqdefault.jpg?v=6b268757",
-   "trusted": false,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "P7LEpdZ359Y",
-   "title": "LAST Drag Drive Repeat News of 2026 - presented by Summit Racing",
-   "channel": "Narxoleptic Customs",
-   "kind": "live",
-   "date": "2026-12-19T15:01:15Z",
-   "viewers": "1",
-   "thumb": "https://i.ytimg.com/vi/P7LEpdZ359Y/mqdefault.jpg?v=6b268758",
-   "trusted": false,
-   "embed": true
-  },
-  {
-   "type": "video",
    "id": "W-USUz96rQ8",
    "title": "Mission Raceway Drag Racer Christmas \"Fireplace\" Channel",
    "channel": "MRP Lordco TV",
    "kind": "live",
    "date": "2026-12-17T00:59:08Z",
-   "viewers": null,
+   "viewers": "3",
    "thumb": "https://i.ytimg.com/vi/W-USUz96rQ8/mqdefault.jpg?v=6b233773",
    "trusted": false,
    "embed": true
@@ -104,48 +68,12 @@ window.DG_RACING_AUTO = {
  "found": [
   {
    "type": "video",
-   "id": "Zfqwyzy0ZT0",
-   "title": "LAST Drag Drive Repeat News of 2026 - presented by Summit Racing",
-   "channel": "DragDriveRepeat",
-   "kind": "live",
-   "date": "2026-12-19T15:01:16Z",
-   "viewers": "17",
-   "thumb": "https://i.ytimg.com/vi/Zfqwyzy0ZT0/mqdefault.jpg?v=6b268759",
-   "trusted": false,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "bSXptwEYUKc",
-   "title": "LAST Drag Drive Repeat News of 2026 - presented by Summit Racing",
-   "channel": "815 LSx Swaps",
-   "kind": "live",
-   "date": "2026-12-19T15:01:15Z",
-   "viewers": "1",
-   "thumb": "https://i.ytimg.com/vi/bSXptwEYUKc/mqdefault.jpg?v=6b268757",
-   "trusted": false,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "P7LEpdZ359Y",
-   "title": "LAST Drag Drive Repeat News of 2026 - presented by Summit Racing",
-   "channel": "Narxoleptic Customs",
-   "kind": "live",
-   "date": "2026-12-19T15:01:15Z",
-   "viewers": "1",
-   "thumb": "https://i.ytimg.com/vi/P7LEpdZ359Y/mqdefault.jpg?v=6b268758",
-   "trusted": false,
-   "embed": true
-  },
-  {
-   "type": "video",
    "id": "W-USUz96rQ8",
    "title": "Mission Raceway Drag Racer Christmas \"Fireplace\" Channel",
    "channel": "MRP Lordco TV",
    "kind": "live",
    "date": "2026-12-17T00:59:08Z",
-   "viewers": null,
+   "viewers": "3",
    "thumb": "https://i.ytimg.com/vi/W-USUz96rQ8/mqdefault.jpg?v=6b233773",
    "trusted": false,
    "embed": true
@@ -181,7 +109,7 @@ window.DG_RACING_AUTO = {
    "channel": "NTT INDYCAR SERIES",
    "kind": "loop",
    "date": "2026-12-17T20:00:19Z",
-   "viewers": "279",
+   "viewers": "262",
    "thumb": "https://i.ytimg.com/vi/QyYAco9ZOlM/mqdefault.jpg?v=6b240fee",
    "trusted": true,
    "embed": true
@@ -193,8 +121,32 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "40",
+   "viewers": "44",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "EgJy-s1D194",
+   "title": "The Top Overtakes Of The 2026 F2 Season!",
+   "channel": "FORMULA 1",
+   "kind": "recent",
+   "date": "2026-12-19T16:00:04Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/EgJy-s1D194/mqdefault.jpg",
+   "trusted": true,
+   "embed": false
+  },
+  {
+   "type": "video",
+   "id": "cCkLmUE1wUY",
+   "title": "MotoGP HIGHLIGHTS 🧱 2026 Aragon GP",
+   "channel": "MotoGP",
+   "kind": "recent",
+   "date": "2026-12-19T15:00:00Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/cCkLmUE1wUY/mqdefault.jpg",
    "trusted": true,
    "embed": true
   },
@@ -243,6 +195,18 @@ window.DG_RACING_AUTO = {
    "date": "2026-12-19T10:00:14Z",
    "viewers": null,
    "thumb": "https://i.ytimg.com/vi/CkNjXrB1_ls/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "Ask8Mlk9arw",
+   "title": "MotoGP: More Than Racing",
+   "channel": "MotoGP",
+   "kind": "recent",
+   "date": "2026-12-19T07:00:07Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/Ask8Mlk9arw/mqdefault.jpg",
    "trusted": true,
    "embed": true
   },
@@ -416,6 +380,18 @@ window.DG_RACING_AUTO = {
   },
   {
    "type": "video",
+   "id": "YtvFvNZMj1I",
+   "title": "MotoGP HIGHLIGHTS ⚽ 2026 British GP",
+   "channel": "MotoGP",
+   "kind": "recent",
+   "date": "2026-12-17T16:30:04Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/YtvFvNZMj1I/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
    "id": "EeWHMu9o72o",
    "title": "Teammate vs. Teammate for the WIN | INDYCAR Film Room",
    "channel": "NTT INDYCAR SERIES",
@@ -567,18 +543,6 @@ window.DG_RACING_AUTO = {
    "date": "2026-12-15T22:00:28Z",
    "viewers": null,
    "thumb": "https://i.ytimg.com/vi/TtFmhbR43zQ/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "A0oTOj75QGo",
-   "title": "Beyond the Machine | A DESDER Motorsport Film - Indy 8 Hour",
-   "channel": "GTWorld",
-   "kind": "recent",
-   "date": "2026-12-15T20:53:18Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/A0oTOj75QGo/mqdefault.jpg",
    "trusted": true,
    "embed": true
   }
