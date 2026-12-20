@@ -1,6 +1,6 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-20T13:00+00:00",
+ "updated": "2026-12-20T13:30+00:00",
  "slots": [
   {
    "type": "video",
@@ -9,7 +9,7 @@ window.DG_RACING_AUTO = {
    "channel": "NTT INDYCAR SERIES",
    "kind": "loop",
    "date": "2026-12-17T20:00:19Z",
-   "viewers": "127",
+   "viewers": "155",
    "thumb": "https://i.ytimg.com/vi/QyYAco9ZOlM/mqdefault.jpg?v=6b240fee",
    "trusted": true,
    "embed": true
@@ -21,20 +21,20 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "10",
+   "viewers": "22",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
   },
   {
    "type": "video",
-   "id": "fJ3zxJHoYZI",
-   "title": "WRC More Than Machine S3 E3: No More Excuses | Croatia Rally & Vodafone Rally de Portugal",
-   "channel": "FIA World Rally Championship",
+   "id": "l6MOJCCFL9c",
+   "title": "First-Time Winner & High-Speed Ardennes Battle | DTM 2022 Spa-Francorchamps Race 2",
+   "channel": "DTM",
    "kind": "recent",
-   "date": "2026-12-20T10:00:10Z",
+   "date": "2026-12-20T13:00:04Z",
    "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/fJ3zxJHoYZI/mqdefault.jpg",
+   "thumb": "https://i.ytimg.com/vi/l6MOJCCFL9c/mqdefault.jpg",
    "trusted": true,
    "embed": true
   }
@@ -42,18 +42,6 @@ window.DG_RACING_AUTO = {
  "live": [
   {
    "type": "video",
-   "id": "eesYd1DlpvE",
-   "title": "Drag Racing — Muscle Cars, Imports & Exotics | Drag Strips",
-   "channel": "Mopar Bro",
-   "kind": "live",
-   "date": "2026-11-15T23:36:50Z",
-   "viewers": "1",
-   "thumb": "https://i.ytimg.com/vi/eesYd1DlpvE/mqdefault.jpg?v=6afa41bc",
-   "trusted": false,
-   "embed": true
-  },
-  {
-   "type": "video",
    "id": "W-USUz96rQ8",
    "title": "Mission Raceway Drag Racer Christmas \"Fireplace\" Channel",
    "channel": "MRP Lordco TV",
@@ -61,6 +49,18 @@ window.DG_RACING_AUTO = {
    "date": "2026-12-17T00:59:08Z",
    "viewers": null,
    "thumb": "https://i.ytimg.com/vi/W-USUz96rQ8/mqdefault.jpg?v=6b233773",
+   "trusted": false,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "eesYd1DlpvE",
+   "title": "Drag Racing — Muscle Cars, Imports & Exotics | Drag Strips",
+   "channel": "Mopar Bro",
+   "kind": "live",
+   "date": "2026-11-15T23:36:50Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/eesYd1DlpvE/mqdefault.jpg?v=6afa41bc",
    "trusted": false,
    "embed": true
   }
@@ -68,18 +68,6 @@ window.DG_RACING_AUTO = {
  "found": [
   {
    "type": "video",
-   "id": "eesYd1DlpvE",
-   "title": "Drag Racing — Muscle Cars, Imports & Exotics | Drag Strips",
-   "channel": "Mopar Bro",
-   "kind": "live",
-   "date": "2026-11-15T23:36:50Z",
-   "viewers": "1",
-   "thumb": "https://i.ytimg.com/vi/eesYd1DlpvE/mqdefault.jpg?v=6afa41bc",
-   "trusted": false,
-   "embed": true
-  },
-  {
-   "type": "video",
    "id": "W-USUz96rQ8",
    "title": "Mission Raceway Drag Racer Christmas \"Fireplace\" Channel",
    "channel": "MRP Lordco TV",
@@ -87,6 +75,18 @@ window.DG_RACING_AUTO = {
    "date": "2026-12-17T00:59:08Z",
    "viewers": null,
    "thumb": "https://i.ytimg.com/vi/W-USUz96rQ8/mqdefault.jpg?v=6b233773",
+   "trusted": false,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "eesYd1DlpvE",
+   "title": "Drag Racing — Muscle Cars, Imports & Exotics | Drag Strips",
+   "channel": "Mopar Bro",
+   "kind": "live",
+   "date": "2026-11-15T23:36:50Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/eesYd1DlpvE/mqdefault.jpg?v=6afa41bc",
    "trusted": false,
    "embed": true
   },
@@ -97,7 +97,7 @@ window.DG_RACING_AUTO = {
    "channel": "NTT INDYCAR SERIES",
    "kind": "loop",
    "date": "2026-12-17T20:00:19Z",
-   "viewers": "127",
+   "viewers": "155",
    "thumb": "https://i.ytimg.com/vi/QyYAco9ZOlM/mqdefault.jpg?v=6b240fee",
    "trusted": true,
    "embed": true
@@ -109,8 +109,20 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "10",
+   "viewers": "22",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "l6MOJCCFL9c",
+   "title": "First-Time Winner & High-Speed Ardennes Battle | DTM 2022 Spa-Francorchamps Race 2",
+   "channel": "DTM",
+   "kind": "recent",
+   "date": "2026-12-20T13:00:04Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/l6MOJCCFL9c/mqdefault.jpg",
    "trusted": true,
    "embed": true
   },
@@ -531,18 +543,6 @@ window.DG_RACING_AUTO = {
    "date": "2026-12-16T15:19:29Z",
    "viewers": null,
    "thumb": "https://i.ytimg.com/vi/MB6Eu5-taBI/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "cIZOY33jvMg",
-   "title": "Late braking perfection! 💨 #DTM #racing #shorts",
-   "channel": "DTM",
-   "kind": "recent",
-   "date": "2026-12-16T15:00:34Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/cIZOY33jvMg/mqdefault.jpg",
    "trusted": true,
    "embed": true
   }
