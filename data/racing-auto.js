@@ -1,15 +1,15 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-19T23:30+00:00",
+ "updated": "2026-12-20T00:00+00:00",
  "slots": [
   {
    "type": "video",
    "id": "Z_Q_gL2jOtc",
    "title": "LIVE PREVIEW: Snocross National at Mt. Zion - Saturday",
    "channel": "FloRacing",
-   "kind": "upcoming",
-   "date": "2026-12-20T00:00:00Z",
-   "viewers": null,
+   "kind": "live",
+   "date": "2026-12-20T00:00:16Z",
+   "viewers": "80",
    "thumb": "https://i.ytimg.com/vi/Z_Q_gL2jOtc/mqdefault.jpg?v=6b219124",
    "trusted": true,
    "embed": true
@@ -21,7 +21,7 @@ window.DG_RACING_AUTO = {
    "channel": "NTT INDYCAR SERIES",
    "kind": "loop",
    "date": "2026-12-17T20:00:19Z",
-   "viewers": "182",
+   "viewers": "187",
    "thumb": "https://i.ytimg.com/vi/QyYAco9ZOlM/mqdefault.jpg?v=6b240fee",
    "trusted": true,
    "embed": true
@@ -33,7 +33,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "64",
+   "viewers": "56",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
@@ -42,12 +42,24 @@ window.DG_RACING_AUTO = {
  "live": [
   {
    "type": "video",
+   "id": "Z_Q_gL2jOtc",
+   "title": "LIVE PREVIEW: Snocross National at Mt. Zion - Saturday",
+   "channel": "FloRacing",
+   "kind": "live",
+   "date": "2026-12-20T00:00:16Z",
+   "viewers": "80",
+   "thumb": "https://i.ytimg.com/vi/Z_Q_gL2jOtc/mqdefault.jpg?v=6b219124",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
    "id": "W-USUz96rQ8",
    "title": "Mission Raceway Drag Racer Christmas \"Fireplace\" Channel",
    "channel": "MRP Lordco TV",
    "kind": "live",
    "date": "2026-12-17T00:59:08Z",
-   "viewers": "2",
+   "viewers": "5",
    "thumb": "https://i.ytimg.com/vi/W-USUz96rQ8/mqdefault.jpg?v=6b233773",
    "trusted": false,
    "embed": true
@@ -59,7 +71,7 @@ window.DG_RACING_AUTO = {
    "channel": "Mopar Bro",
    "kind": "live",
    "date": "2026-11-15T23:36:50Z",
-   "viewers": "1",
+   "viewers": null,
    "thumb": "https://i.ytimg.com/vi/eesYd1DlpvE/mqdefault.jpg?v=6afa41bc",
    "trusted": false,
    "embed": true
@@ -68,12 +80,24 @@ window.DG_RACING_AUTO = {
  "found": [
   {
    "type": "video",
+   "id": "Z_Q_gL2jOtc",
+   "title": "LIVE PREVIEW: Snocross National at Mt. Zion - Saturday",
+   "channel": "FloRacing",
+   "kind": "live",
+   "date": "2026-12-20T00:00:16Z",
+   "viewers": "80",
+   "thumb": "https://i.ytimg.com/vi/Z_Q_gL2jOtc/mqdefault.jpg?v=6b219124",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
    "id": "W-USUz96rQ8",
    "title": "Mission Raceway Drag Racer Christmas \"Fireplace\" Channel",
    "channel": "MRP Lordco TV",
    "kind": "live",
    "date": "2026-12-17T00:59:08Z",
-   "viewers": "2",
+   "viewers": "5",
    "thumb": "https://i.ytimg.com/vi/W-USUz96rQ8/mqdefault.jpg?v=6b233773",
    "trusted": false,
    "embed": true
@@ -85,21 +109,9 @@ window.DG_RACING_AUTO = {
    "channel": "Mopar Bro",
    "kind": "live",
    "date": "2026-11-15T23:36:50Z",
-   "viewers": "1",
+   "viewers": null,
    "thumb": "https://i.ytimg.com/vi/eesYd1DlpvE/mqdefault.jpg?v=6afa41bc",
    "trusted": false,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "Z_Q_gL2jOtc",
-   "title": "LIVE PREVIEW: Snocross National at Mt. Zion - Saturday",
-   "channel": "FloRacing",
-   "kind": "upcoming",
-   "date": "2026-12-20T00:00:00Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/Z_Q_gL2jOtc/mqdefault.jpg?v=6b219124",
-   "trusted": true,
    "embed": true
   },
   {
@@ -109,7 +121,7 @@ window.DG_RACING_AUTO = {
    "channel": "NTT INDYCAR SERIES",
    "kind": "loop",
    "date": "2026-12-17T20:00:19Z",
-   "viewers": "182",
+   "viewers": "187",
    "thumb": "https://i.ytimg.com/vi/QyYAco9ZOlM/mqdefault.jpg?v=6b240fee",
    "trusted": true,
    "embed": true
@@ -121,7 +133,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "64",
+   "viewers": "56",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
