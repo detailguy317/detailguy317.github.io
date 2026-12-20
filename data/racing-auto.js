@@ -1,6 +1,6 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-20T23:30+00:00",
+ "updated": "2026-12-20T23:39+00:00",
  "slots": [
   {
    "type": "video",
@@ -9,7 +9,7 @@ window.DG_RACING_AUTO = {
    "channel": "NTT INDYCAR SERIES",
    "kind": "loop",
    "date": "2026-12-17T20:00:19Z",
-   "viewers": "174",
+   "viewers": "159",
    "thumb": "https://i.ytimg.com/vi/QyYAco9ZOlM/mqdefault.jpg?v=6b240fee",
    "trusted": true,
    "embed": true
@@ -21,7 +21,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "43",
+   "viewers": "34",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
@@ -54,18 +54,6 @@ window.DG_RACING_AUTO = {
   },
   {
    "type": "video",
-   "id": "eesYd1DlpvE",
-   "title": "Drag Racing — Muscle Cars, Imports & Exotics | Drag Strips",
-   "channel": "Mopar Bro",
-   "kind": "live",
-   "date": "2026-11-15T23:36:50Z",
-   "viewers": "2",
-   "thumb": "https://i.ytimg.com/vi/eesYd1DlpvE/mqdefault.jpg?v=6afa41bc",
-   "trusted": false,
-   "embed": true
-  },
-  {
-   "type": "video",
    "id": "9dLWlKg1w7U",
    "title": "*LIVE* DRAG RACING, BANK ROBBERIES , TREASURE HUNTING ON GTA 6 🏁💰",
    "channel": "Shiestkid",
@@ -73,6 +61,18 @@ window.DG_RACING_AUTO = {
    "date": "2026-12-20T21:53:55Z",
    "viewers": null,
    "thumb": "https://i.ytimg.com/vi/9dLWlKg1w7U/mqdefault.jpg?v=6b26f799",
+   "trusted": false,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "eesYd1DlpvE",
+   "title": "Drag Racing — Muscle Cars, Imports & Exotics | Drag Strips",
+   "channel": "Mopar Bro",
+   "kind": "live",
+   "date": "2026-11-15T23:36:50Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/eesYd1DlpvE/mqdefault.jpg?v=6afa41bc",
    "trusted": false,
    "embed": true
   }
@@ -92,18 +92,6 @@ window.DG_RACING_AUTO = {
   },
   {
    "type": "video",
-   "id": "eesYd1DlpvE",
-   "title": "Drag Racing — Muscle Cars, Imports & Exotics | Drag Strips",
-   "channel": "Mopar Bro",
-   "kind": "live",
-   "date": "2026-11-15T23:36:50Z",
-   "viewers": "2",
-   "thumb": "https://i.ytimg.com/vi/eesYd1DlpvE/mqdefault.jpg?v=6afa41bc",
-   "trusted": false,
-   "embed": true
-  },
-  {
-   "type": "video",
    "id": "9dLWlKg1w7U",
    "title": "*LIVE* DRAG RACING, BANK ROBBERIES , TREASURE HUNTING ON GTA 6 🏁💰",
    "channel": "Shiestkid",
@@ -116,12 +104,24 @@ window.DG_RACING_AUTO = {
   },
   {
    "type": "video",
+   "id": "eesYd1DlpvE",
+   "title": "Drag Racing — Muscle Cars, Imports & Exotics | Drag Strips",
+   "channel": "Mopar Bro",
+   "kind": "live",
+   "date": "2026-11-15T23:36:50Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/eesYd1DlpvE/mqdefault.jpg?v=6afa41bc",
+   "trusted": false,
+   "embed": true
+  },
+  {
+   "type": "video",
    "id": "QyYAco9ZOlM",
    "title": "🔴 Watch Full INDYCAR Races Live | Classic Race Marathon",
    "channel": "NTT INDYCAR SERIES",
    "kind": "loop",
    "date": "2026-12-17T20:00:19Z",
-   "viewers": "174",
+   "viewers": "159",
    "thumb": "https://i.ytimg.com/vi/QyYAco9ZOlM/mqdefault.jpg?v=6b240fee",
    "trusted": true,
    "embed": true
@@ -133,7 +133,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "43",
+   "viewers": "34",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
