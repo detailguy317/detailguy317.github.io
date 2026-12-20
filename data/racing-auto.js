@@ -1,6 +1,6 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-20T04:30+00:00",
+ "updated": "2026-12-20T05:00+00:00",
  "slots": [
   {
    "type": "video",
@@ -9,7 +9,7 @@ window.DG_RACING_AUTO = {
    "channel": "NTT INDYCAR SERIES",
    "kind": "loop",
    "date": "2026-12-17T20:00:19Z",
-   "viewers": "171",
+   "viewers": "193",
    "thumb": "https://i.ytimg.com/vi/QyYAco9ZOlM/mqdefault.jpg?v=6b240fee",
    "trusted": true,
    "embed": true
@@ -21,20 +21,20 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "32",
+   "viewers": "38",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
   },
   {
    "type": "video",
-   "id": "DlTFefV2Jks",
-   "title": "Mt. Zion Snocross National Pro Final | Round 2 | AMSOIL Championship Snocross 12/19/26 | Highlights",
-   "channel": "FloRacing",
+   "id": "tFQMTFqNRxc",
+   "title": "INDYCAR drivers come from EVERYWHERE! 🗺️ #indycar #racing",
+   "channel": "NTT INDYCAR SERIES",
    "kind": "recent",
-   "date": "2026-12-20T03:07:02Z",
+   "date": "2026-12-19T20:03:19Z",
    "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/DlTFefV2Jks/mqdefault.jpg",
+   "thumb": "https://i.ytimg.com/vi/tFQMTFqNRxc/mqdefault.jpg",
    "trusted": true,
    "embed": true
   }
@@ -42,24 +42,12 @@ window.DG_RACING_AUTO = {
  "live": [
   {
    "type": "video",
-   "id": "H0FtT9jlMbw",
-   "title": "LIVE !! TEKNO TUNER VS WIJAYA RACING TUNE UP",
-   "channel": "ARF PERFORMANCE",
-   "kind": "live",
-   "date": "2026-12-20T03:25:46Z",
-   "viewers": "8317",
-   "thumb": "https://i.ytimg.com/vi/H0FtT9jlMbw/mqdefault.jpg?v=6b274ab0",
-   "trusted": false,
-   "embed": true
-  },
-  {
-   "type": "video",
    "id": "W-USUz96rQ8",
    "title": "Mission Raceway Drag Racer Christmas \"Fireplace\" Channel",
    "channel": "MRP Lordco TV",
    "kind": "live",
    "date": "2026-12-17T00:59:08Z",
-   "viewers": "2",
+   "viewers": "1",
    "thumb": "https://i.ytimg.com/vi/W-USUz96rQ8/mqdefault.jpg?v=6b233773",
    "trusted": false,
    "embed": true
@@ -80,24 +68,12 @@ window.DG_RACING_AUTO = {
  "found": [
   {
    "type": "video",
-   "id": "H0FtT9jlMbw",
-   "title": "LIVE !! TEKNO TUNER VS WIJAYA RACING TUNE UP",
-   "channel": "ARF PERFORMANCE",
-   "kind": "live",
-   "date": "2026-12-20T03:25:46Z",
-   "viewers": "8317",
-   "thumb": "https://i.ytimg.com/vi/H0FtT9jlMbw/mqdefault.jpg?v=6b274ab0",
-   "trusted": false,
-   "embed": true
-  },
-  {
-   "type": "video",
    "id": "W-USUz96rQ8",
    "title": "Mission Raceway Drag Racer Christmas \"Fireplace\" Channel",
    "channel": "MRP Lordco TV",
    "kind": "live",
    "date": "2026-12-17T00:59:08Z",
-   "viewers": "2",
+   "viewers": "1",
    "thumb": "https://i.ytimg.com/vi/W-USUz96rQ8/mqdefault.jpg?v=6b233773",
    "trusted": false,
    "embed": true
@@ -121,7 +97,7 @@ window.DG_RACING_AUTO = {
    "channel": "NTT INDYCAR SERIES",
    "kind": "loop",
    "date": "2026-12-17T20:00:19Z",
-   "viewers": "171",
+   "viewers": "193",
    "thumb": "https://i.ytimg.com/vi/QyYAco9ZOlM/mqdefault.jpg?v=6b240fee",
    "trusted": true,
    "embed": true
@@ -133,20 +109,8 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "32",
+   "viewers": "38",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "DlTFefV2Jks",
-   "title": "Mt. Zion Snocross National Pro Final | Round 2 | AMSOIL Championship Snocross 12/19/26 | Highlights",
-   "channel": "FloRacing",
-   "kind": "recent",
-   "date": "2026-12-20T03:07:02Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/DlTFefV2Jks/mqdefault.jpg",
    "trusted": true,
    "embed": true
   },
@@ -161,150 +125,6 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/tFQMTFqNRxc/mqdefault.jpg",
    "trusted": true,
    "embed": true
-  },
-  {
-   "type": "video",
-   "id": "WPD2ZmcvPbg",
-   "title": "MOPAR NHRA Las Vegas Nationals powered by Dodge Full Braodcast",
-   "channel": "NHRA",
-   "kind": "recent",
-   "date": "2026-12-19T18:00:06Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/WPD2ZmcvPbg/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "EgJy-s1D194",
-   "title": "The Top Overtakes Of The 2026 F2 Season!",
-   "channel": "FORMULA 1",
-   "kind": "recent",
-   "date": "2026-12-19T16:00:04Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/EgJy-s1D194/mqdefault.jpg",
-   "trusted": true,
-   "embed": false
-  },
-  {
-   "type": "video",
-   "id": "cCkLmUE1wUY",
-   "title": "MotoGP HIGHLIGHTS 🧱 2026 Aragon GP",
-   "channel": "MotoGP",
-   "kind": "recent",
-   "date": "2026-12-19T15:00:00Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/cCkLmUE1wUY/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "js5JJsDLb-U",
-   "title": "F1 Animated 2026 - Part Two 🍿",
-   "channel": "FORMULA 1",
-   "kind": "recent",
-   "date": "2026-12-19T14:00:39Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/js5JJsDLb-U/mqdefault.jpg",
-   "trusted": true,
-   "embed": false
-  },
-  {
-   "type": "video",
-   "id": "eFeqpSTpNCA",
-   "title": "The Best Moves Of The 2026 F3 Season!",
-   "channel": "FORMULA 1",
-   "kind": "recent",
-   "date": "2026-12-19T13:00:34Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/eFeqpSTpNCA/mqdefault.jpg",
-   "trusted": true,
-   "embed": false
-  },
-  {
-   "type": "video",
-   "id": "dgMJ0NdHgzM",
-   "title": "Eau Rouge Duel & Pit Stop Drama in Changeable Weather! | DTM 2022 Spa-Francorchamps – Race 1",
-   "channel": "DTM",
-   "kind": "recent",
-   "date": "2026-12-19T13:00:05Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/dgMJ0NdHgzM/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "CkNjXrB1_ls",
-   "title": "【R.R.D.】2026 Rd.3/Rd.8 MOTEGI GT 250km RACE",
-   "channel": "SUPER GT Official Channel",
-   "kind": "recent",
-   "date": "2026-12-19T10:00:14Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/CkNjXrB1_ls/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "Ask8Mlk9arw",
-   "title": "MotoGP: More Than Racing",
-   "channel": "MotoGP",
-   "kind": "recent",
-   "date": "2026-12-19T07:00:07Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/Ask8Mlk9arw/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "HN4qSPSgW1I",
-   "title": "Mt. Zion Snocross National | Pro Final Round 1 | AMSOIL Championship Snocross 12/18/26 | Highlights",
-   "channel": "FloRacing",
-   "kind": "recent",
-   "date": "2026-12-19T04:55:09Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/HN4qSPSgW1I/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "H9fOe4jmhxk",
-   "title": "🏁 Tanner Holmes says the future is bright with #HighLimitRacing and he’s glad to be apart of it. 👍",
-   "channel": "FloRacing",
-   "kind": "recent",
-   "date": "2026-12-18T23:15:25Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/H9fOe4jmhxk/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "BsLbTRojpmo",
-   "title": "F1 Animated 2026 - Part One 🤩",
-   "channel": "FORMULA 1",
-   "kind": "recent",
-   "date": "2026-12-18T19:00:39Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/BsLbTRojpmo/mqdefault.jpg",
-   "trusted": true,
-   "embed": false
-  },
-  {
-   "type": "video",
-   "id": "1_QDZU_scos",
-   "title": "The Most Dramatic Moments Of The 2026 F1 Season",
-   "channel": "FORMULA 1",
-   "kind": "recent",
-   "date": "2026-12-18T17:00:43Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/1_QDZU_scos/mqdefault.jpg",
-   "trusted": true,
-   "embed": false
   },
   {
    "type": "video",
@@ -332,18 +152,6 @@ window.DG_RACING_AUTO = {
   },
   {
    "type": "video",
-   "id": "dY0AE2wC1ss",
-   "title": "Ferrari vs. McLaren going at it in Zandvoort 🚀🏁 #DTM #racing #shorts",
-   "channel": "DTM",
-   "kind": "recent",
-   "date": "2026-12-18T15:00:04Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/dY0AE2wC1ss/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
    "id": "rj95sti8uUU",
    "title": "Every second of the weekend counts ⏰ #indycar #racing #leavingwork",
    "channel": "NTT INDYCAR SERIES",
@@ -351,42 +159,6 @@ window.DG_RACING_AUTO = {
    "date": "2026-12-18T14:30:14Z",
    "viewers": null,
    "thumb": "https://i.ytimg.com/vi/rj95sti8uUU/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "6G3K0NzQnBA",
-   "title": "【SUPER GT HEROES 2026】ダイジェスト",
-   "channel": "SUPER GT Official Channel",
-   "kind": "recent",
-   "date": "2026-12-18T09:00:28Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/6G3K0NzQnBA/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "t6qCHuEgTXo",
-   "title": "MANABU ORIDO Final run in SUPER GT",
-   "channel": "SUPER GT Official Channel",
-   "kind": "recent",
-   "date": "2026-12-18T03:00:31Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/t6qCHuEgTXo/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "N77mSf8a2bo",
-   "title": "Top 10 Best Battles | 2026 Repco Supercars Championship",
-   "channel": "Supercars",
-   "kind": "recent",
-   "date": "2026-12-17T22:00:38Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/N77mSf8a2bo/mqdefault.jpg",
    "trusted": true,
    "embed": true
   },
@@ -404,18 +176,6 @@ window.DG_RACING_AUTO = {
   },
   {
    "type": "video",
-   "id": "KleNX8rybPY",
-   "title": "Tell us about the first NHRA event you ever attended! #FanPoll powered by @AMKUSRescueSystems",
-   "channel": "NHRA",
-   "kind": "recent",
-   "date": "2026-12-17T20:51:20Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/KleNX8rybPY/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
    "id": "PNGJGc1m1qc",
    "title": "Every Race Start of the Season Part 3 🔥",
    "channel": "FIA World Endurance Championship",
@@ -423,18 +183,6 @@ window.DG_RACING_AUTO = {
    "date": "2026-12-17T17:00:22Z",
    "viewers": null,
    "thumb": "https://i.ytimg.com/vi/PNGJGc1m1qc/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "YtvFvNZMj1I",
-   "title": "MotoGP HIGHLIGHTS ⚽ 2026 British GP",
-   "channel": "MotoGP",
-   "kind": "recent",
-   "date": "2026-12-17T16:30:04Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/YtvFvNZMj1I/mqdefault.jpg",
    "trusted": true,
    "embed": true
   },
@@ -452,30 +200,6 @@ window.DG_RACING_AUTO = {
   },
   {
    "type": "video",
-   "id": "KY9oyizENpc",
-   "title": "MORIO NITTA Final run in SUPER GT",
-   "channel": "SUPER GT Official Channel",
-   "kind": "recent",
-   "date": "2026-12-17T03:00:39Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/KY9oyizENpc/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "ZpcktQOQEnc",
-   "title": "FULL RACE: RACE 30 | 2019 Sandown | Supercars Throwback",
-   "channel": "Supercars",
-   "kind": "recent",
-   "date": "2026-12-17T03:00:37Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/ZpcktQOQEnc/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
    "id": "wFmOjrI24rc",
    "title": "Definitely one of the more messy celebrations 😳 #indycar #traditions #racing",
    "channel": "NTT INDYCAR SERIES",
@@ -485,42 +209,6 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/wFmOjrI24rc/mqdefault.jpg",
    "trusted": true,
    "embed": true
-  },
-  {
-   "type": "video",
-   "id": "tSMFX0IsvaA",
-   "title": "FULL RACE: Snowflake 125 at Five Flags Speedway 12/5/2026",
-   "channel": "FloRacing",
-   "kind": "recent",
-   "date": "2026-12-17T00:00:06Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/tSMFX0IsvaA/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "lxp3-pcvzWU",
-   "title": "The Wildest NASCAR Crashes of 2026",
-   "channel": "NASCAR",
-   "kind": "recent",
-   "date": "2026-12-16T22:00:29Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/lxp3-pcvzWU/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "qh_ThKx5EZE",
-   "title": "Kimi Antonelli: ‘Winning Is The Best Feeling’ | F1 Beyond The Grid Podcast",
-   "channel": "FORMULA 1",
-   "kind": "recent",
-   "date": "2026-12-16T17:30:32Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/qh_ThKx5EZE/mqdefault.jpg",
-   "trusted": true,
-   "embed": false
   },
   {
    "type": "video",
@@ -536,25 +224,37 @@ window.DG_RACING_AUTO = {
   },
   {
    "type": "video",
-   "id": "MB6Eu5-taBI",
-   "title": "Right Trailers Outlaw Street to become official NHRA category in 2027",
-   "channel": "NHRA",
+   "id": "A0oTOj75QGo",
+   "title": "Beyond the Machine | A DESDER Motorsport Film - Indy 8 Hour",
+   "channel": "GTWorld",
    "kind": "recent",
-   "date": "2026-12-16T15:19:29Z",
+   "date": "2026-12-15T20:53:18Z",
    "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/MB6Eu5-taBI/mqdefault.jpg",
+   "thumb": "https://i.ytimg.com/vi/A0oTOj75QGo/mqdefault.jpg",
    "trusted": true,
    "embed": true
   },
   {
    "type": "video",
-   "id": "cIZOY33jvMg",
-   "title": "Late braking perfection! 💨 #DTM #racing #shorts",
-   "channel": "DTM",
+   "id": "BEW9kJv7I-Q",
+   "title": "GEN4 IN ACTION | Formula E Pre-Season Testing 2027",
+   "channel": "Formula E",
    "kind": "recent",
-   "date": "2026-12-16T15:00:34Z",
+   "date": "2026-12-15T18:05:06Z",
    "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/cIZOY33jvMg/mqdefault.jpg",
+   "thumb": "https://i.ytimg.com/vi/BEW9kJv7I-Q/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "Xg6x-IL4Vh4",
+   "title": "(Driver ok) Ford GT's Terrifying High-Speed Crash at Eau Rouge! | 6 Hours of Spa 2016 | FIA WEC",
+   "channel": "FIA World Endurance Championship",
+   "kind": "recent",
+   "date": "2026-12-15T17:00:24Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/Xg6x-IL4Vh4/mqdefault.jpg",
    "trusted": true,
    "embed": true
   }
