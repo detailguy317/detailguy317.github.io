@@ -1,6 +1,6 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-20T06:30+00:00",
+ "updated": "2026-12-20T07:00+00:00",
  "slots": [
   {
    "type": "video",
@@ -9,32 +9,8 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "35",
+   "viewers": "32",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "dgMJ0NdHgzM",
-   "title": "Eau Rouge Duel & Pit Stop Drama in Changeable Weather! | DTM 2022 Spa-Francorchamps – Race 1",
-   "channel": "DTM",
-   "kind": "recent",
-   "date": "2026-12-19T13:00:05Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/dgMJ0NdHgzM/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "CkNjXrB1_ls",
-   "title": "【R.R.D.】2026 Rd.3/Rd.8 MOTEGI GT 250km RACE",
-   "channel": "SUPER GT Official Channel",
-   "kind": "recent",
-   "date": "2026-12-19T10:00:14Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/CkNjXrB1_ls/mqdefault.jpg",
    "trusted": true,
    "embed": true
   }
@@ -47,20 +23,8 @@ window.DG_RACING_AUTO = {
    "channel": "ARF PERFORMANCE",
    "kind": "live",
    "date": "2026-12-20T05:21:15Z",
-   "viewers": "24120",
+   "viewers": "16187",
    "thumb": "https://i.ytimg.com/vi/H52hFbtM4G4/mqdefault.jpg?v=6b2765d0",
-   "trusted": false,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "I-tvTPIfBKE",
-   "title": "LIVE STREAMING ! WIJAYA RACING VS TEKNO TUNNER !!",
-   "channel": "Monjenk Speed",
-   "kind": "live",
-   "date": "2026-12-20T05:39:49Z",
-   "viewers": "1371",
-   "thumb": "https://i.ytimg.com/vi/I-tvTPIfBKE/mqdefault.jpg?v=6b276a1a",
    "trusted": false,
    "embed": true
   },
@@ -71,7 +35,7 @@ window.DG_RACING_AUTO = {
    "channel": "MRP Lordco TV",
    "kind": "live",
    "date": "2026-12-17T00:59:08Z",
-   "viewers": "2",
+   "viewers": "1",
    "thumb": "https://i.ytimg.com/vi/W-USUz96rQ8/mqdefault.jpg?v=6b233773",
    "trusted": false,
    "embed": true
@@ -97,20 +61,8 @@ window.DG_RACING_AUTO = {
    "channel": "ARF PERFORMANCE",
    "kind": "live",
    "date": "2026-12-20T05:21:15Z",
-   "viewers": "24120",
+   "viewers": "16187",
    "thumb": "https://i.ytimg.com/vi/H52hFbtM4G4/mqdefault.jpg?v=6b2765d0",
-   "trusted": false,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "I-tvTPIfBKE",
-   "title": "LIVE STREAMING ! WIJAYA RACING VS TEKNO TUNNER !!",
-   "channel": "Monjenk Speed",
-   "kind": "live",
-   "date": "2026-12-20T05:39:49Z",
-   "viewers": "1371",
-   "thumb": "https://i.ytimg.com/vi/I-tvTPIfBKE/mqdefault.jpg?v=6b276a1a",
    "trusted": false,
    "embed": true
   },
@@ -121,7 +73,7 @@ window.DG_RACING_AUTO = {
    "channel": "MRP Lordco TV",
    "kind": "live",
    "date": "2026-12-17T00:59:08Z",
-   "viewers": "2",
+   "viewers": "1",
    "thumb": "https://i.ytimg.com/vi/W-USUz96rQ8/mqdefault.jpg?v=6b233773",
    "trusted": false,
    "embed": true
@@ -145,152 +97,8 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "35",
+   "viewers": "32",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "dgMJ0NdHgzM",
-   "title": "Eau Rouge Duel & Pit Stop Drama in Changeable Weather! | DTM 2022 Spa-Francorchamps – Race 1",
-   "channel": "DTM",
-   "kind": "recent",
-   "date": "2026-12-19T13:00:05Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/dgMJ0NdHgzM/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "CkNjXrB1_ls",
-   "title": "【R.R.D.】2026 Rd.3/Rd.8 MOTEGI GT 250km RACE",
-   "channel": "SUPER GT Official Channel",
-   "kind": "recent",
-   "date": "2026-12-19T10:00:14Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/CkNjXrB1_ls/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "dY0AE2wC1ss",
-   "title": "Ferrari vs. McLaren going at it in Zandvoort 🚀🏁 #DTM #racing #shorts",
-   "channel": "DTM",
-   "kind": "recent",
-   "date": "2026-12-18T15:00:04Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/dY0AE2wC1ss/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "6G3K0NzQnBA",
-   "title": "【SUPER GT HEROES 2026】ダイジェスト",
-   "channel": "SUPER GT Official Channel",
-   "kind": "recent",
-   "date": "2026-12-18T09:00:28Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/6G3K0NzQnBA/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "t6qCHuEgTXo",
-   "title": "MANABU ORIDO Final run in SUPER GT",
-   "channel": "SUPER GT Official Channel",
-   "kind": "recent",
-   "date": "2026-12-18T03:00:31Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/t6qCHuEgTXo/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "N77mSf8a2bo",
-   "title": "Top 10 Best Battles | 2026 Repco Supercars Championship",
-   "channel": "Supercars",
-   "kind": "recent",
-   "date": "2026-12-17T22:00:38Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/N77mSf8a2bo/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "KY9oyizENpc",
-   "title": "MORIO NITTA Final run in SUPER GT",
-   "channel": "SUPER GT Official Channel",
-   "kind": "recent",
-   "date": "2026-12-17T03:00:39Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/KY9oyizENpc/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "ZpcktQOQEnc",
-   "title": "FULL RACE: RACE 30 | 2019 Sandown | Supercars Throwback",
-   "channel": "Supercars",
-   "kind": "recent",
-   "date": "2026-12-17T03:00:37Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/ZpcktQOQEnc/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "cIZOY33jvMg",
-   "title": "Late braking perfection! 💨 #DTM #racing #shorts",
-   "channel": "DTM",
-   "kind": "recent",
-   "date": "2026-12-16T15:00:34Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/cIZOY33jvMg/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "O4Ay9SwGF4s",
-   "title": "SUPER GT HEROES 2026 100戦 ドライバー＆スポンサー表彰",
-   "channel": "SUPER GT Official Channel",
-   "kind": "recent",
-   "date": "2026-12-16T09:00:26Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/O4Ay9SwGF4s/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "TtFmhbR43zQ",
-   "title": "BEST OF RADIO | 2026 Supercars Championship",
-   "channel": "Supercars",
-   "kind": "recent",
-   "date": "2026-12-15T22:00:28Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/TtFmhbR43zQ/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "87r-VD36yyg",
-   "title": "International Highlights | DTM Nürburgring 2022",
-   "channel": "DTM",
-   "kind": "recent",
-   "date": "2026-12-15T17:00:35Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/87r-VD36yyg/mqdefault.jpg",
    "trusted": true,
    "embed": true
   }
