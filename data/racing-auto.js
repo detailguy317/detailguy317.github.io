@@ -1,6 +1,6 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-20T03:00+00:00",
+ "updated": "2026-12-20T03:30+00:00",
  "slots": [
   {
    "type": "video",
@@ -9,7 +9,7 @@ window.DG_RACING_AUTO = {
    "channel": "NTT INDYCAR SERIES",
    "kind": "loop",
    "date": "2026-12-17T20:00:19Z",
-   "viewers": "202",
+   "viewers": "196",
    "thumb": "https://i.ytimg.com/vi/QyYAco9ZOlM/mqdefault.jpg?v=6b240fee",
    "trusted": true,
    "embed": true
@@ -21,20 +21,20 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "51",
+   "viewers": "46",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
   },
   {
    "type": "video",
-   "id": "tFQMTFqNRxc",
-   "title": "INDYCAR drivers come from EVERYWHERE! 🗺️ #indycar #racing",
-   "channel": "NTT INDYCAR SERIES",
+   "id": "DlTFefV2Jks",
+   "title": "Mt. Zion Snocross National Pro Final | Round 2 | AMSOIL Championship Snocross 12/19/26 | Highlights",
+   "channel": "FloRacing",
    "kind": "recent",
-   "date": "2026-12-19T20:03:19Z",
+   "date": "2026-12-20T03:07:02Z",
    "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/tFQMTFqNRxc/mqdefault.jpg",
+   "thumb": "https://i.ytimg.com/vi/DlTFefV2Jks/mqdefault.jpg",
    "trusted": true,
    "embed": true
   }
@@ -97,7 +97,7 @@ window.DG_RACING_AUTO = {
    "channel": "NTT INDYCAR SERIES",
    "kind": "loop",
    "date": "2026-12-17T20:00:19Z",
-   "viewers": "202",
+   "viewers": "196",
    "thumb": "https://i.ytimg.com/vi/QyYAco9ZOlM/mqdefault.jpg?v=6b240fee",
    "trusted": true,
    "embed": true
@@ -109,8 +109,20 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "51",
+   "viewers": "46",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "DlTFefV2Jks",
+   "title": "Mt. Zion Snocross National Pro Final | Round 2 | AMSOIL Championship Snocross 12/19/26 | Highlights",
+   "channel": "FloRacing",
+   "kind": "recent",
+   "date": "2026-12-20T03:07:02Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/DlTFefV2Jks/mqdefault.jpg",
    "trusted": true,
    "embed": true
   },
@@ -531,18 +543,6 @@ window.DG_RACING_AUTO = {
    "date": "2026-12-16T09:00:26Z",
    "viewers": null,
    "thumb": "https://i.ytimg.com/vi/O4Ay9SwGF4s/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "di0KjMmZE3A",
-   "title": "Hunt the Front’s Joseph Joiner can’t get enough of that Crown Vic racing! 😀",
-   "channel": "FloRacing",
-   "kind": "recent",
-   "date": "2026-12-15T22:28:41Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/di0KjMmZE3A/mqdefault.jpg",
    "trusted": true,
    "embed": true
   }
