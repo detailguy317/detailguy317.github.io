@@ -1,6 +1,6 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-20T05:13+00:00",
+ "updated": "2026-12-20T05:30+00:00",
  "slots": [
   {
    "type": "video",
@@ -9,32 +9,32 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "38",
+   "viewers": "33",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
   },
   {
    "type": "video",
-   "id": "cCkLmUE1wUY",
-   "title": "MotoGP HIGHLIGHTS 🧱 2026 Aragon GP",
-   "channel": "MotoGP",
+   "id": "DlTFefV2Jks",
+   "title": "Mt. Zion Snocross National Pro Final | Round 2 | AMSOIL Championship Snocross 12/19/26 | Highlights",
+   "channel": "FloRacing",
    "kind": "recent",
-   "date": "2026-12-19T15:00:00Z",
+   "date": "2026-12-20T03:07:02Z",
    "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/cCkLmUE1wUY/mqdefault.jpg",
+   "thumb": "https://i.ytimg.com/vi/DlTFefV2Jks/mqdefault.jpg",
    "trusted": true,
    "embed": true
   },
   {
    "type": "video",
-   "id": "CkNjXrB1_ls",
-   "title": "【R.R.D.】2026 Rd.3/Rd.8 MOTEGI GT 250km RACE",
-   "channel": "SUPER GT Official Channel",
+   "id": "WPD2ZmcvPbg",
+   "title": "MOPAR NHRA Las Vegas Nationals powered by Dodge Full Braodcast",
+   "channel": "NHRA",
    "kind": "recent",
-   "date": "2026-12-19T10:00:14Z",
+   "date": "2026-12-19T18:00:06Z",
    "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/CkNjXrB1_ls/mqdefault.jpg",
+   "thumb": "https://i.ytimg.com/vi/WPD2ZmcvPbg/mqdefault.jpg",
    "trusted": true,
    "embed": true
   }
@@ -47,7 +47,7 @@ window.DG_RACING_AUTO = {
    "channel": "MRP Lordco TV",
    "kind": "live",
    "date": "2026-12-17T00:59:08Z",
-   "viewers": "2",
+   "viewers": "1",
    "thumb": "https://i.ytimg.com/vi/W-USUz96rQ8/mqdefault.jpg?v=6b233773",
    "trusted": false,
    "embed": true
@@ -59,7 +59,7 @@ window.DG_RACING_AUTO = {
    "channel": "Mopar Bro",
    "kind": "live",
    "date": "2026-11-15T23:36:50Z",
-   "viewers": "1",
+   "viewers": null,
    "thumb": "https://i.ytimg.com/vi/eesYd1DlpvE/mqdefault.jpg?v=6afa41bc",
    "trusted": false,
    "embed": true
@@ -73,7 +73,7 @@ window.DG_RACING_AUTO = {
    "channel": "MRP Lordco TV",
    "kind": "live",
    "date": "2026-12-17T00:59:08Z",
-   "viewers": "2",
+   "viewers": "1",
    "thumb": "https://i.ytimg.com/vi/W-USUz96rQ8/mqdefault.jpg?v=6b233773",
    "trusted": false,
    "embed": true
@@ -85,7 +85,7 @@ window.DG_RACING_AUTO = {
    "channel": "Mopar Bro",
    "kind": "live",
    "date": "2026-11-15T23:36:50Z",
-   "viewers": "1",
+   "viewers": null,
    "thumb": "https://i.ytimg.com/vi/eesYd1DlpvE/mqdefault.jpg?v=6afa41bc",
    "trusted": false,
    "embed": true
@@ -97,8 +97,32 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "38",
+   "viewers": "33",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "DlTFefV2Jks",
+   "title": "Mt. Zion Snocross National Pro Final | Round 2 | AMSOIL Championship Snocross 12/19/26 | Highlights",
+   "channel": "FloRacing",
+   "kind": "recent",
+   "date": "2026-12-20T03:07:02Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/DlTFefV2Jks/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "WPD2ZmcvPbg",
+   "title": "MOPAR NHRA Las Vegas Nationals powered by Dodge Full Braodcast",
+   "channel": "NHRA",
+   "kind": "recent",
+   "date": "2026-12-19T18:00:06Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/WPD2ZmcvPbg/mqdefault.jpg",
    "trusted": true,
    "embed": true
   },
@@ -176,6 +200,30 @@ window.DG_RACING_AUTO = {
   },
   {
    "type": "video",
+   "id": "HN4qSPSgW1I",
+   "title": "Mt. Zion Snocross National | Pro Final Round 1 | AMSOIL Championship Snocross 12/18/26 | Highlights",
+   "channel": "FloRacing",
+   "kind": "recent",
+   "date": "2026-12-19T04:55:09Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/HN4qSPSgW1I/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "H9fOe4jmhxk",
+   "title": "🏁 Tanner Holmes says the future is bright with #HighLimitRacing and he’s glad to be apart of it. 👍",
+   "channel": "FloRacing",
+   "kind": "recent",
+   "date": "2026-12-18T23:15:25Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/H9fOe4jmhxk/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
    "id": "BsLbTRojpmo",
    "title": "F1 Animated 2026 - Part One 🤩",
    "channel": "FORMULA 1",
@@ -197,6 +245,18 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/1_QDZU_scos/mqdefault.jpg",
    "trusted": true,
    "embed": false
+  },
+  {
+   "type": "video",
+   "id": "wJ6ngjKMEVI",
+   "title": "Max Verstappen's BEST GT Racing Moments of 2026 | GT World",
+   "channel": "GTWorld",
+   "kind": "recent",
+   "date": "2026-12-18T17:00:36Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/wJ6ngjKMEVI/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
   },
   {
    "type": "video",
@@ -236,13 +296,13 @@ window.DG_RACING_AUTO = {
   },
   {
    "type": "video",
-   "id": "N77mSf8a2bo",
-   "title": "Top 10 Best Battles | 2026 Repco Supercars Championship",
-   "channel": "Supercars",
+   "id": "KleNX8rybPY",
+   "title": "Tell us about the first NHRA event you ever attended! #FanPoll powered by @AMKUSRescueSystems",
+   "channel": "NHRA",
    "kind": "recent",
-   "date": "2026-12-17T22:00:38Z",
+   "date": "2026-12-17T20:51:20Z",
    "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/N77mSf8a2bo/mqdefault.jpg",
+   "thumb": "https://i.ytimg.com/vi/KleNX8rybPY/mqdefault.jpg",
    "trusted": true,
    "embed": true
   },
@@ -284,13 +344,13 @@ window.DG_RACING_AUTO = {
   },
   {
    "type": "video",
-   "id": "ZpcktQOQEnc",
-   "title": "FULL RACE: RACE 30 | 2019 Sandown | Supercars Throwback",
-   "channel": "Supercars",
+   "id": "tSMFX0IsvaA",
+   "title": "FULL RACE: Snowflake 125 at Five Flags Speedway 12/5/2026",
+   "channel": "FloRacing",
    "kind": "recent",
-   "date": "2026-12-17T03:00:37Z",
+   "date": "2026-12-17T00:00:06Z",
    "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/ZpcktQOQEnc/mqdefault.jpg",
+   "thumb": "https://i.ytimg.com/vi/tSMFX0IsvaA/mqdefault.jpg",
    "trusted": true,
    "embed": true
   },
@@ -332,6 +392,18 @@ window.DG_RACING_AUTO = {
   },
   {
    "type": "video",
+   "id": "MB6Eu5-taBI",
+   "title": "Right Trailers Outlaw Street to become official NHRA category in 2027",
+   "channel": "NHRA",
+   "kind": "recent",
+   "date": "2026-12-16T15:19:29Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/MB6Eu5-taBI/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
    "id": "O4Ay9SwGF4s",
    "title": "SUPER GT HEROES 2026 100戦 ドライバー＆スポンサー表彰",
    "channel": "SUPER GT Official Channel",
@@ -344,13 +416,25 @@ window.DG_RACING_AUTO = {
   },
   {
    "type": "video",
-   "id": "TtFmhbR43zQ",
-   "title": "BEST OF RADIO | 2026 Supercars Championship",
-   "channel": "Supercars",
+   "id": "di0KjMmZE3A",
+   "title": "Hunt the Front’s Joseph Joiner can’t get enough of that Crown Vic racing! 😀",
+   "channel": "FloRacing",
    "kind": "recent",
-   "date": "2026-12-15T22:00:28Z",
+   "date": "2026-12-15T22:28:41Z",
    "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/TtFmhbR43zQ/mqdefault.jpg",
+   "thumb": "https://i.ytimg.com/vi/di0KjMmZE3A/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "A0oTOj75QGo",
+   "title": "Beyond the Machine | A DESDER Motorsport Film - Indy 8 Hour",
+   "channel": "GTWorld",
+   "kind": "recent",
+   "date": "2026-12-15T20:53:18Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/A0oTOj75QGo/mqdefault.jpg",
    "trusted": true,
    "embed": true
   },
@@ -365,18 +449,6 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/OM3Wa3fgQ0Q/mqdefault.jpg",
    "trusted": true,
    "embed": false
-  },
-  {
-   "type": "video",
-   "id": "BEW9kJv7I-Q",
-   "title": "GEN4 IN ACTION | Formula E Pre-Season Testing 2027",
-   "channel": "Formula E",
-   "kind": "recent",
-   "date": "2026-12-15T18:05:06Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/BEW9kJv7I-Q/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
   },
   {
    "type": "video",
