@@ -1,6 +1,6 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-20T04:00+00:00",
+ "updated": "2026-12-20T04:30+00:00",
  "slots": [
   {
    "type": "video",
@@ -9,7 +9,7 @@ window.DG_RACING_AUTO = {
    "channel": "NTT INDYCAR SERIES",
    "kind": "loop",
    "date": "2026-12-17T20:00:19Z",
-   "viewers": "170",
+   "viewers": "171",
    "thumb": "https://i.ytimg.com/vi/QyYAco9ZOlM/mqdefault.jpg?v=6b240fee",
    "trusted": true,
    "embed": true
@@ -21,7 +21,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "38",
+   "viewers": "32",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
@@ -42,12 +42,24 @@ window.DG_RACING_AUTO = {
  "live": [
   {
    "type": "video",
+   "id": "H0FtT9jlMbw",
+   "title": "LIVE !! TEKNO TUNER VS WIJAYA RACING TUNE UP",
+   "channel": "ARF PERFORMANCE",
+   "kind": "live",
+   "date": "2026-12-20T03:25:46Z",
+   "viewers": "8317",
+   "thumb": "https://i.ytimg.com/vi/H0FtT9jlMbw/mqdefault.jpg?v=6b274ab0",
+   "trusted": false,
+   "embed": true
+  },
+  {
+   "type": "video",
    "id": "W-USUz96rQ8",
    "title": "Mission Raceway Drag Racer Christmas \"Fireplace\" Channel",
    "channel": "MRP Lordco TV",
    "kind": "live",
    "date": "2026-12-17T00:59:08Z",
-   "viewers": "1",
+   "viewers": "2",
    "thumb": "https://i.ytimg.com/vi/W-USUz96rQ8/mqdefault.jpg?v=6b233773",
    "trusted": false,
    "embed": true
@@ -68,12 +80,24 @@ window.DG_RACING_AUTO = {
  "found": [
   {
    "type": "video",
+   "id": "H0FtT9jlMbw",
+   "title": "LIVE !! TEKNO TUNER VS WIJAYA RACING TUNE UP",
+   "channel": "ARF PERFORMANCE",
+   "kind": "live",
+   "date": "2026-12-20T03:25:46Z",
+   "viewers": "8317",
+   "thumb": "https://i.ytimg.com/vi/H0FtT9jlMbw/mqdefault.jpg?v=6b274ab0",
+   "trusted": false,
+   "embed": true
+  },
+  {
+   "type": "video",
    "id": "W-USUz96rQ8",
    "title": "Mission Raceway Drag Racer Christmas \"Fireplace\" Channel",
    "channel": "MRP Lordco TV",
    "kind": "live",
    "date": "2026-12-17T00:59:08Z",
-   "viewers": "1",
+   "viewers": "2",
    "thumb": "https://i.ytimg.com/vi/W-USUz96rQ8/mqdefault.jpg?v=6b233773",
    "trusted": false,
    "embed": true
@@ -97,7 +121,7 @@ window.DG_RACING_AUTO = {
    "channel": "NTT INDYCAR SERIES",
    "kind": "loop",
    "date": "2026-12-17T20:00:19Z",
-   "viewers": "170",
+   "viewers": "171",
    "thumb": "https://i.ytimg.com/vi/QyYAco9ZOlM/mqdefault.jpg?v=6b240fee",
    "trusted": true,
    "embed": true
@@ -109,7 +133,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "38",
+   "viewers": "32",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
@@ -531,18 +555,6 @@ window.DG_RACING_AUTO = {
    "date": "2026-12-16T15:00:34Z",
    "viewers": null,
    "thumb": "https://i.ytimg.com/vi/cIZOY33jvMg/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "O4Ay9SwGF4s",
-   "title": "SUPER GT HEROES 2026 100戦 ドライバー＆スポンサー表彰",
-   "channel": "SUPER GT Official Channel",
-   "kind": "recent",
-   "date": "2026-12-16T09:00:26Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/O4Ay9SwGF4s/mqdefault.jpg",
    "trusted": true,
    "embed": true
   }
