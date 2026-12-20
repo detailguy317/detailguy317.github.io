@@ -1,6 +1,6 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-20T07:00+00:00",
+ "updated": "2026-12-20T07:30+00:00",
  "slots": [
   {
    "type": "video",
@@ -18,24 +18,12 @@ window.DG_RACING_AUTO = {
  "live": [
   {
    "type": "video",
-   "id": "H52hFbtM4G4",
-   "title": "LIVE !! TEKNO TUNER VS WIJAYA RACING KELAS FRAME STANDAR",
-   "channel": "ARF PERFORMANCE",
-   "kind": "live",
-   "date": "2026-12-20T05:21:15Z",
-   "viewers": "16187",
-   "thumb": "https://i.ytimg.com/vi/H52hFbtM4G4/mqdefault.jpg?v=6b2765d0",
-   "trusted": false,
-   "embed": true
-  },
-  {
-   "type": "video",
    "id": "W-USUz96rQ8",
    "title": "Mission Raceway Drag Racer Christmas \"Fireplace\" Channel",
    "channel": "MRP Lordco TV",
    "kind": "live",
    "date": "2026-12-17T00:59:08Z",
-   "viewers": "1",
+   "viewers": null,
    "thumb": "https://i.ytimg.com/vi/W-USUz96rQ8/mqdefault.jpg?v=6b233773",
    "trusted": false,
    "embed": true
@@ -56,24 +44,12 @@ window.DG_RACING_AUTO = {
  "found": [
   {
    "type": "video",
-   "id": "H52hFbtM4G4",
-   "title": "LIVE !! TEKNO TUNER VS WIJAYA RACING KELAS FRAME STANDAR",
-   "channel": "ARF PERFORMANCE",
-   "kind": "live",
-   "date": "2026-12-20T05:21:15Z",
-   "viewers": "16187",
-   "thumb": "https://i.ytimg.com/vi/H52hFbtM4G4/mqdefault.jpg?v=6b2765d0",
-   "trusted": false,
-   "embed": true
-  },
-  {
-   "type": "video",
    "id": "W-USUz96rQ8",
    "title": "Mission Raceway Drag Racer Christmas \"Fireplace\" Channel",
    "channel": "MRP Lordco TV",
    "kind": "live",
    "date": "2026-12-17T00:59:08Z",
-   "viewers": "1",
+   "viewers": null,
    "thumb": "https://i.ytimg.com/vi/W-USUz96rQ8/mqdefault.jpg?v=6b233773",
    "trusted": false,
    "embed": true
