@@ -42,7 +42,7 @@ WIKI = {
   "wrc":      ["{Y} World Rally Championship"],
   "fe":       ["{Y}–{NYY} Formula E World Championship", "{PY}–{YY} Formula E World Championship"],
   "sx":       ["{Y} AMA Supercross Championship"],
-  "promx":    ["{Y} AMA Pro Motocross Championship"],
+  "promx":    ["{Y} AMA Motocross Championship", "{Y} AMA Pro Motocross Championship"],
   "transam":  ["{Y} Trans-Am Series"],
   "btcc":     ["{Y} British Touring Car Championship"],
   "dtm":      ["{Y} Deutsche Tourenwagen Masters"],
@@ -57,6 +57,8 @@ WIKI = {
   "nrx":      ["{Y} Nitrocross Championship"],
   "macau":    [],
 }
+# No yearly standings page to read (one-off event, or a series on pause) - don't flag these in the Garage Report
+NO_STANDINGS_OK = {"macau", "nrx"}
 # Better Google News searches where the plain name is too vague
 NEWSQ = {
   "nascar": '"NASCAR Cup Series"', "nos": '"NASCAR O\'Reilly" OR "Xfinity Series"', "trucks": '"Truck Series" NASCAR',
@@ -224,6 +226,7 @@ def wiki_titles(sid):
     return out
 
 def standings(sid):
+    champ_only = None
     for title in wiki_titles(sid):
         q = urllib.parse.urlencode({"action": "parse", "page": title, "prop": "text", "format": "json",
                                     "formatversion": "2", "redirects": "1"})
@@ -237,10 +240,13 @@ def standings(sid):
                 ch = infobox_champ(data["parse"]["text"])
                 out["champ"] = ch or ""            # "" = not decided yet (clears an old one when a new season page takes over)
                 return out
+            if champ_only is None:             # page is there but has no points table (NHRA): keep the champion line at least
+                champ_only = {"champ_only": True, "champ": infobox_champ(data["parse"]["text"]) or "",
+                              "title": data["parse"]["title"]}
         except Exception as e:
             print(f"   wiki {title}: {e}")
         time.sleep(1.2)
-    return None
+    return champ_only
 
 # a series headline must actually be about racing (vague searches pull in soccer, MMA, obituaries...)
 RACEY = re.compile(r"\b(rac(e|es|ed|er|ers|ing)|driver|rider|motorsports?|grand prix|\bgp\b|speedway|raceway|circuit|track|lap|pole|podium|"
@@ -305,7 +311,12 @@ def main():
         rec = live.get(sid, {})
         if sid in WIKI:
             st = standings(sid)
-            if st: rec.update(st); rec["st_at"] = NOW.isoformat(timespec="minutes"); stats["standings_ok"] += 1
+            if st and st.get("champ_only"):
+                if st["champ"]: rec["champ"] = st["champ"]
+                print(f"note {sid}: {st['title']} has no points table - kept last standings" + (f", champion {st['champ']}" if st["champ"] else ""))
+                stats["standings_ok"] += 1
+            elif st: rec.update(st); rec["st_at"] = NOW.isoformat(timespec="minutes"); stats["standings_ok"] += 1
+            elif sid in NO_STANDINGS_OK: print(f"note {sid}: no standings page this year (ok)")
             else: stats["failed"].append(sid + ":standings")
         n = news(sid, name.replace('\\"', '"'))
         if n is not None: rec["news"] = n; rec["news_at"] = NOW.isoformat(timespec="minutes"); stats["news_ok"] += 1
