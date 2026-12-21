@@ -1,6 +1,6 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-21T20:00+00:00",
+ "updated": "2026-12-21T20:30+00:00",
  "slots": [
   {
    "type": "video",
@@ -28,13 +28,13 @@ window.DG_RACING_AUTO = {
   },
   {
    "type": "video",
-   "id": "QyYAco9ZOlM",
-   "title": "🔴 Watch Full INDYCAR Races Live | Classic Race Marathon",
-   "channel": "NTT INDYCAR SERIES",
+   "id": "YA1ruaeoZZY",
+   "title": "LIVE NOW: FloRacing 24/7",
+   "channel": "FloRacing",
    "kind": "loop",
-   "date": "2026-12-17T20:00:19Z",
-   "viewers": "141",
-   "thumb": "https://i.ytimg.com/vi/QyYAco9ZOlM/mqdefault.jpg?v=6b240fee",
+   "date": "2025-10-14T14:49:37Z",
+   "viewers": "28",
+   "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
   }
@@ -116,25 +116,25 @@ window.DG_RACING_AUTO = {
   },
   {
    "type": "video",
-   "id": "QyYAco9ZOlM",
-   "title": "🔴 Watch Full INDYCAR Races Live | Classic Race Marathon",
-   "channel": "NTT INDYCAR SERIES",
-   "kind": "loop",
-   "date": "2026-12-17T20:00:19Z",
-   "viewers": "141",
-   "thumb": "https://i.ytimg.com/vi/QyYAco9ZOlM/mqdefault.jpg?v=6b240fee",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
    "id": "YA1ruaeoZZY",
    "title": "LIVE NOW: FloRacing 24/7",
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "29",
+   "viewers": "28",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "V2qKMSidiLQ",
+   "title": "INDYCAR's 2028 Car: The First Big Questions Answered",
+   "channel": "NTT INDYCAR SERIES",
+   "kind": "recent",
+   "date": "2026-12-21T20:00:21Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/V2qKMSidiLQ/mqdefault.jpg",
    "trusted": true,
    "embed": true
   },
@@ -500,6 +500,18 @@ window.DG_RACING_AUTO = {
   },
   {
    "type": "video",
+   "id": "QyYAco9ZOlM",
+   "title": "🔴 Watch Full INDYCAR Races Live | Classic Race Marathon",
+   "channel": "NTT INDYCAR SERIES",
+   "kind": "recent",
+   "date": "2026-12-17T20:00:19Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/QyYAco9ZOlM/mqdefault.jpg?v=6b240fee",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
    "id": "PNGJGc1m1qc",
    "title": "Every Race Start of the Season Part 3 🔥",
    "channel": "FIA World Endurance Championship",
@@ -531,18 +543,6 @@ window.DG_RACING_AUTO = {
    "date": "2026-12-17T15:26:39Z",
    "viewers": null,
    "thumb": "https://i.ytimg.com/vi/EeWHMu9o72o/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "KY9oyizENpc",
-   "title": "MORIO NITTA Final run in SUPER GT",
-   "channel": "SUPER GT Official Channel",
-   "kind": "recent",
-   "date": "2026-12-17T03:00:39Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/KY9oyizENpc/mqdefault.jpg",
    "trusted": true,
    "embed": true
   }
