@@ -1,7 +1,31 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-21T18:00+00:00",
+ "updated": "2026-12-21T18:30+00:00",
  "slots": [
+  {
+   "type": "video",
+   "id": "07ioD-GRCFo",
+   "title": "FULL RACE: Junior Sprints A-Main | 2026 Tulsa Shootout",
+   "channel": "FloRacing",
+   "kind": "upcoming",
+   "date": "2026-12-23T01:00:00Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/07ioD-GRCFo/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "OhOOer0v8Bs",
+   "title": "FULL RACE: Stock Non-Wing A-Main | 2026 Tulsa Shootout",
+   "channel": "FloRacing",
+   "kind": "upcoming",
+   "date": "2026-12-22T01:00:00Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/OhOOer0v8Bs/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
+  },
   {
    "type": "video",
    "id": "QyYAco9ZOlM",
@@ -9,32 +33,8 @@ window.DG_RACING_AUTO = {
    "channel": "NTT INDYCAR SERIES",
    "kind": "loop",
    "date": "2026-12-17T20:00:19Z",
-   "viewers": "123",
+   "viewers": "148",
    "thumb": "https://i.ytimg.com/vi/QyYAco9ZOlM/mqdefault.jpg?v=6b240fee",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "YA1ruaeoZZY",
-   "title": "LIVE NOW: FloRacing 24/7",
-   "channel": "FloRacing",
-   "kind": "loop",
-   "date": "2025-10-14T14:49:37Z",
-   "viewers": "31",
-   "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "iVcLkBSfnmM",
-   "title": "Best Racing Moments of 2026 | GT World",
-   "channel": "GTWorld",
-   "kind": "recent",
-   "date": "2026-12-21T17:00:04Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/iVcLkBSfnmM/mqdefault.jpg",
    "trusted": true,
    "embed": true
   }
@@ -92,12 +92,36 @@ window.DG_RACING_AUTO = {
   },
   {
    "type": "video",
+   "id": "07ioD-GRCFo",
+   "title": "FULL RACE: Junior Sprints A-Main | 2026 Tulsa Shootout",
+   "channel": "FloRacing",
+   "kind": "upcoming",
+   "date": "2026-12-23T01:00:00Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/07ioD-GRCFo/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "OhOOer0v8Bs",
+   "title": "FULL RACE: Stock Non-Wing A-Main | 2026 Tulsa Shootout",
+   "channel": "FloRacing",
+   "kind": "upcoming",
+   "date": "2026-12-22T01:00:00Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/OhOOer0v8Bs/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
    "id": "QyYAco9ZOlM",
    "title": "🔴 Watch Full INDYCAR Races Live | Classic Race Marathon",
    "channel": "NTT INDYCAR SERIES",
    "kind": "loop",
    "date": "2026-12-17T20:00:19Z",
-   "viewers": "123",
+   "viewers": "148",
    "thumb": "https://i.ytimg.com/vi/QyYAco9ZOlM/mqdefault.jpg?v=6b240fee",
    "trusted": true,
    "embed": true
@@ -109,7 +133,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "31",
+   "viewers": "39",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
@@ -344,18 +368,6 @@ window.DG_RACING_AUTO = {
   },
   {
    "type": "video",
-   "id": "H9fOe4jmhxk",
-   "title": "🏁 Tanner Holmes says the future is bright with #HighLimitRacing and he’s glad to be apart of it. 👍",
-   "channel": "FloRacing",
-   "kind": "recent",
-   "date": "2026-12-18T23:15:25Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/H9fOe4jmhxk/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
    "id": "BsLbTRojpmo",
    "title": "F1 Animated 2026 - Part One 🤩",
    "channel": "FORMULA 1",
@@ -531,18 +543,6 @@ window.DG_RACING_AUTO = {
    "date": "2026-12-17T03:00:39Z",
    "viewers": null,
    "thumb": "https://i.ytimg.com/vi/KY9oyizENpc/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "ZpcktQOQEnc",
-   "title": "FULL RACE: RACE 30 | 2019 Sandown | Supercars Throwback",
-   "channel": "Supercars",
-   "kind": "recent",
-   "date": "2026-12-17T03:00:37Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/ZpcktQOQEnc/mqdefault.jpg",
    "trusted": true,
    "embed": true
   }
