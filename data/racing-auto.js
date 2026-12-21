@@ -1,6 +1,6 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-21T20:30+00:00",
+ "updated": "2026-12-21T21:00+00:00",
  "slots": [
   {
    "type": "video",
@@ -28,13 +28,13 @@ window.DG_RACING_AUTO = {
   },
   {
    "type": "video",
-   "id": "YA1ruaeoZZY",
-   "title": "LIVE NOW: FloRacing 24/7",
-   "channel": "FloRacing",
-   "kind": "loop",
-   "date": "2025-10-14T14:49:37Z",
-   "viewers": "28",
-   "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
+   "id": "zPi5LbL-DFc",
+   "title": "🔴 Watch Full INDYCAR Races Live | Classic Race Marathon",
+   "channel": "NTT INDYCAR SERIES",
+   "kind": "upcoming",
+   "date": "2026-12-22T00:00:00Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/zPi5LbL-DFc/mqdefault.jpg?v=6b299064",
    "trusted": true,
    "embed": true
   }
@@ -116,12 +116,24 @@ window.DG_RACING_AUTO = {
   },
   {
    "type": "video",
+   "id": "zPi5LbL-DFc",
+   "title": "🔴 Watch Full INDYCAR Races Live | Classic Race Marathon",
+   "channel": "NTT INDYCAR SERIES",
+   "kind": "upcoming",
+   "date": "2026-12-22T00:00:00Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/zPi5LbL-DFc/mqdefault.jpg?v=6b299064",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
    "id": "YA1ruaeoZZY",
    "title": "LIVE NOW: FloRacing 24/7",
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "28",
+   "viewers": "32",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
@@ -495,18 +507,6 @@ window.DG_RACING_AUTO = {
    "date": "2026-12-17T20:51:20Z",
    "viewers": null,
    "thumb": "https://i.ytimg.com/vi/KleNX8rybPY/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "QyYAco9ZOlM",
-   "title": "🔴 Watch Full INDYCAR Races Live | Classic Race Marathon",
-   "channel": "NTT INDYCAR SERIES",
-   "kind": "recent",
-   "date": "2026-12-17T20:00:19Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/QyYAco9ZOlM/mqdefault.jpg?v=6b240fee",
    "trusted": true,
    "embed": true
   },
