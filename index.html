@@ -1258,6 +1258,7 @@ function closeAllPopups(){ closeStockChartPopup(); [1,2,3].forEach(closeLeftPopu
       <button role="tab" data-p="deals" onclick="csTab('deals')"><b>💲 Deals</b><small>Offers · X-Plan</small></button>
       <button role="tab" data-p="guides" onclick="csTab('guides')"><b>📚 Guides</b><small>Free + Premium</small></button>
       <button role="tab" data-p="links" onclick="csTab('links')"><b>🔗 Links & Tools</b><small>Insurance · parts · sites</small></button>
+      <button role="tab" data-p="parts" onclick="csTab('parts')"><b>🛒 Parts by Brand</b><small>Ford · GM · Mopar · imports</small></button>
       <button role="tab" data-p="lights" onclick="csTab('lights')" hidden><b>🎄 Holiday Lights</b><small>Racetrack light shows</small></button>
       <button role="tab" data-p="history" onclick="csTab('history')"><b>🕰️ Car History</b><small>Timeline · lost brands</small></button>
       <button role="tab" data-p="how" onclick="csTab('how')"><b>⚙️ How It Works</b><small>Engines · fuel · EVs</small></button>
@@ -1291,6 +1292,7 @@ function closeAllPopups(){ closeStockChartPopup(); [1,2,3].forEach(closeLeftPopu
       <div class="disclaimer">DG317 isn't a dealer and doesn't sell cars. Programs, rules and eligibility are set by each automaker and can change any time. Always confirm with the automaker or dealer before you sign.</div>
     </div>
 
+    <div class="csPane" id="csPane-parts" hidden><div id="csParts"></div></div>
     <div class="csPane" id="csPane-lights" hidden><div id="csLights"></div></div>
     <div class="csPane" id="csPane-history" hidden><div id="csHistory"></div></div>
     <div class="csPane" id="csPane-how" hidden><div id="csHow"></div></div>
@@ -1306,12 +1308,7 @@ function closeAllPopups(){ closeStockChartPopup(); [1,2,3].forEach(closeLeftPopu
     <div class="csPane" id="csPane-links" hidden>
     <h3>🏆 Racing HQ</h3>
     <button onclick="closeModal('autoInfoModal');openModal('seriesModal')">🏁 Standings, history, celeb racers, car shows & auctions</button>
-    <h3>Favorite Auto News & Reviews</h3>
-    <button onclick="openLink('https://www.motortrend.com')">📰 MotorTrend</button>
-    <button onclick="openLink('https://www.caranddriver.com')">🚗 Car and Driver</button>
-    <button onclick="openLink('https://www.hagerty.com')">🏛️ Hagerty</button>
-    <button onclick="openLink('https://www.thedrive.com')">🛣️ The Drive</button>
-    <button onclick="openLink('https://www.roadandtrack.com')">🏎️ Road & Track</button>
+    <div id="csLinksHub"></div>
 
     <h3>🛡️ Car Insurance - Pay Less</h3>
     <div class="ins-tips">
@@ -3170,7 +3167,7 @@ addEventListener('keydown',e=>{ if(e.key==='Escape'){ if(document.getElementById
 
 <!-- Racing HQ: grouped series, CHAMPION / races-to-go labels, scroll arrows on chip rows (Dec 7) -->
 <script src="racing-hq.js?v=20261216"></script>
-<script src="learn-hub.js?v=20261220b"></script>
+<script src="learn-hub.js?v=20261221c"></script>
 <!-- DG317 app mode (tab bar, side menus, heatmap, pop out to a new tab) - keep this LAST -->
 <link rel="stylesheet" href="app-mode.css">
 <script src="app-mode.js?v=20261216"></script>

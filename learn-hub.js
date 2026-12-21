@@ -3,6 +3,14 @@
 (function(){
 const css=`
 #csTabs button[hidden]{display:none!important}
+#csPane-links button:not(.learnCard),#csPane-guides button,#csPane-links .aff-grid button{background:rgba(0,0,0,.35)!important;border:1px solid rgba(255,106,0,.7)!important;color:#fff!important;box-shadow:none!important;text-shadow:none!important}
+#csPane-links button:not(.learnCard):hover,#csPane-guides button:hover{background:rgba(255,106,0,.13)!important;border-color:#ff8a2a!important}
+.lkGrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(205px,1fr));gap:7px;margin:0 0 6px}
+.lkGrid button{margin:0!important;text-align:left!important;padding:9px 11px!important;font-size:14px!important;line-height:1.25}
+.lkGrid button small{display:block;color:#aaa;font-size:11.5px;font-weight:400;margin-top:2px}
+.tnList{display:grid;gap:6px;margin:0 0 8px}
+.tnRow{display:block;text-align:left!important;padding:8px 11px!important}
+.tnRow small{color:#999;font-weight:400;margin-left:6px}
 .lhNote{color:#bbb;font-size:13px;margin:0 0 10px;line-height:1.4}
 .lhChips{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 12px}
 .lhChips button{width:auto!important;display:inline-block!important;margin:0;padding:6px 11px;border-radius:999px;background:transparent!important;border:1px solid #ff6a00!important;color:#ffd2ad!important;font-size:13px;font-weight:600;transform:none;box-shadow:none}
@@ -36,7 +44,7 @@ const go=u=>`openLink('${String(u).replace(/'/g,"%27")}')`;
 const q=t=>'https://www.google.com/search?q='+encodeURIComponent(t);
 
 /* ================= HISTORY ================= */
-const CATS=[['all','⭐ All'],['tech','⚙️ Inventions & tech'],['co','🏭 Car companies'],['road','🛣️ Roads & highways'],['work','👷 Workers & unions'],['safe','🛡️ Safety & clean air'],['fuel','⛽ Oil & fuel'],['ride','🚕 Taxis, rideshare & robotaxis']];
+const CATS=[['all','⭐ All'],['tech','⚙️ Inventions & tech'],['co','🏭 Car companies'],['plant','🏗️ Plants & factories'],['road','🛣️ Roads & highways'],['work','👷 Workers & unions'],['safe','🛡️ Safety & clean air'],['fuel','⛽ Oil & fuel'],['ride','🚕 Taxis, rideshare & robotaxis']];
 const TL=[
 [1769,'tech','Steam on the street','Nicolas-Joseph Cugnot builds a steam-powered tractor in France. It is often called the first self-propelled road vehicle.'],
 [1859,'fuel','First commercial oil well','Edwin Drake strikes oil in Titusville, Pennsylvania. Oil soon becomes the fuel of the car age.'],
@@ -48,16 +56,19 @@ const TL=[
 [1897,'tech','The diesel engine runs','Rudolf Diesel\u2019s engine works: no spark plugs, it lights the fuel with squeezed, hot air.'],
 [1901,'co','First mass-produced American car','The Curved Dash Oldsmobile is built in big numbers. The same year the Spindletop gusher in Texas makes oil cheap and plentiful.'],
 [1903,'co','Ford Motor Company is born','Henry Ford and investors start Ford Motor Company in Michigan.'],
+[1904,'plant','Ford\u2019s Piquette Avenue Plant','Ford moves into a bigger Detroit factory on Piquette Avenue. The first Model Ts are built here in 1908. Studebaker buys it in 1911, and today it\u2019s a museum.'],
 [1904,'co','REO is founded','Ransom E. Olds leaves Oldsmobile and starts REO in Lansing, Michigan. REO is his initials.'],
 [1907,'ride','The first taxis','Gas-powered cabs with fare meters (taximeters) hit New York City. That\u2019s where the word "taxi" comes from.'],
 [1908,'co','Model T + General Motors','Ford launches the Model T, the car that put America on wheels. William Durant founds General Motors.'],
 [1909,'road','First mile of concrete road','A mile of Woodward Avenue in Detroit is paved with concrete, the first in the U.S.'],
+[1910,'plant','Highland Park opens','Ford moves Model T production to its huge new Highland Park plant, nicknamed the "Crystal Palace" for all its windows.'],
 [1911,'co','Chevrolet starts','Racer Louis Chevrolet and William Durant start Chevrolet.'],
 [1912,'tech','No more hand cranks','Cadillac offers the electric self-starter, invented by Charles Kettering.'],
 [1913,'tech','The moving assembly line','Ford\u2019s Highland Park plant cuts Model T build time from over 12 hours to about 1.5 hours.'],
 [1914,'work','The $5 workday','Ford roughly doubles factory pay to $5 a day. The same year Cleveland gets the first electric traffic light.'],
 [1915,'co','The REO Speed Wagon','REO\u2019s light truck goes on sale. Decades later it gives a famous rock band its name.'],
 [1916,'road','Washington pays for roads','The Federal Aid Road Act sends federal money to build roads for the first time.'],
+[1917,'plant','The Rouge begins','Ford starts building the River Rouge complex in Dearborn. Iron ore and coal go in one end and finished cars come out the other. F-150s are still built there today.'],
 [1925,'co','Chrysler is founded','Walter P. Chrysler starts Chrysler Corporation, the third of Detroit\u2019s "Big Three".'],
 [1926,'road','Route 66 and the U.S. highway numbers','The U.S. Numbered Highway System starts, including Route 66 from Chicago to Los Angeles.'],
 [1927,'co','Last Model T','Production ends after more than 15 million Model Ts.'],
@@ -67,12 +78,14 @@ const TL=[
 [1940,'road','America\u2019s first superhighway','The Pennsylvania Turnpike opens: long-distance, four lanes, no stoplights.'],
 [1941,'work','Ford signs with the UAW','Ford becomes the last of the Big Three to sign a union contract. Willys starts building the WWII Jeep.'],
 [1942,'co','Car plants go to war','U.S. civilian car building stops; factories build tanks, planes, Jeeps and engines until 1945.'],
+[1942,'plant','Willow Run builds bombers','Ford\u2019s Willow Run plant in Michigan builds B-24 bombers for World War II, about one an hour at its peak.'],
 [1948,'co','The Tucker 48','Preston Tucker\u2019s car has a center headlight that turns with the wheels and a padded dash. Only 51 are built; the company closes in 1949 after a government investigation, and Tucker is found not guilty in 1950.'],
 [1950,'work','The "Treaty of Detroit"','GM and the UAW sign a five-year deal with pensions and cost-of-living raises, a model for factory jobs.'],
 [1954,'co','Merger year','Nash and Hudson form American Motors (AMC); Studebaker and Packard join up.'],
 [1956,'road','The Interstate Highway System','The Federal-Aid Highway Act plans about 41,000 miles of interstates.'],
 [1959,'safe','The three-point seat belt','Volvo engineer Nils Bohlin\u2019s lap-and-shoulder belt arrives. Volvo lets every carmaker use the design free.'],
 [1964,'co','Pony cars and muscle cars','The Ford Mustang debuts at the New York World\u2019s Fair. Pontiac\u2019s GTO kicks off the muscle-car era.'],
+[1966,'co','Ford wins Le Mans','Ford\u2019s GT40s finish 1-2-3 at the 24 Hours of Le Mans, then win again in 1967, 1968 and 1969.'],
 [1966,'safe','Federal safety standards','Congress passes the National Traffic and Motor Vehicle Safety Act. Studebaker builds its last car.'],
 [1970,'safe','Clean Air Act and the EPA','A big clean-air law passes and the EPA is created. NHTSA, the recall agency, starts the same year.'],
 [1973,'fuel','The oil crisis','An oil embargo causes gas shortages and long lines, and pushes carmakers toward smaller, thriftier cars.'],
@@ -89,7 +102,14 @@ const TL=[
 [2010,'ride','Rideshare is born','Uber launches in San Francisco; Lyft follows in 2012. Pontiac, Saturn and Hummer end this year; Mercury follows in 2011.'],
 [2014,'road','Solar roads get a test','The Netherlands opens SolaRoad, a short solar-panel bike path. France tries a 1 km solar road in 2016, but it makes far less power than hoped.'],
 [2018,'ride','Robotaxis for the public','Waymo, Google\u2019s spin-off, opens a paid driverless ride service in the Phoenix area.'],
-[2021,'co','Stellantis forms','Fiat Chrysler and France\u2019s PSA combine. Jeep, Ram, Dodge and Chrysler are now Stellantis brands.']
+[2019,'plant','Lordstown closes','GM ends production at its Lordstown, Ohio plant, home of the Chevy Cruze, after more than 50 years.'],
+[2021,'co','Stellantis forms','Fiat Chrysler and France\u2019s PSA combine. Jeep, Ram, Dodge and Chrysler are now Stellantis brands.'],
+[2022,'tech','The electric F-150','Ford starts delivering the F-150 Lightning, an all-electric version of America\u2019s best-selling truck.'],
+[2023,'work','The Stand Up Strike','For the first time, the UAW strikes Ford, GM and Stellantis all at once. New contracts bring big raises.'],
+[2023,'plant','Last Camaro, Belvidere idled','The last sixth-gen Camaro, a manual ZL1 1LE, rolls out of Lansing Grand River Assembly on Dec 14. Stellantis idles its Belvidere, Illinois plant and later promises to reopen it to build a new Jeep.'],
+[2023,'tech','One plug for everyone','Ford, then most other automakers, switch to Tesla\u2019s charging plug (NACS) for North American EVs.'],
+[2025,'co','Ford heads back to Le Mans','Ford announces a hypercar to chase an overall Le Mans win, its first try in decades.'],
+[2026,'co','The Ford GT41 hypercar','Ford reveals the GT41 at Ford Field on Thanksgiving, 60 years after the GT40\u2019s 1966 Le Mans sweep. It races in the World Endurance Championship in 2027 with a Mustang-based V8.']
 ];
 const GONE=[['Tucker','1947–1949','51 cars, big ideas'],['Duesenberg','1913–1937','Luxury and racing legend'],['Cord','1929–1937','Front-wheel drive, hidden headlights'],['REO','1905–1936 (cars)','Trucks kept going for decades'],['Hudson','1909–1957','Hornet won NASCAR races'],['Nash','1916–1957','Early heater + seatbelts'],['Packard','1899–1958','"Ask the man who owns one"'],['DeSoto','1928–1961','Chrysler\u2019s mid-price brand'],['Edsel','1958–1960','Ford\u2019s famous flop'],['Studebaker','1902–1966','Started building wagons'],['AMC','1954–1988','Gremlin, Javelin, Eagle'],['Eagle','1988–1998','Talon and Vision'],['Plymouth','1928–2001','Road Runner, Barracuda'],['Oldsmobile','1897–2004','America\u2019s oldest brand'],['Pontiac','1926–2010','GTO, Firebird, Trans Am'],['Saturn','1990–2010','"A different kind of car company"'],['Hummer','1992–2010','Name returned as a GMC EV'],['Mercury','1939–2011','Cougar, Grand Marquis'],['Scion','2003–2016','Toyota\u2019s youth brand']];
 let tlCat='all';
@@ -252,4 +272,90 @@ window.lhSeasonTabs=function(){
   const b=document.querySelector('#csTabs button[data-p="lights"]'); if(b) b.hidden=!on;
 };
 document.addEventListener('DOMContentLoaded',lhSeasonTabs); lhSeasonTabs();
+})();
+
+/* ================= LINKS & TOOLS hub (mags, tool trucks, brands, Japanese tools, reviewers, tool news) ================= */
+(function(){
+const E=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const q=t=>'https://www.google.com/search?q='+encodeURIComponent(t);
+const yt=t=>'https://www.youtube.com/results?search_query='+encodeURIComponent(t);
+const G=[
+ ['📰 Car Magazines & News',[
+  ['MotorTrend','reviews · buyer\u2019s guides','https://www.motortrend.com'],['Car and Driver','10Best · road tests','https://www.caranddriver.com'],['Road & Track','performance · racing','https://www.roadandtrack.com'],['Hagerty Media','classics · values','https://www.hagerty.com/media/'],['The Drive','news · tech · war zone','https://www.thedrive.com'],['Autoweek','news · motorsports','https://www.autoweek.com'],['Motor1','news · spy shots','https://www.motor1.com'],['Jalopnik','car culture','https://www.jalopnik.com'],['Automotive News','the industry\u2019s paper','https://www.autonews.com'],['Hemmings','classics · marketplace','https://www.hemmings.com'],['Hot Rod','builds · how-tos','https://www.hotrod.com'],['Grassroots Motorsports','budget racing · autocross','https://grassrootsmotorsports.com'],['Classic Motorsports','vintage racing','https://classicmotorsports.com'],['Speedhunters','car culture photos','https://www.speedhunters.com'],['PTEN / Vehicle Service Pros','the tech\u2019s trade mag','https://www.vehicleservicepros.com'],['Popular Mechanics - Cars','how it works','https://www.popularmechanics.com/cars/']]],
+ ['🔎 Shopping & Safety Research',[
+  ['Edmunds','prices · reviews','https://www.edmunds.com'],['Kelley Blue Book','what it\u2019s worth','https://www.kbb.com'],['IIHS crash ratings','safest cars','https://www.iihs.org/ratings'],['FuelEconomy.gov','real MPG · costs','https://www.fueleconomy.gov'],['Consumer Reports - Cars','reliability','https://www.consumerreports.org/cars/']]],
+ ['🚚 Tool Trucks (they come to the shop)',[
+  ['Snap-on','tools · scan tools · boxes','https://www.snapon.com'],['Mac Tools','tools · boxes','https://www.mactools.com'],['Matco Tools','tools · scan tools','https://www.matcotools.com'],['Cornwell Tools','tools · boxes','https://www.cornwelltools.com']]],
+ ['🔧 Pro Tool Brands (online & stores)',[
+  ['GEARWRENCH','ratchets · wrenches','https://www.gearwrench.com'],['Tekton','hand tools · lifetime warranty','https://www.tekton.com'],['ICON (Harbor Freight)','tool-truck look, lower price','https://www.harborfreight.com'],['Capri Tools','ratchets · impact sockets','https://capritools.com'],['Sunex','impact sockets · shop gear',q('Sunex Tools')],['Milwaukee','cordless · impacts','https://www.milwaukeetool.com'],['DeWalt','cordless','https://www.dewalt.com'],['FLEX Power Tools','cordless · high torque','https://www.flexpowertools.com'],['Knipex','pliers (Germany)','https://www.knipex.com'],['Wera','screwdrivers · ratchets (Germany)','https://www.wera.de'],['Wright Tool','made in USA','https://www.wrighttool.com'],['Würth tool shop','hand tools','https://www.wurthtool.com']]],
+ ['🇯🇵 Japanese Tools (the hot new thing)',[
+  ['Ko-ken USA','sockets · ratchets · official US store','https://kokenusa.com'],['KTC','wrenches · sockets',q('KTC tools Japan')],['TONE','sockets · torque tools',q('TONE tools Japan')],['Vessel','screwdrivers · bits',q('Vessel tools Japan screwdrivers')],['Engineer','pliers · screw removers',q('Engineer Inc Japan tools pliers')],['Hozan','pliers · bike tools',q('Hozan tools Japan')],['Fujiya','pliers · cutters',q('Fujiya tools Japan pliers')],['Tohnichi','torque wrenches',q('Tohnichi torque wrench')]]],
+ ['🛒 Tool Stores',[
+  ['Acme Tools','big brands · free shipping deals','https://www.acmetools.com'],['International Tool','pro tools','https://www.internationaltool.com'],['Northern Tool','shop gear · generators','https://www.northerntool.com'],['Harbor Freight','budget + ICON','https://www.harborfreight.com']]],
+ ['📺 Tool Testers on YouTube',[
+  ['Project Farm','side-by-side tool tests',yt('Project Farm')],['Torque Test Channel','impact wrench showdowns',yt('Torque Test Channel')],['Tool Review Zone','new tool reviews',yt('Tool Review Zone')]]]
+];
+window.csRender_links=function(){
+  const el=document.getElementById('csLinksHub'); if(!el) return;
+  if(!el.dataset.done){ el.dataset.done=1;
+    el.innerHTML=`<h3>🧰 Latest Tool News</h3><div class="tnList" id="toolNews"></div>`+
+      G.map(([h,L])=>`<h3>${h}</h3><div class="lkGrid">${L.map(([n,d,u])=>`<button onclick="openLink('${u.replace(/'/g,'%27')}')">${E(n)}<small>${E(d)}</small></button>`).join('')}</div>`).join('')+
+      `<div class="disclaimer">Brand links go to each company\u2019s own site. Tool prices and warranties vary - check the details before you buy.</div>`;
+  }
+  const N=((window.DG_NEWS||{}).items||[]).filter(i=>(i.b||[]).includes('tools')).slice(0,6), box=document.getElementById('toolNews');
+  if(box) box.innerHTML=N.length?N.map(i=>`<button class="tnRow" onclick="openLink('${String(i.url).replace(/'/g,'%27')}')">${E(i.title)}<small>${E(i.source||'')} · ${E(i.date||'')}</small></button>`).join(''):'<div class="small-note">The news robot just started hunting for tool news. Headlines show up here after its next run.</div>';
+};
+})();
+
+/* ================= PARTS BY BRAND (top parts/aftermarket stores for each make) ================= */
+(function(){
+const E=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const q=t=>'https://www.google.com/search?q='+encodeURIComponent(t);
+const P=[
+ ['ford','🐎 Ford / Mustang / Bronco',[
+  ['CJ Pony Parts','Mustang, Bronco, F-150 · how-to videos','https://www.cjponyparts.com'],['AmericanMuscle','Mustang specialist','https://www.americanmuscle.com'],['Late Model Restoration (LMR)','Mustang, F-150, Bronco','https://www.lmr.com'],['National Parts Depot','classic Mustang & Ford restoration','https://www.npdlink.com'],['Ford Parts Giant','genuine Ford parts at discount prices','https://www.fordpartsgiant.com'],['Ford Performance Parts','factory crate engines & parts',q('Ford Performance Parts official')]]],
+ ['gm','🏁 Chevy / GM / Corvette',[
+  ['Summit Racing','everything GM performance','https://www.summitracing.com'],['Speedway Motors','hot rod & classic Chevy','https://www.speedwaymotors.com'],['Classic Industries','Camaro, Chevelle, Nova, Impala restoration','https://www.classicindustries.com'],['Eckler\u2019s','Corvette specialist','https://www.ecklers.com'],['Chevrolet Performance','factory LS/LT crate engines',q('Chevrolet Performance parts crate engines')]]],
+ ['mopar','😈 Mopar / Dodge / Chrysler',[
+  ['Direct Connection','Dodge factory performance parts',q('Direct Connection Dodge performance parts')],['AmericanMuscle','Challenger & Charger parts','https://www.americanmuscle.com'],['Year One','classic Mopar restoration','https://www.yearone.com'],['Classic Industries','Mopar restoration','https://www.classicindustries.com'],['JEGS','drag racing & Mopar performance','https://www.jegs.com']]],
+ ['jeep','🏔️ Jeep / Off-road',[
+  ['ExtremeTerrain','Wrangler & Gladiator','https://www.extremeterrain.com'],['Quadratec','Jeep parts since 1988','https://www.quadratec.com'],['Morris 4x4 Center','Jeep specialist',q('Morris 4x4 Center Jeep parts')],['4 Wheel Parts','off-road for all makes','https://www.4wheelparts.com']]],
+ ['trucks','🛻 Trucks (F-150, Silverado, Ram, Tacoma)',[
+  ['AmericanTrucks','F-150, Silverado, Ram, Super Duty','https://www.americantrucks.com'],['RealTruck','bed covers, steps, lights','https://www.realtruck.com'],['4 Wheel Parts','lift kits, tires, wheels','https://www.4wheelparts.com']]],
+ ['ev','⚡ Tesla / EV',[
+  ['Unplugged Performance','Tesla performance & styling','https://www.unpluggedperformance.com'],['EVANNEX','Tesla accessories','https://evannex.com'],['Tesla Shop','official Tesla parts & chargers','https://shop.tesla.com']]],
+ ['vw','🇩🇪 VW / Audi',[
+  ['ECS Tuning','VW, Audi, BMW, Mercedes, Porsche','https://www.ecstuning.com'],['FCP Euro','European parts, lifetime replacement','https://www.fcpeuro.com'],['034Motorsport','VW & Audi performance','https://www.034motorsport.com'],['Deutsche Auto Parts','VW & Audi OEM + aftermarket',q('Deutsche Auto Parts VW Audi')]]],
+ ['bmw','🇩🇪 BMW / MINI',[
+  ['Turner Motorsport','BMW performance & parts','https://www.turnermotorsport.com'],['BimmerWorld','BMW racing & street parts','https://www.bimmerworld.com'],['FCP Euro','BMW maintenance parts','https://www.fcpeuro.com'],['Outmotoring','MINI specialist',q('Outmotoring MINI parts')]]],
+ ['merc','🇩🇪 Mercedes / Porsche',[
+  ['Pelican Parts','Porsche, Mercedes, BMW + DIY articles','https://www.pelicanparts.com'],['FCP Euro','Mercedes & Porsche parts','https://www.fcpeuro.com'],['Suncoast Porsche Parts','Porsche specialist',q('Suncoast Porsche Parts')]]],
+ ['euro','🇸🇪 Volvo / other European',[
+  ['FCP Euro','started as a Volvo specialist','https://www.fcpeuro.com'],['IPD','Volvo performance & parts since 1963',q('IPD Volvo parts')],['Pelican Parts','European makes','https://www.pelicanparts.com']]],
+ ['toyota','🇯🇵 Toyota / Lexus',[
+  ['Toyota & Lexus genuine parts','dealer parts online',q('Toyota genuine parts online official')],['RallySport Direct','Toyota GR86/Supra/GR Corolla','https://www.rallysportdirect.com'],['4 Wheel Parts','Tacoma & 4Runner off-road','https://www.4wheelparts.com']]],
+ ['honda','🇯🇵 Honda / Acura',[
+  ['Hybrid Racing','Honda & Acura performance','https://www.hybrid-racing.com'],['Honda & Acura genuine parts','dealer parts online',q('Honda genuine parts online official')],['RallySport Direct','Civic Type R & Si','https://www.rallysportdirect.com']]],
+ ['nissan','🇯🇵 Nissan / Infiniti',[
+  ['Z1 Motorsports','Z cars, G35/G37, Q50/Q60','https://www.z1motorsports.com'],['Enjuku Racing','Nissan performance',q('Enjuku Racing Nissan parts')],['Nissan genuine parts','dealer parts online',q('Nissan genuine parts online official')]]],
+ ['subaru','🇯🇵 Subaru / Mazda',[
+  ['RallySport Direct','Subaru WRX/STI specialist','https://www.rallysportdirect.com'],['Flyin\u2019 Miata','Mazda Miata specialist','https://www.flyinmiata.com'],['Subaru genuine parts','dealer parts online',q('Subaru genuine parts online official')]]],
+ ['korea','🇰🇷 Hyundai / Kia / Genesis',[
+  ['RallySport Direct','Elantra N, Veloster N, Kona N','https://www.rallysportdirect.com'],['Hyundai genuine parts','dealer parts online',q('Hyundai genuine parts online official')],['Kia genuine parts','dealer parts online',q('Kia genuine parts online official')]]],
+ ['china','🇨🇳 Chinese brands',[
+  ['Volvo & Polestar (Geely-owned)','FCP Euro covers Volvo','https://www.fcpeuro.com'],['Lotus (Geely-owned)','official site',q('Lotus Cars USA official')]]],
+ ['all','🔧 All makes / used parts',[
+  ['RockAuto','huge catalog, low prices','https://www.rockauto.com'],['Summit Racing','performance, all makes','https://www.summitracing.com'],['JEGS','performance, all makes','https://www.jegs.com'],['Car-Part.com','used parts from salvage yards',q('car-part.com used auto parts search')],['LKQ Pick Your Part','pull your own parts',q('LKQ Pick Your Part')]]]
+];
+let pick='ford';
+window.lhParts=k=>{pick=k;window.csRender_parts();};
+window.csRender_parts=function(){
+  const el=document.getElementById('csParts'); if(!el) return;
+  const g=P.find(p=>p[0]===pick)||P[0];
+  el.innerHTML=`<div class="lhNote">The go-to parts stores for each brand: the "CJ Pony Parts" of every make. Pick a brand.</div>
+  <div class="lhChips">${P.map(p=>`<button class="${p[0]===pick?'on':''}" onclick="lhParts('${p[0]}')">${p[1]}</button>`).join('')}</div>
+  <div class="learnGrid">${g[2].map(([n,d,u])=>`<button class="learnCard" onclick="openLink('${u.replace(/'/g,'%27')}')"><b>${E(n)}</b><span>${E(d)}</span></button>`).join('')}</div>
+  ${pick==='china'?'<div class="small-note" style="margin-top:8px">Chinese brands like BYD, Geely, Chery and Xiaomi aren\u2019t sold in the U.S. right now, so there\u2019s almost no U.S. parts aftermarket for them yet. Volvo, Polestar and Lotus are owned by Geely.</div>':''}
+  <div class="disclaimer">Store links go to each company\u2019s own site. Double-check fitment by year, make, model and engine before you order.</div>`;
+};
 })();
