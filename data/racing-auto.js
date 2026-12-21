@@ -1,6 +1,6 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-21T01:00+00:00",
+ "updated": "2026-12-21T01:30+00:00",
  "slots": [
   {
    "type": "video",
@@ -9,7 +9,7 @@ window.DG_RACING_AUTO = {
    "channel": "NTT INDYCAR SERIES",
    "kind": "loop",
    "date": "2026-12-17T20:00:19Z",
-   "viewers": "221",
+   "viewers": "210",
    "thumb": "https://i.ytimg.com/vi/QyYAco9ZOlM/mqdefault.jpg?v=6b240fee",
    "trusted": true,
    "embed": true
@@ -21,20 +21,20 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "31",
+   "viewers": "30",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
   },
   {
    "type": "video",
-   "id": "l6MOJCCFL9c",
-   "title": "First-Time Winner & High-Speed Ardennes Battle | DTM 2022 Spa-Francorchamps Race 2",
-   "channel": "DTM",
+   "id": "lFK9HhLabqA",
+   "title": "A huge shunt at Forrest's Elbow 🤕 #RepcoSC #Supercars",
+   "channel": "Supercars",
    "kind": "recent",
-   "date": "2026-12-20T13:00:04Z",
+   "date": "2026-12-21T01:00:12Z",
    "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/l6MOJCCFL9c/mqdefault.jpg",
+   "thumb": "https://i.ytimg.com/vi/lFK9HhLabqA/mqdefault.jpg",
    "trusted": true,
    "embed": true
   }
@@ -42,12 +42,24 @@ window.DG_RACING_AUTO = {
  "live": [
   {
    "type": "video",
+   "id": "ZAbicCkiT64",
+   "title": "THE DIXON 200   IN MEMORY OF BOB DIXON // PRIMETIME RACING LEAGUE // #nascarracing2003season",
+   "channel": "TarnationTV",
+   "kind": "live",
+   "date": "2026-12-21T01:29:23Z",
+   "viewers": "8",
+   "thumb": "https://i.ytimg.com/vi/ZAbicCkiT64/mqdefault.jpg?v=6b14713f",
+   "trusted": false,
+   "embed": true
+  },
+  {
+   "type": "video",
    "id": "W-USUz96rQ8",
    "title": "Mission Raceway Drag Racer Christmas \"Fireplace\" Channel",
    "channel": "MRP Lordco TV",
    "kind": "live",
    "date": "2026-12-17T00:59:08Z",
-   "viewers": "2",
+   "viewers": "4",
    "thumb": "https://i.ytimg.com/vi/W-USUz96rQ8/mqdefault.jpg?v=6b233773",
    "trusted": false,
    "embed": true
@@ -59,7 +71,7 @@ window.DG_RACING_AUTO = {
    "channel": "Mopar Bro",
    "kind": "live",
    "date": "2026-11-15T23:36:50Z",
-   "viewers": null,
+   "viewers": "3",
    "thumb": "https://i.ytimg.com/vi/eesYd1DlpvE/mqdefault.jpg?v=6afa41bc",
    "trusted": false,
    "embed": true
@@ -68,12 +80,24 @@ window.DG_RACING_AUTO = {
  "found": [
   {
    "type": "video",
+   "id": "ZAbicCkiT64",
+   "title": "THE DIXON 200   IN MEMORY OF BOB DIXON // PRIMETIME RACING LEAGUE // #nascarracing2003season",
+   "channel": "TarnationTV",
+   "kind": "live",
+   "date": "2026-12-21T01:29:23Z",
+   "viewers": "8",
+   "thumb": "https://i.ytimg.com/vi/ZAbicCkiT64/mqdefault.jpg?v=6b14713f",
+   "trusted": false,
+   "embed": true
+  },
+  {
+   "type": "video",
    "id": "W-USUz96rQ8",
    "title": "Mission Raceway Drag Racer Christmas \"Fireplace\" Channel",
    "channel": "MRP Lordco TV",
    "kind": "live",
    "date": "2026-12-17T00:59:08Z",
-   "viewers": "2",
+   "viewers": "4",
    "thumb": "https://i.ytimg.com/vi/W-USUz96rQ8/mqdefault.jpg?v=6b233773",
    "trusted": false,
    "embed": true
@@ -85,7 +109,7 @@ window.DG_RACING_AUTO = {
    "channel": "Mopar Bro",
    "kind": "live",
    "date": "2026-11-15T23:36:50Z",
-   "viewers": null,
+   "viewers": "3",
    "thumb": "https://i.ytimg.com/vi/eesYd1DlpvE/mqdefault.jpg?v=6afa41bc",
    "trusted": false,
    "embed": true
@@ -97,7 +121,7 @@ window.DG_RACING_AUTO = {
    "channel": "NTT INDYCAR SERIES",
    "kind": "loop",
    "date": "2026-12-17T20:00:19Z",
-   "viewers": "221",
+   "viewers": "210",
    "thumb": "https://i.ytimg.com/vi/QyYAco9ZOlM/mqdefault.jpg?v=6b240fee",
    "trusted": true,
    "embed": true
@@ -109,8 +133,20 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "31",
+   "viewers": "30",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "lFK9HhLabqA",
+   "title": "A huge shunt at Forrest's Elbow 🤕 #RepcoSC #Supercars",
+   "channel": "Supercars",
+   "kind": "recent",
+   "date": "2026-12-21T01:00:12Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/lFK9HhLabqA/mqdefault.jpg",
    "trusted": true,
    "embed": true
   },
@@ -519,30 +555,6 @@ window.DG_RACING_AUTO = {
    "date": "2026-12-17T00:00:06Z",
    "viewers": null,
    "thumb": "https://i.ytimg.com/vi/tSMFX0IsvaA/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "lxp3-pcvzWU",
-   "title": "The Wildest NASCAR Crashes of 2026",
-   "channel": "NASCAR",
-   "kind": "recent",
-   "date": "2026-12-16T22:00:29Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/lxp3-pcvzWU/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "yWi7IEnk40o",
-   "title": "Every Race Start of the Season Part 2 🏎️.",
-   "channel": "FIA World Endurance Championship",
-   "kind": "recent",
-   "date": "2026-12-16T17:00:14Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/yWi7IEnk40o/mqdefault.jpg",
    "trusted": true,
    "embed": true
   }
