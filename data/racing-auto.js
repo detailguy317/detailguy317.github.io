@@ -1,6 +1,6 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-21T17:00+00:00",
+ "updated": "2026-12-21T17:30+00:00",
  "slots": [
   {
    "type": "video",
@@ -9,7 +9,7 @@ window.DG_RACING_AUTO = {
    "channel": "NTT INDYCAR SERIES",
    "kind": "loop",
    "date": "2026-12-17T20:00:19Z",
-   "viewers": "147",
+   "viewers": "141",
    "thumb": "https://i.ytimg.com/vi/QyYAco9ZOlM/mqdefault.jpg?v=6b240fee",
    "trusted": true,
    "embed": true
@@ -21,20 +21,20 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "31",
+   "viewers": "28",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
   },
   {
    "type": "video",
-   "id": "CmZzj9qaIG4",
-   "title": "MotoGP HIGHLIGHTS 👊 2026 San Marino GP",
-   "channel": "MotoGP",
+   "id": "iVcLkBSfnmM",
+   "title": "Best Racing Moments of 2026 | GT World",
+   "channel": "GTWorld",
    "kind": "recent",
-   "date": "2026-12-21T15:00:11Z",
+   "date": "2026-12-21T17:00:04Z",
    "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/CmZzj9qaIG4/mqdefault.jpg",
+   "thumb": "https://i.ytimg.com/vi/iVcLkBSfnmM/mqdefault.jpg",
    "trusted": true,
    "embed": true
   }
@@ -97,7 +97,7 @@ window.DG_RACING_AUTO = {
    "channel": "NTT INDYCAR SERIES",
    "kind": "loop",
    "date": "2026-12-17T20:00:19Z",
-   "viewers": "147",
+   "viewers": "141",
    "thumb": "https://i.ytimg.com/vi/QyYAco9ZOlM/mqdefault.jpg?v=6b240fee",
    "trusted": true,
    "embed": true
@@ -109,8 +109,20 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "31",
+   "viewers": "28",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "iVcLkBSfnmM",
+   "title": "Best Racing Moments of 2026 | GT World",
+   "channel": "GTWorld",
+   "kind": "recent",
+   "date": "2026-12-21T17:00:04Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/iVcLkBSfnmM/mqdefault.jpg",
    "trusted": true,
    "embed": true
   },
@@ -531,18 +543,6 @@ window.DG_RACING_AUTO = {
    "date": "2026-12-17T03:00:37Z",
    "viewers": null,
    "thumb": "https://i.ytimg.com/vi/ZpcktQOQEnc/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "wFmOjrI24rc",
-   "title": "Definitely one of the more messy celebrations 😳 #indycar #traditions #racing",
-   "channel": "NTT INDYCAR SERIES",
-   "kind": "recent",
-   "date": "2026-12-17T00:00:17Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/wFmOjrI24rc/mqdefault.jpg",
    "trusted": true,
    "embed": true
   }
