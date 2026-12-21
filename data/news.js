@@ -1,6 +1,6 @@
 /* Written automatically by scripts/update_feeds.py - don't edit by hand. */
 window.DG_NEWS = {
- "updated": "2026-12-21T05:00:41.783792+00:00",
+ "updated": "2026-12-21T05:18:37.104083+00:00",
  "items": [
   {
    "tag": "FORD",
@@ -9,7 +9,7 @@ window.DG_NEWS = {
    "source": "Ford Authority",
    "url": "https://fordauthority.com/2026/12/1910-ford-model-t-left-uk-to-join-us-heritage-fleet/",
    "date": "2026-12-20",
-   "ts": "2026-12-21T05:00+00:00",
+   "ts": "2026-12-21T05:18+00:00",
    "score": 7.0,
    "why": "2 outlets covering it · Ford news",
    "b": [
@@ -23,7 +23,7 @@ window.DG_NEWS = {
    "source": "Motorsport.com",
    "url": "https://www.motorsport.com/culture/news/button-on-learning-nascar-the-hard-way/10883856/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=www",
    "date": "2026-12-20",
-   "ts": "2026-12-21T05:00+00:00",
+   "ts": "2026-12-21T05:18+00:00",
    "score": 6.8,
    "why": "Safety / recall · Big U.S. racing",
    "b": [
@@ -38,7 +38,7 @@ window.DG_NEWS = {
    "source": "Carscoops",
    "url": "https://www.carscoops.com/2347261/honda-cr-v-hybrid-battery-replacement-what-it-costs/",
    "date": "2026-12-20",
-   "ts": "2026-12-21T05:00+00:00",
+   "ts": "2026-12-21T05:18+00:00",
    "score": 6.0,
    "why": "2 outlets covering it",
    "b": [
@@ -53,7 +53,7 @@ window.DG_NEWS = {
    "source": "Jalopnik",
    "url": "https://www.jalopnik.com/2350865/why-ford-model-t-came-before-model-a/",
    "date": "2026-12-20",
-   "ts": "2026-12-21T05:00+00:00",
+   "ts": "2026-12-21T05:18+00:00",
    "score": 6.5,
    "why": "2 outlets covering it · Ford news",
    "b": [
@@ -67,7 +67,7 @@ window.DG_NEWS = {
    "source": "Ford Authority",
    "url": "https://fordauthority.com/2026/12/nascar-ford-mustang-dark-horse-sc-ready-for-its-close-up/",
    "date": "2026-12-20",
-   "ts": "2026-12-21T05:00+00:00",
+   "ts": "2026-12-21T05:18+00:00",
    "score": 6.0,
    "why": "Ford news · Big U.S. racing",
    "b": [
@@ -82,7 +82,7 @@ window.DG_NEWS = {
    "source": "RACER",
    "url": "https://racer.com/2026/12/19/from-race-industry-week-nascar-ceo-steve-o-donnell-on-dodge-s-return-more-horsepower-and-what-s-next",
    "date": "2026-12-20",
-   "ts": "2026-12-21T05:00+00:00",
+   "ts": "2026-12-21T05:18+00:00",
    "score": 5.6,
    "why": "Big U.S. racing",
    "b": [
@@ -97,7 +97,7 @@ window.DG_NEWS = {
    "source": "RACER",
    "url": "https://racer.com/2026/12/18/indycar-s-rasmussen-joins-dalziel-milesi-and-keating-in-era-motorsport-lmp2-for-rolex-24",
    "date": "2026-12-20",
-   "ts": "2026-12-21T05:00+00:00",
+   "ts": "2026-12-21T05:18+00:00",
    "score": 5.6,
    "why": "Big U.S. racing",
    "b": [
@@ -111,7 +111,7 @@ window.DG_NEWS = {
    "source": "Ford Authority",
    "url": "https://fordauthority.com/2026/12/m-sport-ford-has-faith-in-its-only-new-driver-for-2027/",
    "date": "2026-12-20",
-   "ts": "2026-12-21T05:00+00:00",
+   "ts": "2026-12-21T05:18+00:00",
    "score": 5.4,
    "why": "Ford news",
    "b": [
@@ -125,7 +125,7 @@ window.DG_NEWS = {
    "source": "Ford Authority",
    "url": "https://fordauthority.com/2026/12/ford-racing-head-says-2026-not-a-bad-rookie-year-in-f1/",
    "date": "2026-12-20",
-   "ts": "2026-12-21T05:00+00:00",
+   "ts": "2026-12-21T05:18+00:00",
    "score": 5.4,
    "why": "Ford news",
    "b": [
@@ -140,7 +140,7 @@ window.DG_NEWS = {
    "source": "Ford Authority",
    "url": "https://fordauthority.com/2026/12/ford-gt41-shows-whats-under-its-skin-at-sebring/",
    "date": "2026-12-20",
-   "ts": "2026-12-21T05:00+00:00",
+   "ts": "2026-12-21T05:18+00:00",
    "score": 5.4,
    "why": "Ford news",
    "b": [
@@ -154,7 +154,7 @@ window.DG_NEWS = {
    "source": "Ford Authority",
    "url": "https://fordauthority.com/2026/12/ford-gt41-also-making-late-night-runs-on-american-raceway/",
    "date": "2026-12-20",
-   "ts": "2026-12-21T05:00+00:00",
+   "ts": "2026-12-21T05:18+00:00",
    "score": 5.4,
    "why": "Ford news",
    "b": [
@@ -168,7 +168,7 @@ window.DG_NEWS = {
    "source": "Ford Authority",
    "url": "https://fordauthority.com/2026/12/2027-ford-maverick-lobo-all-available-packages/",
    "date": "2026-12-20",
-   "ts": "2026-12-21T05:00+00:00",
+   "ts": "2026-12-21T05:18+00:00",
    "score": 5.4,
    "why": "Ford news",
    "b": [
@@ -182,7 +182,7 @@ window.DG_NEWS = {
    "source": "Motorsport.com",
    "url": "https://www.motorsport.com/wrc/news/rmc-motorsport-unveils-wrc-2027-car/10884095/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=www",
    "date": "2026-12-20",
-   "ts": "2026-12-21T05:00+00:00",
+   "ts": "2026-12-21T05:18+00:00",
    "score": 5.2,
    "why": "New model",
    "b": [
@@ -196,7 +196,7 @@ window.DG_NEWS = {
    "source": "Motor1",
    "url": "https://www.motor1.com/news/819388/ford-mustang-collection-video/",
    "date": "2026-12-20",
-   "ts": "2026-12-21T05:00+00:00",
+   "ts": "2026-12-21T05:18+00:00",
    "score": 5.1,
    "why": "Ford news",
    "b": [
@@ -210,7 +210,7 @@ window.DG_NEWS = {
    "source": "The Drive",
    "url": "https://www.thedrive.com/news/this-chevy-corvette-c5-r-raced-more-than-any-other-it-could-sell-for-1-5-million",
    "date": "2026-12-20",
-   "ts": "2026-12-21T05:00+00:00",
+   "ts": "2026-12-21T05:18+00:00",
    "score": 5.1,
    "why": "Money / prices",
    "b": [
@@ -225,7 +225,7 @@ window.DG_NEWS = {
    "source": "RACER",
    "url": "https://racer.com/2026/12/18/juncos-exits-jhr-team-rebranded-as-hollinger-racing",
    "date": "2026-12-20",
-   "ts": "2026-12-21T05:00+00:00",
+   "ts": "2026-12-21T05:18+00:00",
    "score": 5.0,
    "why": "Fresh",
    "b": [
@@ -239,7 +239,7 @@ window.DG_NEWS = {
    "source": "RACER",
    "url": "https://racer.com/2026/12/19/heger-looks-to-keep-his-dakar-party-rolling-toward-a-hat-trick-of-wins-in-ssv",
    "date": "2026-12-20",
-   "ts": "2026-12-21T05:00+00:00",
+   "ts": "2026-12-21T05:18+00:00",
    "score": 5.0,
    "why": "Fresh",
    "b": [
@@ -253,7 +253,7 @@ window.DG_NEWS = {
    "source": "RACER",
    "url": "https://racer.com/2026/12/18/gm-opens-defender-f1-power-unit-facility",
    "date": "2026-12-20",
-   "ts": "2026-12-21T05:00+00:00",
+   "ts": "2026-12-21T05:18+00:00",
    "score": 5.0,
    "why": "Fresh",
    "b": [
@@ -268,7 +268,7 @@ window.DG_NEWS = {
    "source": "RACER",
    "url": "https://racer.com/2026/12/18/what-should-be-the-priority-in-the-new-f1-regulations-",
    "date": "2026-12-20",
-   "ts": "2026-12-21T05:00+00:00",
+   "ts": "2026-12-21T05:18+00:00",
    "score": 5.0,
    "why": "Fresh",
    "b": [
@@ -282,7 +282,7 @@ window.DG_NEWS = {
    "source": "RACER",
    "url": "https://racer.com/2026/12/19/formula-e-team-launches-build-race-tycoon-game",
    "date": "2026-12-20",
-   "ts": "2026-12-21T05:00+00:00",
+   "ts": "2026-12-21T05:18+00:00",
    "score": 5.0,
    "why": "Fresh",
    "b": [
@@ -296,7 +296,7 @@ window.DG_NEWS = {
    "source": "RACER",
    "url": "https://racer.com/2026/12/19/truspeed-racing-institute-launches-america-s-first-motorsport-mechanic-training-program",
    "date": "2026-12-20",
-   "ts": "2026-12-21T05:00+00:00",
+   "ts": "2026-12-21T05:18+00:00",
    "score": 5.0,
    "why": "Fresh",
    "b": [
@@ -310,7 +310,7 @@ window.DG_NEWS = {
    "source": "Jalopnik",
    "url": "https://www.jalopnik.com/2350503/lucy-desi-shilled-ford-skyliner-convertibles-ads-are-funny/",
    "date": "2026-12-20",
-   "ts": "2026-12-21T05:00+00:00",
+   "ts": "2026-12-21T05:18+00:00",
    "score": 4.9,
    "why": "Ford news",
    "b": [
@@ -324,7 +324,7 @@ window.DG_NEWS = {
    "source": "Motorsport.com",
    "url": "https://www.motorsport.com/f1/news/ferrari-cannot-justify-favouring-lewis-hamilton-or-charles-leclerc-according-to-eddie-irvine/10884111/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=www",
    "date": "2026-12-20",
-   "ts": "2026-12-21T05:00+00:00",
+   "ts": "2026-12-21T05:18+00:00",
    "score": 4.8,
    "why": "Fresh",
    "b": [
@@ -339,7 +339,7 @@ window.DG_NEWS = {
    "source": "Motorsport.com",
    "url": "https://www.motorsport.com/f1/news/lambiase-verstappen-was-one-singapore-win-away-from-20-in-a-row/10883589/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=www",
    "date": "2026-12-20",
-   "ts": "2026-12-21T05:00+00:00",
+   "ts": "2026-12-21T05:18+00:00",
    "score": 4.8,
    "why": "Fresh",
    "b": [
@@ -353,7 +353,7 @@ window.DG_NEWS = {
    "source": "Motorsport.com",
    "url": "https://www.motorsport.com/f1/news/guenther-steiner-doubts-andrea-stella-will-return-to-ferrari-never-forget-that-he-was-let-go/10883816/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=www",
    "date": "2026-12-20",
-   "ts": "2026-12-21T05:00+00:00",
+   "ts": "2026-12-21T05:18+00:00",
    "score": 4.8,
    "why": "Fresh",
    "b": [
@@ -367,7 +367,7 @@ window.DG_NEWS = {
    "source": "Motorsport.com",
    "url": "https://www.motorsport.com/f1/news/oscar-piastri-under-no-illusion-mclarens-2027-f1-car-will-magically-solve-all-my-problems/10884058/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=www",
    "date": "2026-12-20",
-   "ts": "2026-12-21T05:00+00:00",
+   "ts": "2026-12-21T05:18+00:00",
    "score": 4.8,
    "why": "Fresh",
    "b": [
@@ -381,7 +381,7 @@ window.DG_NEWS = {
    "source": "Motorsport.com",
    "url": "https://www.motorsport.com/f1/news/why-martin-brundle-names-ayrton-senna-as-greatest-f1-driver/10884054/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=www",
    "date": "2026-12-20",
-   "ts": "2026-12-21T05:00+00:00",
+   "ts": "2026-12-21T05:18+00:00",
    "score": 4.8,
    "why": "Fresh",
    "b": [
@@ -395,7 +395,7 @@ window.DG_NEWS = {
    "source": "Autosport",
    "url": "https://www.autosport.com/wrc/news/new-wrc-team-unveils-2027-car/10884099/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=uk",
    "date": "2026-12-20",
-   "ts": "2026-12-21T05:00+00:00",
+   "ts": "2026-12-21T05:18+00:00",
    "score": 4.8,
    "why": "Fresh",
    "b": [
@@ -409,7 +409,7 @@ window.DG_NEWS = {
    "source": "Autosport",
    "url": "https://www.autosport.com/f1/news/f1-2027-pre-season-testing-all-dates-details-and-key-information/10883782/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=uk",
    "date": "2026-12-20",
-   "ts": "2026-12-21T05:00+00:00",
+   "ts": "2026-12-21T05:18+00:00",
    "score": 4.8,
    "why": "Fresh",
    "b": [
@@ -423,7 +423,7 @@ window.DG_NEWS = {
    "source": "Autosport",
    "url": "https://www.autosport.com/motogp/news/inside-the-engineering-rooms-of-motogps-world-champion/10884030/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=uk",
    "date": "2026-12-20",
-   "ts": "2026-12-21T05:00+00:00",
+   "ts": "2026-12-21T05:18+00:00",
    "score": 4.8,
    "why": "Fresh",
    "b": [
@@ -443,7 +443,7 @@ window.DG_NEWS = {
      "source": "Ford Authority",
      "url": "https://fordauthority.com/2026/12/1910-ford-model-t-left-uk-to-join-us-heritage-fleet/",
      "date": "2026-12-20",
-     "ts": "2026-12-21T05:00+00:00",
+     "ts": "2026-12-21T05:18+00:00",
      "score": 7.0,
      "why": "2 outlets covering it · Ford news",
      "b": [
@@ -457,7 +457,7 @@ window.DG_NEWS = {
      "source": "Jalopnik",
      "url": "https://www.jalopnik.com/2350865/why-ford-model-t-came-before-model-a/",
      "date": "2026-12-20",
-     "ts": "2026-12-21T05:00+00:00",
+     "ts": "2026-12-21T05:18+00:00",
      "score": 6.5,
      "why": "2 outlets covering it · Ford news",
      "b": [
@@ -471,7 +471,7 @@ window.DG_NEWS = {
      "source": "Ford Authority",
      "url": "https://fordauthority.com/2026/12/nascar-ford-mustang-dark-horse-sc-ready-for-its-close-up/",
      "date": "2026-12-20",
-     "ts": "2026-12-21T05:00+00:00",
+     "ts": "2026-12-21T05:18+00:00",
      "score": 6.0,
      "why": "Ford news · Big U.S. racing",
      "b": [
@@ -486,7 +486,7 @@ window.DG_NEWS = {
      "source": "AutoNext.co",
      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE50S3h3UDdJYXA4VklZeXNKZmRFU0Fjcm5xUzkxNW1jaFUtZ0JsZ2syNkc5UnlhS1F4SGNfSW8xblJuMXNLNnZlQWpPd3VLSWotcVlHZ2NpYncwQ1BQNHBRaGtoa1hsZw?oc=5",
      "date": "2026-12-20",
-     "ts": "2026-12-21T05:00+00:00",
+     "ts": "2026-12-21T05:18+00:00",
      "score": 6.0,
      "why": "Safety / recall · Ford news",
      "b": [
@@ -501,7 +501,7 @@ window.DG_NEWS = {
      "source": "Motor1.com",
      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPSURuOElyOW5tM0poWjVwcjhSMTdUYUpXZnNyazNZTE8wRVlieTluNk91Vkw2RTV5V2psZFFlOGl2dG5xeXlWMjc0UDd4MWRkV0JuZ2E4OTZ4T0NQMVpiQ19fU1g4b2Exd1JpX0ZrVWJpTGJndVpmSWRGM0VkQ3hrcURPLUlHdw?oc=5",
      "date": "2026-12-20",
-     "ts": "2026-12-21T05:00+00:00",
+     "ts": "2026-12-21T05:18+00:00",
      "score": 6.0,
      "why": "Safety / recall · Ford news",
      "b": [
@@ -513,16 +513,31 @@ window.DG_NEWS = {
     {
      "tag": "AUTO",
      "cat": "FORD",
-     "title": "Ford Recalls 102,000 F-Series Trucks Over A Strange Gauge Issue",
-     "source": "Motor1.com",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9iUVR1aF9obkVDMjk5cnk4MWd0M09FZDJpWDJqdFJXX2lCcEt5V3lyYlZLcHV4MFgzd04xSTNDVzgyU1UzOTVUR3RRV1JrcDBVdE9tVzRvS0oyVEh0N0JnT3VXbURSLURVWVdPWi1R?oc=5",
+     "title": "Ford Recalls Certain F-250 And F-350 Super Duty Trucks Over Faulty Taillights",
+     "source": "CarBuzz",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE12dE1BNDN0T2ZlQzVjY0xxRUJ1MU1Sbl9EcTJiSHdjSkZ4RVROQ256dDJJUlY0eml2aXpZa2RwUmdXUnI5anZaNUNJaEJfWlhCLUFtaFZnU3lKWkdvLWdWeDFqaHUycFhkeUdkMUVGLUNTemc?oc=5",
      "date": "2026-12-20",
-     "ts": "2026-12-21T05:00+00:00",
+     "ts": "2026-12-21T05:18+00:00",
      "score": 6.0,
      "why": "Safety / recall · Ford news",
      "b": [
       "ford",
-      "ev",
+      "trucks",
+      "recalls"
+     ]
+    },
+    {
+     "tag": "AUTO",
+     "cat": "FORD",
+     "title": "Ford F-Series Super Duty Trucks Recalled Over Potential Stop Lamp Concern",
+     "source": "autoevolution",
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQeVR4MTZBOUFTdTFOOXQ3OVF5a0FQNEZDYjA4d0VSR0tlOXRSZ04zd1d4OGU4LW16eGM5dFNieHFubmhSLTktNWU4TGtpbVBxcXA2YXRWS19VaWZpT2N6b01iY0lBeS03S0pEYzRDbE1ROGNFWWZZQ0lhX3VMZG16SHdJTTlBVHcxbkFBSVZtdS1Ca2piWXMyWWljQ211dHdpV2ZJSUdqNkZqb1ZEZExGSUx5b0t3YmhGT1Bydw?oc=5",
+     "date": "2026-12-20",
+     "ts": "2026-12-21T05:18+00:00",
+     "score": 6.0,
+     "why": "Safety / recall · Ford news",
+     "b": [
+      "ford",
       "trucks",
       "recalls"
      ]
@@ -534,7 +549,7 @@ window.DG_NEWS = {
      "source": "Ford Authority",
      "url": "https://fordauthority.com/2026/12/m-sport-ford-has-faith-in-its-only-new-driver-for-2027/",
      "date": "2026-12-20",
-     "ts": "2026-12-21T05:00+00:00",
+     "ts": "2026-12-21T05:18+00:00",
      "score": 5.4,
      "why": "Ford news",
      "b": [
@@ -548,7 +563,7 @@ window.DG_NEWS = {
      "source": "Ford Authority",
      "url": "https://fordauthority.com/2026/12/ford-racing-head-says-2026-not-a-bad-rookie-year-in-f1/",
      "date": "2026-12-20",
-     "ts": "2026-12-21T05:00+00:00",
+     "ts": "2026-12-21T05:18+00:00",
      "score": 5.4,
      "why": "Ford news",
      "b": [
@@ -563,7 +578,7 @@ window.DG_NEWS = {
      "source": "Ford Authority",
      "url": "https://fordauthority.com/2026/12/ford-gt41-shows-whats-under-its-skin-at-sebring/",
      "date": "2026-12-20",
-     "ts": "2026-12-21T05:00+00:00",
+     "ts": "2026-12-21T05:18+00:00",
      "score": 5.4,
      "why": "Ford news",
      "b": [
@@ -577,7 +592,7 @@ window.DG_NEWS = {
      "source": "Ford Authority",
      "url": "https://fordauthority.com/2026/12/ford-gt41-also-making-late-night-runs-on-american-raceway/",
      "date": "2026-12-20",
-     "ts": "2026-12-21T05:00+00:00",
+     "ts": "2026-12-21T05:18+00:00",
      "score": 5.4,
      "why": "Ford news",
      "b": [
@@ -591,22 +606,8 @@ window.DG_NEWS = {
      "source": "Ford Authority",
      "url": "https://fordauthority.com/2026/12/2027-ford-maverick-lobo-all-available-packages/",
      "date": "2026-12-20",
-     "ts": "2026-12-21T05:00+00:00",
+     "ts": "2026-12-21T05:18+00:00",
      "score": 5.4,
-     "why": "Ford news",
-     "b": [
-      "ford"
-     ]
-    },
-    {
-     "tag": "AUTO",
-     "cat": "FORD",
-     "title": "This Man Has An Incredible Ford Mustang Collection. Here's What's Inside",
-     "source": "Motor1",
-     "url": "https://www.motor1.com/news/819388/ford-mustang-collection-video/",
-     "date": "2026-12-20",
-     "ts": "2026-12-21T05:00+00:00",
-     "score": 5.1,
      "why": "Ford news",
      "b": [
       "ford"
@@ -621,11 +622,41 @@ window.DG_NEWS = {
     {
      "tag": "AUTO",
      "cat": "GM",
+     "title": "[VIDEO] WD Detailing Brings a Neglected 1981 Corvette Back to Life for a Mom and Son",
+     "source": "CorvetteBlogger",
+     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPeTBEMWZzd0o5MGNmYldQYnR4Q1RudGZpQ3o0bGsyQU5RTGw2NWVTdjlJUnN2OVpkS3JqNno4aXpFajdjNXdvSmotSXdZS3ZzenUwQUpCc1N0WUpRaWV6Y0FWOEE5bFN1WDRvbGdRdGN1VjdQWGM5eFVJNjIwVHB3OUxCd193bzdrR0RUUURDRVZVTGtHWEh6emtBNzkydDJ6WVF3SFN5N2Y5NUp0cGQ5OE9NM1RhZC1IYUdjcTJBYXZrenRO?oc=5",
+     "date": "2026-12-20",
+     "ts": "2026-12-21T05:18+00:00",
+     "score": 5.6,
+     "why": "2 outlets covering it",
+     "b": [
+      "gm",
+      "classics"
+     ]
+    },
+    {
+     "tag": "AUTO",
+     "cat": "GM",
+     "title": "Mom Surprises Son by Bringing Her Beloved 1981 Corvette Back to Life After Years in Storage",
+     "source": "Yahoo Autos",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNY0VXUEFHZXRidi1Ed1VrdDVQZzVOcEpNeXFYLXBEb3g3UF9DUG5RMWhZdXFMMUgyR1hLQ1oweHFqTnF3enhpbjd2X2VuSldGOEdGRU15RlBIYWUyWUs4N0szSEpRRE5LSWxqeFlXd21PSEw4UzhSeG9WdmtYTUxkRXJGTlZJSDFrQzF6WWtwWnl0RDlOYTJOSGVBSnA1TlJnOWc?oc=5",
+     "date": "2026-12-20",
+     "ts": "2026-12-21T05:18+00:00",
+     "score": 5.6,
+     "why": "2 outlets covering it",
+     "b": [
+      "gm",
+      "classics"
+     ]
+    },
+    {
+     "tag": "AUTO",
+     "cat": "GM",
      "title": "This Chevy Corvette C5-R Raced More Than Any Other. It Could Sell for $1.5 Million",
      "source": "The Drive",
      "url": "https://www.thedrive.com/news/this-chevy-corvette-c5-r-raced-more-than-any-other-it-could-sell-for-1-5-million",
      "date": "2026-12-20",
-     "ts": "2026-12-21T05:00+00:00",
+     "ts": "2026-12-21T05:18+00:00",
      "score": 5.1,
      "why": "Money / prices",
      "b": [
@@ -640,7 +671,7 @@ window.DG_NEWS = {
      "source": "RACER",
      "url": "https://racer.com/2026/12/18/gm-opens-defender-f1-power-unit-facility",
      "date": "2026-12-20",
-     "ts": "2026-12-21T05:00+00:00",
+     "ts": "2026-12-21T05:18+00:00",
      "score": 5.0,
      "why": "Fresh",
      "b": [
@@ -655,7 +686,7 @@ window.DG_NEWS = {
      "source": "Autosport",
      "url": "https://www.autosport.com/f1/news/cadillac-opens-factory-for-f1-2030-v8-engines/10883874/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=uk",
      "date": "2026-12-20",
-     "ts": "2026-12-21T05:00+00:00",
+     "ts": "2026-12-21T05:18+00:00",
      "score": 4.8,
      "why": "Fresh",
      "b": [
@@ -671,7 +702,7 @@ window.DG_NEWS = {
      "source": "InsideEVs",
      "url": "https://insideevs.com/news/819410/colorad-introduces-new-ev-incentive/",
      "date": "2026-12-20",
-     "ts": "2026-12-21T05:00+00:00",
+     "ts": "2026-12-21T05:18+00:00",
      "score": 4.8,
      "why": "Money / prices",
      "b": [
@@ -687,7 +718,7 @@ window.DG_NEWS = {
      "source": "GM Authority",
      "url": "https://gmauthority.com/blog/2026/12/gm-acquires-pace-nev-plant-and-invests-further-in-brazil/",
      "date": "2026-12-20",
-     "ts": "2026-12-21T05:00+00:00",
+     "ts": "2026-12-21T05:18+00:00",
      "score": 4.6,
      "why": "Fresh",
      "b": [
@@ -702,7 +733,7 @@ window.DG_NEWS = {
      "source": "GM Authority",
      "url": "https://gmauthority.com/blog/2026/12/your-gm-vehicle-could-soon-park-itself-elsewhere-if-a-fire-breaks-out/",
      "date": "2026-12-20",
-     "ts": "2026-12-21T05:00+00:00",
+     "ts": "2026-12-21T05:18+00:00",
      "score": 4.6,
      "why": "Fresh",
      "b": [
@@ -712,26 +743,11 @@ window.DG_NEWS = {
     {
      "tag": "AUTO",
      "cat": "GM",
-     "title": "Here’s How The 2027 GMC Sierra Makes Towing Easier And Safer: Video",
-     "source": "GM Authority",
-     "url": "https://gmauthority.com/blog/2026/12/heres-how-the-2027-gmc-sierra-makes-towing-easier-and-safer-video/",
-     "date": "2026-12-20",
-     "ts": "2026-12-21T05:00+00:00",
-     "score": 4.6,
-     "why": "Fresh",
-     "b": [
-      "gm",
-      "trucks"
-     ]
-    },
-    {
-     "tag": "AUTO",
-     "cat": "GM",
      "title": "Watch A Chevy Corvair Get Detailed After Gathering Dust For 8 Years: Video",
      "source": "GM Authority",
      "url": "https://gmauthority.com/blog/2026/12/watch-a-chevy-corvair-get-detailed-after-gathering-dust-for-8-years-video/",
      "date": "2026-12-20",
-     "ts": "2026-12-21T05:00+00:00",
+     "ts": "2026-12-21T05:18+00:00",
      "score": 4.6,
      "why": "Fresh",
      "b": [
@@ -745,7 +761,7 @@ window.DG_NEWS = {
      "source": "GM Authority",
      "url": "https://gmauthority.com/blog/2026/12/refreshed-chevy-aveo-to-be-assembled-in-mexico-next-year/",
      "date": "2026-12-20",
-     "ts": "2026-12-21T05:00+00:00",
+     "ts": "2026-12-21T05:18+00:00",
      "score": 4.6,
      "why": "Fresh",
      "b": [
@@ -759,7 +775,7 @@ window.DG_NEWS = {
      "source": "GM Authority",
      "url": "https://gmauthority.com/blog/2026/12/gm-dealers-to-fix-gmc-hummer-ev-telematics-module-issue-caused-by-ota-software-update/",
      "date": "2026-12-20",
-     "ts": "2026-12-21T05:00+00:00",
+     "ts": "2026-12-21T05:18+00:00",
      "score": 4.6,
      "why": "Fresh",
      "b": [
@@ -770,27 +786,12 @@ window.DG_NEWS = {
     },
     {
      "tag": "AUTO",
-     "cat": "GM",
-     "title": "Buick Enclave Discount, Lease, Finance Deals For December 2026",
-     "source": "GM Authority",
-     "url": "https://gmauthority.com/blog/2026/12/buick-enclave-discount-lease-finance-deals-incentives-offers-december-2026/",
-     "date": "2026-12-20",
-     "ts": "2026-12-21T05:00+00:00",
-     "score": 4.6,
-     "why": "Fresh",
-     "b": [
-      "gm",
-      "deals"
-     ]
-    },
-    {
-     "tag": "AUTO",
      "cat": "FORD",
      "title": "Chevy Silverado 1500 vs. Ford F-150 Cabin Tech Comparison: Newer and Bigger or Tried-and-True?",
      "source": "Edmunds",
      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOcUt0bHYxRzdWVm5kZkp4VWk1MzB6VS1lVXJvR1ZuMldYQTZqOTZLMFpYZ001RkRaeEhqZWdOVjgwS0xnaG9wQjNjZUpHOV9JMU1PS3YtNDV0S2JySTBVX2l5cE15OGs1OG41VmVCMVQ0TDhvbkNnQzdWeGNNZ0VYb2w5VU9pMWU0STQzQQ?oc=5",
      "date": "2026-12-20",
-     "ts": "2026-12-21T05:00+00:00",
+     "ts": "2026-12-21T05:18+00:00",
      "score": 4.6,
      "why": "Ford news",
      "b": [
@@ -811,7 +812,7 @@ window.DG_NEWS = {
      "source": "RACER",
      "url": "https://racer.com/2026/12/19/from-race-industry-week-nascar-ceo-steve-o-donnell-on-dodge-s-return-more-horsepower-and-what-s-next",
      "date": "2026-12-20",
-     "ts": "2026-12-21T05:00+00:00",
+     "ts": "2026-12-21T05:18+00:00",
      "score": 5.6,
      "why": "Big U.S. racing",
      "b": [
@@ -826,7 +827,7 @@ window.DG_NEWS = {
      "source": "The Autopian",
      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBwNzdsaVBrQ1BqeHRMT1NLbkRrQ3NXUkcyT0tpX3FreXZTZFM1UGxwT1MtbzRLX0l1ckJTaFhudG5xRE16TUFXLTE4cExsZGNfSF95aWU0QWVTUTh6a1g0MUVFWXA4cXg0QXpRQUY3THMwTkFYMGJXTTFJOW0?oc=5",
      "date": "2026-12-20",
-     "ts": "2026-12-21T05:00+00:00",
+     "ts": "2026-12-21T05:18+00:00",
      "score": 5.6,
      "why": "2 outlets covering it",
      "b": [
@@ -840,7 +841,7 @@ window.DG_NEWS = {
      "source": "Auto Spies",
      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQTFBDekd0SGlmNTY3a0JBQmxhZ1BDaGllWkVleXVmeDZNS3hhT2hJVFlQV09iZUhYQVdBRjg0eldoeHJRaXJodnJlLWFlcFBCYWs4Wnk1b2x2UDA3emtod2RrLXZxM3ZrNXc4SnI3U2pkYWZMeGk4aW9SRlVwYnZNWnNLdEl5bWtWRWdLbzU5amNOQ2xXRWwzWkZmUm5PbWdLQWlpd2w3ZUVRLXFfYWY1OXlvbGdCOU1xcFdHc3NpbjFOM3ZmS2F1R05qVFNxdWlwZHdVZ01XVDI5SmlvQVBLUHpB?oc=5",
      "date": "2026-12-20",
-     "ts": "2026-12-21T05:00+00:00",
+     "ts": "2026-12-21T05:18+00:00",
      "score": 5.6,
      "why": "2 outlets covering it",
      "b": [
@@ -851,11 +852,11 @@ window.DG_NEWS = {
     {
      "tag": "AUTO",
      "cat": "STELLANTIS",
-     "title": "Ram 1500 and HD Trucks Recalled for Potentially Defective Curtain Airbag Inflators",
-     "source": "autoevolution",
-     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQbi13cjZEeFI2WVRWRzdtQy1SLVFWRlNzVDFFeDNrRmNWWm55QmtLSmVHeGlZTl9ta2hZcmJmaTNfYWQwYkZuVHYxMXQ4dEpxNDVfWjc3WDc3aW5lZWNHMHFEMXROMmtZOWplWXB2ZXRiVnBzSmpZaHlHaXhXWGZnVVFUTlRteWdSZ3ZrbWg3U1VPMVdqbk95dzBjamJZS3U3dURpelJ5S1RmQXRjM1JLLUJ2UzVLNEpFaUxGUEpudEtlVm4wT2VrRw?oc=5",
+     "title": "Her 2025 Ram 1500's Gauges Go Black for Up to 40 Seconds—Ram Already Recalled 72,509 Trucks for It",
+     "source": "MotorBiscuit",
+     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPbG1URGhyaWprNXhGeU1lVDJiVDVjZjc1TXktRk5LY25lQ2pDRWZtSkdHZUlVeFBsQlYwcS1KRVZ6d21JX09oZjB3ZG9rQ0U4UW9LWVZzanhtV0NLM0FNcVVUNElXQ0JHbXdtM05INVlsMGdLYlZhX000VGc3aFBvcE54VGlMOW83dGh0SzhuMEp4U19PZlc5bGdVRmxHM2IxbmU5cU1aRmFjNlRNTnlrV0tXQXNCVmVPWU5hbkdXRy13MEpH?oc=5",
      "date": "2026-12-20",
-     "ts": "2026-12-21T05:00+00:00",
+     "ts": "2026-12-21T05:18+00:00",
      "score": 5.4,
      "why": "Safety / recall",
      "b": [
@@ -867,17 +868,16 @@ window.DG_NEWS = {
     {
      "tag": "AUTO",
      "cat": "STELLANTIS",
-     "title": "Ram 1500 Owners, Check Your Seatbelts: 1.5 Million Trucks Recalled",
-     "source": "Motor1.com",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBJdl9aMXo1elh6Nmdzb0dobi1rbUpZVHdPUGdEUmo2YWxWaWxtYS1pRERwR0FHYkhhZEdVMlJkczRqMy1QRFJpYkcteUhmN1pMWjVvOVFSeklpU0ZyNldmajBHaTZyYURESzFPNHVB?oc=5",
+     "title": "Ram 1500 and HD Trucks Recalled for Potentially Defective Curtain Airbag Inflators",
+     "source": "autoevolution",
+     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQbi13cjZEeFI2WVRWRzdtQy1SLVFWRlNzVDFFeDNrRmNWWm55QmtLSmVHeGlZTl9ta2hZcmJmaTNfYWQwYkZuVHYxMXQ4dEpxNDVfWjc3WDc3aW5lZWNHMHFEMXROMmtZOWplWXB2ZXRiVnBzSmpZaHlHaXhXWGZnVVFUTlRteWdSZ3ZrbWg3U1VPMVdqbk95dzBjamJZS3U3dURpelJ5S1RmQXRjM1JLLUJ2UzVLNEpFaUxGUEpudEtlVm4wT2VrRw?oc=5",
      "date": "2026-12-20",
-     "ts": "2026-12-21T05:00+00:00",
+     "ts": "2026-12-21T05:18+00:00",
      "score": 5.4,
      "why": "Safety / recall",
      "b": [
       "stellantis",
       "trucks",
-      "industry",
       "recalls"
      ]
     },
@@ -888,7 +888,7 @@ window.DG_NEWS = {
      "source": "The Drive",
      "url": "https://www.thedrive.com/news/midsize-trucks-are-pretty-mid-a-v8-ram-dakota-could-fix-that",
      "date": "2026-12-20",
-     "ts": "2026-12-21T05:00+00:00",
+     "ts": "2026-12-21T05:18+00:00",
      "score": 4.6,
      "why": "Fresh",
      "b": [
@@ -903,7 +903,7 @@ window.DG_NEWS = {
      "source": "HotCars",
      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1iLUZhdmttTXdURldlZTVQTGxaVnF1UWFRRWlicnZuVHBxRDA1d1VyT3B1Z3RGRW1iNmZtNWFoNHI0cHVzclBLVEhXZkU4RjNWWDU2eFV2Z21wTGhHckZXbm9LQXJoTGNhRnBvOWNORQ?oc=5",
      "date": "2026-12-20",
-     "ts": "2026-12-21T05:00+00:00",
+     "ts": "2026-12-21T05:18+00:00",
      "score": 4.6,
      "why": "Ford news",
      "b": [
@@ -919,7 +919,7 @@ window.DG_NEWS = {
      "source": "autoevolution",
      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOV3czckVCMlhpdXE2eG42OVVNRERZNWNYWmVXM0psbWpmeko0T1E3X2JJS3BIUmlhSlN2eWhScGo3Ul9sYU1QRUxOX3ZPMm1GcTJHeG9laEpDbmhPUTd2N3lIYTNMZ19kZ0VBLW8wQUtSZWQ3YXR4SW0wd1VCWTJSdkVCQmcxUkRibnZjTGNzNU5TelpGVERCY19zYl9GT1luVm1XWjJLMDI5T3JIQ2Vaa29wMGxSSFZ1TVRBb0QtSmZzQjZaY1dTeEJtcGlxU0h2b0hBYQ?oc=5",
      "date": "2026-12-20",
-     "ts": "2026-12-21T05:00+00:00",
+     "ts": "2026-12-21T05:18+00:00",
      "score": 4.6,
      "why": "Ford news",
      "b": [
@@ -934,7 +934,7 @@ window.DG_NEWS = {
      "source": "Motor1.com",
      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1RbzNheWp5Y2h0LVBkT0tLYkRtdk1EZ3hlZlNPZ1VQdEF3VWJRMDAzd1Q5MnFVYnFFTGxRV0NLd19LWW9jT0FGSkhvYnI2Sm1jYXhsUE1LbTBfU0w0TnRZSlVVYWlMNDZxWVZkX3pvZkxCaFZLRlE?oc=5",
      "date": "2026-12-20",
-     "ts": "2026-12-21T05:00+00:00",
+     "ts": "2026-12-21T05:18+00:00",
      "score": 4.6,
      "why": "Big U.S. racing",
      "b": [
@@ -949,7 +949,7 @@ window.DG_NEWS = {
      "source": "Sports Car Digest",
      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBPaHItbThOSlJHNTFuSnJ5WHdPLVEyX2VqY3BYVVItOGJxVXRZVG1wdTJ6MFF1YWMwVHA3dHozdXFmTEh4UHZlVDRHUEV6WTFjem84Z1g5YzM1WlBqczF2T0NoVmtKc04xLXpYU283YWJUN3RON2xsVlAyejdUZw?oc=5",
      "date": "2026-12-20",
-     "ts": "2026-12-21T05:00+00:00",
+     "ts": "2026-12-21T05:18+00:00",
      "score": 4.5,
      "why": "Money / prices",
      "b": [
@@ -961,30 +961,33 @@ window.DG_NEWS = {
     {
      "tag": "AUTO",
      "cat": "STELLANTIS",
-     "title": "Stellantis Breaks Its Silence After Stock Falls Below $3",
-     "source": "MoparInsiders",
-     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE4yR1RVbDFGakRYeHUzNlRUR2pWRVVMSkE5VDhMcjNUaHhYQ0tMYV9leTZzN25uWWRjc2Y0VHZNeGZETkJRVzVQeDdqdHluVjdXZlQ1a2ZhM3BCdzEzbmttZ3NqYnJQakVGY0lzN0RwYXRiY00?oc=5",
-     "date": "2026-12-20",
-     "ts": "2026-12-21T05:00+00:00",
-     "score": 4.5,
-     "why": "Money / prices",
-     "b": [
-      "stellantis"
-     ]
-    },
-    {
-     "tag": "AUTO",
-     "cat": "STELLANTIS",
      "title": "Rumor: Peugeot plans to make its 805 hp reborn rally racer a reality",
      "source": "Electrek",
      "url": "https://electrek.co/2026/12/20/rumor-peugeot-plans-to-make-its-805-hp-reborn-rally-racer-a-reality/",
      "date": "2026-12-20",
-     "ts": "2026-12-21T05:00+00:00",
+     "ts": "2026-12-21T05:18+00:00",
      "score": 4.3,
      "why": "Fresh",
      "b": [
       "stellantis",
       "racing"
+     ]
+    },
+    {
+     "tag": "AUTO",
+     "cat": "STELLANTIS",
+     "title": "Hyundai EV Drivers Get Seamless Access To Over 20,000 Tesla Superchargers In Europe",
+     "source": "InsideEVs",
+     "url": "https://insideevs.com/news/819330/tesla-supercharger-europe-charge-myhyundai/",
+     "date": "2026-12-20",
+     "ts": "2026-12-21T05:18+00:00",
+     "score": 4.3,
+     "why": "Fresh",
+     "b": [
+      "stellantis",
+      "hyundai",
+      "tesla",
+      "ev"
      ]
     }
    ]
@@ -1000,7 +1003,7 @@ window.DG_NEWS = {
      "source": "Torque News",
      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNX1JodVBZOWxkamY1ZzNTYmROYzd4QnRqS293NldqMjRoSDlFTWpkcVRJTnlQTHpRVzFRQ3R5X3JjSXl5WENJRjk5YTdTZllqT3RQM2xUTnRSMEVOS2FtbFV4bU1RX0FKTVNVaklwOUlkUEJmZTB2MVBuaDJxSGMzOVlkczlwTC1kQUsyeFBURXg1TkI2X3R6cDFmWUpuUDVrZkRULTVPd2dqQ2Q1U1ZpMlJOMmR5RDBpdFptN3BTTHd1QQ?oc=5",
      "date": "2026-12-20",
-     "ts": "2026-12-21T05:00+00:00",
+     "ts": "2026-12-21T05:18+00:00",
      "score": 5.9,
      "why": "Safety / recall · Money / prices",
      "b": [
@@ -1015,7 +1018,7 @@ window.DG_NEWS = {
      "source": "SlashGear",
      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxORlpCeXQ1R1E2eC1ydlVnM3RBMTlyc3lZQnlaMG92Rkp1QUI4NUw3YTczYUk5YmF0WDN2RFFVRGE2WEFZdTRKMGhZVF92cC1IbHpIUGhhTWVaVkFjZ1FHXzI3ODJ5OEpTT0E5V0VvaVhGTkVPRVM3ZFJNM2w2cnNVYWRDQUlKVXdIVlgxWg?oc=5",
      "date": "2026-12-20",
-     "ts": "2026-12-21T05:00+00:00",
+     "ts": "2026-12-21T05:18+00:00",
      "score": 5.6,
      "why": "2 outlets covering it",
      "b": [
@@ -1030,7 +1033,7 @@ window.DG_NEWS = {
      "source": "Autosport",
      "url": "https://www.autosport.com/super-formula/news/super-formula-set-for-largest-grid-since-1997-as-toyota-reveals-2027-line-up/10883578/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=uk",
      "date": "2026-12-20",
-     "ts": "2026-12-21T05:00+00:00",
+     "ts": "2026-12-21T05:18+00:00",
      "score": 4.8,
      "why": "Fresh",
      "b": [
@@ -1046,7 +1049,7 @@ window.DG_NEWS = {
      "source": "Carscoops",
      "url": "https://www.carscoops.com/2349419/2027-toyota-sequoia-trailhunter-drive/",
      "date": "2026-12-20",
-     "ts": "2026-12-21T05:00+00:00",
+     "ts": "2026-12-21T05:18+00:00",
      "score": 4.4,
      "why": "Fresh",
      "b": [
@@ -1060,7 +1063,7 @@ window.DG_NEWS = {
      "source": "InsideEVs",
      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOUS15VDZMQTZ1VTRCQlZuSXhYVXJGNGZLbDJuTnV4YVNVSHNiZjU0Yll4bEJ5THZmaTJCS0h1SGZiczB1dHhxZTRYUkRGVjhTdG9hNXZDdEt5ZENwMzY2V09lRGw0YzZXRUlaRjV2UlVsYzkzbFFrdlhNZXlNdW1JRkF3Ymd2MzY4UjVubkRmam8?oc=5",
      "date": "2026-12-20",
-     "ts": "2026-12-21T05:00+00:00",
+     "ts": "2026-12-21T05:18+00:00",
      "score": 4.3,
      "why": "Fresh",
      "b": [
@@ -1076,7 +1079,7 @@ window.DG_NEWS = {
      "source": "Motor1.com",
      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE80ZTN4TGJPaWRjQkZIM2ZXcU1BNHhBcU41clpxOVgtNTE4Y1dRclZCUWNib2YwcDlwRVJ3d3RWaWlyci01MVVzbzRiTEttOGFGUmlxYWZFYU4zX1RSMWgzTzU3cDNrZUJ1TDVsdDRteS1LZXI4?oc=5",
      "date": "2026-12-20",
-     "ts": "2026-12-21T05:00+00:00",
+     "ts": "2026-12-21T05:18+00:00",
      "score": 4.0,
      "why": "Fresh",
      "b": [
@@ -1092,7 +1095,7 @@ window.DG_NEWS = {
      "source": "CarBuzz",
      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1ESmtqR1M5WS1BVGZlcEdYeE5hcFEzUktHREpTSUlQczlMTTEyVE5tdGJaTFNibEVzXzFFM0JFX19BU3U0dER4ZkZrQ0NnQ21iNHpEWHFJS1RLU3AzYnhMZVJjS3dtai1sN3I2QTh4ZWlpV0l1eUhtc0JUZUxCZFk?oc=5",
      "date": "2026-12-20",
-     "ts": "2026-12-21T05:00+00:00",
+     "ts": "2026-12-21T05:18+00:00",
      "score": 4.0,
      "why": "Fresh",
      "b": [
@@ -1107,7 +1110,7 @@ window.DG_NEWS = {
      "source": "Edmunds",
      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9xU0xuNVdIdXkwcWMwUnlzVjdJNDlJRWE0X18yWkdaQ0cyQkkwY0NHRjhtTlhWSFU0ZDB5bEZLNGx2TWtSV0VnZXBUdXJzT3RsVkZQdmpXMjMyME1xZk1wQ1Vhem1TYVR3SnRCWl9uQXhyblpZb25VVGN5Y3BLdXM?oc=5",
      "date": "2026-12-20",
-     "ts": "2026-12-21T05:00+00:00",
+     "ts": "2026-12-21T05:18+00:00",
      "score": 4.0,
      "why": "Fresh",
      "b": [
@@ -1118,11 +1121,25 @@ window.DG_NEWS = {
     {
      "tag": "AUTO",
      "cat": "TOYOTA",
+     "title": "A 2026 Lexus ES350h joins my multi-car garage: My initial impressions",
+     "source": "Team-BHP",
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNTDlYSkQ1N0ZhN3E0NFFmdjk0WVVQQlhGaEtXMkhyQlB6RFhMWkFqY21MVlNxRWVEVUtQdGVnUzczcnp6eW4yN1BjOGUxemZfQXpvV28wUUZoWG41OGVKdFFOVUF3T19kUWxGQkdDVmJQTEw1U0ZGTTg5SDcyQjkySVBDdFRnWDVhcS1pS2RZYUhRejdURi1IU2dacV_SAaIBQVVfeXFMTUhXREpPc0gzQnIzS3NDOHpWS2wwOVpmdU1JQm02czg3T04xdHlGQWhMOFdZVV9SV2NJOXBqak4tMHc5ZFk4MFhsUHJYX0NoNzV1aTdmTU81VWoydFRhWDlWWHZlN1hBc01hS0thdVcxa0xoY3l6SmlnUFB0UWQzU29fZkx1ZzJrWjBuaTh3S1NNd1N2c2V5OTRVWHVaUnUzaktR?oc=5",
+     "date": "2026-12-20",
+     "ts": "2026-12-21T05:18+00:00",
+     "score": 4.0,
+     "why": "Fresh",
+     "b": [
+      "toyota"
+     ]
+    },
+    {
+     "tag": "AUTO",
+     "cat": "TOYOTA",
      "title": "Toyota Thought A Hybrid Minivan Was 'Treacherous.' But The Risk Paid Off",
      "source": "Motor1.com",
      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5LWldmUGhRYkJBai10UFVFck9OSnkwbF9vS2xTRHVFLWxIeS1xelJ4VlU5aEJKQnlmWk9tT3U2OFdlTmx6bkxibFBCaFlFTXc4ektIa1FxNzF4bHhxb2tmc1BGOXdTeUI4OG1zSzdrYmpjdw?oc=5",
      "date": "2026-12-20",
-     "ts": "2026-12-21T05:00+00:00",
+     "ts": "2026-12-21T05:18+00:00",
      "score": 4.0,
      "why": "Fresh",
      "b": [
@@ -1137,7 +1154,7 @@ window.DG_NEWS = {
      "source": "CarBuzz",
      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5vWWJBQlJrMlR3YkppTVpDSUNVMGFvQldyb1p4ZE5KNlVDcnlJeHlBTGRDeWMyQkdIY2FpYmg1a3R2QWEwc2dVRHlZN3BHQWx0X3o4ZjJLdUNLV3Vzb21SdVlETEJGdGRnWm1lODR5bVA1S0J4Y0VhMEdB?oc=5",
      "date": "2026-12-20",
-     "ts": "2026-12-21T05:00+00:00",
+     "ts": "2026-12-21T05:18+00:00",
      "score": 4.0,
      "why": "Fresh",
      "b": [
@@ -1148,25 +1165,11 @@ window.DG_NEWS = {
     {
      "tag": "AUTO",
      "cat": "TOYOTA",
-     "title": "Man Gets His Toyota Worked On. Then His Mechanic Finds The Car's Secret Screen: 'You May Not Know'",
-     "source": "Motor1.com",
-     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE43YkZFM3VTTlJDNjJvVlB4TmlmTElIaUFocWUzUklUWGJVTGxRYllWcmQzVlQ4clVITnQtc0xWakw4SnZzNy1xSWxVQ0xXWjJjd1dLVF9EZi1pUTlpemVodE1vMzVkTXdRcXJQdjhxNA?oc=5",
-     "date": "2026-12-20",
-     "ts": "2026-12-21T05:00+00:00",
-     "score": 4.0,
-     "why": "Fresh",
-     "b": [
-      "toyota"
-     ]
-    },
-    {
-     "tag": "AUTO",
-     "cat": "TOYOTA",
      "title": "Toyota Just Introduced Its First Electric Three-Row SUV",
      "source": "Motor1.com",
      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPdFlOckNzVUxqaWZHR0V4NUZKUHRNVU9Hb3R5MzdldWtPNmdyakUxTHViRUFtVkFMaWE3aUljYXJhSXA4ME1sX0w1MFl5ZUQxV1hRdmItbGE5QkRBaFpXOWlJc1dzVWd6NHRUYzdycUotX28xeWJlR0x2dGdqRzZfVQ?oc=5",
      "date": "2026-12-20",
-     "ts": "2026-12-21T05:00+00:00",
+     "ts": "2026-12-21T05:18+00:00",
      "score": 4.0,
      "why": "Fresh",
      "b": [
@@ -1187,42 +1190,12 @@ window.DG_NEWS = {
      "source": "Carscoops",
      "url": "https://www.carscoops.com/2347261/honda-cr-v-hybrid-battery-replacement-what-it-costs/",
      "date": "2026-12-20",
-     "ts": "2026-12-21T05:00+00:00",
+     "ts": "2026-12-21T05:18+00:00",
      "score": 6.0,
      "why": "2 outlets covering it",
      "b": [
       "honda",
       "ev"
-     ]
-    },
-    {
-     "tag": "AUTO",
-     "cat": "HONDA",
-     "title": "Honda Recalls 880,000 SUVs For Wheels That Could Fall Off",
-     "source": "Motor1.com",
-     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNZ0F0V3FneHBtRHU3ZHJyVjRQZlkzZGRQUTFoQzNpZ0FEZ2UwbmJBc1lxMThWYXQ2OUhuWkNoY2kxcmc4WXB4RzZoOVh2UFZqd2xDUVplbDVpcWx6aThWLXl5Z012TEJTYnNrWWZ6OTlsLTlMeEtyV2c0MUx6UDRzbFVvZ1V2bHc?oc=5",
-     "date": "2026-12-20",
-     "ts": "2026-12-21T05:00+00:00",
-     "score": 5.4,
-     "why": "Safety / recall",
-     "b": [
-      "honda",
-      "recalls"
-     ]
-    },
-    {
-     "tag": "AUTO",
-     "cat": "HONDA",
-     "title": "Honda Recalls 60,000 SUVs For Backup Camera Issues",
-     "source": "Motor1.com",
-     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOWlBKOXYtN2o1eHFiZWV3SVA5a0k1c2hZN1dpOUJBMkk2dEd0STdfLXpKX3dBSk5UQVk1RGpGZVM2YWtZbkl3V3NxcEdsVGxRT1FLYnplSGJPMnNKcEpjQUV2RlJlOVlQRDB4SFJ1ejJMbzAxMnhlYmpPX2lobWhPVGk3dXY?oc=5",
-     "date": "2026-12-20",
-     "ts": "2026-12-21T05:00+00:00",
-     "score": 5.4,
-     "why": "Safety / recall",
-     "b": [
-      "honda",
-      "recalls"
      ]
     },
     {
@@ -1232,7 +1205,7 @@ window.DG_NEWS = {
      "source": "Motorsport.com",
      "url": "https://www.motorsport.com/f1/news/ferrari-cannot-justify-favouring-lewis-hamilton-or-charles-leclerc-according-to-eddie-irvine/10884111/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=www",
      "date": "2026-12-20",
-     "ts": "2026-12-21T05:00+00:00",
+     "ts": "2026-12-21T05:18+00:00",
      "score": 4.8,
      "why": "Fresh",
      "b": [
@@ -1247,7 +1220,7 @@ window.DG_NEWS = {
      "source": "Popular Mechanics",
      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxORXM0MXhyTklPT2REcHNUV3FEMUJKNFRpQVZ1akU5a01pemhUbGJrZm5EVDc1OTF5U1FaRUVMck1MU0lSQjhNRlVlbTdBQk1TRXg5OXItTlhaUnVyaXBHZ0FrdUlpNHkyZkdTTlNTYXFRSHZoLU4wZ2c0V3NFSThQT1JlQS1LanJiQnlaOEdKVzNvWXpL?oc=5",
      "date": "2026-12-20",
-     "ts": "2026-12-21T05:00+00:00",
+     "ts": "2026-12-21T05:18+00:00",
      "score": 4.5,
      "why": "Money / prices",
      "b": [
@@ -1262,7 +1235,7 @@ window.DG_NEWS = {
      "source": "SlashGear",
      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOU210NW55NE8zUkg5Z25GeGpheHpQUkJPa3Rpem1MamRLYndfeTFGMUFQZFBKaXdSTmswdXdMSDRRcGs4NldNV251ck9US2ZVbjl3OEFaZEhueklKbHAtam1qbUFleVVrLUhhMUlfbTB5TDdMbGU5MlNiWmdoZVhIOEhJOVQ?oc=5",
      "date": "2026-12-20",
-     "ts": "2026-12-21T05:00+00:00",
+     "ts": "2026-12-21T05:18+00:00",
      "score": 4.0,
      "why": "Fresh",
      "b": [
@@ -1276,7 +1249,7 @@ window.DG_NEWS = {
      "source": "Motor1.com",
      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOX2JhaXRXRl9fTTZpR1ZYTDlBSnJUVWljRmV6YkU5a3l0UWJldGVSOTRXYXh4eFNQdjZvWlpYWGV0S2pXOHpFdmRMVmJqS2VubERKeV9aZWxmRllQUVJaMEJMaHZUZElDdk5jcEZ2M1AybFVub0ZxSHFIeTgwODRZRnRyeGg1OTg?oc=5",
      "date": "2026-12-20",
-     "ts": "2026-12-21T05:00+00:00",
+     "ts": "2026-12-21T05:18+00:00",
      "score": 4.0,
      "why": "Fresh",
      "b": [
@@ -1290,7 +1263,7 @@ window.DG_NEWS = {
      "source": "WKEF",
      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPcU05UHNHbzZ6cm9EeWMxaFRDYVk1ZWIyOE9iVTJBdjZLY2hmWklhOG1jaVBMalVKVHdCbGRRTHg0UnpJRUJHNmVvalY0ZkNqd09LenY1SjQyV0xhdGhtRWNyOWpiMUNrZVVYZWE2U0UtbXB3Ynk3U0JENENERzdvVDZaYmYxY05veTNBTW1WS0xpMmtYTTZTTi1laVhfajg0T3ltMEFnVQ?oc=5",
      "date": "2026-12-20",
-     "ts": "2026-12-21T05:00+00:00",
+     "ts": "2026-12-21T05:18+00:00",
      "score": 4.0,
      "why": "Fresh",
      "b": [
@@ -1304,7 +1277,7 @@ window.DG_NEWS = {
      "source": "Top Speed",
      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE81eldQSGY1cTlVRnF0MEM2Nk5QY1JUSlU5WGdCYUZQejM0TXUzSWtTb09mVHJkREZMMVVIRURublllVEE0aE9UZ0xNUzdlZUtBZ0FiODczUHc0MVJkWUxuNVQzQ2FwT0wxOTRvVy1qLWZGTDRPWi1QMg?oc=5",
      "date": "2026-12-20",
-     "ts": "2026-12-21T05:00+00:00",
+     "ts": "2026-12-21T05:18+00:00",
      "score": 4.0,
      "why": "Fresh",
      "b": [
@@ -1319,7 +1292,7 @@ window.DG_NEWS = {
      "source": "Newswav",
      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNSzYxaGdPSjB4QlRnMTVDc2lFNlpsRG5Td21OTXBJV2xwaENMWGw1RmZqVjY4YWxIaUhoN2xZa0x3aU5tMk8xSnVmV083OVhQZnJVSlhhZ2pRQzFwcEh4Y2d4eDRFN3pWUWU5SV9YV0otWjRaWlNiYkkwSFVWZXQwa1IyZ0FVMEhHOWpOczZ6VHQ3MU0tMFhTSzIwelZRdGhEMjg2cQ?oc=5",
      "date": "2026-12-20",
-     "ts": "2026-12-21T05:00+00:00",
+     "ts": "2026-12-21T05:18+00:00",
      "score": 4.0,
      "why": "Fresh",
      "b": [
@@ -1334,7 +1307,7 @@ window.DG_NEWS = {
      "source": "CarBuzz",
      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB3YjB2VW5ZZGdXeWp0dEVnYXBsUG5lLURxYzRYMm1IZ1I3QWp1MllWZFltMnc1aU1STlNjdVlWNllEYVlXUGdQX0JLcU52ZGZfZ2NaMUk4bmNRUWs?oc=5",
      "date": "2026-12-20",
-     "ts": "2026-12-21T05:00+00:00",
+     "ts": "2026-12-21T05:18+00:00",
      "score": 4.0,
      "why": "Fresh",
      "b": [
@@ -1349,11 +1322,41 @@ window.DG_NEWS = {
      "source": "Motor1.com",
      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9lVV9uTkFPV1IxQWhoeFVGV1FPLV9BTXp4YkRsRUpSVkM2VG1yY3VQRTJ2Y0pJaUw5ZUpxTXVjYnVBV0FTNDlOalR0VExNY1Y3eUo2WUwwaUthRThaZjB4SXYxQVBJOEE?oc=5",
      "date": "2026-12-20",
-     "ts": "2026-12-21T05:00+00:00",
+     "ts": "2026-12-21T05:18+00:00",
      "score": 4.0,
      "why": "Fresh",
      "b": [
       "honda"
+     ]
+    },
+    {
+     "tag": "AUTO",
+     "cat": "HONDA",
+     "title": "Honda Is Fast-Tracking Its Next Hybrids, Including The CR-V: Report",
+     "source": "Motor1.com",
+     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE82ZmpYWGxaS000dGNqeVBTdlJTSl9SYmtPY1VMOVcyRGZtQ0dQOWRFZmgwQ0lZOTlWMmllXzk4M1BqUndxVDA4dThsVXJVcU1RaU1Kd19tR3BhOFNVTFFOczk2M3B3VlR2dmx0NlJDMmkzWVNZU29KOQ?oc=5",
+     "date": "2026-12-20",
+     "ts": "2026-12-21T05:18+00:00",
+     "score": 4.0,
+     "why": "Fresh",
+     "b": [
+      "honda",
+      "ev"
+     ]
+    },
+    {
+     "tag": "AUTO",
+     "cat": "HONDA",
+     "title": "2027 Acura ADX Exterior Photo Gallery",
+     "source": "CarsDirect",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9aNHZWMENXWm1lTmgzQkRUdlYzYkY1OW9OXy01LUFaUzRvcWFWckxsS1RuTS1uQ0JEMlBmNEk4eUk5bWNRek1qMmxTLWZwRVJJaE5UclRYZmdMRzd6eDJ2YXh5bTFHZWtvY184?oc=5",
+     "date": "2026-12-20",
+     "ts": "2026-12-21T05:18+00:00",
+     "score": 4.0,
+     "why": "Fresh",
+     "b": [
+      "honda",
+      "deals"
      ]
     }
    ]
@@ -1369,7 +1372,7 @@ window.DG_NEWS = {
      "source": "Top Speed",
      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBXeEE1X3g1bmhCVVdmTExIX3JmMVYtSXo4VUZzZDlmQ3p5TnVlbzNNNFZLRE5RNk14R21zdzJmX3BnQlI1UUh6M0h5bFpIRFBXb2NDSlFGb3p1NEpiaGU0WUEybk9lZWVxUzRYR0xn?oc=5",
      "date": "2026-12-20",
-     "ts": "2026-12-21T05:00+00:00",
+     "ts": "2026-12-21T05:18+00:00",
      "score": 4.5,
      "why": "Money / prices",
      "b": [
@@ -1384,7 +1387,7 @@ window.DG_NEWS = {
      "source": "BigGo Finance",
      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9iNm9hSHREU0hlbG84NWhxU0FvMnhuOFYweGZpS3lvVXFORkxVZHk3SHJxcFhZajM2ZGlUUTN5NEVJZExpQmhCQWZJaUsyWE90ZGJMTGRGdEo3NFZUVG9nM3RpYjFMSHBsc1J3VzZJcjlDRVI3WFE?oc=5",
      "date": "2026-12-20",
-     "ts": "2026-12-21T05:00+00:00",
+     "ts": "2026-12-21T05:18+00:00",
      "score": 4.5,
      "why": "Money / prices",
      "b": [
@@ -1399,7 +1402,7 @@ window.DG_NEWS = {
      "source": "InsideEVs",
      "url": "https://insideevs.com/news/819330/tesla-supercharger-europe-charge-myhyundai/",
      "date": "2026-12-20",
-     "ts": "2026-12-21T05:00+00:00",
+     "ts": "2026-12-21T05:18+00:00",
      "score": 4.3,
      "why": "Fresh",
      "b": [
@@ -1416,7 +1419,7 @@ window.DG_NEWS = {
      "source": "InsideEVs",
      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE00QUcyNVViQUJ4VHdJeVFWWUhwZDdpa3VjbGw4TTZvSUlIQ0lDMlFMdFZWRTg5TEw5ZTEwWnBCeE5pLVNBZncwREtrYVo2UWlpQ3FOalJ6SzhTR2x3ZHR0S05kQWlVamVEWWFnMFBNS2ZPUkpDZ0E?oc=5",
      "date": "2026-12-20",
-     "ts": "2026-12-21T05:00+00:00",
+     "ts": "2026-12-21T05:18+00:00",
      "score": 4.3,
      "why": "Fresh",
      "b": [
@@ -1432,7 +1435,7 @@ window.DG_NEWS = {
      "source": "InsideEVs",
      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQTDZjTkRmUVhBTlkzTkRsSnIxTzI5WlFTaU9Odk03dGlrbHNUdFJCOVhOdlhQSTJFWkREQUxBUlZ5V2Vnck9tUjJFMlhBRFN2dzRodHNKQzBkVGstRGQtLUlhSHU0Q21NUENjeFhwZlZCZ0t4Mkd0cEtSaFRtSnY1cDBqbmxWNF95?oc=5",
      "date": "2026-12-20",
-     "ts": "2026-12-21T05:00+00:00",
+     "ts": "2026-12-21T05:18+00:00",
      "score": 4.3,
      "why": "Fresh",
      "b": [
@@ -1447,7 +1450,7 @@ window.DG_NEWS = {
      "source": "InsideEVs",
      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQUkl1WEdUOEZsNXZGRjZjVkxPQzN4NXJDSVd1YUZJTDMzMkFIOXZIdkhYVkwwSXZzVGgxVEFpWDVXQ1lNWVRuTTVra2J1NjRNdzRWMXgxZWlIV29xRnYtVFFwRU9VckVKS3ZQS253WnA5SGNUSXhWMFJzRjlFRjBhS3otdEtyLVFhNVE?oc=5",
      "date": "2026-12-20",
-     "ts": "2026-12-21T05:00+00:00",
+     "ts": "2026-12-21T05:18+00:00",
      "score": 4.3,
      "why": "Fresh",
      "b": [
@@ -1463,7 +1466,7 @@ window.DG_NEWS = {
      "source": "Motor1.com",
      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPbU0yZmtmVXVxOU11RDhyM0xLcTJmcTk5bl9aM3BQc2V5SWtreE1tbVhjcTRHdktZMUw5Zy0wa29oQ2lwNk5kWml0UUdVLWJ1cFlSRHE0TkMwdjh1MmhOblBnNzRHSzhhYlNtRVI4eDZ2UVBxbTJOX3ladkhSeC1sMVBtX1FBaXZWcUE?oc=5",
      "date": "2026-12-20",
-     "ts": "2026-12-21T05:00+00:00",
+     "ts": "2026-12-21T05:18+00:00",
      "score": 4.0,
      "why": "Fresh",
      "b": [
@@ -1478,7 +1481,7 @@ window.DG_NEWS = {
      "source": "CarBuzz",
      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE4yVzBUcXc1QWxoQmpwVDVNNnhTWTVhNjhkMUhuZHlRTVdLMldTYW9BZzd1a0hzY1ZpUC1iLXpHMFo3QjRiaWRLVVVHeExEbEhPMERMM2R3T1hJRHFtUmlUVGEyR2F5b3Q4MGVXb01QcHZoeDF6NzE5YXN3?oc=5",
      "date": "2026-12-20",
-     "ts": "2026-12-21T05:00+00:00",
+     "ts": "2026-12-21T05:18+00:00",
      "score": 4.0,
      "why": "Fresh",
      "b": [
@@ -1492,7 +1495,7 @@ window.DG_NEWS = {
      "source": "Korean Car Blog",
      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNc0h0aEh0YTU0Mmg0SlJFSTgzcVFZRWJOanhST085dzVKTkJqb1ZpbzZVd1hpU0NSUmtFZXJpOHBXRnRMYVpoS1ZEYlRLYlo3dGdkbmY0Q2l3T0NaLU12bVptTGJJUUFNRGxrZTdSYlZnbVJ3ZWt2R01hWW42Znl5NWFLSHRxWkxKcWdlYmozRUhyTnBiY1hlanV5ZVA?oc=5",
      "date": "2026-12-20",
-     "ts": "2026-12-21T05:00+00:00",
+     "ts": "2026-12-21T05:18+00:00",
      "score": 4.0,
      "why": "Fresh",
      "b": [
@@ -1507,7 +1510,7 @@ window.DG_NEWS = {
      "source": "Motor1.com",
      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5WTE1IVlIzOGJaMkYxa1kxN0EyWkM3UW1YVDBvZ3FldDlibUtVM2cwTG10ZGtNTTdnUzhJVUU4TXJucXAyNW5fZjZSajFXdk9nLXhodC1HMmR0NHl6Qlk2OHk1SktRVG9nRkRNRHgyZXY2dGhBYWJhYXJ3?oc=5",
      "date": "2026-12-20",
-     "ts": "2026-12-21T05:00+00:00",
+     "ts": "2026-12-21T05:18+00:00",
      "score": 4.0,
      "why": "Fresh",
      "b": [
@@ -1523,7 +1526,7 @@ window.DG_NEWS = {
      "source": "Motor1.com",
      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1lUHZxOVNqNjBQTkEwWlU1SE8yZ0RlTnQxZ3dkZVJpQzgtMGYzd1BVM0hRQmtPYzJFamZYTW9icHRoM1ZtU2hFNkpsTzc3MzVvSGZrSzVWLThhYm1CVjA3NTctSkpMRlFMRG94THlaUXZaQkQ0Zm1n?oc=5",
      "date": "2026-12-20",
-     "ts": "2026-12-21T05:00+00:00",
+     "ts": "2026-12-21T05:18+00:00",
      "score": 4.0,
      "why": "Fresh",
      "b": [
@@ -1538,7 +1541,7 @@ window.DG_NEWS = {
      "source": "Motor1.com",
      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPNmNINFhmeExhVG01RGdNZGw5bnk0UVR1R1dNVG14ZmdEQ2VBVU9XVGtMV0JFSVRCc012SnFLeFFLRHE1ZnFnTmZoZGJ5cmxOcjl2eHFrUTRUdGhGZEJkaEZ4Rl9mZGtBLTg5VU9QOEkxNUFoeEVaY2NHXzlBeFpnNF9xbTE?oc=5",
      "date": "2026-12-20",
-     "ts": "2026-12-21T05:00+00:00",
+     "ts": "2026-12-21T05:18+00:00",
      "score": 4.0,
      "why": "Fresh",
      "b": [
@@ -1560,7 +1563,7 @@ window.DG_NEWS = {
      "source": "Jalopnik",
      "url": "https://www.jalopnik.com/2350964/nissan-leaf-loses-entry-level-longest-range-trim-for-2027/",
      "date": "2026-12-20",
-     "ts": "2026-12-21T05:00+00:00",
+     "ts": "2026-12-21T05:18+00:00",
      "score": 4.8,
      "why": "Money / prices",
      "b": [
@@ -1575,7 +1578,7 @@ window.DG_NEWS = {
      "source": "Motor1.com",
      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA0ck5iRUttd2swZ3dEcEd0ZURVbXFoNmswdmIyYkRPNVBZTElfMjY3WjE5MXVNaGRUaldzNkdqRjlaLVNQQWRNVGxaeW9xXzFPNjNsT0pSSEg0dnpheE90X2I3Q2piVHJHRFZ4OHRPOFU?oc=5",
      "date": "2026-12-20",
-     "ts": "2026-12-21T05:00+00:00",
+     "ts": "2026-12-21T05:18+00:00",
      "score": 4.5,
      "why": "Money / prices",
      "b": [
@@ -1590,7 +1593,7 @@ window.DG_NEWS = {
      "source": "InsideEVs",
      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOUS15VDZMQTZ1VTRCQlZuSXhYVXJGNGZLbDJuTnV4YVNVSHNiZjU0Yll4bEJ5THZmaTJCS0h1SGZiczB1dHhxZTRYUkRGVjhTdG9hNXZDdEt5ZENwMzY2V09lRGw0YzZXRUlaRjV2UlVsYzkzbFFrdlhNZXlNdW1JRkF3Ymd2MzY4UjVubkRmam8?oc=5",
      "date": "2026-12-20",
-     "ts": "2026-12-21T05:00+00:00",
+     "ts": "2026-12-21T05:18+00:00",
      "score": 4.3,
      "why": "Fresh",
      "b": [
@@ -1606,7 +1609,7 @@ window.DG_NEWS = {
      "source": "InsideEVs",
      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNaGlWSnZHV1FpVWJKNzROYWItTGFvM1V1dmFZQUpidkp2RUdQZ0lOSjJubmQ0MUFqel9zS0Q4djdlb3JJNmd2dm1DeWFxVHJjQ3NqMnRZUHBZdVVmUW01VzVEZnZGaE5QNWhhNW1EWm9sVXBwWmRtT0JiSmtDNmtPcE9kTkRIdw?oc=5",
      "date": "2026-12-20",
-     "ts": "2026-12-21T05:00+00:00",
+     "ts": "2026-12-21T05:18+00:00",
      "score": 4.3,
      "why": "Fresh",
      "b": [
@@ -1621,7 +1624,7 @@ window.DG_NEWS = {
      "source": "ABC30 Fresno",
      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOdUlTNEZ2MDNueXlDeV9ITGNKM25mMGREM2FQMk0xMzZ3OTFHSnpPeTdzbFZVWXVRYVgxOEItYmt2WHMtZVRhd3pBRGJUQmRyWDUtZVFVdy1RRXEtY1RLb3N0MXlYUVljdnA0RTFFX1hqUnphbU56M0FtZVd2QndoNTdyVVd2dnRqaTJRektEenNRUQ?oc=5",
      "date": "2026-12-20",
-     "ts": "2026-12-21T05:00+00:00",
+     "ts": "2026-12-21T05:18+00:00",
      "score": 4.0,
      "why": "Fresh",
      "b": [
@@ -1635,7 +1638,7 @@ window.DG_NEWS = {
      "source": "Motor1.com",
      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBTaTZqWjE5ZUdiYUFDejQ5blRiNTdfSGFfVWhBV3VOenlGLURnaGMtVVVFTmRuVlA3NmoyNTFkdnp0VzVKbklRZk9SU3BRUjRSckVTSGNIdU5hVXNkRXlnMGRueURXcHdUdVVuS1J1QVZMdzJIc3ZUV1IwdUFwOUE?oc=5",
      "date": "2026-12-20",
-     "ts": "2026-12-21T05:00+00:00",
+     "ts": "2026-12-21T05:18+00:00",
      "score": 4.0,
      "why": "Fresh",
      "b": [
@@ -1650,7 +1653,7 @@ window.DG_NEWS = {
      "source": "CleanTechnica",
      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOVFd3OEdUUDRtazlqaTRBcUdlVG5XZHlJTTZUcGVpelZTVE5EUFR4aFMwWktXZGw3OHB1akJ5cHdvbUNhTmU5cTlfcXY3NkFaWmtPNUo2LS1XN2luM1U3dFNWaUV4YlQ3LXJYU203RUhTVEx3N29CRUZpemFKWGZqTXZIeVBLYjhzYUl2NlFRampJcHJPZEN3eVJRaG1IbkdDRF9RbGFVcnZsOGV0d0x4S1piOWc?oc=5",
      "date": "2026-12-20",
-     "ts": "2026-12-21T05:00+00:00",
+     "ts": "2026-12-21T05:18+00:00",
      "score": 4.0,
      "why": "Fresh",
      "b": [
@@ -1661,11 +1664,25 @@ window.DG_NEWS = {
     {
      "tag": "AUTO",
      "cat": "NISSAN",
+     "title": "Nissan's Smallest SUV Gets A Rugged-ish Makeover",
+     "source": "Motor1.com",
+     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBkLVNCeHQtQzQwcU5Ic21UOVg3TjVjb0IyT3pzOU51QVMxYUhQcFdOOEFIZEV4RURwOG5ocWVOWHlVa3ZrZG1xM2R1dV93bFFTYTdrclc2MkpLdGlLX2ZxT01Ca2VVUnFXVmEwSG9CNmhxS0pKRU1XMHJNclA?oc=5",
+     "date": "2026-12-20",
+     "ts": "2026-12-21T05:18+00:00",
+     "score": 4.0,
+     "why": "Fresh",
+     "b": [
+      "nissan"
+     ]
+    },
+    {
+     "tag": "AUTO",
+     "cat": "NISSAN",
      "title": "Nissan Showed Us Its Future—Here's Everything That's Coming",
      "source": "Motor1.com",
      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5lV1pLU1UzM2YzRUJLWjRLNmlRWVVGeWxiTi1VZzJCQ1RoLWEzZVl5cHpTWVdUWjRUbFk1OHVjeHE0M2M0dG1sa1I2TWhta3Fzc0toOGJaQWFmeXluWVNjWDdTRFlUQ1dZS0E?oc=5",
      "date": "2026-12-20",
-     "ts": "2026-12-21T05:00+00:00",
+     "ts": "2026-12-21T05:18+00:00",
      "score": 4.0,
      "why": "Fresh",
      "b": [
@@ -1679,7 +1696,7 @@ window.DG_NEWS = {
      "source": "Motor1.com",
      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5KdHhHQ0FtSlVrdEhOQUhVWEZTVjFiY0U2UlRPQ0lwLWNqX3dKYktiZTJCWFRiSG1SRHJVWktYVFEtNDlocThxUW5ZcE1pcmRSQXJLN3JVc1dleTVWX1ZUbDhQQnVtRS1XYnAwWlMwMGg?oc=5",
      "date": "2026-12-20",
-     "ts": "2026-12-21T05:00+00:00",
+     "ts": "2026-12-21T05:18+00:00",
      "score": 4.0,
      "why": "Fresh",
      "b": [
@@ -1689,16 +1706,16 @@ window.DG_NEWS = {
     {
      "tag": "AUTO",
      "cat": "NISSAN",
-     "title": "I Took A 10-Year-Old Nissan Xterra Off-Roading—Now I Can't Wait For The New One",
+     "title": "Someone Is Building The BMW M3 GTR BMW Never Made",
      "source": "Motor1.com",
-     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxONXNKZDhVSEFCU0F6bENjT1ZOYTdiNlBHdW9NOWNhTWRtWmlUTTAtMkN3Wkl5dFM2dWF3Qm1EamRxa2l5enNQdWZ3LWNIM3lnR2NveUxQX0hOenFwdzJScGVEMVVaaG1PMGt1RzhKYkYybTd1Z01BNzViMnlleEQ1SmJ3?oc=5",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9TUmp3UUFfS3F1T2FmZU1RaVYtWXB4SmVzNXZybmhzVG95Rko4WnhqUW5yemdSLTktZVVXUGMyZmJsN0dsdDZEUEtISHBZd1dGYU10SmtId2JhQS0wVklrRnVEdzE4UF90RGRF?oc=5",
      "date": "2026-12-20",
-     "ts": "2026-12-21T05:00+00:00",
+     "ts": "2026-12-21T05:18+00:00",
      "score": 4.0,
      "why": "Fresh",
      "b": [
       "nissan",
-      "trucks"
+      "bmw"
      ]
     }
    ]
@@ -1714,7 +1731,7 @@ window.DG_NEWS = {
      "source": "MotorBiscuit",
      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQQ3NURExMTXJVb1c2RUdnbm5pWWJPU0wtblZNb09LU21vekFCVEMxQ0hRbHJ5VWl3TTdoRjlES2wxeUJ4YXFkN1VuVlBXRnFwU1NLNUcxU0EtcjQyN0lzMTZNT1NoUHVFNVZ4NHpCUzBQR0VfamVZVU5VYXRmNjQwUFFXN2lkNzRXOERuWjdZVW0wV3BZbG0xVUgydl9VbUFXNmJySThXeWtrRnZiZUZnZzN3?oc=5",
      "date": "2026-12-20",
-     "ts": "2026-12-21T05:00+00:00",
+     "ts": "2026-12-21T05:18+00:00",
      "score": 5.4,
      "why": "Safety / recall",
      "b": [
@@ -1730,7 +1747,7 @@ window.DG_NEWS = {
      "source": "Motor1.com",
      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNcklyUUxVZEd6NS12dlNNczBuQlhjdmZTTm9OQ3pYMEtmbkVYVkI4Z1kzOXU5LWs3WUdpUEozY2htbHZNNi1uT0tLbVh5TVloN3RwSFRIMGlXZGhTM3dZb1hIY2hyWnI3MU55eHpTaDBFOUNxbzZfZS1EbVB3QWdxMg?oc=5",
      "date": "2026-12-20",
-     "ts": "2026-12-21T05:00+00:00",
+     "ts": "2026-12-21T05:18+00:00",
      "score": 5.4,
      "why": "Safety / recall",
      "b": [
@@ -1740,12 +1757,27 @@ window.DG_NEWS = {
     },
     {
      "tag": "AUTO",
+     "cat": "AUTO",
+     "title": "How We’d Spec It: Cars We’d Choose That Are Good Looking, Fun to Drive, and Actually Affordable",
+     "source": "Car and Driver",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPNkpCTXczeU1iUzQyWVhEaHJTWWRBZ3Z0d0pQd1lvNm0zUVI2aTBTWmdoMDZrTmFpV2FYamlwdV9vQVFzd2MzVGtXUmFlRXhsTkpKTS1oRXlUNEpaTU9vRnZWMy1lR1JmcktMbmV1UzN1RW9KakxjbzAzX2RPaXIta3huUDRHYXJEY1N3OU5aS21vcUJTNWktQlpR?oc=5",
+     "date": "2026-12-20",
+     "ts": "2026-12-21T05:18+00:00",
+     "score": 4.7,
+     "why": "Fresh",
+     "b": [
+      "deals",
+      "subaru"
+     ]
+    },
+    {
+     "tag": "AUTO",
      "cat": "SUBARU·MAZDA",
      "title": "Mazda's First Crossover Is $20,000 Cheaper Than A New CX-5, And It Has A Turbocharged Engine",
      "source": "CarBuzz",
      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9MLXNPUjZWOTZZZ1I4bUxsZ1Q4Q0xzN1BrYXlDZTNTbFBWbjZnalRudkdibDU5Z09BbGpFdF9kZVQ0UUx6eF9OcmhzZWV0OWVRdXVSLVkyYTFBRHlhWjFDZHROaGJGNHZHWURHbHVpN3FJbDQ5SU9ZTURfaVY?oc=5",
      "date": "2026-12-20",
-     "ts": "2026-12-21T05:00+00:00",
+     "ts": "2026-12-21T05:18+00:00",
      "score": 4.5,
      "why": "Money / prices",
      "b": [
@@ -1760,7 +1792,7 @@ window.DG_NEWS = {
      "source": "Jalopnik",
      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQTWlKMC1ObmxqMTJFd1I0bFNyVW5md3RrNHZaSE9rbU40RG5rVzVBSWxBT2lheXRWdVFPc3BIZzRUTElzbDVwbVVfUGxsR0dSemRxaXdna0pLM2Q4ODRsMUp2V2xIQXJVc0JsVkpkS3JINWdMa1V5Vnd1OV9zZDN1X1QxZklTckRrbmc?oc=5",
      "date": "2026-12-20",
-     "ts": "2026-12-21T05:00+00:00",
+     "ts": "2026-12-21T05:18+00:00",
      "score": 4.3,
      "why": "Fresh",
      "b": [
@@ -1775,7 +1807,7 @@ window.DG_NEWS = {
      "source": "Motor1.com",
      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5fT1FMS0RXZTBhRzh0YUZKZklxVWhsTXlwRjl5U2ZrUS1mNnQwTk4zZWdNNDlPMGZZa0ZtMnNvMm9abUZGTVJiLTBvYXhHLUNKOHA4YWl6dEhtT0d4azVjNGdRU2FSY25GcllRWVl5bktqR2pj?oc=5",
      "date": "2026-12-20",
-     "ts": "2026-12-21T05:00+00:00",
+     "ts": "2026-12-21T05:18+00:00",
      "score": 4.0,
      "why": "Fresh",
      "b": [
@@ -1789,7 +1821,7 @@ window.DG_NEWS = {
      "source": "Motor1.com",
      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE15TlQzY2JqTE16bzZ3YW1iTkJiRjdHbU9RbW83a3ppa2t4YmlXX0ZmYzNGbXk3ejI2WFROYWhwWU4yekxiRkc5Ykl2QzNZSjFfdkVJVExaRXBXanhYcXZHLUdrZFhyQ3hYcG91YjcyRk0wUXo0bUwwWGZELUI?oc=5",
      "date": "2026-12-20",
-     "ts": "2026-12-21T05:00+00:00",
+     "ts": "2026-12-21T05:18+00:00",
      "score": 4.0,
      "why": "Fresh",
      "b": [
@@ -1803,21 +1835,7 @@ window.DG_NEWS = {
      "source": "Motor1.com",
      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOclhOeVJVMTZBWFl6WTJKcTBWajBVeW85cFNxUFhWc0duQzg5aTVOT1dtZDNqN2lxNU9vcDJCems0cTFnS3VGUF9fTFNVdC11SUpoaVF5aDdPQXpUTEQ2NUNfZXFLdXVoeXo2c3did1B4ci1LVGhocE00M0hMMXNueWc4V3E?oc=5",
      "date": "2026-12-20",
-     "ts": "2026-12-21T05:00+00:00",
-     "score": 4.0,
-     "why": "Fresh",
-     "b": [
-      "subaru"
-     ]
-    },
-    {
-     "tag": "AUTO",
-     "cat": "SUBARU·MAZDA",
-     "title": "Subaru's New Manual WRX Is Already Insanely Popular In Japan",
-     "source": "Motor1.com",
-     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE16SlN4anVQalNqSXZVdlZHUzVnSTBKTmJOTTYtWTEwaXBsVTJSV0lJMDJIMlpCSzIwRExwVk11ZjZraElWUTJRa05VUHhNTUVDTWtnTUVvOEpyWi1STGMxLUZscldqcU1LZmVRYk94UEFhb3FWcHc?oc=5",
-     "date": "2026-12-20",
-     "ts": "2026-12-21T05:00+00:00",
+     "ts": "2026-12-21T05:18+00:00",
      "score": 4.0,
      "why": "Fresh",
      "b": [
@@ -1831,7 +1849,7 @@ window.DG_NEWS = {
      "source": "Motor1.com",
      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5McVJNMG9UUVp1bEhwQlh1SjRjVm1tbm9GZE0xejZXRU9HSi1oaU5QTS1Sc0ttOGIzam1oR2lrc29leTFtbXR4Q1FHX3VtbEtaVjNTcDRTTWJUUVhhLVpndzlDV0xqUGc0aGVnV2ZoR3NLQQ?oc=5",
      "date": "2026-12-20",
-     "ts": "2026-12-21T05:00+00:00",
+     "ts": "2026-12-21T05:18+00:00",
      "score": 4.0,
      "why": "Fresh",
      "b": [
@@ -1846,7 +1864,7 @@ window.DG_NEWS = {
      "source": "Motor1.com",
      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBwc1BSWHhNbE5WVndubUpVM251SXJ6UmVuSjh1bnRnM09NSno0TVpjY3BLWFdyZmZFVFdCM1BibFNWWklrM21IalpPbE1QZ1pEVmtMVkR1UzVNTE5MVXhwaGMtN0p5UnFk?oc=5",
      "date": "2026-12-20",
-     "ts": "2026-12-21T05:00+00:00",
+     "ts": "2026-12-21T05:18+00:00",
      "score": 4.0,
      "why": "Fresh",
      "b": [
@@ -1860,7 +1878,7 @@ window.DG_NEWS = {
      "source": "Motor1.com",
      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxONENrXzRIWGZGbm51TEpEVWtJc3BHN25HZXM0aTJRTWt6M1NDeXZjaFhsZlBYdmF4ZUVUdGNpU29TTXlaNC0yVS1pZTlrQkVVRnNXUVhrMlF6NjZpYzRPUTlMSURacUtxM2RJaEwzOXo5bDR3S1AtOGRCdHV4LVJtbkIyNVhfcWVfelE?oc=5",
      "date": "2026-12-20",
-     "ts": "2026-12-21T05:00+00:00",
+     "ts": "2026-12-21T05:18+00:00",
      "score": 4.0,
      "why": "Fresh",
      "b": [
@@ -1880,7 +1898,7 @@ window.DG_NEWS = {
      "source": "The Drive",
      "url": "https://www.thedrive.com/news/sweet-porsche-turned-this-911-gt3-cup-car-into-a-rally-racer",
      "date": "2026-12-20",
-     "ts": "2026-12-21T05:00+00:00",
+     "ts": "2026-12-21T05:18+00:00",
      "score": 4.6,
      "why": "Fresh",
      "b": [
@@ -1895,7 +1913,7 @@ window.DG_NEWS = {
      "source": "GM Authority",
      "url": "https://gmauthority.com/blog/2026/12/new-audi-off-road-suv-coming-to-the-u-s/",
      "date": "2026-12-20",
-     "ts": "2026-12-21T05:00+00:00",
+     "ts": "2026-12-21T05:18+00:00",
      "score": 4.6,
      "why": "Fresh",
      "b": [
@@ -1910,7 +1928,7 @@ window.DG_NEWS = {
      "source": "Motor1",
      "url": "https://www.motor1.com/news/819441/bugatti-tourbillon-door-panels-music/",
      "date": "2026-12-20",
-     "ts": "2026-12-21T05:00+00:00",
+     "ts": "2026-12-21T05:18+00:00",
      "score": 4.5,
      "why": "Fresh",
      "b": [
@@ -1924,7 +1942,7 @@ window.DG_NEWS = {
      "source": "Carwow",
      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNbnhpWkRDUUxUN0F1eFpQMHhEYTFBcXJrWXJHQjhwUEtRZ1BoVTBwd2NEU0I0ZVRWaEpTZEd3QVVrQmdhdnAyZk1Ud3k0bURKWGstMDB4R0k0aWtpU2o0Z0tEU1VrMHppUEh4NlVIalFLV0RfeVVuYWkxbGoyVG94bEtZWmdCbWJ4Rnc?oc=5",
      "date": "2026-12-20",
-     "ts": "2026-12-21T05:00+00:00",
+     "ts": "2026-12-21T05:18+00:00",
      "score": 4.5,
      "why": "Money / prices",
      "b": [
@@ -1940,7 +1958,7 @@ window.DG_NEWS = {
      "source": "InsideEVs",
      "url": "https://insideevs.com/news/819329/denza-byd-nurburgring-lap-record/",
      "date": "2026-12-20",
-     "ts": "2026-12-21T05:00+00:00",
+     "ts": "2026-12-21T05:18+00:00",
      "score": 4.3,
      "why": "Fresh",
      "b": [
@@ -1954,7 +1972,7 @@ window.DG_NEWS = {
      "source": "Porsche Newsroom",
      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPUjlWQllraUZTaDNLclJSMkh0bnhYdTNNRWZLNDNiY2ZLcFp1ZkJHZEY0WGFIZXFKZEFFU2hiRUEyek54a1NuMjl1NHg2TTNwZGQ0eTM1ejBYUDNkQlpVWlBITWVQOERqSlpHZGNNM2RzMlJnQ2NCblV2NUNEbkJfM3lrTG5VREJ3Zy04SDR4MDN3b0ZaUDQ4dg?oc=5",
      "date": "2026-12-20",
-     "ts": "2026-12-21T05:00+00:00",
+     "ts": "2026-12-21T05:18+00:00",
      "score": 4.0,
      "why": "Fresh",
      "b": [
@@ -1968,7 +1986,7 @@ window.DG_NEWS = {
      "source": "Formula 1",
      "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPV1QxeUV0b01ZREliNkFxSF9MSGlLUWM4V3Jsd1RyNl9uQWRFMmlIYXltNzFNSzBrTHN0QXJjVEN5cGF2NmRtbXJHeHpfdXNybFhnUWprRVdKNy01ZnEweFFIaGlCZ0FGU2pXUVBIWll0Y1RrWTNvVVFyXy15QkZ4UWlLRGhPU2FOQm5mNHllSlFYam5CeXpkYkZzNVZmS2wxWXA1VEc3NklQdDh1Ni16NHZJSm5MdmRueWRkLXR1cHJLblVlMVhSd1JoZ3h1Z1E2SGhza0VIaUlPajFVdnpSTUQySXVVak1obVVvdjlpZWRYYVRnZlZpMnRCbXEwZ2pRZ3liVQ?oc=5",
      "date": "2026-12-20",
-     "ts": "2026-12-21T05:00+00:00",
+     "ts": "2026-12-21T05:18+00:00",
      "score": 4.0,
      "why": "Fresh",
      "b": [
@@ -1978,11 +1996,11 @@ window.DG_NEWS = {
     {
      "tag": "AUTO",
      "cat": "VW GROUP",
-     "title": "Lamborghini Was This Close To Building A Sedan",
+     "title": "This Is Porsche's Supercar Of The Future: The Mission S",
      "source": "Motor1.com",
-     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOa0djdVJmZ3Q5UXFLd3cta1pRMXQtZFNLblJsR19tQU1fc3ZTQkpzZVdFOTE2R1ViQi1Hdmk4RjdjbGRVdU4zeXdKdVJLUjM0N3FDcHIxaUdqTTNCanhiRVJyRnZOV1NsaUJSNFdDWjBaaGNHNFRvWTQ5WHZodWN3d3diQnpEYUE?oc=5",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPVjJzZVE1SzRlSlhRajRGY2RwZG5HLXV4QWVqZWk5OWlWUjNSYVhORG9ZcDFZb2ZmWXByUFNaNkxfLVhfSjNxT0pnTlZXREpwTU5oQXRyWWhpYVF2UjhxUUQ2dV9PR1ZpNHNKdlpYS0lBYlpEVkJrZFg3UU5VckJtUQ?oc=5",
      "date": "2026-12-20",
-     "ts": "2026-12-21T05:00+00:00",
+     "ts": "2026-12-21T05:18+00:00",
      "score": 4.0,
      "why": "Fresh",
      "b": [
@@ -1996,7 +2014,7 @@ window.DG_NEWS = {
      "source": "TFLcar",
      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNNkpJc1NUeXZTYTh5ZzJGeXdyNURCbWdXdFcyWFMxSDg3cVV0NVNzdm1YSkYxNkxNOHBOQTE4MEZIZGJlVU82ZFBQMDNvUkpwSjVsaXNYelN5WXBTazVYTmVSZWlQYVVjTEhKcFUzMmJ3X1p5VExqUXM0SUtXRHVncXY3VEF6eHc3NGVsaDYxbjhJQldfODFYemtHTXpEb2taQVVaS05lVzREeTQ?oc=5",
      "date": "2026-12-20",
-     "ts": "2026-12-21T05:00+00:00",
+     "ts": "2026-12-21T05:18+00:00",
      "score": 4.0,
      "why": "Fresh",
      "b": [
@@ -2010,7 +2028,21 @@ window.DG_NEWS = {
      "source": "Lexington County Chronicle",
      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOaTkzYl9mei1SMUZBbkctRDdWeGU4MG1uWmhtbG9NM1VrNWFrcldvb0xLdWJYQjBnRDR5UEJDbWw5YlVlRklMOExGOUtxZXJHcURNdEE0NTg5OGlJOTVYOFQ2VmUxVm9Ud183YUtrOF9aWlhwY3FXTU9fWUhqbzJqUTBDT1dWc05wZmdWSnBPX3RfYnBORXBqbHVIU2RYUQ?oc=5",
      "date": "2026-12-20",
-     "ts": "2026-12-21T05:00+00:00",
+     "ts": "2026-12-21T05:18+00:00",
+     "score": 4.0,
+     "why": "Fresh",
+     "b": [
+      "vw"
+     ]
+    },
+    {
+     "tag": "AUTO",
+     "cat": "VW GROUP",
+     "title": "Audi move to unearth the next Kimi Antonelli with emerging Italian talent",
+     "source": "Yahoo Sports",
+     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQeFNtZlB5UkZGaE00UGdrYWptdnV5WHd5R2xZakJ6Q3ByS2dFUEppQmgwUUsyTkVDbjJQTVZlaThrWkxBZy1rMFVUd0pQTUhQbXV4a1JuYnc0d2RTblliSURrVnJPT291bUZZN2xPMjlPd1RyNHBwWU9vT0YtZkZNcldZQTBjdw?oc=5",
+     "date": "2026-12-20",
+     "ts": "2026-12-21T05:18+00:00",
      "score": 4.0,
      "why": "Fresh",
      "b": [
@@ -2024,21 +2056,7 @@ window.DG_NEWS = {
      "source": "Formula 1",
      "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOQjI4aHdqLWZGVUxPeXkwVGs3cEVIXzE2ck1acFJSdXBpV0owWF9NVjdlOHFlWG9zQnNkaW0wcUhrVlU2Qy1WM0xuOTFjY2RUT09DVldvbDhnZDl2bWZsVFI0Vjc3Y0ZOcVRtVkdfdnl6M2F3Z3pMa1RULUFNLVplZWpuYlNDZTdKdXh4U05XREhTaGFOd1BhbjhIQVRfemZXSEQ5cEVWajA1ZlhIR3B0MGhoTlJ1VkdVTVE5QTRYNUJYeWZSMU9GR0QzRlViejU0WEpxUnBGOFFDZWhUY2VFdXpEN1hhaC1ReUxRTWVKYVlMdGs3VUpxU3J3RnFOeVV3NTFpbGF2MHk?oc=5",
      "date": "2026-12-20",
-     "ts": "2026-12-21T05:00+00:00",
-     "score": 4.0,
-     "why": "Fresh",
-     "b": [
-      "vw"
-     ]
-    },
-    {
-     "tag": "AUTO",
-     "cat": "AUTO",
-     "title": "In Focus",
-     "source": "Porsche Newsroom",
-     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE54ZFZuR3oxaTB3VVF4LVpWWDFWd3ZzbzRfNENDQXd2US1XM2dnTkREa1EwaVl1dDZWVHNPQmIzek1vXzBSUk1DSHFBdXVwd05qTkx0UVczTGttZV83ZEZJX0lTNW9GdkN2UEFLV2pZMDVkeFNXeEF1MUlnb1g?oc=5",
-     "date": "2026-12-20",
-     "ts": "2026-12-21T05:00+00:00",
+     "ts": "2026-12-21T05:18+00:00",
      "score": 4.0,
      "why": "Fresh",
      "b": [
@@ -2054,11 +2072,26 @@ window.DG_NEWS = {
     {
      "tag": "AUTO",
      "cat": "BMW·MERCEDES",
+     "title": "Mercedes Recalls 30,064 S-Class Models Over Brake Hose Risk",
+     "source": "Motor1.com",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5xOTR1SDNLRDNvOHFUR1RUblJxdDNlMnNZYzhDeVZiU0dXQVBYSi1GUHVSdk94ZFBKbzNHMDVhRjVnQ19VNmR3MlhkNWRMR09WaElxNHpPdVZDZDB5ckdqcnY0b3BuM1dyVXRqTndFX25jUQ?oc=5",
+     "date": "2026-12-20",
+     "ts": "2026-12-21T05:18+00:00",
+     "score": 5.4,
+     "why": "Safety / recall",
+     "b": [
+      "bmw",
+      "recalls"
+     ]
+    },
+    {
+     "tag": "AUTO",
+     "cat": "BMW·MERCEDES",
      "title": "This BMW Engine Looked Perfect. Then A Mechanic Found The Problem",
      "source": "Motor1",
      "url": "https://www.motor1.com/news/819363/bmw-740i-b58-engine-teardown/",
      "date": "2026-12-20",
-     "ts": "2026-12-21T05:00+00:00",
+     "ts": "2026-12-21T05:18+00:00",
      "score": 4.5,
      "why": "Fresh",
      "b": [
@@ -2072,7 +2105,7 @@ window.DG_NEWS = {
      "source": "Top Speed",
      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBXeEE1X3g1bmhCVVdmTExIX3JmMVYtSXo4VUZzZDlmQ3p5TnVlbzNNNFZLRE5RNk14R21zdzJmX3BnQlI1UUh6M0h5bFpIRFBXb2NDSlFGb3p1NEpiaGU0WUEybk9lZWVxUzRYR0xn?oc=5",
      "date": "2026-12-20",
-     "ts": "2026-12-21T05:00+00:00",
+     "ts": "2026-12-21T05:18+00:00",
      "score": 4.5,
      "why": "Money / prices",
      "b": [
@@ -2087,7 +2120,7 @@ window.DG_NEWS = {
      "source": "Motor1.com",
      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPcFg0eVRFbTdCVk5XQkpFVFR0Z05TRFNCQmJjNVFDaXl6QXp0MnRHLTZvMUJEdnkwdzZBMEg4Tk5pcmg1T3d6Sm5lS3RYWVpXUzZpbHhsQ3Y2X2hFRzRxcGVxRjczVzh6QjBoYU9vZjlGaUFOUGY3SUxDQWxxM0hlX1FNbHJzaUlYbFY3Vg?oc=5",
      "date": "2026-12-20",
-     "ts": "2026-12-21T05:00+00:00",
+     "ts": "2026-12-21T05:18+00:00",
      "score": 4.4,
      "why": "New model",
      "b": [
@@ -2101,7 +2134,7 @@ window.DG_NEWS = {
      "source": "Sports Car Digest",
      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxObngtalhOeUFGWm43RlBjbV90S2t6QUlfcDJ1eWd5Q2tiREFrOFJKNDVnTHBUUGNndVRicVpKcldrRThpQnNHZF9nblI2NFB4UW1oa2xGWEJ3dHd1aWVoT3EzREhvRXNEZk9uRGZSUHliWG05YUtFM3o2LU8wZTVGbzZtWjJlaXpXRFJz?oc=5",
      "date": "2026-12-20",
-     "ts": "2026-12-21T05:00+00:00",
+     "ts": "2026-12-21T05:18+00:00",
      "score": 4.0,
      "why": "Fresh",
      "b": [
@@ -2111,14 +2144,29 @@ window.DG_NEWS = {
     {
      "tag": "AUTO",
      "cat": "BMW·MERCEDES",
-     "title": "Senator Blocks Chinese Car Ban As Mercedes-Benz Faces The Firing Line",
-     "source": "Motor1.com",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBDSXJKaVNpMC02S3JvNW9xcE4zMk1xLUxBUmJzVkFvbWN2dnNqTG0yal9vd3lrSzJ1ZU84WGtFTVlQLWlSb0lpY2MwR0xvTUdyNXRKcm1EaXBYSlRmY0IyNnQ3VzF6VExiMUd3RExR?oc=5",
+     "title": "Can the daftly-named CLE 646 Spezialanfertigung save Merc-AMG?",
+     "source": "Top Gear",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNUHJSOURxMVJmWFQ2clU5MFdvdVV4bHU4Rm0tcWJuRTRDU2xrS3dhSGlHVzR0cUZNVFpxZGJXUU9mbVBQeVVUQy1WcFJPcTAyQnI1eFc0SnUyRlBzYjNSZGVrTmdLT3ZtOF9nUllNZVg4ZmNCUUppVG50YUxjcTNJbXBwNWN3VnVma044aF9yRjVEWGQxXzNzVTBDSHhZMGt4NHc?oc=5",
      "date": "2026-12-20",
-     "ts": "2026-12-21T05:00+00:00",
+     "ts": "2026-12-21T05:18+00:00",
      "score": 4.0,
      "why": "Fresh",
      "b": [
+      "bmw"
+     ]
+    },
+    {
+     "tag": "AUTO",
+     "cat": "NISSAN",
+     "title": "Someone Is Building The BMW M3 GTR BMW Never Made",
+     "source": "Motor1.com",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9TUmp3UUFfS3F1T2FmZU1RaVYtWXB4SmVzNXZybmhzVG95Rko4WnhqUW5yemdSLTktZVVXUGMyZmJsN0dsdDZEUEtISHBZd1dGYU10SmtId2JhQS0wVklrRnVEdzE4UF90RGRF?oc=5",
+     "date": "2026-12-20",
+     "ts": "2026-12-21T05:18+00:00",
+     "score": 4.0,
+     "why": "Fresh",
+     "b": [
+      "nissan",
       "bmw"
      ]
     },
@@ -2129,7 +2177,7 @@ window.DG_NEWS = {
      "source": "CarSauce",
      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBvQmZWUFQwdHBKc04zLU5MbHI3RmRSTWFIbFlCRXVsM0p1ZjZ6TVpETTU1QllXRVM4dm1CNVIwSU8zenJCclhESDlXbHMxVjIzMU15V0lZNnFQVVR2YmRuc3JaWEFZUGdELVBUcmNDYWtCai10VGtFU293?oc=5",
      "date": "2026-12-20",
-     "ts": "2026-12-21T05:00+00:00",
+     "ts": "2026-12-21T05:18+00:00",
      "score": 4.0,
      "why": "Fresh",
      "b": [
@@ -2140,11 +2188,25 @@ window.DG_NEWS = {
     {
      "tag": "AUTO",
      "cat": "BMW·MERCEDES",
+     "title": "Senator Blocks Chinese Car Ban As Mercedes-Benz Faces The Firing Line",
+     "source": "Motor1.com",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBDSXJKaVNpMC02S3JvNW9xcE4zMk1xLUxBUmJzVkFvbWN2dnNqTG0yal9vd3lrSzJ1ZU84WGtFTVlQLWlSb0lpY2MwR0xvTUdyNXRKcm1EaXBYSlRmY0IyNnQ3VzF6VExiMUd3RExR?oc=5",
+     "date": "2026-12-20",
+     "ts": "2026-12-21T05:18+00:00",
+     "score": 4.0,
+     "why": "Fresh",
+     "b": [
+      "bmw"
+     ]
+    },
+    {
+     "tag": "AUTO",
+     "cat": "BMW·MERCEDES",
      "title": "Mercedes-Benz W111 Coupe and Cabriolet",
      "source": "Sports Car Digest",
      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPUFlsS2cwRjFvTDZURklxT05YeHRZUklCcXY1R2dvVXFncno0ZHFiNUxPMFFIMTlFS2tSNGFEd2dRQnR0bHVSTDlLazJqUkhHamlxcUhHQzNXY3VreHpVeG1TRGxYSk1yUU1hOG5fMUx1OWFTX1FaaVJNYTUyNXp0Nm5qa2JJVTNtWG8tX3JJNko2d2IwSU90dGRYcw?oc=5",
      "date": "2026-12-20",
-     "ts": "2026-12-21T05:00+00:00",
+     "ts": "2026-12-21T05:18+00:00",
      "score": 4.0,
      "why": "Fresh",
      "b": [
@@ -2158,50 +2220,7 @@ window.DG_NEWS = {
      "source": "Motor1.com",
      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBfczBPU2FSVGJiM2FwbzFscWdTd3Z3cU9wRUZHanEzcFljcFFMZ1hRY1BmeTMzOUhuaUxaLUhXSEluOFhPUno3RjlnOWlERFlOWlNFeGFCQ2VSLXFTNmNJeENjY0hHQmV1bHJ2UVBTbU5WZmtPODlCSm5XQQ?oc=5",
      "date": "2026-12-20",
-     "ts": "2026-12-21T05:00+00:00",
-     "score": 4.0,
-     "why": "Fresh",
-     "b": [
-      "bmw"
-     ]
-    },
-    {
-     "tag": "AUTO",
-     "cat": "BMW·MERCEDES",
-     "title": "I Rode In Mercedes-AMG's New SUV. It Leaves The EQ Models In The Dust",
-     "source": "Motor1.com",
-     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1PTVhhbTlhNS1NTlFqMHlCd0xGdDlVTDQ5RjFNdXU4X3g3QS1ZYlZCNnBoeFF4MDN4bExJR2U3X0hTWGYzUGw2cU5NbkYzY0xFa01BalZXSUg3c09kSjlBenRiRk43eTRMUnhkVC16Ymw5M2ZFZVE5a2J3?oc=5",
-     "date": "2026-12-20",
-     "ts": "2026-12-21T05:00+00:00",
-     "score": 4.0,
-     "why": "Fresh",
-     "b": [
-      "bmw"
-     ]
-    },
-    {
-     "tag": "AUTO",
-     "cat": "BMW·MERCEDES",
-     "title": "Mercedes-AMG's Electric Super Sedan Reveals A Screen-Crazy Interior",
-     "source": "Motor1.com",
-     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1laEc1RDZoM29ZTWZjb1Y1Uy0tc2thcFZXdEI3Nlp5OWhLQmFtTnFTWGt1MHREZV9jLTFjOVlndUdMdUIyM2FaS0pwelE4QW80RGxKNDFXb0k1eV9maHAwYktheFJyak0yRWJmVTRHQ3dWWV9HZ24zN2Z4MlB2X0U?oc=5",
-     "date": "2026-12-20",
-     "ts": "2026-12-21T05:00+00:00",
-     "score": 4.0,
-     "why": "Fresh",
-     "b": [
-      "bmw",
-      "ev"
-     ]
-    },
-    {
-     "tag": "AUTO",
-     "cat": "BMW·MERCEDES",
-     "title": "BMW Mistakenly Publishes The Names Of All 2027 Cars",
-     "source": "Motor1.com",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE82ODdsVW4xN0xCSGV4LXRFTjlNM1FwQUpSMlUyakRUa2ZGSkZzcXkwdHhEb3RTNnBULWpsMHpETEh4Tm1DcDFNNnc5ZHZSbnBseW01bjYwVjM0VjlwSEduc0xiTnRLeWVBVFdjb0lR?oc=5",
-     "date": "2026-12-20",
-     "ts": "2026-12-21T05:00+00:00",
+     "ts": "2026-12-21T05:18+00:00",
      "score": 4.0,
      "why": "Fresh",
      "b": [
@@ -2215,7 +2234,7 @@ window.DG_NEWS = {
      "source": "Motor1.com",
      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5RZ3h4RFhJVXFJOWNkQS1Cb3lEM2ZjSUQ2TVBfN25FeEkzNHZpekFSTXZxNkdhd1FlMVBWZGZUemtJV1BiTW53bU51T0VVVmp2cUxYbTc2OHdhWFJhR0FOSFdSMjRWbkdYeFplTEI5Ym1SaXpS?oc=5",
      "date": "2026-12-20",
-     "ts": "2026-12-21T05:00+00:00",
+     "ts": "2026-12-21T05:18+00:00",
      "score": 4.0,
      "why": "Fresh",
      "b": [
@@ -2236,7 +2255,7 @@ window.DG_NEWS = {
      "source": "InsideEVs",
      "url": "https://insideevs.com/news/819453/why-rivian-r2-d2-robotaxi-keeps-steering-wheel/",
      "date": "2026-12-20",
-     "ts": "2026-12-21T05:00+00:00",
+     "ts": "2026-12-21T05:18+00:00",
      "score": 4.3,
      "why": "Fresh",
      "b": [
@@ -2251,7 +2270,7 @@ window.DG_NEWS = {
      "source": "InsideEVs",
      "url": "https://insideevs.com/news/819330/tesla-supercharger-europe-charge-myhyundai/",
      "date": "2026-12-20",
-     "ts": "2026-12-21T05:00+00:00",
+     "ts": "2026-12-21T05:18+00:00",
      "score": 4.3,
      "why": "Fresh",
      "b": [
@@ -2268,7 +2287,7 @@ window.DG_NEWS = {
      "source": "Engadget",
      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1mdlhqRFE5NlhIR2dBX2ZqcHpDc0xxSzFTSnpVdFlfanlqV0VmRWM3Yncyc2NQM3pQN3JLX0tKNjgwUmlGSW5QUm1LTC12SHpYZ0hmdUdnTnpPcXJaMk8zYXBMTHp2cmM1WHpkWGlQd194S0RrWTM3Tw?oc=5",
      "date": "2026-12-20",
-     "ts": "2026-12-21T05:00+00:00",
+     "ts": "2026-12-21T05:18+00:00",
      "score": 4.0,
      "why": "Fresh",
      "b": [
@@ -2283,7 +2302,7 @@ window.DG_NEWS = {
      "source": "Mashable",
      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBqTjdiMktVUnM2WFc5bWxZLTZmaDhkeWRsQ01Hd3N0c2NMV1d3THFoWXcwZ18wMDl2NHA1VTdxV1p4Q2hXWHZFRVFUUmdmYTQ4SExJbUNrQUtYUQ?oc=5",
      "date": "2026-12-20",
-     "ts": "2026-12-21T05:00+00:00",
+     "ts": "2026-12-21T05:18+00:00",
      "score": 4.0,
      "why": "Fresh",
      "b": [
@@ -2294,10 +2313,10 @@ window.DG_NEWS = {
      "tag": "AUTO",
      "cat": "TESLA",
      "title": "Tesla's Year-End Delivery Report Is Expected in About 2 Weeks. History Says What Happened to the Stock After the Last 5.",
-     "source": "Nasdaq",
-     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOdWFaV2hnYmtuYWFWdXNMTFNLVk5KNjZDUXJna3ZrcXlscElvZDhQVG9OYnBvcmRTc2VjbExkXzVRUXo4MlBKMF9hVFJoTDFmblllZnZFQ19KZG9vSVRGdWozc0hxSVZMb1VIaDRPWkM1WHZjTkUxZG1TeXNGN2N1Mm5mMWdTWkFmLXBiMnRFZjRfQ2FkYkk5S3U0V3ZNY1JSTkg4V2xfR0s5RXdfNkYycE5Eck5WdlB2NUN3?oc=5",
+     "source": "The Motley Fool",
+     "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQbjZwUGVNOHZLaXc2MjVhd1E5dXN6VTduVGRLTGVmUV82TjE2UDJFUnJ3YzFuVkN1a2RwMHBGVy1lRi1Vb1I3YVJRQkF3WmJIYWVDeC00N1UyOWc2c3VxendEZkxJUmNTWmJmX3YxYllCMkh0RFpMVTNtY3lwd0pxdGo1ZjIxYmo0SVE4SzB4WFFVN3lhdklHaVdKZGthSXJsUTQ5N3ZZdjk3UjNYSzVHb2czLWV2M3l2SnBCTmNJNnFfUG1YMmpjUXZOVWl4eVBlRGkxSnlXZHZNWEdPWjBXVG5qOExNQnc4SEIzcHRHQU53Ykk?oc=5",
      "date": "2026-12-20",
-     "ts": "2026-12-21T05:00+00:00",
+     "ts": "2026-12-21T05:18+00:00",
      "score": 4.0,
      "why": "Fresh",
      "b": [
@@ -2311,7 +2330,7 @@ window.DG_NEWS = {
      "source": "Yahoo Finance",
      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPR2ZaN3ppc1kzOXVZWFpPM0M0Sm5sZXB0c1ZLbEllMDF2bGhSM1RLNW1aT1IyOG9jWktvYV9WRVFraUk5bTFaV0dYS3BKcEdlak5PMUNpd3c2UXk0TzR2cVBEdXNZbWktcC1xMl9fcmxtZDdXNW1wOURCQ2hDdjF2Mk5RVTc5aEF3ZXItUjFVeGhLM0hrRWZEWlVleEw2N0NN?oc=5",
      "date": "2026-12-20",
-     "ts": "2026-12-21T05:00+00:00",
+     "ts": "2026-12-21T05:18+00:00",
      "score": 4.0,
      "why": "Fresh",
      "b": [
@@ -2325,7 +2344,7 @@ window.DG_NEWS = {
      "source": "shattered.io",
      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOc2ZvWTdTSkwyUUtEbW5FZUtfZ3p5TXd3cVBXVUNlcnBJcW5YV0dGa1dOeGQ0TFlnRjVjWjN6YTItQ1MxaFFlUHRsdmU0QjhSOGt3b0d1WTJMLXBZbjdGcl8yV1YzVkQ0dm9RS2JjcU5LalBFMFgxQW9DVUpQMG5WbFFBNXFldlp5ZnF1bVlaT2Izc05QQUE?oc=5",
      "date": "2026-12-20",
-     "ts": "2026-12-21T05:00+00:00",
+     "ts": "2026-12-21T05:18+00:00",
      "score": 4.0,
      "why": "Fresh",
      "b": [
@@ -2339,7 +2358,7 @@ window.DG_NEWS = {
      "source": "Tesla North",
      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNSDN5eDFwQnRqc0pqX3loWXhOYjlFRnREUjdfdkxTRUZQM0ZWRXFnOWVLVndIelVkWVNBMjZadEVMcWR4VlctXzUtSEZNRXhWVUxnQ0tFLVE4SVZsOXo0Nmg3ejBUYS04QzdEQUNNcjJycEtRU05mZERfYlhCQ3MxbkVBWW9hNWVSRUVfbQ?oc=5",
      "date": "2026-12-20",
-     "ts": "2026-12-21T05:00+00:00",
+     "ts": "2026-12-21T05:18+00:00",
      "score": 4.0,
      "why": "Fresh",
      "b": [
@@ -2354,7 +2373,7 @@ window.DG_NEWS = {
      "source": "KSHB 41 Kansas City",
      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPakFpcjFXTUhpbk56elVRNmxkUmI3UDR6QXZiN1VMS3VHV3pzNFB1NENBZko3WXBicEowaEZ2bmdOcVNrU0FaYmt6ekJ4MllwTUxfSHdSTnlWRzd3dnlobkZKSnRXZFJTRHRZSFRKVnhETDZWMXFYVE41MUd5NFlmN3lBV2NramE0dE1BOXFiYTZpSExOYkhRTlRwWENxNmo2aHB0S2VxNl9UdXdHNWZzZWxLWEdieVFyVXlsem83ZkJKMzg?oc=5",
      "date": "2026-12-20",
-     "ts": "2026-12-21T05:00+00:00",
+     "ts": "2026-12-21T05:18+00:00",
      "score": 4.0,
      "why": "Fresh",
      "b": [
@@ -2370,7 +2389,7 @@ window.DG_NEWS = {
      "source": "Not a Tesla App",
      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPQ1B6MUFJU1oxdXowc1FOam5VME9MMWxjRkVIcUdVZkE0NDhvZFhHNmNpOFoyQ05uX1FtbGdRNEZNbE02aHVTdmk0N2VjM3dzR1Fxakt1Q25MR2w1SnN5LTFoNHlEUTlHVDgwRkNnNnpOdmo2V0JZeFNGN2lZczdndHQ0TUZoR2tqd0pxZGx1YVRoUUphZ25mVjFEdEJoUQ?oc=5",
      "date": "2026-12-20",
-     "ts": "2026-12-21T05:00+00:00",
+     "ts": "2026-12-21T05:18+00:00",
      "score": 4.0,
      "why": "Fresh",
      "b": [
@@ -2385,7 +2404,7 @@ window.DG_NEWS = {
      "source": "The Motley Fool",
      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPMmk3MnBVQzJWdEdKcGJhYmwwNUtOZTdkZUV0V1BiSktUNDdlNE16MFRGcW5TT2tuTG9UMGQyN0N0bzZiT0U2WUdzY0E0WGNHV2ZDU21vem1OZlBDNHJ2TGtKYzdrN19QQmwxNHN2QzJ3cDdta3V0MmNwNkY4VmJqa3NPZmtZZm9EMFp2V0RMOWxPa04zR2Y5Y1pfTEI1eVdFZ3FhTmhSZWM4QVFKS1Bv?oc=5",
      "date": "2026-12-20",
-     "ts": "2026-12-21T05:00+00:00",
+     "ts": "2026-12-21T05:18+00:00",
      "score": 4.0,
      "why": "Fresh",
      "b": [
@@ -2401,7 +2420,7 @@ window.DG_NEWS = {
      "source": "Yahoo Finance",
      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQcVRBOTR6Mmo2N01MZmhXVGhEOXBIOUlMbUFJNXFrcW0xNnFjVFhCbERsN2tpT1lUY2Fha2l4WlAwTDlWQzE1eFdYTU50RGxmSm9qcXRBa0FuSzNaQzBMTFN6cmtvZG15WWNEbXVXZkkzQXNjc2I5NURGNXNhY081RHA1OGFHTmp2dm1rQVc4N1JMSDdnRGpwaEVrbkY0cGI1bDRF?oc=5",
      "date": "2026-12-20",
-     "ts": "2026-12-21T05:00+00:00",
+     "ts": "2026-12-21T05:18+00:00",
      "score": 4.0,
      "why": "Fresh",
      "b": [
@@ -2422,7 +2441,7 @@ window.DG_NEWS = {
      "source": "Detroit Free Press",
      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNRnM2dlZfVkQwQ05MQlpWY3BWWTZzLUhaVVdGZUxvWENWZUVNZHI4UDJjVHVEOVNmb01xVGxyRkVuTWFnTUFjVVNSZVhrX3hiZ1RrajRLaWEyVlR2dWRTWk51cXYwMWxsZkt6TDR3Yml0Wi1CQzhMOWl0eFluOEc2U25VS0N0dm1fa1g3MkFsMmF6NWRId19QZDh6RG5BLWVET3dTXzdDTjlqWkZNa3ZJdGQ4TkxTRUZsOGxZeXl2YzI4X29IbzdVQkNnblFjbGFrWGJSMjRXQndKb0U?oc=5",
      "date": "2026-12-20",
-     "ts": "2026-12-21T05:00+00:00",
+     "ts": "2026-12-21T05:18+00:00",
      "score": 4.6,
      "why": "Fresh",
      "b": [
@@ -2437,7 +2456,7 @@ window.DG_NEWS = {
      "source": "CarBuzz",
      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBHSVZ2Y1Yzal9TQWpTdmhqZW14RWpRa3lQTmZyaEVLNm5MVmJ0ZHgxR0V6TUlnTEZibm4wYWJFUEhJa0Rmd2EzaktLNU9LclJReFNEcUc4VmFNbENDS0E?oc=5",
      "date": "2026-12-20",
-     "ts": "2026-12-21T05:00+00:00",
+     "ts": "2026-12-21T05:18+00:00",
      "score": 4.5,
      "why": "Money / prices",
      "b": [
@@ -2452,7 +2471,7 @@ window.DG_NEWS = {
      "source": "InsideEVs",
      "url": "https://insideevs.com/news/819453/why-rivian-r2-d2-robotaxi-keeps-steering-wheel/",
      "date": "2026-12-20",
-     "ts": "2026-12-21T05:00+00:00",
+     "ts": "2026-12-21T05:18+00:00",
      "score": 4.3,
      "why": "Fresh",
      "b": [
@@ -2467,7 +2486,7 @@ window.DG_NEWS = {
      "source": "InsideEVs",
      "url": "https://insideevs.com/news/819376/rivian-r2-youtube-climate-hold-future-software-update/",
      "date": "2026-12-20",
-     "ts": "2026-12-21T05:00+00:00",
+     "ts": "2026-12-21T05:18+00:00",
      "score": 4.3,
      "why": "Fresh",
      "b": [
@@ -2481,7 +2500,7 @@ window.DG_NEWS = {
      "source": "InsideEVs",
      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPSW14aTZubjhhaGl5c1pGeTdNSXlwVU9mOE1lbDVqUkx0XzVpTENhUkRET1dSYWxJWExYMGxMNDUzdllWbURmYnR4SUtOQ2cyZ0JBZnBZRUpBRHpIN3ZiNmxFbmd5SXFHNGpBSjdXeUY1S3ZSUVZxZ3JjaVJJclN5U0xZSlJSN21VRWNpWHNGSlJKeUZieWpN?oc=5",
      "date": "2026-12-20",
-     "ts": "2026-12-21T05:00+00:00",
+     "ts": "2026-12-21T05:18+00:00",
      "score": 4.3,
      "why": "Fresh",
      "b": [
@@ -2496,7 +2515,7 @@ window.DG_NEWS = {
      "source": "InsideEVs",
      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBQRDFhLUlnMlQwR1R5NGl1ZWd0NEptWUI3Q21MMS1GT1ZIQ1RIWjN1Wkh2ZTQtZ2x0dU1VZUdxQ1BxOS0wUnlTdjFrdC1US2N4YS05TDRkSGIwajFIRFVzOGlJZFpENmdUZDRtMGdJWEVyUmQ5?oc=5",
      "date": "2026-12-20",
-     "ts": "2026-12-21T05:00+00:00",
+     "ts": "2026-12-21T05:18+00:00",
      "score": 4.3,
      "why": "Fresh",
      "b": [
@@ -2510,7 +2529,7 @@ window.DG_NEWS = {
      "source": "Motor1.com",
      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1CTjhPUUJ1UUNJS0NpYkFYcWFNaHBXWlVUV3dBMXVGbnRPTlFBQ1BJQjZ1NHJBWjgySGRyMlJ6UE9uQzk4MGtoZGZSaVNUUHVnNmk3TkFtWHBpQmJjbmdFWlBZVjBWVm8tbEg1cWIxYnVOQQ?oc=5",
      "date": "2026-12-20",
-     "ts": "2026-12-21T05:00+00:00",
+     "ts": "2026-12-21T05:18+00:00",
      "score": 4.0,
      "why": "Fresh",
      "b": [
@@ -2524,7 +2543,7 @@ window.DG_NEWS = {
      "source": "Electric Vehicles",
      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNaUhkVVVWRW9aVDFwbzdPbzJ1ZFhtcmdsbGt4ZWZ4anA1REpWbXhVMVN1b0ZiWnRDNUhPMi1ibnV5b2g3a3VNZDdwSGFIRVRuNENERlB1NUFEU0VqMENPSERzMVNjYjZpQ2lrNHZoZXJjMDRGTmc2Tjk1MHJfZVJ6UU0zNWJ2T01EVjI3YnRRclA4eXpVZ1lreDNIMXUyUEU3LXd4RUotZkFHSGp0OEFj?oc=5",
      "date": "2026-12-20",
-     "ts": "2026-12-21T05:00+00:00",
+     "ts": "2026-12-21T05:18+00:00",
      "score": 4.0,
      "why": "Fresh",
      "b": [
@@ -2538,7 +2557,7 @@ window.DG_NEWS = {
      "source": "The Motley Fool",
      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPMmk3MnBVQzJWdEdKcGJhYmwwNUtOZTdkZUV0V1BiSktUNDdlNE16MFRGcW5TT2tuTG9UMGQyN0N0bzZiT0U2WUdzY0E0WGNHV2ZDU21vem1OZlBDNHJ2TGtKYzdrN19QQmwxNHN2QzJ3cDdta3V0MmNwNkY4VmJqa3NPZmtZZm9EMFp2V0RMOWxPa04zR2Y5Y1pfTEI1eVdFZ3FhTmhSZWM4QVFKS1Bv?oc=5",
      "date": "2026-12-20",
-     "ts": "2026-12-21T05:00+00:00",
+     "ts": "2026-12-21T05:18+00:00",
      "score": 4.0,
      "why": "Fresh",
      "b": [
@@ -2554,7 +2573,7 @@ window.DG_NEWS = {
      "source": "Lucid Motors",
      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9MeUVaUENuWTd2ZmlaUDA3ellzRlUzSWJ3M3c1UFY1VmwzaHphR1NJNFZrbDdZdEdsLTBrV2lRUEUwYU9BemJ3UDFpZ1lXVmUyeE9WQ05rQ0g0emM5Z2dyWU9n?oc=5",
      "date": "2026-12-20",
-     "ts": "2026-12-21T05:00+00:00",
+     "ts": "2026-12-21T05:18+00:00",
      "score": 4.0,
      "why": "Fresh",
      "b": [
@@ -2568,7 +2587,7 @@ window.DG_NEWS = {
      "source": "Pinkbike",
      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxObGh0R2dCdGZiZGQxdWQ1elhneVB3LWxjZVlUdDNCS1FSZEhwV0RmR05PTUZCZk9wbGRhMWtVOTJLN3lUSTFPYTN2d1VLMXBnRmJEMHBlSXozRzJ2MXRuT0R4YzYtNEdLaFJZSG5TTTh0bnBMTU14YnNqRlNJajVISEo3MzIwZmtjcjRxYi1mVDlTaXFhazJNQnl3OA?oc=5",
      "date": "2026-12-20",
-     "ts": "2026-12-21T05:00+00:00",
+     "ts": "2026-12-21T05:18+00:00",
      "score": 4.0,
      "why": "Fresh",
      "b": [
@@ -2582,7 +2601,7 @@ window.DG_NEWS = {
      "source": "Yahoo Finance",
      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQcVRBOTR6Mmo2N01MZmhXVGhEOXBIOUlMbUFJNXFrcW0xNnFjVFhCbERsN2tpT1lUY2Fha2l4WlAwTDlWQzE1eFdYTU50RGxmSm9qcXRBa0FuSzNaQzBMTFN6cmtvZG15WWNEbXVXZkkzQXNjc2I5NURGNXNhY081RHA1OGFHTmp2dm1rQVc4N1JMSDdnRGpwaEVrbkY0cGI1bDRF?oc=5",
      "date": "2026-12-20",
-     "ts": "2026-12-21T05:00+00:00",
+     "ts": "2026-12-21T05:18+00:00",
      "score": 4.0,
      "why": "Fresh",
      "b": [
@@ -2603,7 +2622,7 @@ window.DG_NEWS = {
      "source": "Gasgoo",
      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQM3NYV09qMXAxb2lIZy1BeTA1ZEl0WmRKdkNNU0l5S3R4VG1URE9Db09xRDdIeTJGb3QweHpkX3hNME55WFJEMDc1c0l2RDZteFQ1MmRLMjdkOXVDT2pEOXJ5YU1DMkFhdDlCaUJsVUpoYkhmdFF5aERObFNIdjJnbkRMb2lHMGdGVU9ZbkI2MXRTY29OWW9yLUowTktuTHJKbHo0ZmQ5djFxWFhqRFdYekRjMnV0NzNjaTNzNndwQU9lOEV5cVhVOE9oUUJxdndMdTdBeE5zdFV1RXhuVjBfR3lCSQ?oc=5",
      "date": "2026-12-20",
-     "ts": "2026-12-21T05:00+00:00",
+     "ts": "2026-12-21T05:18+00:00",
      "score": 5.6,
      "why": "2 outlets covering it",
      "b": [
@@ -2618,7 +2637,7 @@ window.DG_NEWS = {
      "source": "Caixin Global",
      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPS3pEc2R6VTVfTHFWa0hvUlR1d0h1cmhxWkFlWDJkZXBudnJaczNhNlFEUDNRdHRwdXRQX0tyTnBZSDZHYlZPMU5DckdNWjhMWFRPMkM5LU5fUEtNRmdmamNGTFhuM2JtVzRsQnliOUZFV3h6UHBILU9YZ3lfbFBCRTgwVG5pWGxaX1MwNnU4akpaTnlnd0kwQUNmb2Jwd0E?oc=5",
      "date": "2026-12-20",
-     "ts": "2026-12-21T05:00+00:00",
+     "ts": "2026-12-21T05:18+00:00",
      "score": 5.6,
      "why": "2 outlets covering it",
      "b": [
@@ -2633,7 +2652,7 @@ window.DG_NEWS = {
      "source": "Automotive News",
      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPa0o2ZDI5ck1xM2VYLWYwNHhlajQ3VEpNOE5IMGdsak1rNzVfall1Y0dkNWp4V0FyUndwSlBWN0JrVlJydEFkVGRaTEtKd3pKbUQwTVN0UXBmSmhvZUtJdjhfVlpxX3U1dU8xNkZVdnlGR1VwZkt6V1NtTUJWRFhUUG1YZzE0czBlbXY4VmEwajJSUFNNZUREaFNiTWE?oc=5",
      "date": "2026-12-20",
-     "ts": "2026-12-21T05:00+00:00",
+     "ts": "2026-12-21T05:18+00:00",
      "score": 5.2,
      "why": "Fresh",
      "b": [
@@ -2648,7 +2667,7 @@ window.DG_NEWS = {
      "source": "Motor1.com",
      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1XdmVVWnp6aC1BclpJaTRUVFJXeE42ZHdPT0E3ME9nbWh0Q2FRemJsSzdKY1NmOGs2OE1hMHgtWG1XVFhxRFZvSC15NUtzUUhSVy1SMjVyYTFfX0VLaTdtenMwVGVpUjg2?oc=5",
      "date": "2026-12-20",
-     "ts": "2026-12-21T05:00+00:00",
+     "ts": "2026-12-21T05:18+00:00",
      "score": 4.4,
      "why": "New model",
      "b": [
@@ -2663,7 +2682,7 @@ window.DG_NEWS = {
      "source": "InsideEVs",
      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE96MG16R0l4OHJBbW1IR3FWSEpCcm9nZVVwb1VqUUJmTExsRXpaS2I5M1p6TFBVbktFeUNPQk1iWC1mYVZnWWtfby1RdnkwUnBpNHRhVlRkZXpEVnZSRHkwSWNvaWl1emJDeHF3bVBzVQ?oc=5",
      "date": "2026-12-20",
-     "ts": "2026-12-21T05:00+00:00",
+     "ts": "2026-12-21T05:18+00:00",
      "score": 4.3,
      "why": "Fresh",
      "b": [
@@ -2677,7 +2696,7 @@ window.DG_NEWS = {
      "source": "Electric Vehicles",
      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOTFBrTDRLMXJKNDV0WVA0OVRtN2x2Q2tBWFlQQllKVE9kNXBuNUc3Ymw4dlh2eXUxVVAzZzBuTnFLNDMySk1NTWpQX0FaUHZsSUJHR2c2U0xOOGk3UGtneF94UDJKZmpqWFFfWWZ0dUJxV05CdzFHUktDSUFTN3c5TkdabDdwVTl2YmhiSkZZaExrQUZQN1dzaFNxYlpTOEh2aFIzbTZkRmFWZw?oc=5",
      "date": "2026-12-20",
-     "ts": "2026-12-21T05:00+00:00",
+     "ts": "2026-12-21T05:18+00:00",
      "score": 4.0,
      "why": "Fresh",
      "b": [
@@ -2691,7 +2710,7 @@ window.DG_NEWS = {
      "source": "Nacionale",
      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNSWJQQVBRWkRMekstcUJyT3REbVFVeXdVLVpDTjc0M0JXMEtjbnoyRmlHcVJYZkpIaldROEs3dWx3R29vRHpEUjgyZkpIMmZyNkxOLV9UQTVvWEdxTmxUQnNmdDlvemVMVURNdFItR2hiMlVSV1NaTWlKaVpGcXpjNlYyd0pEeDJJX0dpOExBaTlaZzBVcHNMV1RpZjNtMnhfWXIza01IcFo?oc=5",
      "date": "2026-12-20",
-     "ts": "2026-12-21T05:00+00:00",
+     "ts": "2026-12-21T05:18+00:00",
      "score": 4.0,
      "why": "Fresh",
      "b": [
@@ -2705,7 +2724,7 @@ window.DG_NEWS = {
      "source": "shattered.io",
      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNSlRVWURMYW5ySkpHckdPOTZHSlRhS3h2bjZWTXdpYXpkQmoySXpiaUNxNXZaRUd6Yk5UQmlGdFY5cDJMamlKQ3R0WVdqbUpjQUd2LWhVT2ZSRlJ2VWpTSGtSbkFXNWRBeHJscHJXLW81ZGc2ZGJ2UzBDRjBOcFc5NzF5ekF6bGFHdmtDdEsyVjRtSUNMOU9mZEtIR3ZSZEZJSXc?oc=5",
      "date": "2026-12-20",
-     "ts": "2026-12-21T05:00+00:00",
+     "ts": "2026-12-21T05:18+00:00",
      "score": 4.0,
      "why": "Fresh",
      "b": [
@@ -2720,7 +2739,7 @@ window.DG_NEWS = {
      "source": "Dealroom",
      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQbUNVbDhkYU5YYmM1NVBTeDFyR0pkMDNDdTh0VFFFY3J3Qk5zcnU4aDZEUkRZZ1NDa1R2VDZnM3FrTTBNZHE3SzN0RlozaEw3OEhiT1ZYZ1lfcnBUUzFWYVFfcnJDWmJfVExFbXBJdlVpbFlNa3lFN2hocXJYaGhDMExNM3JDRmVmLUs0TkNEaDRHMEdYRHEycjZJeFdJcDQ?oc=5",
      "date": "2026-12-20",
-     "ts": "2026-12-21T05:00+00:00",
+     "ts": "2026-12-21T05:18+00:00",
      "score": 4.0,
      "why": "Fresh",
      "b": [
@@ -2737,7 +2756,7 @@ window.DG_NEWS = {
      "source": "EV Central",
      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOakN1ZTlQVzBzTUNyamNaMWhoQWZIYXMtd213TzdPZ21SMVM5dG1NTUpmTjlhQWFQYmtQWVZNQ2xBdURCeHhmU3FrS0ExMVZLVGlNYm5IdmRncVZtN0pMdTN0NUZnemZiajF4VkNqY2xKMktKTnN2c2pyRTMxZXdwT0V2RWRKWXJUcnJxZDkwVXhvSzZKLUI4OThWcWFEWk96ZEVFVDVHQUFGODJZeHNVVWljNjNmUjdCMzRFZVI4M2YxWVNnQkppYnpxcWdMLU1OZ1o3TTRfY3k1aGUwR0ZxdDkyaUtSNU0?oc=5",
      "date": "2026-12-20",
-     "ts": "2026-12-21T05:00+00:00",
+     "ts": "2026-12-21T05:18+00:00",
      "score": 4.0,
      "why": "Fresh",
      "b": [
@@ -2757,7 +2776,7 @@ window.DG_NEWS = {
      "source": "Carscoops",
      "url": "https://www.carscoops.com/2347261/honda-cr-v-hybrid-battery-replacement-what-it-costs/",
      "date": "2026-12-20",
-     "ts": "2026-12-21T05:00+00:00",
+     "ts": "2026-12-21T05:18+00:00",
      "score": 6.0,
      "why": "2 outlets covering it",
      "b": [
@@ -2767,29 +2786,12 @@ window.DG_NEWS = {
     },
     {
      "tag": "AUTO",
-     "cat": "FORD",
-     "title": "Ford Recalls 102,000 F-Series Trucks Over A Strange Gauge Issue",
-     "source": "Motor1.com",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9iUVR1aF9obkVDMjk5cnk4MWd0M09FZDJpWDJqdFJXX2lCcEt5V3lyYlZLcHV4MFgzd04xSTNDVzgyU1UzOTVUR3RRV1JrcDBVdE9tVzRvS0oyVEh0N0JnT3VXbURSLURVWVdPWi1R?oc=5",
-     "date": "2026-12-20",
-     "ts": "2026-12-21T05:00+00:00",
-     "score": 6.0,
-     "why": "Safety / recall · Ford news",
-     "b": [
-      "ford",
-      "ev",
-      "trucks",
-      "recalls"
-     ]
-    },
-    {
-     "tag": "AUTO",
      "cat": "TOYOTA",
      "title": "How Much It Can Cost To Replace A Toyota Highlander Hybrid Battery",
      "source": "SlashGear",
      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxORlpCeXQ1R1E2eC1ydlVnM3RBMTlyc3lZQnlaMG92Rkp1QUI4NUw3YTczYUk5YmF0WDN2RFFVRGE2WEFZdTRKMGhZVF92cC1IbHpIUGhhTWVaVkFjZ1FHXzI3ODJ5OEpTT0E5V0VvaVhGTkVPRVM3ZFJNM2w2cnNVYWRDQUlKVXdIVlgxWg?oc=5",
      "date": "2026-12-20",
-     "ts": "2026-12-21T05:00+00:00",
+     "ts": "2026-12-21T05:18+00:00",
      "score": 5.6,
      "why": "2 outlets covering it",
      "b": [
@@ -2804,26 +2806,11 @@ window.DG_NEWS = {
      "source": "MotorBiscuit",
      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQQ3NURExMTXJVb1c2RUdnbm5pWWJPU0wtblZNb09LU21vekFCVEMxQ0hRbHJ5VWl3TTdoRjlES2wxeUJ4YXFkN1VuVlBXRnFwU1NLNUcxU0EtcjQyN0lzMTZNT1NoUHVFNVZ4NHpCUzBQR0VfamVZVU5VYXRmNjQwUFFXN2lkNzRXOERuWjdZVW0wV3BZbG0xVUgydl9VbUFXNmJySThXeWtrRnZiZUZnZzN3?oc=5",
      "date": "2026-12-20",
-     "ts": "2026-12-21T05:00+00:00",
+     "ts": "2026-12-21T05:18+00:00",
      "score": 5.4,
      "why": "Safety / recall",
      "b": [
       "subaru",
-      "ev",
-      "recalls"
-     ]
-    },
-    {
-     "tag": "AUTO",
-     "cat": "RECALL",
-     "title": "Range Rover Sport Recalled Over Rear Subframes That Can Crack",
-     "source": "Motor1.com",
-     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOdkFVbkxBWTlCQ1ExSmxheTVpcmNaLTdWLWl3S2MwNmgwcWllSXd6UG1LcUcwMVJ2MHBjVlZKWFhwQk5VZi1oZ2EtNS0xN3F3SDhPWGtETkp6Z1lMcFo3WGY5YUVwb29pVkJMMXNYMGd5V0tTdnYtQ1l5LXkxM0F3Mm5R?oc=5",
-     "date": "2026-12-20",
-     "ts": "2026-12-21T05:00+00:00",
-     "score": 5.4,
-     "why": "Safety / recall",
-     "b": [
       "ev",
       "recalls"
      ]
@@ -2835,7 +2822,7 @@ window.DG_NEWS = {
      "source": "Jalopnik",
      "url": "https://www.jalopnik.com/2350964/nissan-leaf-loses-entry-level-longest-range-trim-for-2027/",
      "date": "2026-12-20",
-     "ts": "2026-12-21T05:00+00:00",
+     "ts": "2026-12-21T05:18+00:00",
      "score": 4.8,
      "why": "Money / prices",
      "b": [
@@ -2850,7 +2837,7 @@ window.DG_NEWS = {
      "source": "InsideEVs",
      "url": "https://insideevs.com/news/819410/colorad-introduces-new-ev-incentive/",
      "date": "2026-12-20",
-     "ts": "2026-12-21T05:00+00:00",
+     "ts": "2026-12-21T05:18+00:00",
      "score": 4.8,
      "why": "Money / prices",
      "b": [
@@ -2866,7 +2853,7 @@ window.DG_NEWS = {
      "source": "The Drive",
      "url": "https://www.thedrive.com/news/forget-fake-v8-noises-evs-just-need-a-massive-fan-to-sound-cool",
      "date": "2026-12-20",
-     "ts": "2026-12-21T05:00+00:00",
+     "ts": "2026-12-21T05:18+00:00",
      "score": 4.6,
      "why": "Fresh",
      "b": [
@@ -2880,7 +2867,7 @@ window.DG_NEWS = {
      "source": "GM Authority",
      "url": "https://gmauthority.com/blog/2026/12/gm-dealers-to-fix-gmc-hummer-ev-telematics-module-issue-caused-by-ota-software-update/",
      "date": "2026-12-20",
-     "ts": "2026-12-21T05:00+00:00",
+     "ts": "2026-12-21T05:18+00:00",
      "score": 4.6,
      "why": "Fresh",
      "b": [
@@ -2896,7 +2883,7 @@ window.DG_NEWS = {
      "source": "Motor1.com",
      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1rQWp4WklsOF9BbWVaenZ0V1RTRzZhanIwUE9xZUdkMFpKNjNSbm5HVXpXbGdXc25fZUU2YmNrWU43SElXejlKZ3VWZTJzNWFLczlJZEpOUkJ1WFVhYVN5UU0xTFFTekZoRFN5VA?oc=5",
      "date": "2026-12-20",
-     "ts": "2026-12-21T05:00+00:00",
+     "ts": "2026-12-21T05:18+00:00",
      "score": 4.6,
      "why": "Ford news",
      "b": [
@@ -2912,7 +2899,7 @@ window.DG_NEWS = {
      "source": "Motor1.com",
      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE51Ym01cHMtTGlVQm5Ic1dKVmZaZXhDbURRMFp2SmtYYnBYQl8yX2JWSVF5UWp3MTl6MnpRS1huSEM4d0hVdWVNNFJCWHVyU2FlYVFyZkJlUUU1eDhnX2ZFVDFjLXhUelNORlN1Ymo2bVJNYXh1Zy1DOA?oc=5",
      "date": "2026-12-20",
-     "ts": "2026-12-21T05:00+00:00",
+     "ts": "2026-12-21T05:18+00:00",
      "score": 4.6,
      "why": "Ford news",
      "b": [
@@ -2922,16 +2909,45 @@ window.DG_NEWS = {
     },
     {
      "tag": "AUTO",
-     "cat": "FORD",
-     "title": "Mechanic Says Ford ‘Perfected’ The Oil Change After 2022 Ranger Comes In. Then Viewers See How It’s Done: ‘I’m Selling The Car'",
-     "source": "Motor1.com",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8tQ0V2TlpMc1pGVnNTOExMbmVvaTNuN2dpLTRMS0hRX3pQUHowd1VUU0EwTnNDQUx1Rlh0aVgwNTE3ZmFCaW1JQk54UFVXamVxVXVWRkd1bnJCV094aVR4SHp2dldaRFk0QVUtWQ?oc=5",
+     "cat": "HYUNDAI·KIA",
+     "title": "Genesis GV90 Neolun: A $180,000 Electric SUV Built for the Back Seat",
+     "source": "BigGo Finance",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9iNm9hSHREU0hlbG84NWhxU0FvMnhuOFYweGZpS3lvVXFORkxVZHk3SHJxcFhZajM2ZGlUUTN5NEVJZExpQmhCQWZJaUsyWE90ZGJMTGRGdEo3NFZUVG9nM3RpYjFMSHBsc1J3VzZJcjlDRVI3WFE?oc=5",
      "date": "2026-12-20",
-     "ts": "2026-12-21T05:00+00:00",
-     "score": 4.6,
-     "why": "Ford news",
+     "ts": "2026-12-21T05:18+00:00",
+     "score": 4.5,
+     "why": "Money / prices",
      "b": [
-      "ford",
+      "hyundai",
+      "ev"
+     ]
+    },
+    {
+     "tag": "AUTO",
+     "cat": "EV STARTUPS",
+     "title": "Polestar Is Abandoning The USA, Which Means You Can Get 476 Electric Horsepower For $20,000",
+     "source": "CarBuzz",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBHSVZ2Y1Yzal9TQWpTdmhqZW14RWpRa3lQTmZyaEVLNm5MVmJ0ZHgxR0V6TUlnTEZibm4wYWJFUEhJa0Rmd2EzaktLNU9LclJReFNEcUc4VmFNbENDS0E?oc=5",
+     "date": "2026-12-20",
+     "ts": "2026-12-21T05:18+00:00",
+     "score": 4.5,
+     "why": "Money / prices",
+     "b": [
+      "evnew",
+      "ev"
+     ]
+    },
+    {
+     "tag": "AUTO",
+     "cat": "EV",
+     "title": "Why Aren't More EVs Using Hub Motors?",
+     "source": "Carscoops",
+     "url": "https://www.carscoops.com/2346846/why-electric-vehicles-evs-are-not-all-using-hub-motors/",
+     "date": "2026-12-20",
+     "ts": "2026-12-21T05:18+00:00",
+     "score": 4.4,
+     "why": "Fresh",
+     "b": [
       "ev"
      ]
     }
@@ -2948,7 +2964,7 @@ window.DG_NEWS = {
      "source": "Motor1.com",
      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPSURuOElyOW5tM0poWjVwcjhSMTdUYUpXZnNyazNZTE8wRVlieTluNk91Vkw2RTV5V2psZFFlOGl2dG5xeXlWMjc0UDd4MWRkV0JuZ2E4OTZ4T0NQMVpiQ19fU1g4b2Exd1JpX0ZrVWJpTGJndVpmSWRGM0VkQ3hrcURPLUlHdw?oc=5",
      "date": "2026-12-20",
-     "ts": "2026-12-21T05:00+00:00",
+     "ts": "2026-12-21T05:18+00:00",
      "score": 6.0,
      "why": "Safety / recall · Ford news",
      "b": [
@@ -2960,16 +2976,47 @@ window.DG_NEWS = {
     {
      "tag": "AUTO",
      "cat": "FORD",
-     "title": "Ford Recalls 102,000 F-Series Trucks Over A Strange Gauge Issue",
-     "source": "Motor1.com",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9iUVR1aF9obkVDMjk5cnk4MWd0M09FZDJpWDJqdFJXX2lCcEt5V3lyYlZLcHV4MFgzd04xSTNDVzgyU1UzOTVUR3RRV1JrcDBVdE9tVzRvS0oyVEh0N0JnT3VXbURSLURVWVdPWi1R?oc=5",
+     "title": "Ford Recalls Certain F-250 And F-350 Super Duty Trucks Over Faulty Taillights",
+     "source": "CarBuzz",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE12dE1BNDN0T2ZlQzVjY0xxRUJ1MU1Sbl9EcTJiSHdjSkZ4RVROQ256dDJJUlY0eml2aXpZa2RwUmdXUnI5anZaNUNJaEJfWlhCLUFtaFZnU3lKWkdvLWdWeDFqaHUycFhkeUdkMUVGLUNTemc?oc=5",
      "date": "2026-12-20",
-     "ts": "2026-12-21T05:00+00:00",
+     "ts": "2026-12-21T05:18+00:00",
      "score": 6.0,
      "why": "Safety / recall · Ford news",
      "b": [
       "ford",
-      "ev",
+      "trucks",
+      "recalls"
+     ]
+    },
+    {
+     "tag": "AUTO",
+     "cat": "FORD",
+     "title": "Ford F-Series Super Duty Trucks Recalled Over Potential Stop Lamp Concern",
+     "source": "autoevolution",
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQeVR4MTZBOUFTdTFOOXQ3OVF5a0FQNEZDYjA4d0VSR0tlOXRSZ04zd1d4OGU4LW16eGM5dFNieHFubmhSLTktNWU4TGtpbVBxcXA2YXRWS19VaWZpT2N6b01iY0lBeS03S0pEYzRDbE1ROGNFWWZZQ0lhX3VMZG16SHdJTTlBVHcxbkFBSVZtdS1Ca2piWXMyWWljQ211dHdpV2ZJSUdqNkZqb1ZEZExGSUx5b0t3YmhGT1Bydw?oc=5",
+     "date": "2026-12-20",
+     "ts": "2026-12-21T05:18+00:00",
+     "score": 6.0,
+     "why": "Safety / recall · Ford news",
+     "b": [
+      "ford",
+      "trucks",
+      "recalls"
+     ]
+    },
+    {
+     "tag": "AUTO",
+     "cat": "STELLANTIS",
+     "title": "Her 2025 Ram 1500's Gauges Go Black for Up to 40 Seconds—Ram Already Recalled 72,509 Trucks for It",
+     "source": "MotorBiscuit",
+     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPbG1URGhyaWprNXhGeU1lVDJiVDVjZjc1TXktRk5LY25lQ2pDRWZtSkdHZUlVeFBsQlYwcS1KRVZ6d21JX09oZjB3ZG9rQ0U4UW9LWVZzanhtV0NLM0FNcVVUNElXQ0JHbXdtM05INVlsMGdLYlZhX000VGc3aFBvcE54VGlMOW83dGh0SzhuMEp4U19PZlc5bGdVRmxHM2IxbmU5cU1aRmFjNlRNTnlrV0tXQXNCVmVPWU5hbkdXRy13MEpH?oc=5",
+     "date": "2026-12-20",
+     "ts": "2026-12-21T05:18+00:00",
+     "score": 5.4,
+     "why": "Safety / recall",
+     "b": [
+      "stellantis",
       "trucks",
       "recalls"
      ]
@@ -2981,29 +3028,12 @@ window.DG_NEWS = {
      "source": "autoevolution",
      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQbi13cjZEeFI2WVRWRzdtQy1SLVFWRlNzVDFFeDNrRmNWWm55QmtLSmVHeGlZTl9ta2hZcmJmaTNfYWQwYkZuVHYxMXQ4dEpxNDVfWjc3WDc3aW5lZWNHMHFEMXROMmtZOWplWXB2ZXRiVnBzSmpZaHlHaXhXWGZnVVFUTlRteWdSZ3ZrbWg3U1VPMVdqbk95dzBjamJZS3U3dURpelJ5S1RmQXRjM1JLLUJ2UzVLNEpFaUxGUEpudEtlVm4wT2VrRw?oc=5",
      "date": "2026-12-20",
-     "ts": "2026-12-21T05:00+00:00",
+     "ts": "2026-12-21T05:18+00:00",
      "score": 5.4,
      "why": "Safety / recall",
      "b": [
       "stellantis",
       "trucks",
-      "recalls"
-     ]
-    },
-    {
-     "tag": "AUTO",
-     "cat": "STELLANTIS",
-     "title": "Ram 1500 Owners, Check Your Seatbelts: 1.5 Million Trucks Recalled",
-     "source": "Motor1.com",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBJdl9aMXo1elh6Nmdzb0dobi1rbUpZVHdPUGdEUmo2YWxWaWxtYS1pRERwR0FHYkhhZEdVMlJkczRqMy1QRFJpYkcteUhmN1pMWjVvOVFSeklpU0ZyNldmajBHaTZyYURESzFPNHVB?oc=5",
-     "date": "2026-12-20",
-     "ts": "2026-12-21T05:00+00:00",
-     "score": 5.4,
-     "why": "Safety / recall",
-     "b": [
-      "stellantis",
-      "trucks",
-      "industry",
       "recalls"
      ]
     },
@@ -3014,7 +3044,7 @@ window.DG_NEWS = {
      "source": "The Drive",
      "url": "https://www.thedrive.com/news/custom-tractor-with-semi-truck-face-and-12-valve-cummins-is-the-ultimate-90s-farm-rig",
      "date": "2026-12-20",
-     "ts": "2026-12-21T05:00+00:00",
+     "ts": "2026-12-21T05:18+00:00",
      "score": 4.6,
      "why": "Fresh",
      "b": [
@@ -3028,26 +3058,11 @@ window.DG_NEWS = {
      "source": "The Drive",
      "url": "https://www.thedrive.com/news/midsize-trucks-are-pretty-mid-a-v8-ram-dakota-could-fix-that",
      "date": "2026-12-20",
-     "ts": "2026-12-21T05:00+00:00",
+     "ts": "2026-12-21T05:18+00:00",
      "score": 4.6,
      "why": "Fresh",
      "b": [
       "stellantis",
-      "trucks"
-     ]
-    },
-    {
-     "tag": "AUTO",
-     "cat": "GM",
-     "title": "Here’s How The 2027 GMC Sierra Makes Towing Easier And Safer: Video",
-     "source": "GM Authority",
-     "url": "https://gmauthority.com/blog/2026/12/heres-how-the-2027-gmc-sierra-makes-towing-easier-and-safer-video/",
-     "date": "2026-12-20",
-     "ts": "2026-12-21T05:00+00:00",
-     "score": 4.6,
-     "why": "Fresh",
-     "b": [
-      "gm",
       "trucks"
      ]
     },
@@ -3058,7 +3073,7 @@ window.DG_NEWS = {
      "source": "GM Authority",
      "url": "https://gmauthority.com/blog/2026/12/new-audi-off-road-suv-coming-to-the-u-s/",
      "date": "2026-12-20",
-     "ts": "2026-12-21T05:00+00:00",
+     "ts": "2026-12-21T05:18+00:00",
      "score": 4.6,
      "why": "Fresh",
      "b": [
@@ -3073,7 +3088,7 @@ window.DG_NEWS = {
      "source": "NewsBreak: Local News & Alerts",
      "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQT1VGVEhKb2tWUUJZOVpKdTUzMTg1TC1xWGFuU1JPajVPdFpMYTg2MnRFVkp6QVpiUjEzaV8zRGx6WTJsTVJndTc3SU5rNkdoYUF6eUJpUVVpLXktakwwR2htRWJaSXdOMEZfTHBNeG5kSXFGVkxTNFVQWS1VZ0lnalB5cWhuUHVlLTdIRGhNbnZqVVBsenVKN3Roc0V1ZUFnb1Uwc3daYkRDRFhCYW9SZDlncVJKbVJ6Z0RXVEh3bWpoWUhjUWFRdXhQNDQ0emVIR0tja0NocFBkZlZnSjNsRlA4NzFmM3NvYmN2RnE2ZVlkZFQ3ajhMeXpyODdVWEk?oc=5",
      "date": "2026-12-20",
-     "ts": "2026-12-21T05:00+00:00",
+     "ts": "2026-12-21T05:18+00:00",
      "score": 4.5,
      "why": "Money / prices",
      "b": [
@@ -3088,7 +3103,7 @@ window.DG_NEWS = {
      "source": "InsideEVs",
      "url": "https://insideevs.com/news/819201/telo-trucks-m1-wiring-semi-zonal-architecture/",
      "date": "2026-12-20",
-     "ts": "2026-12-21T05:00+00:00",
+     "ts": "2026-12-21T05:18+00:00",
      "score": 4.3,
      "why": "Fresh",
      "b": [
@@ -3103,7 +3118,7 @@ window.DG_NEWS = {
      "source": "CarBuzz",
      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5vWWJBQlJrMlR3YkppTVpDSUNVMGFvQldyb1p4ZE5KNlVDcnlJeHlBTGRDeWMyQkdIY2FpYmg1a3R2QWEwc2dVRHlZN3BHQWx0X3o4ZjJLdUNLV3Vzb21SdVlETEJGdGRnWm1lODR5bVA1S0J4Y0VhMEdB?oc=5",
      "date": "2026-12-20",
-     "ts": "2026-12-21T05:00+00:00",
+     "ts": "2026-12-21T05:18+00:00",
      "score": 4.0,
      "why": "Fresh",
      "b": [
@@ -3118,7 +3133,7 @@ window.DG_NEWS = {
      "source": "Motor1.com",
      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1lUHZxOVNqNjBQTkEwWlU1SE8yZ0RlTnQxZ3dkZVJpQzgtMGYzd1BVM0hRQmtPYzJFamZYTW9icHRoM1ZtU2hFNkpsTzc3MzVvSGZrSzVWLThhYm1CVjA3NTctSkpMRlFMRG94THlaUXZaQkQ0Zm1n?oc=5",
      "date": "2026-12-20",
-     "ts": "2026-12-21T05:00+00:00",
+     "ts": "2026-12-21T05:18+00:00",
      "score": 4.0,
      "why": "Fresh",
      "b": [
@@ -3139,7 +3154,7 @@ window.DG_NEWS = {
      "source": "Motorsport.com",
      "url": "https://www.motorsport.com/culture/news/button-on-learning-nascar-the-hard-way/10883856/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=www",
      "date": "2026-12-20",
-     "ts": "2026-12-21T05:00+00:00",
+     "ts": "2026-12-21T05:18+00:00",
      "score": 6.8,
      "why": "Safety / recall · Big U.S. racing",
      "b": [
@@ -3154,7 +3169,7 @@ window.DG_NEWS = {
      "source": "Ford Authority",
      "url": "https://fordauthority.com/2026/12/nascar-ford-mustang-dark-horse-sc-ready-for-its-close-up/",
      "date": "2026-12-20",
-     "ts": "2026-12-21T05:00+00:00",
+     "ts": "2026-12-21T05:18+00:00",
      "score": 6.0,
      "why": "Ford news · Big U.S. racing",
      "b": [
@@ -3169,7 +3184,7 @@ window.DG_NEWS = {
      "source": "RACER",
      "url": "https://racer.com/2026/12/19/from-race-industry-week-nascar-ceo-steve-o-donnell-on-dodge-s-return-more-horsepower-and-what-s-next",
      "date": "2026-12-20",
-     "ts": "2026-12-21T05:00+00:00",
+     "ts": "2026-12-21T05:18+00:00",
      "score": 5.6,
      "why": "Big U.S. racing",
      "b": [
@@ -3184,7 +3199,7 @@ window.DG_NEWS = {
      "source": "RACER",
      "url": "https://racer.com/2026/12/18/indycar-s-rasmussen-joins-dalziel-milesi-and-keating-in-era-motorsport-lmp2-for-rolex-24",
      "date": "2026-12-20",
-     "ts": "2026-12-21T05:00+00:00",
+     "ts": "2026-12-21T05:18+00:00",
      "score": 5.6,
      "why": "Big U.S. racing",
      "b": [
@@ -3198,7 +3213,7 @@ window.DG_NEWS = {
      "source": "Ford Authority",
      "url": "https://fordauthority.com/2026/12/ford-racing-head-says-2026-not-a-bad-rookie-year-in-f1/",
      "date": "2026-12-20",
-     "ts": "2026-12-21T05:00+00:00",
+     "ts": "2026-12-21T05:18+00:00",
      "score": 5.4,
      "why": "Ford news",
      "b": [
@@ -3213,7 +3228,7 @@ window.DG_NEWS = {
      "source": "Motorsport.com",
      "url": "https://www.motorsport.com/wrc/news/rmc-motorsport-unveils-wrc-2027-car/10884095/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=www",
      "date": "2026-12-20",
-     "ts": "2026-12-21T05:00+00:00",
+     "ts": "2026-12-21T05:18+00:00",
      "score": 5.2,
      "why": "New model",
      "b": [
@@ -3227,7 +3242,7 @@ window.DG_NEWS = {
      "source": "RACER",
      "url": "https://racer.com/2026/12/18/juncos-exits-jhr-team-rebranded-as-hollinger-racing",
      "date": "2026-12-20",
-     "ts": "2026-12-21T05:00+00:00",
+     "ts": "2026-12-21T05:18+00:00",
      "score": 5.0,
      "why": "Fresh",
      "b": [
@@ -3241,7 +3256,7 @@ window.DG_NEWS = {
      "source": "RACER",
      "url": "https://racer.com/2026/12/19/heger-looks-to-keep-his-dakar-party-rolling-toward-a-hat-trick-of-wins-in-ssv",
      "date": "2026-12-20",
-     "ts": "2026-12-21T05:00+00:00",
+     "ts": "2026-12-21T05:18+00:00",
      "score": 5.0,
      "why": "Fresh",
      "b": [
@@ -3255,7 +3270,7 @@ window.DG_NEWS = {
      "source": "RACER",
      "url": "https://racer.com/2026/12/18/gm-opens-defender-f1-power-unit-facility",
      "date": "2026-12-20",
-     "ts": "2026-12-21T05:00+00:00",
+     "ts": "2026-12-21T05:18+00:00",
      "score": 5.0,
      "why": "Fresh",
      "b": [
@@ -3270,7 +3285,7 @@ window.DG_NEWS = {
      "source": "RACER",
      "url": "https://racer.com/2026/12/18/what-should-be-the-priority-in-the-new-f1-regulations-",
      "date": "2026-12-20",
-     "ts": "2026-12-21T05:00+00:00",
+     "ts": "2026-12-21T05:18+00:00",
      "score": 5.0,
      "why": "Fresh",
      "b": [
@@ -3284,7 +3299,7 @@ window.DG_NEWS = {
      "source": "RACER",
      "url": "https://racer.com/2026/12/19/formula-e-team-launches-build-race-tycoon-game",
      "date": "2026-12-20",
-     "ts": "2026-12-21T05:00+00:00",
+     "ts": "2026-12-21T05:18+00:00",
      "score": 5.0,
      "why": "Fresh",
      "b": [
@@ -3298,7 +3313,7 @@ window.DG_NEWS = {
      "source": "RACER",
      "url": "https://racer.com/2026/12/19/truspeed-racing-institute-launches-america-s-first-motorsport-mechanic-training-program",
      "date": "2026-12-20",
-     "ts": "2026-12-21T05:00+00:00",
+     "ts": "2026-12-21T05:18+00:00",
      "score": 5.0,
      "why": "Fresh",
      "b": [
@@ -3318,7 +3333,7 @@ window.DG_NEWS = {
      "source": "Auto Spies",
      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQTFBDekd0SGlmNTY3a0JBQmxhZ1BDaGllWkVleXVmeDZNS3hhT2hJVFlQV09iZUhYQVdBRjg0eldoeHJRaXJodnJlLWFlcFBCYWs4Wnk1b2x2UDA3emtod2RrLXZxM3ZrNXc4SnI3U2pkYWZMeGk4aW9SRlVwYnZNWnNLdEl5bWtWRWdLbzU5amNOQ2xXRWwzWkZmUm5PbWdLQWlpd2w3ZUVRLXFfYWY1OXlvbGdCOU1xcFdHc3NpbjFOM3ZmS2F1R05qVFNxdWlwZHdVZ01XVDI5SmlvQVBLUHpB?oc=5",
      "date": "2026-12-20",
-     "ts": "2026-12-21T05:00+00:00",
+     "ts": "2026-12-21T05:18+00:00",
      "score": 5.6,
      "why": "2 outlets covering it",
      "b": [
@@ -3333,7 +3348,7 @@ window.DG_NEWS = {
      "source": "Gasgoo",
      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQM3NYV09qMXAxb2lIZy1BeTA1ZEl0WmRKdkNNU0l5S3R4VG1URE9Db09xRDdIeTJGb3QweHpkX3hNME55WFJEMDc1c0l2RDZteFQ1MmRLMjdkOXVDT2pEOXJ5YU1DMkFhdDlCaUJsVUpoYkhmdFF5aERObFNIdjJnbkRMb2lHMGdGVU9ZbkI2MXRTY29OWW9yLUowTktuTHJKbHo0ZmQ5djFxWFhqRFdYekRjMnV0NzNjaTNzNndwQU9lOEV5cVhVOE9oUUJxdndMdTdBeE5zdFV1RXhuVjBfR3lCSQ?oc=5",
      "date": "2026-12-20",
-     "ts": "2026-12-21T05:00+00:00",
+     "ts": "2026-12-21T05:18+00:00",
      "score": 5.6,
      "why": "2 outlets covering it",
      "b": [
@@ -3348,7 +3363,7 @@ window.DG_NEWS = {
      "source": "Caixin Global",
      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPS3pEc2R6VTVfTHFWa0hvUlR1d0h1cmhxWkFlWDJkZXBudnJaczNhNlFEUDNRdHRwdXRQX0tyTnBZSDZHYlZPMU5DckdNWjhMWFRPMkM5LU5fUEtNRmdmamNGTFhuM2JtVzRsQnliOUZFV3h6UHBILU9YZ3lfbFBCRTgwVG5pWGxaX1MwNnU4akpaTnlnd0kwQUNmb2Jwd0E?oc=5",
      "date": "2026-12-20",
-     "ts": "2026-12-21T05:00+00:00",
+     "ts": "2026-12-21T05:18+00:00",
      "score": 5.6,
      "why": "2 outlets covering it",
      "b": [
@@ -3358,29 +3373,12 @@ window.DG_NEWS = {
     },
     {
      "tag": "AUTO",
-     "cat": "STELLANTIS",
-     "title": "Ram 1500 Owners, Check Your Seatbelts: 1.5 Million Trucks Recalled",
-     "source": "Motor1.com",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBJdl9aMXo1elh6Nmdzb0dobi1rbUpZVHdPUGdEUmo2YWxWaWxtYS1pRERwR0FHYkhhZEdVMlJkczRqMy1QRFJpYkcteUhmN1pMWjVvOVFSeklpU0ZyNldmajBHaTZyYURESzFPNHVB?oc=5",
-     "date": "2026-12-20",
-     "ts": "2026-12-21T05:00+00:00",
-     "score": 5.4,
-     "why": "Safety / recall",
-     "b": [
-      "stellantis",
-      "trucks",
-      "industry",
-      "recalls"
-     ]
-    },
-    {
-     "tag": "AUTO",
      "cat": "CHINA",
      "title": "Jaguar Land Rover seeks Australian sales ban on BYD’s Defender-like SUV",
      "source": "Automotive News",
      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPa0o2ZDI5ck1xM2VYLWYwNHhlajQ3VEpNOE5IMGdsak1rNzVfall1Y0dkNWp4V0FyUndwSlBWN0JrVlJydEFkVGRaTEtKd3pKbUQwTVN0UXBmSmhvZUtJdjhfVlpxX3U1dU8xNkZVdnlGR1VwZkt6V1NtTUJWRFhUUG1YZzE0czBlbXY4VmEwajJSUFNNZUREaFNiTWE?oc=5",
      "date": "2026-12-20",
-     "ts": "2026-12-21T05:00+00:00",
+     "ts": "2026-12-21T05:18+00:00",
      "score": 5.2,
      "why": "Fresh",
      "b": [
@@ -3395,7 +3393,7 @@ window.DG_NEWS = {
      "source": "Automotive News",
      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOQnVhMDRXU0puRzY1VElVM20yU252djFKNF9MV0FFNWNtc0tIX2N4S0ZhLWlvOVZLbTFlcHV0MTV1T1RXOVRnd2EtVnRmRnNlbldIbDZzczhJZjlWVU5WQUFRdFhMeGJjN2NZS3U4ZmlqWERrTW9oNVpuRVZYbXNNRjc1elpoZTA?oc=5",
      "date": "2026-12-20",
-     "ts": "2026-12-21T05:00+00:00",
+     "ts": "2026-12-21T05:18+00:00",
      "score": 5.2,
      "why": "Fresh",
      "b": [
@@ -3409,12 +3407,27 @@ window.DG_NEWS = {
      "source": "The Drive",
      "url": "https://www.thedrive.com/news/this-chevy-corvette-c5-r-raced-more-than-any-other-it-could-sell-for-1-5-million",
      "date": "2026-12-20",
-     "ts": "2026-12-21T05:00+00:00",
+     "ts": "2026-12-21T05:18+00:00",
      "score": 5.1,
      "why": "Money / prices",
      "b": [
       "gm",
       "industry"
+     ]
+    },
+    {
+     "tag": "AUTO",
+     "cat": "INDUSTRY",
+     "title": "Autos in the dark on potential 50% tariffs on Canada, hoping for delay",
+     "source": "The Detroit News",
+     "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQZjRXNXJaMFRWdWVRZXZ4bGRKNHVJbzVyZ2hoeERoQlVXZGM0cmRFS3QyLUc4TzJ6YjJRVDA4ZUtZYlRLRVBpZzlSZFpsMno4a0dDZ2lrQnBFMTNkLTI0Rl9JdnhHSTMwY0w2dHVaQ3NmNkFPdmNGeXZ4S3I0Um1rRld2TmZyZk1MM1BzSXBKZlZHLUVKXzFuWTN6Q0Nkbl9RaWd5LVRXbzZ3X2RCSDBFYk9GNmpBSnNJeHhBbEsxRThLMkM4dHZNSjVQdHJ1Mm1hRENYeFVUdXJJQWMyOE5ybE9PWWVNUUV6NXBXcUFVb0pnM2MwNS1HbS1DWmpEX2M?oc=5",
+     "date": "2026-12-20",
+     "ts": "2026-12-21T05:18+00:00",
+     "score": 5.1,
+     "why": "Money / prices",
+     "b": [
+      "industry",
+      "deals"
      ]
     },
     {
@@ -3424,7 +3437,7 @@ window.DG_NEWS = {
      "source": "Autosport",
      "url": "https://www.autosport.com/f1/news/cadillac-opens-factory-for-f1-2030-v8-engines/10883874/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=uk",
      "date": "2026-12-20",
-     "ts": "2026-12-21T05:00+00:00",
+     "ts": "2026-12-21T05:18+00:00",
      "score": 4.8,
      "why": "Fresh",
      "b": [
@@ -3440,7 +3453,7 @@ window.DG_NEWS = {
      "source": "GM Authority",
      "url": "https://gmauthority.com/blog/2026/12/gm-acquires-pace-nev-plant-and-invests-further-in-brazil/",
      "date": "2026-12-20",
-     "ts": "2026-12-21T05:00+00:00",
+     "ts": "2026-12-21T05:18+00:00",
      "score": 4.6,
      "why": "Fresh",
      "b": [
@@ -3455,7 +3468,7 @@ window.DG_NEWS = {
      "source": "GM Authority",
      "url": "https://gmauthority.com/blog/2026/12/gm-dealers-to-fix-gmc-hummer-ev-telematics-module-issue-caused-by-ota-software-update/",
      "date": "2026-12-20",
-     "ts": "2026-12-21T05:00+00:00",
+     "ts": "2026-12-21T05:18+00:00",
      "score": 4.6,
      "why": "Fresh",
      "b": [
@@ -3471,7 +3484,7 @@ window.DG_NEWS = {
      "source": "HotCars",
      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1iLUZhdmttTXdURldlZTVQTGxaVnF1UWFRRWlicnZuVHBxRDA1d1VyT3B1Z3RGRW1iNmZtNWFoNHI0cHVzclBLVEhXZkU4RjNWWDU2eFV2Z21wTGhHckZXbm9LQXJoTGNhRnBvOWNORQ?oc=5",
      "date": "2026-12-20",
-     "ts": "2026-12-21T05:00+00:00",
+     "ts": "2026-12-21T05:18+00:00",
      "score": 4.6,
      "why": "Ford news",
      "b": [
@@ -3487,7 +3500,7 @@ window.DG_NEWS = {
      "source": "The Motley Fool",
      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNVGg4bTBSX2E2TE5PTmtacC1xUUs1dm1HT3c2bVN6THNSa2JOTnhxVXpFRWc3LXZIb1luZy14WmROOVBZQUYyZzNmTmtUQ0MyZFQ4V1k2andQODNtR005UktVMmNLS29XM2phQ3owVERtTVFfVUJSRl81N25LY19nUWpqWTZ4cld3RUNFS3VMZHRFZzVYa0VWT2F4WDJhLW9uZmdoQWZkanpYUQ?oc=5",
      "date": "2026-12-20",
-     "ts": "2026-12-21T05:00+00:00",
+     "ts": "2026-12-21T05:18+00:00",
      "score": 4.6,
      "why": "Ford news",
      "b": [
@@ -3503,13 +3516,41 @@ window.DG_NEWS = {
    "group": "topic",
    "items": [
     {
+     "tag": "AUTO",
+     "cat": "RECALL",
+     "title": "JAC shares fall over 3% after sharp drop at open on recall of over 25,000 Maextro vehicles",
+     "source": "CnEVPost",
+     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE96SldMMHF1Z21ZSHU5cy16M2FBUnh0a3ZyOHViZzQ5b25JTFZEbW02bVFqYU1nZFBVVU9MN1lkYktJZTAwY2U1dDgyalhpWi1qcFF1TTZ5RGpHUmREUWdzOEhMNERCZGh2eEVYd0Nfb1BJVWN3b3Bwc3I2aUg?oc=5",
+     "date": "2026-12-20",
+     "ts": "2026-12-21T05:18+00:00",
+     "score": 7.0,
+     "why": "2 outlets covering it · Safety / recall",
+     "b": [
+      "recalls"
+     ]
+    },
+    {
+     "tag": "AUTO",
+     "cat": "RECALL",
+     "title": "JAC’s Shares Slip After Chinese Carmaker Is Ordered to Recall Over 25,000 Maextro Vehicles",
+     "source": "一财全球Yicai Global",
+     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPM3RHVlJMdWZOaXlQWGhXTDFiZjdLZXVkcmZhU1o2VUQ1SXFPQkJ0cE0tNG1ldmlIcVRfQWd6NXBOX1VVbVh1dmhXb3dMSDlDN0ZXYUp5TTdlZXlVdXIzUFNhbWFLeEFFb1VQTW5nM2U5WEZFd2FaQUJjcDhTaEk3X0VNQUk2dVNhcTRNaXVKRnFkNXZadDZaQ1MtdkNuQnhyR2dsaVlsTkJCVm1uRmJYWW5WbXM0eTFWams5bDlR?oc=5",
+     "date": "2026-12-20",
+     "ts": "2026-12-21T05:18+00:00",
+     "score": 7.0,
+     "why": "2 outlets covering it · Safety / recall",
+     "b": [
+      "recalls"
+     ]
+    },
+    {
      "tag": "RACING",
      "cat": "RACING",
      "title": "Jenson Button recalls steep NASCAR learning curve after 13 laps of practice",
      "source": "Motorsport.com",
      "url": "https://www.motorsport.com/culture/news/button-on-learning-nascar-the-hard-way/10883856/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=www",
      "date": "2026-12-20",
-     "ts": "2026-12-21T05:00+00:00",
+     "ts": "2026-12-21T05:18+00:00",
      "score": 6.8,
      "why": "Safety / recall · Big U.S. racing",
      "b": [
@@ -3524,7 +3565,7 @@ window.DG_NEWS = {
      "source": "AutoNext.co",
      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE50S3h3UDdJYXA4VklZeXNKZmRFU0Fjcm5xUzkxNW1jaFUtZ0JsZ2syNkc5UnlhS1F4SGNfSW8xblJuMXNLNnZlQWpPd3VLSWotcVlHZ2NpYncwQ1BQNHBRaGtoa1hsZw?oc=5",
      "date": "2026-12-20",
-     "ts": "2026-12-21T05:00+00:00",
+     "ts": "2026-12-21T05:18+00:00",
      "score": 6.0,
      "why": "Safety / recall · Ford news",
      "b": [
@@ -3539,7 +3580,7 @@ window.DG_NEWS = {
      "source": "Motor1.com",
      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPSURuOElyOW5tM0poWjVwcjhSMTdUYUpXZnNyazNZTE8wRVlieTluNk91Vkw2RTV5V2psZFFlOGl2dG5xeXlWMjc0UDd4MWRkV0JuZ2E4OTZ4T0NQMVpiQ19fU1g4b2Exd1JpX0ZrVWJpTGJndVpmSWRGM0VkQ3hrcURPLUlHdw?oc=5",
      "date": "2026-12-20",
-     "ts": "2026-12-21T05:00+00:00",
+     "ts": "2026-12-21T05:18+00:00",
      "score": 6.0,
      "why": "Safety / recall · Ford news",
      "b": [
@@ -3551,16 +3592,31 @@ window.DG_NEWS = {
     {
      "tag": "AUTO",
      "cat": "FORD",
-     "title": "Ford Recalls 102,000 F-Series Trucks Over A Strange Gauge Issue",
-     "source": "Motor1.com",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9iUVR1aF9obkVDMjk5cnk4MWd0M09FZDJpWDJqdFJXX2lCcEt5V3lyYlZLcHV4MFgzd04xSTNDVzgyU1UzOTVUR3RRV1JrcDBVdE9tVzRvS0oyVEh0N0JnT3VXbURSLURVWVdPWi1R?oc=5",
+     "title": "Ford Recalls Certain F-250 And F-350 Super Duty Trucks Over Faulty Taillights",
+     "source": "CarBuzz",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE12dE1BNDN0T2ZlQzVjY0xxRUJ1MU1Sbl9EcTJiSHdjSkZ4RVROQ256dDJJUlY0eml2aXpZa2RwUmdXUnI5anZaNUNJaEJfWlhCLUFtaFZnU3lKWkdvLWdWeDFqaHUycFhkeUdkMUVGLUNTemc?oc=5",
      "date": "2026-12-20",
-     "ts": "2026-12-21T05:00+00:00",
+     "ts": "2026-12-21T05:18+00:00",
      "score": 6.0,
      "why": "Safety / recall · Ford news",
      "b": [
       "ford",
-      "ev",
+      "trucks",
+      "recalls"
+     ]
+    },
+    {
+     "tag": "AUTO",
+     "cat": "FORD",
+     "title": "Ford F-Series Super Duty Trucks Recalled Over Potential Stop Lamp Concern",
+     "source": "autoevolution",
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQeVR4MTZBOUFTdTFOOXQ3OVF5a0FQNEZDYjA4d0VSR0tlOXRSZ04zd1d4OGU4LW16eGM5dFNieHFubmhSLTktNWU4TGtpbVBxcXA2YXRWS19VaWZpT2N6b01iY0lBeS03S0pEYzRDbE1ROGNFWWZZQ0lhX3VMZG16SHdJTTlBVHcxbkFBSVZtdS1Ca2piWXMyWWljQ211dHdpV2ZJSUdqNkZqb1ZEZExGSUx5b0t3YmhGT1Bydw?oc=5",
+     "date": "2026-12-20",
+     "ts": "2026-12-21T05:18+00:00",
+     "score": 6.0,
+     "why": "Safety / recall · Ford news",
+     "b": [
+      "ford",
       "trucks",
       "recalls"
      ]
@@ -3572,7 +3628,7 @@ window.DG_NEWS = {
      "source": "Torque News",
      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNX1JodVBZOWxkamY1ZzNTYmROYzd4QnRqS293NldqMjRoSDlFTWpkcVRJTnlQTHpRVzFRQ3R5X3JjSXl5WENJRjk5YTdTZllqT3RQM2xUTnRSMEVOS2FtbFV4bU1RX0FKTVNVaklwOUlkUEJmZTB2MVBuaDJxSGMzOVlkczlwTC1kQUsyeFBURXg1TkI2X3R6cDFmWUpuUDVrZkRULTVPd2dqQ2Q1U1ZpMlJOMmR5RDBpdFptN3BTTHd1QQ?oc=5",
      "date": "2026-12-20",
-     "ts": "2026-12-21T05:00+00:00",
+     "ts": "2026-12-21T05:18+00:00",
      "score": 5.9,
      "why": "Safety / recall · Money / prices",
      "b": [
@@ -3587,7 +3643,7 @@ window.DG_NEWS = {
      "source": "MotorBiscuit",
      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQQ3NURExMTXJVb1c2RUdnbm5pWWJPU0wtblZNb09LU21vekFCVEMxQ0hRbHJ5VWl3TTdoRjlES2wxeUJ4YXFkN1VuVlBXRnFwU1NLNUcxU0EtcjQyN0lzMTZNT1NoUHVFNVZ4NHpCUzBQR0VfamVZVU5VYXRmNjQwUFFXN2lkNzRXOERuWjdZVW0wV3BZbG0xVUgydl9VbUFXNmJySThXeWtrRnZiZUZnZzN3?oc=5",
      "date": "2026-12-20",
-     "ts": "2026-12-21T05:00+00:00",
+     "ts": "2026-12-21T05:18+00:00",
      "score": 5.4,
      "why": "Safety / recall",
      "b": [
@@ -3598,30 +3654,32 @@ window.DG_NEWS = {
     },
     {
      "tag": "AUTO",
-     "cat": "SUBARU·MAZDA",
-     "title": "Mazda Reopens Takata Recall For 142,024 Cars With Risky Replacement Airbags",
-     "source": "Motor1.com",
-     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNcklyUUxVZEd6NS12dlNNczBuQlhjdmZTTm9OQ3pYMEtmbkVYVkI4Z1kzOXU5LWs3WUdpUEozY2htbHZNNi1uT0tLbVh5TVloN3RwSFRIMGlXZGhTM3dZb1hIY2hyWnI3MU55eHpTaDBFOUNxbzZfZS1EbVB3QWdxMg?oc=5",
+     "cat": "STELLANTIS",
+     "title": "Her 2025 Ram 1500's Gauges Go Black for Up to 40 Seconds—Ram Already Recalled 72,509 Trucks for It",
+     "source": "MotorBiscuit",
+     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPbG1URGhyaWprNXhGeU1lVDJiVDVjZjc1TXktRk5LY25lQ2pDRWZtSkdHZUlVeFBsQlYwcS1KRVZ6d21JX09oZjB3ZG9rQ0U4UW9LWVZzanhtV0NLM0FNcVVUNElXQ0JHbXdtM05INVlsMGdLYlZhX000VGc3aFBvcE54VGlMOW83dGh0SzhuMEp4U19PZlc5bGdVRmxHM2IxbmU5cU1aRmFjNlRNTnlrV0tXQXNCVmVPWU5hbkdXRy13MEpH?oc=5",
      "date": "2026-12-20",
-     "ts": "2026-12-21T05:00+00:00",
+     "ts": "2026-12-21T05:18+00:00",
      "score": 5.4,
      "why": "Safety / recall",
      "b": [
-      "subaru",
+      "stellantis",
+      "trucks",
       "recalls"
      ]
     },
     {
      "tag": "AUTO",
-     "cat": "RECALL",
-     "title": "JAC shares fall over 3% after sharp drop at open on recall of over 25,000 Maextro vehicles",
-     "source": "CnEVPost",
-     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE96SldMMHF1Z21ZSHU5cy16M2FBUnh0a3ZyOHViZzQ5b25JTFZEbW02bVFqYU1nZFBVVU9MN1lkYktJZTAwY2U1dDgyalhpWi1qcFF1TTZ5RGpHUmREUWdzOEhMNERCZGh2eEVYd0Nfb1BJVWN3b3Bwc3I2aUg?oc=5",
+     "cat": "BMW·MERCEDES",
+     "title": "Mercedes Recalls 30,064 S-Class Models Over Brake Hose Risk",
+     "source": "Motor1.com",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5xOTR1SDNLRDNvOHFUR1RUblJxdDNlMnNZYzhDeVZiU0dXQVBYSi1GUHVSdk94ZFBKbzNHMDVhRjVnQ19VNmR3MlhkNWRMR09WaElxNHpPdVZDZDB5ckdqcnY0b3BuM1dyVXRqTndFX25jUQ?oc=5",
      "date": "2026-12-20",
-     "ts": "2026-12-21T05:00+00:00",
+     "ts": "2026-12-21T05:18+00:00",
      "score": 5.4,
      "why": "Safety / recall",
      "b": [
+      "bmw",
       "recalls"
      ]
     },
@@ -3632,59 +3690,12 @@ window.DG_NEWS = {
      "source": "autoevolution",
      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQbi13cjZEeFI2WVRWRzdtQy1SLVFWRlNzVDFFeDNrRmNWWm55QmtLSmVHeGlZTl9ta2hZcmJmaTNfYWQwYkZuVHYxMXQ4dEpxNDVfWjc3WDc3aW5lZWNHMHFEMXROMmtZOWplWXB2ZXRiVnBzSmpZaHlHaXhXWGZnVVFUTlRteWdSZ3ZrbWg3U1VPMVdqbk95dzBjamJZS3U3dURpelJ5S1RmQXRjM1JLLUJ2UzVLNEpFaUxGUEpudEtlVm4wT2VrRw?oc=5",
      "date": "2026-12-20",
-     "ts": "2026-12-21T05:00+00:00",
+     "ts": "2026-12-21T05:18+00:00",
      "score": 5.4,
      "why": "Safety / recall",
      "b": [
       "stellantis",
       "trucks",
-      "recalls"
-     ]
-    },
-    {
-     "tag": "AUTO",
-     "cat": "HONDA",
-     "title": "Honda Recalls 880,000 SUVs For Wheels That Could Fall Off",
-     "source": "Motor1.com",
-     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNZ0F0V3FneHBtRHU3ZHJyVjRQZlkzZGRQUTFoQzNpZ0FEZ2UwbmJBc1lxMThWYXQ2OUhuWkNoY2kxcmc4WXB4RzZoOVh2UFZqd2xDUVplbDVpcWx6aThWLXl5Z012TEJTYnNrWWZ6OTlsLTlMeEtyV2c0MUx6UDRzbFVvZ1V2bHc?oc=5",
-     "date": "2026-12-20",
-     "ts": "2026-12-21T05:00+00:00",
-     "score": 5.4,
-     "why": "Safety / recall",
-     "b": [
-      "honda",
-      "recalls"
-     ]
-    },
-    {
-     "tag": "AUTO",
-     "cat": "HONDA",
-     "title": "Honda Recalls 60,000 SUVs For Backup Camera Issues",
-     "source": "Motor1.com",
-     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOWlBKOXYtN2o1eHFiZWV3SVA5a0k1c2hZN1dpOUJBMkk2dEd0STdfLXpKX3dBSk5UQVk1RGpGZVM2YWtZbkl3V3NxcEdsVGxRT1FLYnplSGJPMnNKcEpjQUV2RlJlOVlQRDB4SFJ1ejJMbzAxMnhlYmpPX2lobWhPVGk3dXY?oc=5",
-     "date": "2026-12-20",
-     "ts": "2026-12-21T05:00+00:00",
-     "score": 5.4,
-     "why": "Safety / recall",
-     "b": [
-      "honda",
-      "recalls"
-     ]
-    },
-    {
-     "tag": "AUTO",
-     "cat": "STELLANTIS",
-     "title": "Ram 1500 Owners, Check Your Seatbelts: 1.5 Million Trucks Recalled",
-     "source": "Motor1.com",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBJdl9aMXo1elh6Nmdzb0dobi1rbUpZVHdPUGdEUmo2YWxWaWxtYS1pRERwR0FHYkhhZEdVMlJkczRqMy1QRFJpYkcteUhmN1pMWjVvOVFSeklpU0ZyNldmajBHaTZyYURESzFPNHVB?oc=5",
-     "date": "2026-12-20",
-     "ts": "2026-12-21T05:00+00:00",
-     "score": 5.4,
-     "why": "Safety / recall",
-     "b": [
-      "stellantis",
-      "trucks",
-      "industry",
       "recalls"
      ]
     }
@@ -3696,12 +3707,27 @@ window.DG_NEWS = {
    "items": [
     {
      "tag": "AUTO",
+     "cat": "INDUSTRY",
+     "title": "Autos in the dark on potential 50% tariffs on Canada, hoping for delay",
+     "source": "The Detroit News",
+     "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQZjRXNXJaMFRWdWVRZXZ4bGRKNHVJbzVyZ2hoeERoQlVXZGM0cmRFS3QyLUc4TzJ6YjJRVDA4ZUtZYlRLRVBpZzlSZFpsMno4a0dDZ2lrQnBFMTNkLTI0Rl9JdnhHSTMwY0w2dHVaQ3NmNkFPdmNGeXZ4S3I0Um1rRld2TmZyZk1MM1BzSXBKZlZHLUVKXzFuWTN6Q0Nkbl9RaWd5LVRXbzZ3X2RCSDBFYk9GNmpBSnNJeHhBbEsxRThLMkM4dHZNSjVQdHJ1Mm1hRENYeFVUdXJJQWMyOE5ybE9PWWVNUUV6NXBXcUFVb0pnM2MwNS1HbS1DWmpEX2M?oc=5",
+     "date": "2026-12-20",
+     "ts": "2026-12-21T05:18+00:00",
+     "score": 5.1,
+     "why": "Money / prices",
+     "b": [
+      "industry",
+      "deals"
+     ]
+    },
+    {
+     "tag": "AUTO",
      "cat": "GM",
      "title": "Colorado Boosts EV Purchase Incentives To Up To $7,500—If You're Lucky",
      "source": "InsideEVs",
      "url": "https://insideevs.com/news/819410/colorad-introduces-new-ev-incentive/",
      "date": "2026-12-20",
-     "ts": "2026-12-21T05:00+00:00",
+     "ts": "2026-12-21T05:18+00:00",
      "score": 4.8,
      "why": "Money / prices",
      "b": [
@@ -3712,17 +3738,17 @@ window.DG_NEWS = {
     },
     {
      "tag": "AUTO",
-     "cat": "GM",
-     "title": "Buick Enclave Discount, Lease, Finance Deals For December 2026",
-     "source": "GM Authority",
-     "url": "https://gmauthority.com/blog/2026/12/buick-enclave-discount-lease-finance-deals-incentives-offers-december-2026/",
+     "cat": "AUTO",
+     "title": "How We’d Spec It: Cars We’d Choose That Are Good Looking, Fun to Drive, and Actually Affordable",
+     "source": "Car and Driver",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPNkpCTXczeU1iUzQyWVhEaHJTWWRBZ3Z0d0pQd1lvNm0zUVI2aTBTWmdoMDZrTmFpV2FYamlwdV9vQVFzd2MzVGtXUmFlRXhsTkpKTS1oRXlUNEpaTU9vRnZWMy1lR1JmcktMbmV1UzN1RW9KakxjbzAzX2RPaXIta3huUDRHYXJEY1N3OU5aS21vcUJTNWktQlpR?oc=5",
      "date": "2026-12-20",
-     "ts": "2026-12-21T05:00+00:00",
-     "score": 4.6,
+     "ts": "2026-12-21T05:18+00:00",
+     "score": 4.7,
      "why": "Fresh",
      "b": [
-      "gm",
-      "deals"
+      "deals",
+      "subaru"
      ]
     },
     {
@@ -3732,7 +3758,7 @@ window.DG_NEWS = {
      "source": "Motor1.com",
      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1rQWp4WklsOF9BbWVaenZ0V1RTRzZhanIwUE9xZUdkMFpKNjNSbm5HVXpXbGdXc25fZUU2YmNrWU43SElXejlKZ3VWZTJzNWFLczlJZEpOUkJ1WFVhYVN5UU0xTFFTekZoRFN5VA?oc=5",
      "date": "2026-12-20",
-     "ts": "2026-12-21T05:00+00:00",
+     "ts": "2026-12-21T05:18+00:00",
      "score": 4.6,
      "why": "Ford news",
      "b": [
@@ -3748,7 +3774,7 @@ window.DG_NEWS = {
      "source": "Detroit Free Press",
      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNRnM2dlZfVkQwQ05MQlpWY3BWWTZzLUhaVVdGZUxvWENWZUVNZHI4UDJjVHVEOVNmb01xVGxyRkVuTWFnTUFjVVNSZVhrX3hiZ1RrajRLaWEyVlR2dWRTWk51cXYwMWxsZkt6TDR3Yml0Wi1CQzhMOWl0eFluOEc2U25VS0N0dm1fa1g3MkFsMmF6NWRId19QZDh6RG5BLWVET3dTXzdDTjlqWkZNa3ZJdGQ4TkxTRUZsOGxZeXl2YzI4X29IbzdVQkNnblFjbGFrWGJSMjRXQndKb0U?oc=5",
      "date": "2026-12-20",
-     "ts": "2026-12-21T05:00+00:00",
+     "ts": "2026-12-21T05:18+00:00",
      "score": 4.6,
      "why": "Fresh",
      "b": [
@@ -3763,7 +3789,7 @@ window.DG_NEWS = {
      "source": "Motor1.com",
      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNMG9KQ0YzajNidkkwdi1laGk4dG9hakFMVUFKbm1wOW91X2Z6clFpTVNYLTRUYm1UbXFpVTNPSGRmd212SGlac0h6U3p5WDJOWUJMbWlUTVlacE1mZzhxRVZpeHlfYzY5VGd2MjVyQnB0R203bkwtenBVVDZGMzlwNlAzMzhhejQ?oc=5",
      "date": "2026-12-20",
-     "ts": "2026-12-21T05:00+00:00",
+     "ts": "2026-12-21T05:18+00:00",
      "score": 4.6,
      "why": "Ford news",
      "b": [
@@ -3778,7 +3804,7 @@ window.DG_NEWS = {
      "source": "Sports Car Digest",
      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBPaHItbThOSlJHNTFuSnJ5WHdPLVEyX2VqY3BYVVItOGJxVXRZVG1wdTJ6MFF1YWMwVHA3dHozdXFmTEh4UHZlVDRHUEV6WTFjem84Z1g5YzM1WlBqczF2T0NoVmtKc04xLXpYU283YWJUN3RON2xsVlAyejdUZw?oc=5",
      "date": "2026-12-20",
-     "ts": "2026-12-21T05:00+00:00",
+     "ts": "2026-12-21T05:18+00:00",
      "score": 4.5,
      "why": "Money / prices",
      "b": [
@@ -3794,7 +3820,7 @@ window.DG_NEWS = {
      "source": "CarBuzz",
      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9MLXNPUjZWOTZZZ1I4bUxsZ1Q4Q0xzN1BrYXlDZTNTbFBWbjZnalRudkdibDU5Z09BbGpFdF9kZVQ0UUx6eF9OcmhzZWV0OWVRdXVSLVkyYTFBRHlhWjFDZHROaGJGNHZHWURHbHVpN3FJbDQ5SU9ZTURfaVY?oc=5",
      "date": "2026-12-20",
-     "ts": "2026-12-21T05:00+00:00",
+     "ts": "2026-12-21T05:18+00:00",
      "score": 4.5,
      "why": "Money / prices",
      "b": [
@@ -3809,7 +3835,7 @@ window.DG_NEWS = {
      "source": "Carwow",
      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNbnhpWkRDUUxUN0F1eFpQMHhEYTFBcXJrWXJHQjhwUEtRZ1BoVTBwd2NEU0I0ZVRWaEpTZEd3QVVrQmdhdnAyZk1Ud3k0bURKWGstMDB4R0k0aWtpU2o0Z0tEU1VrMHppUEh4NlVIalFLV0RfeVVuYWkxbGoyVG94bEtZWmdCbWJ4Rnc?oc=5",
      "date": "2026-12-20",
-     "ts": "2026-12-21T05:00+00:00",
+     "ts": "2026-12-21T05:18+00:00",
      "score": 4.5,
      "why": "Money / prices",
      "b": [
@@ -3825,7 +3851,7 @@ window.DG_NEWS = {
      "source": "Electrek",
      "url": "https://electrek.co/2026/12/20/ev-sales-are-surging-in-canada-up-nearly-50-through-q3/",
      "date": "2026-12-20",
-     "ts": "2026-12-21T05:00+00:00",
+     "ts": "2026-12-21T05:18+00:00",
      "score": 4.3,
      "why": "Fresh",
      "b": [
@@ -3841,7 +3867,7 @@ window.DG_NEWS = {
      "source": "InsideEVs",
      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE00QUcyNVViQUJ4VHdJeVFWWUhwZDdpa3VjbGw4TTZvSUlIQ0lDMlFMdFZWRTg5TEw5ZTEwWnBCeE5pLVNBZncwREtrYVo2UWlpQ3FOalJ6SzhTR2x3ZHR0S05kQWlVamVEWWFnMFBNS2ZPUkpDZ0E?oc=5",
      "date": "2026-12-20",
-     "ts": "2026-12-21T05:00+00:00",
+     "ts": "2026-12-21T05:18+00:00",
      "score": 4.3,
      "why": "Fresh",
      "b": [
@@ -3857,29 +3883,13 @@ window.DG_NEWS = {
      "source": "InsideEVs",
      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQUkl1WEdUOEZsNXZGRjZjVkxPQzN4NXJDSVd1YUZJTDMzMkFIOXZIdkhYVkwwSXZzVGgxVEFpWDVXQ1lNWVRuTTVra2J1NjRNdzRWMXgxZWlIV29xRnYtVFFwRU9VckVKS3ZQS253WnA5SGNUSXhWMFJzRjlFRjBhS3otdEtyLVFhNVE?oc=5",
      "date": "2026-12-20",
-     "ts": "2026-12-21T05:00+00:00",
+     "ts": "2026-12-21T05:18+00:00",
      "score": 4.3,
      "why": "Fresh",
      "b": [
       "hyundai",
       "ev",
       "deals"
-     ]
-    },
-    {
-     "tag": "AUTO",
-     "cat": "EV",
-     "title": "'We Wanted To Keep It Affordable:' The Next Corolla Won't Go Hybrid-Only",
-     "source": "Motor1.com",
-     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE80ZTN4TGJPaWRjQkZIM2ZXcU1BNHhBcU41clpxOVgtNTE4Y1dRclZCUWNib2YwcDlwRVJ3d3RWaWlyci01MVVzbzRiTEttOGFGUmlxYWZFYU4zX1RSMWgzTzU3cDNrZUJ1TDVsdDRteS1LZXI4?oc=5",
-     "date": "2026-12-20",
-     "ts": "2026-12-21T05:00+00:00",
-     "score": 4.0,
-     "why": "Fresh",
-     "b": [
-      "ev",
-      "deals",
-      "toyota"
      ]
     }
    ]
@@ -3895,7 +3905,7 @@ window.DG_NEWS = {
      "source": "Harbor Freight Newsroom",
      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQUUdBM3otN0ZQc0lZcFUxTGZDaVVCcklhZ20yZURkcTdaMWJHcEwxMnY5LWpZYmhBNU5BR3lFMVN6Xy1NWWk1Ylo1WWdHdmRWTHYtWF94SGwxR1ZkRGRhWlVBZGIxNS1hdkFlbW00TGRTNlozUWJwOHdLTmhjVUVOOFZLcEdNNm04eFpUVHYxRU1NRWNHcHdEeS0yYy1JV2s3Ny1sY0FDNHJZa0tfQ0ZPekJJek5LTHZMWjBDSy1CemQyT0dG0gHMAUFVX3lxTFBRcEdrUHNkRVNjNkdkVkxmRWlvRVlWWGYwWkJOTGROMnhabkNuZ2pTLWdYWlVvN29CS2kxTmZEcjhBWExPNUdyLTJWZThxRklPMUJnQ2t6LTd2RDVzTi1YNHlEWmNoWkIxVWdUOWRLT25GanNiVEh6WGNqNnh4bXhkVmkyTnRMZXVfNmoySE1rZ2ZKXzFLRG1aaWZGTUYxZHdIS2V0UUxwWjNhNkZkQzhBRXlKZ2YtdVo3VGtydDhVTXZmQ0x4allENzhTNw?oc=5",
      "date": "2026-12-20",
-     "ts": "2026-12-21T05:00+00:00",
+     "ts": "2026-12-21T05:18+00:00",
      "score": 5.6,
      "why": "2 outlets covering it",
      "b": [
@@ -3909,7 +3919,7 @@ window.DG_NEWS = {
      "source": "KHTS Radio",
      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPVUhSRy1JVTJwZ1JyUjdZbDMtekNaR3hvYXJaM2FENEItdU85UERwY2xhWXB2YkIwbUlWdGZ1NjdndFNfNHhGZU9XdW1tc3p4XzBmclBiVk1sNjRRa0o2Y1pDSGRHd3BXQ3dvTnVzQ2thS3lyNFloekJOV0dHa2JwcnI5VkFDQnBOcHgySkszVk9TR2dtRklJcmRsdm9MSTdGeEdoWlJOTkl6blZYNGxQYWxjYlRCUmJGazlfcUZBOUNWcE54c0tuRXFTUQ?oc=5",
      "date": "2026-12-20",
-     "ts": "2026-12-21T05:00+00:00",
+     "ts": "2026-12-21T05:18+00:00",
      "score": 5.6,
      "why": "2 outlets covering it",
      "b": [
@@ -3923,7 +3933,7 @@ window.DG_NEWS = {
      "source": "Popular Mechanics",
      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxORXM0MXhyTklPT2REcHNUV3FEMUJKNFRpQVZ1akU5a01pemhUbGJrZm5EVDc1OTF5U1FaRUVMck1MU0lSQjhNRlVlbTdBQk1TRXg5OXItTlhaUnVyaXBHZ0FrdUlpNHkyZkdTTlNTYXFRSHZoLU4wZ2c0V3NFSThQT1JlQS1LanJiQnlaOEdKVzNvWXpL?oc=5",
      "date": "2026-12-20",
-     "ts": "2026-12-21T05:00+00:00",
+     "ts": "2026-12-21T05:18+00:00",
      "score": 4.5,
      "why": "Money / prices",
      "b": [
@@ -3938,7 +3948,7 @@ window.DG_NEWS = {
      "source": "NHRA",
      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQZEFHcGZrbnc3UUVZa0ZIMVpYM0xlZFdPbE00WHJ3SEZiLTJPTEw5VXJqT2hrc2QwcXRZeGxtNzlqcS1sQW45YUtuNU5tVm44clFyWktKeHZ6SlhWbF84TDU1LW5LRGp5TE5qcGx2V3hKV2dleTNUSlVWaS1ta2t2a2oycnQyZS1BMmFlazFHQTFPQmZjRW95NWlucWM?oc=5",
      "date": "2026-12-20",
-     "ts": "2026-12-21T05:00+00:00",
+     "ts": "2026-12-21T05:18+00:00",
      "score": 4.4,
      "why": "New model",
      "b": [
@@ -3952,7 +3962,7 @@ window.DG_NEWS = {
      "source": "Technology Org",
      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOcHZOZUJ4aVpqeHJlQjZBNmp3cExvei1vWlVzNVRic2JuWi1aQ0NGZjFKc0hQbmpsR3EyWU9xMllBd1ZWemZPdnhWXzUzNS1IdnUtcHZxbjBEakY5U3EzU2t4VFh1czl1bS1jUWFDRzRsTDRxcmZycndMSnl3elhNVEpSbDhmcUpKSG1TcjlrUTFsbjYta1c5WHBnU01GNzg?oc=5",
      "date": "2026-12-20",
-     "ts": "2026-12-21T05:00+00:00",
+     "ts": "2026-12-21T05:18+00:00",
      "score": 4.0,
      "why": "Fresh",
      "b": [
@@ -3966,7 +3976,7 @@ window.DG_NEWS = {
      "source": "Search Engine Roundtable",
      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5heGw5ME5HSm5mUFh3bEhWdmZFVU92aXlnb3BMbHo5STVjZ0NyZ2Joem5lSm4xeUpuQ3lERUZCai1qWTh5TmxoNGYxTXVRWXlwM1g2MG5CVWh4RnZLNl9vOFJNQ1o5ck9HMkYzYUJYMA?oc=5",
      "date": "2026-12-20",
-     "ts": "2026-12-21T05:00+00:00",
+     "ts": "2026-12-21T05:18+00:00",
      "score": 4.0,
      "why": "Fresh",
      "b": [
@@ -3980,13 +3990,43 @@ window.DG_NEWS = {
    "group": "topic",
    "items": [
     {
+     "tag": "AUTO",
+     "cat": "GM",
+     "title": "[VIDEO] WD Detailing Brings a Neglected 1981 Corvette Back to Life for a Mom and Son",
+     "source": "CorvetteBlogger",
+     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPeTBEMWZzd0o5MGNmYldQYnR4Q1RudGZpQ3o0bGsyQU5RTGw2NWVTdjlJUnN2OVpkS3JqNno4aXpFajdjNXdvSmotSXdZS3ZzenUwQUpCc1N0WUpRaWV6Y0FWOEE5bFN1WDRvbGdRdGN1VjdQWGM5eFVJNjIwVHB3OUxCd193bzdrR0RUUURDRVZVTGtHWEh6emtBNzkydDJ6WVF3SFN5N2Y5NUp0cGQ5OE9NM1RhZC1IYUdjcTJBYXZrenRO?oc=5",
+     "date": "2026-12-20",
+     "ts": "2026-12-21T05:18+00:00",
+     "score": 5.6,
+     "why": "2 outlets covering it",
+     "b": [
+      "gm",
+      "classics"
+     ]
+    },
+    {
+     "tag": "AUTO",
+     "cat": "GM",
+     "title": "Mom Surprises Son by Bringing Her Beloved 1981 Corvette Back to Life After Years in Storage",
+     "source": "Yahoo Autos",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNY0VXUEFHZXRidi1Ed1VrdDVQZzVOcEpNeXFYLXBEb3g3UF9DUG5RMWhZdXFMMUgyR1hLQ1oweHFqTnF3enhpbjd2X2VuSldGOEdGRU15RlBIYWUyWUs4N0szSEpRRE5LSWxqeFlXd21PSEw4UzhSeG9WdmtYTUxkRXJGTlZJSDFrQzF6WWtwWnl0RDlOYTJOSGVBSnA1TlJnOWc?oc=5",
+     "date": "2026-12-20",
+     "ts": "2026-12-21T05:18+00:00",
+     "score": 5.6,
+     "why": "2 outlets covering it",
+     "b": [
+      "gm",
+      "classics"
+     ]
+    },
+    {
      "tag": "RACING",
      "cat": "RACING",
      "title": "Super Formula set for largest grid since 1997 as Toyota reveals 2027 line-up",
      "source": "Autosport",
      "url": "https://www.autosport.com/super-formula/news/super-formula-set-for-largest-grid-since-1997-as-toyota-reveals-2027-line-up/10883578/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=uk",
      "date": "2026-12-20",
-     "ts": "2026-12-21T05:00+00:00",
+     "ts": "2026-12-21T05:18+00:00",
      "score": 4.8,
      "why": "Fresh",
      "b": [
@@ -4002,26 +4042,11 @@ window.DG_NEWS = {
      "source": "Motorious",
      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPOEI4bjhpSmV3WmJoVDEzc3J4T25mWmthYktuRHhQX2hZX2hpSnlMaHdZTW1ucDZfV3hnbHIteV9Hd3hLRng0UjJCRF9FcEFFblhIY0lmc3pkNGx3TkpwM3laVTI5VEhxbDI4TzJDcEV4SU1ZVjliTDN5OWV1Yy1YWEVnVmlxa1Y2bEJJeXAzZklKRkNQR05ZMGoyRHY4dUliU1hadC1YRQ?oc=5",
      "date": "2026-12-20",
-     "ts": "2026-12-21T05:00+00:00",
+     "ts": "2026-12-21T05:18+00:00",
      "score": 4.6,
      "why": "Ford news",
      "b": [
       "ford",
-      "classics"
-     ]
-    },
-    {
-     "tag": "AUTO",
-     "cat": "GM",
-     "title": "FINAL DAY TO ENTER: Win a 1965 Corvette or $100,000 from the Gilmore Car Museum!",
-     "source": "CorvetteBlogger",
-     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPSDdxV1FUakp5Tnd0dnpvM2RiU2RHZDAxVkFxQlZJT0NHRWpsTWMwelNFQWIxYl9xQl8zM0R6eU1MMjNqMEdVT2ZEVUpJbmpvd2NpdlZHNXBZMHlIb0ZKa09JTGk2N1RlRWdNbGFlVWFnTlhFc2tTcVpSNmtHLWZkSlU2dERNa1owelFGYlB6UHhOTlVJZ0xHWl9sX0o4ODlCTVhidElJb2pFeDZBR2ZVWlllZTZkbUtHZzh4Wg?oc=5",
-     "date": "2026-12-20",
-     "ts": "2026-12-21T05:00+00:00",
-     "score": 4.5,
-     "why": "Money / prices",
-     "b": [
-      "gm",
       "classics"
      ]
     },
@@ -4032,7 +4057,7 @@ window.DG_NEWS = {
      "source": "Yahoo Autos",
      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPT1NCa0UtT0VBV0hwRTNwTUZvdTNLYUc5eE5KQjhZbFdHVS1QQ1FiZ2xaaTBqQ1ltalRjb011Mk5Bckh4NU0xQlRkZ3lBTVk0SkxjRVF6UkRHWjk0MWpQZENpSGxnTHZUMEFMaUM5Mmw4bFpyUWFlSXNoWHV2VmlQYkV3MHN4eWZQU3dxSVNtcXdTSURQV2xiclgtNDFZamRGM2c?oc=5",
      "date": "2026-12-20",
-     "ts": "2026-12-21T05:00+00:00",
+     "ts": "2026-12-21T05:18+00:00",
      "score": 4.5,
      "why": "Money / prices",
      "b": [
@@ -4046,7 +4071,7 @@ window.DG_NEWS = {
      "source": "NewsBreak: Local News & Alerts",
      "url": "https://news.google.com/rss/articles/CBMixwJBVV95cUxOR0doUDNISjlkcmU5dzdhRmxTb3NQNWFieEtMTXBEMlgzZGdWQ3Q2MTJCRk5NdWp3dElVdE9neEVpVV9BMy1YczRKSjdwcTM1cEctZTdDdjdsVExyYUVST0dYWFE0SG1Ca21MMHhXUEJRb0ZiclpmcElrVXRJQjVuZUNpdk03OGs0WjJYMEJadDFScVBxd296RTY1OFZabGozYnFwZmw3eEpBYlIyLUs3V3l1RERlQ2ZkbC1fbW1aVUNmVEZHUUxyM0x3VEdabjNGQVp1WFl0TTNMYzd0OHlPcXdpeDhaQ1ZuRU9rR19ubkRoTWdqMHV5SWtqamFmSVhJNk1BaVJLTkFzcnpPT19UamNnSERzYmJIa3k4eENlRUtSM2VqT21FdlVpVUlKZTdaT1Q2bndnVVFUZHlrczQ2Y1lncmhEWW8?oc=5",
      "date": "2026-12-20",
-     "ts": "2026-12-21T05:00+00:00",
+     "ts": "2026-12-21T05:18+00:00",
      "score": 4.5,
      "why": "Money / prices",
      "b": [
@@ -4060,24 +4085,9 @@ window.DG_NEWS = {
      "source": "Elmore-Autauga News",
      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNWEJtQ2tpb3BoSU11NUZxSEt3QUhzdC1IQ0Q1MXlqQk1pQkFzU3RKRGR3TkxkbVpiZVV6cmc1ZkZSMVM5UE9tMllPMnFaVlRraUgxTnFORU8zYVNnWENOanQ2S01vNnV0RlZKblNpazJBTE4zSm9JdmpKcXlOUHJxdkxUXzYtN2xlYlRkZHh6SkFWaEVDTFVndERiYS1qSjZCbGxSNnk1RQ?oc=5",
      "date": "2026-12-20",
-     "ts": "2026-12-21T05:00+00:00",
+     "ts": "2026-12-21T05:18+00:00",
      "score": 4.4,
      "why": "New model",
-     "b": [
-      "gm",
-      "classics"
-     ]
-    },
-    {
-     "tag": "AUTO",
-     "cat": "GM",
-     "title": "Corvette C5-R that won the Zolder 24 Hours goes up for auction",
-     "source": "AutoNext.co",
-     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNSFI5aVUwdXU5VnU3TWxtOW5zVXRRejRXMkFFc3hSdkt4Smt0Y1VQblAxS3pZUnhsSW0zNzlfVjZYc0RfX0tTSDVGbmx4bHJpaHNCbGFXdUZDWEh1OFA2U3Q2MWhpUzBKd1RudDJsYmdpakZqNlNON0swYWdzdy1idTZreVJvYTZuakE?oc=5",
-     "date": "2026-12-20",
-     "ts": "2026-12-21T05:00+00:00",
-     "score": 4.0,
-     "why": "Fresh",
      "b": [
       "gm",
       "classics"
@@ -4090,7 +4100,7 @@ window.DG_NEWS = {
      "source": "Sports Car Digest",
      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5nNDVRV2ctdTRJd2lud29UUEkydWRVeWhacm5XdU1WZHJjcUdnX0dvVy1Jb2JFR2NuU3lHSGxJRWpKSV92V3c3cVAxUGRCekxuTUJncjUtbE1Lbk9ka1BuazI2TmRXRUpCSWh6UXVkUQ?oc=5",
      "date": "2026-12-20",
-     "ts": "2026-12-21T05:00+00:00",
+     "ts": "2026-12-21T05:18+00:00",
      "score": 4.0,
      "why": "Fresh",
      "b": [
@@ -4105,7 +4115,7 @@ window.DG_NEWS = {
      "source": "Sports Car Digest",
      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1fNl9mNVVnNjNHV1B2ZzlYM0s5R2UyVkhXN2d2U3BwU1NNc2F1TzFFR2FMMVMyS2FxdFJMdjBoSEJPYUZlVUM4S3o4a0JMSlZNQjdWUlRvcTdaSnBaWUZuczZUY2JFSkhaNjRrdTBGa0d1a3ZhWGdRNDV6bw?oc=5",
      "date": "2026-12-20",
-     "ts": "2026-12-21T05:00+00:00",
+     "ts": "2026-12-21T05:18+00:00",
      "score": 4.0,
      "why": "Fresh",
      "b": [
@@ -4120,7 +4130,7 @@ window.DG_NEWS = {
      "source": "Motor1.com",
      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9iaU1wN1E1blJYWGlMeXJ6NEpYbThfQVhacmlGenFSYWltTGFWR1VRUlhXa2hIZEw5WFpKQm55b2JoUW0xeW5mNy1GblFUQ0xialRKZ2RwNzJmVFhUQVVzRm5xdmI3Sy1udDZDYnc4TmZtR0N5TW5RMFBGUDk?oc=5",
      "date": "2026-12-20",
-     "ts": "2026-12-21T05:00+00:00",
+     "ts": "2026-12-21T05:18+00:00",
      "score": 4.0,
      "why": "Fresh",
      "b": [
@@ -4134,7 +4144,7 @@ window.DG_NEWS = {
      "source": "autoevolution",
      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQYngxWUpoNEVTMElfVl9SajA2TkxGbmVpLXZJenFxV3lhU09EbXFheWxpTzROdm9PdDRiXzAyRWJLWGEtd0JvT1V2cXNpNnZQWWJXY19faEhOa0d5YUwtbWJwSnJFejA4ZkpJZlVtRmVSQW9JckN0WVdwNXMyQnYtS1ZLWVVIWXQtWUZzX2xhVS1wX19PSHFtajkyMnUzSWdSRl85cURoczBSekpHV1RibW9Xa3h3aHFWbncyOC1Rd1RUVlBJZU5uN19PNXRzSGdzS2l5dnBPWl83cVk?oc=5",
      "date": "2026-12-20",
-     "ts": "2026-12-21T05:00+00:00",
+     "ts": "2026-12-21T05:18+00:00",
      "score": 4.0,
      "why": "Fresh",
      "b": [
@@ -4148,7 +4158,7 @@ window.DG_NEWS = {
      "source": "Motor1.com",
      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5RZ3h4RFhJVXFJOWNkQS1Cb3lEM2ZjSUQ2TVBfN25FeEkzNHZpekFSTXZxNkdhd1FlMVBWZGZUemtJV1BiTW53bU51T0VVVmp2cUxYbTc2OHdhWFJhR0FOSFdSMjRWbkdYeFplTEI5Ym1SaXpS?oc=5",
      "date": "2026-12-20",
-     "ts": "2026-12-21T05:00+00:00",
+     "ts": "2026-12-21T05:18+00:00",
      "score": 4.0,
      "why": "Fresh",
      "b": [
