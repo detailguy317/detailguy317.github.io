@@ -1,19 +1,7 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-21T06:00+00:00",
+ "updated": "2026-12-21T06:30+00:00",
  "slots": [
-  {
-   "type": "video",
-   "id": "QyYAco9ZOlM",
-   "title": "🔴 Watch Full INDYCAR Races Live | Classic Race Marathon",
-   "channel": "NTT INDYCAR SERIES",
-   "kind": "loop",
-   "date": "2026-12-17T20:00:19Z",
-   "viewers": "198",
-   "thumb": "https://i.ytimg.com/vi/QyYAco9ZOlM/mqdefault.jpg?v=6b240fee",
-   "trusted": true,
-   "embed": true
-  },
   {
    "type": "video",
    "id": "YA1ruaeoZZY",
@@ -21,20 +9,32 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "30",
+   "viewers": "25",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
   },
   {
    "type": "video",
-   "id": "DlTFefV2Jks",
-   "title": "Mt. Zion Snocross National Pro Final | Round 2 | AMSOIL Championship Snocross 12/19/26 | Highlights",
-   "channel": "FloRacing",
+   "id": "l6MOJCCFL9c",
+   "title": "First-Time Winner & High-Speed Ardennes Battle | DTM 2022 Spa-Francorchamps Race 2",
+   "channel": "DTM",
    "kind": "recent",
-   "date": "2026-12-20T03:07:02Z",
+   "date": "2026-12-20T13:00:04Z",
    "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/DlTFefV2Jks/mqdefault.jpg",
+   "thumb": "https://i.ytimg.com/vi/l6MOJCCFL9c/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "fJ3zxJHoYZI",
+   "title": "WRC More Than Machine S3 E3: No More Excuses | Croatia Rally & Vodafone Rally de Portugal",
+   "channel": "FIA World Rally Championship",
+   "kind": "recent",
+   "date": "2026-12-20T10:00:10Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/fJ3zxJHoYZI/mqdefault.jpg",
    "trusted": true,
    "embed": true
   }
@@ -42,24 +42,12 @@ window.DG_RACING_AUTO = {
  "live": [
   {
    "type": "video",
-   "id": "Zwehz6lY_OE",
-   "title": "DRAG🚦RACING TX 🤘🏿STYLE ‼️LIVE ‼️IN THA GUT📍🗣️ BIG 💰 BIG POWER GRUDGE TNT‼️ ‼️MUST L👀K👍🏿🔔SUB 12/20/26",
-   "channel": "The Kings World 🌍 (MrTopOffJking)",
-   "kind": "live",
-   "date": "2026-12-21T05:28:33Z",
-   "viewers": "6",
-   "thumb": "https://i.ytimg.com/vi/Zwehz6lY_OE/mqdefault.jpg?v=6b282952",
-   "trusted": false,
-   "embed": true
-  },
-  {
-   "type": "video",
    "id": "W-USUz96rQ8",
    "title": "Mission Raceway Drag Racer Christmas \"Fireplace\" Channel",
    "channel": "MRP Lordco TV",
    "kind": "live",
    "date": "2026-12-17T00:59:08Z",
-   "viewers": "6",
+   "viewers": "5",
    "thumb": "https://i.ytimg.com/vi/W-USUz96rQ8/mqdefault.jpg?v=6b233773",
    "trusted": false,
    "embed": true
@@ -80,24 +68,12 @@ window.DG_RACING_AUTO = {
  "found": [
   {
    "type": "video",
-   "id": "Zwehz6lY_OE",
-   "title": "DRAG🚦RACING TX 🤘🏿STYLE ‼️LIVE ‼️IN THA GUT📍🗣️ BIG 💰 BIG POWER GRUDGE TNT‼️ ‼️MUST L👀K👍🏿🔔SUB 12/20/26",
-   "channel": "The Kings World 🌍 (MrTopOffJking)",
-   "kind": "live",
-   "date": "2026-12-21T05:28:33Z",
-   "viewers": "6",
-   "thumb": "https://i.ytimg.com/vi/Zwehz6lY_OE/mqdefault.jpg?v=6b282952",
-   "trusted": false,
-   "embed": true
-  },
-  {
-   "type": "video",
    "id": "W-USUz96rQ8",
    "title": "Mission Raceway Drag Racer Christmas \"Fireplace\" Channel",
    "channel": "MRP Lordco TV",
    "kind": "live",
    "date": "2026-12-17T00:59:08Z",
-   "viewers": "6",
+   "viewers": "5",
    "thumb": "https://i.ytimg.com/vi/W-USUz96rQ8/mqdefault.jpg?v=6b233773",
    "trusted": false,
    "embed": true
@@ -116,24 +92,12 @@ window.DG_RACING_AUTO = {
   },
   {
    "type": "video",
-   "id": "QyYAco9ZOlM",
-   "title": "🔴 Watch Full INDYCAR Races Live | Classic Race Marathon",
-   "channel": "NTT INDYCAR SERIES",
-   "kind": "loop",
-   "date": "2026-12-17T20:00:19Z",
-   "viewers": "198",
-   "thumb": "https://i.ytimg.com/vi/QyYAco9ZOlM/mqdefault.jpg?v=6b240fee",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
    "id": "YA1ruaeoZZY",
    "title": "LIVE NOW: FloRacing 24/7",
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "30",
+   "viewers": "25",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
@@ -164,6 +128,30 @@ window.DG_RACING_AUTO = {
   },
   {
    "type": "video",
+   "id": "l6MOJCCFL9c",
+   "title": "First-Time Winner & High-Speed Ardennes Battle | DTM 2022 Spa-Francorchamps Race 2",
+   "channel": "DTM",
+   "kind": "recent",
+   "date": "2026-12-20T13:00:04Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/l6MOJCCFL9c/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "fJ3zxJHoYZI",
+   "title": "WRC More Than Machine S3 E3: No More Excuses | Croatia Rally & Vodafone Rally de Portugal",
+   "channel": "FIA World Rally Championship",
+   "kind": "recent",
+   "date": "2026-12-20T10:00:10Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/fJ3zxJHoYZI/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
    "id": "DlTFefV2Jks",
    "title": "Mt. Zion Snocross National Pro Final | Round 2 | AMSOIL Championship Snocross 12/19/26 | Highlights",
    "channel": "FloRacing",
@@ -171,30 +159,6 @@ window.DG_RACING_AUTO = {
    "date": "2026-12-20T03:07:02Z",
    "viewers": null,
    "thumb": "https://i.ytimg.com/vi/DlTFefV2Jks/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "tFQMTFqNRxc",
-   "title": "INDYCAR drivers come from EVERYWHERE! 🗺️ #indycar #racing",
-   "channel": "NTT INDYCAR SERIES",
-   "kind": "recent",
-   "date": "2026-12-19T20:03:19Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/tFQMTFqNRxc/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "WPD2ZmcvPbg",
-   "title": "MOPAR NHRA Las Vegas Nationals powered by Dodge Full Braodcast",
-   "channel": "NHRA",
-   "kind": "recent",
-   "date": "2026-12-19T18:00:06Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/WPD2ZmcvPbg/mqdefault.jpg",
    "trusted": true,
    "embed": true
   },
@@ -233,6 +197,18 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/eFeqpSTpNCA/mqdefault.jpg",
    "trusted": true,
    "embed": false
+  },
+  {
+   "type": "video",
+   "id": "dgMJ0NdHgzM",
+   "title": "Eau Rouge Duel & Pit Stop Drama in Changeable Weather! | DTM 2022 Spa-Francorchamps – Race 1",
+   "channel": "DTM",
+   "kind": "recent",
+   "date": "2026-12-19T13:00:05Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/dgMJ0NdHgzM/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
   },
   {
    "type": "video",
@@ -284,73 +260,13 @@ window.DG_RACING_AUTO = {
   },
   {
    "type": "video",
-   "id": "wJ6ngjKMEVI",
-   "title": "Max Verstappen's BEST GT Racing Moments of 2026 | GT World",
-   "channel": "GTWorld",
+   "id": "dY0AE2wC1ss",
+   "title": "Ferrari vs. McLaren going at it in Zandvoort 🚀🏁 #DTM #racing #shorts",
+   "channel": "DTM",
    "kind": "recent",
-   "date": "2026-12-18T17:00:36Z",
+   "date": "2026-12-18T15:00:04Z",
    "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/wJ6ngjKMEVI/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "rj95sti8uUU",
-   "title": "Every second of the weekend counts ⏰ #indycar #racing #leavingwork",
-   "channel": "NTT INDYCAR SERIES",
-   "kind": "recent",
-   "date": "2026-12-18T14:30:14Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/rj95sti8uUU/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "eD-YB7eaIVU",
-   "title": "This is a safe space 😌  #indycar #dune3 #avengersdoomsday",
-   "channel": "NTT INDYCAR SERIES",
-   "kind": "recent",
-   "date": "2026-12-17T22:00:00Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/eD-YB7eaIVU/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "KleNX8rybPY",
-   "title": "Tell us about the first NHRA event you ever attended! #FanPoll powered by @AMKUSRescueSystems",
-   "channel": "NHRA",
-   "kind": "recent",
-   "date": "2026-12-17T20:51:20Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/KleNX8rybPY/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "EeWHMu9o72o",
-   "title": "Teammate vs. Teammate for the WIN | INDYCAR Film Room",
-   "channel": "NTT INDYCAR SERIES",
-   "kind": "recent",
-   "date": "2026-12-17T15:26:39Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/EeWHMu9o72o/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "wFmOjrI24rc",
-   "title": "Definitely one of the more messy celebrations 😳 #indycar #traditions #racing",
-   "channel": "NTT INDYCAR SERIES",
-   "kind": "recent",
-   "date": "2026-12-17T00:00:17Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/wFmOjrI24rc/mqdefault.jpg",
+   "thumb": "https://i.ytimg.com/vi/dY0AE2wC1ss/mqdefault.jpg",
    "trusted": true,
    "embed": true
   },
@@ -368,25 +284,13 @@ window.DG_RACING_AUTO = {
   },
   {
    "type": "video",
-   "id": "lxp3-pcvzWU",
-   "title": "The Wildest NASCAR Crashes of 2026",
-   "channel": "NASCAR",
+   "id": "cIZOY33jvMg",
+   "title": "Late braking perfection! 💨 #DTM #racing #shorts",
+   "channel": "DTM",
    "kind": "recent",
-   "date": "2026-12-16T22:00:29Z",
+   "date": "2026-12-16T15:00:34Z",
    "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/lxp3-pcvzWU/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "MB6Eu5-taBI",
-   "title": "Right Trailers Outlaw Street to become official NHRA category in 2027",
-   "channel": "NHRA",
-   "kind": "recent",
-   "date": "2026-12-16T15:19:29Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/MB6Eu5-taBI/mqdefault.jpg",
+   "thumb": "https://i.ytimg.com/vi/cIZOY33jvMg/mqdefault.jpg",
    "trusted": true,
    "embed": true
   }
