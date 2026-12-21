@@ -1,6 +1,6 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-21T05:00+00:00",
+ "updated": "2026-12-21T05:30+00:00",
  "slots": [
   {
    "type": "video",
@@ -9,7 +9,7 @@ window.DG_RACING_AUTO = {
    "channel": "NTT INDYCAR SERIES",
    "kind": "loop",
    "date": "2026-12-17T20:00:19Z",
-   "viewers": "187",
+   "viewers": "199",
    "thumb": "https://i.ytimg.com/vi/QyYAco9ZOlM/mqdefault.jpg?v=6b240fee",
    "trusted": true,
    "embed": true
@@ -21,20 +21,20 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "31",
+   "viewers": "26",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
   },
   {
    "type": "video",
-   "id": "fJ3zxJHoYZI",
-   "title": "WRC More Than Machine S3 E3: No More Excuses | Croatia Rally & Vodafone Rally de Portugal",
-   "channel": "FIA World Rally Championship",
+   "id": "sR07J2wQQIg",
+   "title": "FULL RACE: RACE 25 | 2017 Newcastle | Supercars Throwback",
+   "channel": "Supercars",
    "kind": "recent",
-   "date": "2026-12-20T10:00:10Z",
+   "date": "2026-12-21T03:00:01Z",
    "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/fJ3zxJHoYZI/mqdefault.jpg",
+   "thumb": "https://i.ytimg.com/vi/sR07J2wQQIg/mqdefault.jpg",
    "trusted": true,
    "embed": true
   }
@@ -47,8 +47,20 @@ window.DG_RACING_AUTO = {
    "channel": "MRP Lordco TV",
    "kind": "live",
    "date": "2026-12-17T00:59:08Z",
-   "viewers": "4",
+   "viewers": "7",
    "thumb": "https://i.ytimg.com/vi/W-USUz96rQ8/mqdefault.jpg?v=6b233773",
+   "trusted": false,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "Zwehz6lY_OE",
+   "title": "DRAG🚦RACING TX 🤘🏿STYLE ‼️LIVE ‼️IN THA GUT📍🗣️ BIG 💰 BIG POWER GRUDGE TNT‼️ ‼️MUST L👀K👍🏿🔔SUB 12/20/26",
+   "channel": "The Kings World 🌍 (MrTopOffJking)",
+   "kind": "live",
+   "date": "2026-12-21T05:28:33Z",
+   "viewers": "1",
+   "thumb": "https://i.ytimg.com/vi/Zwehz6lY_OE/mqdefault.jpg?v=6b282952",
    "trusted": false,
    "embed": true
   },
@@ -73,8 +85,20 @@ window.DG_RACING_AUTO = {
    "channel": "MRP Lordco TV",
    "kind": "live",
    "date": "2026-12-17T00:59:08Z",
-   "viewers": "4",
+   "viewers": "7",
    "thumb": "https://i.ytimg.com/vi/W-USUz96rQ8/mqdefault.jpg?v=6b233773",
+   "trusted": false,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "Zwehz6lY_OE",
+   "title": "DRAG🚦RACING TX 🤘🏿STYLE ‼️LIVE ‼️IN THA GUT📍🗣️ BIG 💰 BIG POWER GRUDGE TNT‼️ ‼️MUST L👀K👍🏿🔔SUB 12/20/26",
+   "channel": "The Kings World 🌍 (MrTopOffJking)",
+   "kind": "live",
+   "date": "2026-12-21T05:28:33Z",
+   "viewers": "1",
+   "thumb": "https://i.ytimg.com/vi/Zwehz6lY_OE/mqdefault.jpg?v=6b282952",
    "trusted": false,
    "embed": true
   },
@@ -97,7 +121,7 @@ window.DG_RACING_AUTO = {
    "channel": "NTT INDYCAR SERIES",
    "kind": "loop",
    "date": "2026-12-17T20:00:19Z",
-   "viewers": "187",
+   "viewers": "199",
    "thumb": "https://i.ytimg.com/vi/QyYAco9ZOlM/mqdefault.jpg?v=6b240fee",
    "trusted": true,
    "embed": true
@@ -109,8 +133,32 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "31",
+   "viewers": "26",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "sR07J2wQQIg",
+   "title": "FULL RACE: RACE 25 | 2017 Newcastle | Supercars Throwback",
+   "channel": "Supercars",
+   "kind": "recent",
+   "date": "2026-12-21T03:00:01Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/sR07J2wQQIg/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "lFK9HhLabqA",
+   "title": "A huge shunt at Forrest's Elbow 🤕 #RepcoSC #Supercars",
+   "channel": "Supercars",
+   "kind": "recent",
+   "date": "2026-12-21T01:00:12Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/lFK9HhLabqA/mqdefault.jpg",
    "trusted": true,
    "embed": true
   },
@@ -140,6 +188,18 @@ window.DG_RACING_AUTO = {
   },
   {
    "type": "video",
+   "id": "l6MOJCCFL9c",
+   "title": "First-Time Winner & High-Speed Ardennes Battle | DTM 2022 Spa-Francorchamps Race 2",
+   "channel": "DTM",
+   "kind": "recent",
+   "date": "2026-12-20T13:00:04Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/l6MOJCCFL9c/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
    "id": "fJ3zxJHoYZI",
    "title": "WRC More Than Machine S3 E3: No More Excuses | Croatia Rally & Vodafone Rally de Portugal",
    "channel": "FIA World Rally Championship",
@@ -152,6 +212,18 @@ window.DG_RACING_AUTO = {
   },
   {
    "type": "video",
+   "id": "DlTFefV2Jks",
+   "title": "Mt. Zion Snocross National Pro Final | Round 2 | AMSOIL Championship Snocross 12/19/26 | Highlights",
+   "channel": "FloRacing",
+   "kind": "recent",
+   "date": "2026-12-20T03:07:02Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/DlTFefV2Jks/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
    "id": "tFQMTFqNRxc",
    "title": "INDYCAR drivers come from EVERYWHERE! 🗺️ #indycar #racing",
    "channel": "NTT INDYCAR SERIES",
@@ -159,6 +231,18 @@ window.DG_RACING_AUTO = {
    "date": "2026-12-19T20:03:19Z",
    "viewers": null,
    "thumb": "https://i.ytimg.com/vi/tFQMTFqNRxc/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "WPD2ZmcvPbg",
+   "title": "MOPAR NHRA Las Vegas Nationals powered by Dodge Full Braodcast",
+   "channel": "NHRA",
+   "kind": "recent",
+   "date": "2026-12-19T18:00:06Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/WPD2ZmcvPbg/mqdefault.jpg",
    "trusted": true,
    "embed": true
   },
@@ -212,6 +296,18 @@ window.DG_RACING_AUTO = {
   },
   {
    "type": "video",
+   "id": "dgMJ0NdHgzM",
+   "title": "Eau Rouge Duel & Pit Stop Drama in Changeable Weather! | DTM 2022 Spa-Francorchamps – Race 1",
+   "channel": "DTM",
+   "kind": "recent",
+   "date": "2026-12-19T13:00:05Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/dgMJ0NdHgzM/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
    "id": "CkNjXrB1_ls",
    "title": "【R.R.D.】2026 Rd.3/Rd.8 MOTEGI GT 250km RACE",
    "channel": "SUPER GT Official Channel",
@@ -231,6 +327,30 @@ window.DG_RACING_AUTO = {
    "date": "2026-12-19T07:00:07Z",
    "viewers": null,
    "thumb": "https://i.ytimg.com/vi/Ask8Mlk9arw/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "HN4qSPSgW1I",
+   "title": "Mt. Zion Snocross National | Pro Final Round 1 | AMSOIL Championship Snocross 12/18/26 | Highlights",
+   "channel": "FloRacing",
+   "kind": "recent",
+   "date": "2026-12-19T04:55:09Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/HN4qSPSgW1I/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "H9fOe4jmhxk",
+   "title": "🏁 Tanner Holmes says the future is bright with #HighLimitRacing and he’s glad to be apart of it. 👍",
+   "channel": "FloRacing",
+   "kind": "recent",
+   "date": "2026-12-18T23:15:25Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/H9fOe4jmhxk/mqdefault.jpg",
    "trusted": true,
    "embed": true
   },
@@ -260,6 +380,18 @@ window.DG_RACING_AUTO = {
   },
   {
    "type": "video",
+   "id": "wJ6ngjKMEVI",
+   "title": "Max Verstappen's BEST GT Racing Moments of 2026 | GT World",
+   "channel": "GTWorld",
+   "kind": "recent",
+   "date": "2026-12-18T17:00:36Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/wJ6ngjKMEVI/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
    "id": "eLfvK3EAvCw",
    "title": "Every Race Start of the 2026 Season | FIA WEC",
    "channel": "FIA World Endurance Championship",
@@ -267,6 +399,18 @@ window.DG_RACING_AUTO = {
    "date": "2026-12-18T17:00:27Z",
    "viewers": null,
    "thumb": "https://i.ytimg.com/vi/eLfvK3EAvCw/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "dY0AE2wC1ss",
+   "title": "Ferrari vs. McLaren going at it in Zandvoort 🚀🏁 #DTM #racing #shorts",
+   "channel": "DTM",
+   "kind": "recent",
+   "date": "2026-12-18T15:00:04Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/dY0AE2wC1ss/mqdefault.jpg",
    "trusted": true,
    "embed": true
   },
@@ -308,6 +452,18 @@ window.DG_RACING_AUTO = {
   },
   {
    "type": "video",
+   "id": "N77mSf8a2bo",
+   "title": "Top 10 Best Battles | 2026 Repco Supercars Championship",
+   "channel": "Supercars",
+   "kind": "recent",
+   "date": "2026-12-17T22:00:38Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/N77mSf8a2bo/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
    "id": "eD-YB7eaIVU",
    "title": "This is a safe space 😌  #indycar #dune3 #avengersdoomsday",
    "channel": "NTT INDYCAR SERIES",
@@ -315,6 +471,18 @@ window.DG_RACING_AUTO = {
    "date": "2026-12-17T22:00:00Z",
    "viewers": null,
    "thumb": "https://i.ytimg.com/vi/eD-YB7eaIVU/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "KleNX8rybPY",
+   "title": "Tell us about the first NHRA event you ever attended! #FanPoll powered by @AMKUSRescueSystems",
+   "channel": "NHRA",
+   "kind": "recent",
+   "date": "2026-12-17T20:51:20Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/KleNX8rybPY/mqdefault.jpg",
    "trusted": true,
    "embed": true
   },
@@ -368,6 +536,18 @@ window.DG_RACING_AUTO = {
   },
   {
    "type": "video",
+   "id": "ZpcktQOQEnc",
+   "title": "FULL RACE: RACE 30 | 2019 Sandown | Supercars Throwback",
+   "channel": "Supercars",
+   "kind": "recent",
+   "date": "2026-12-17T03:00:37Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/ZpcktQOQEnc/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
    "id": "wFmOjrI24rc",
    "title": "Definitely one of the more messy celebrations 😳 #indycar #traditions #racing",
    "channel": "NTT INDYCAR SERIES",
@@ -375,42 +555,6 @@ window.DG_RACING_AUTO = {
    "date": "2026-12-17T00:00:17Z",
    "viewers": null,
    "thumb": "https://i.ytimg.com/vi/wFmOjrI24rc/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "lxp3-pcvzWU",
-   "title": "The Wildest NASCAR Crashes of 2026",
-   "channel": "NASCAR",
-   "kind": "recent",
-   "date": "2026-12-16T22:00:29Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/lxp3-pcvzWU/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "yWi7IEnk40o",
-   "title": "Every Race Start of the Season Part 2 🏎️.",
-   "channel": "FIA World Endurance Championship",
-   "kind": "recent",
-   "date": "2026-12-16T17:00:14Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/yWi7IEnk40o/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "O4Ay9SwGF4s",
-   "title": "SUPER GT HEROES 2026 100戦 ドライバー＆スポンサー表彰",
-   "channel": "SUPER GT Official Channel",
-   "kind": "recent",
-   "date": "2026-12-16T09:00:26Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/O4Ay9SwGF4s/mqdefault.jpg",
    "trusted": true,
    "embed": true
   }
