@@ -263,6 +263,10 @@ footer{margin-top:.5em;font-size:.72em;color:#aaa;text-align:right}
 .ins-tips{background:#111;border:1px solid #333;border-radius:8px;padding:10px 12px;color:#ddd;font-size:.92em;margin:6px 0 8px}
 .ins-tips ul{margin:6px 0 0 18px}.ins-tips li{margin:3px 0}
 .aff-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:8px}
+.learnGrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:8px}
+.learnCard{display:flex;flex-direction:column;align-items:flex-start;text-align:left;gap:3px;padding:10px 12px;background:rgba(0,0,0,.35)!important;border:1px solid #ff6a00!important;color:#fff!important;border-radius:10px;cursor:pointer;font-weight:400}
+.learnCard b,.learnCard i,.learnCard span{display:block!important;width:100%}.learnCard b{color:#ff8a2a;font-size:15px}.learnCard i{color:#aaa;font-size:12px;font-style:normal;margin-bottom:3px}.learnCard span{font-size:13px;line-height:1.35;color:#ddd;font-weight:400}
+.learnCard:hover{background:rgba(255,106,0,.12)!important}
 
 /* racing HQ */
 .hq-open{display:block;margin:0 auto 10px!important;text-align:center!important;width:min(720px,100%)!important;background:linear-gradient(145deg,#ff6a00,#ff3b00)!important;font-weight:800!important;letter-spacing:1px}
@@ -460,7 +464,7 @@ footer{margin-top:.5em;font-size:.72em;color:#aaa;text-align:right}
 
 /* ===== CarStuff v3: tabs, ranked stories, bubbles, week history, deals ===== */
 #autoInfoModal .modal-content{max-width:1100px}
-#autoInfoModal .csTabs{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px;padding:6px;margin:6px 0 14px;border-radius:14px;background:#141414;border:1px solid #2a2a2a}
+#autoInfoModal .csTabs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;padding:6px;margin:6px 0 14px;border-radius:14px;background:#141414;border:1px solid #2a2a2a}
 #autoInfoModal .csTabs button{display:flex;flex-direction:column;align-items:center;gap:2px;margin:0;padding:11px 6px;border-radius:10px;background:#1c1c1c;border:1px solid #2e2e2e;color:#e6e6e6;text-align:center;transform:none}
 #autoInfoModal .csTabs button b{font-size:15px}#autoInfoModal .csTabs button small{font-size:11px;color:#aaa;font-weight:500}
 #autoInfoModal .csTabs button:hover{background:#2a1a0e;border-color:#ff6600;box-shadow:none;transform:none}
@@ -1254,6 +1258,10 @@ function closeAllPopups(){ closeStockChartPopup(); [1,2,3].forEach(closeLeftPopu
       <button role="tab" data-p="deals" onclick="csTab('deals')"><b>💲 Deals</b><small>Offers · X-Plan</small></button>
       <button role="tab" data-p="guides" onclick="csTab('guides')"><b>📚 Guides</b><small>Free + Premium</small></button>
       <button role="tab" data-p="links" onclick="csTab('links')"><b>🔗 Links & Tools</b><small>Insurance · parts · sites</small></button>
+      <button role="tab" data-p="lights" onclick="csTab('lights')" hidden><b>🎄 Holiday Lights</b><small>Racetrack light shows</small></button>
+      <button role="tab" data-p="history" onclick="csTab('history')"><b>🕰️ Car History</b><small>Timeline · lost brands</small></button>
+      <button role="tab" data-p="how" onclick="csTab('how')"><b>⚙️ How It Works</b><small>Engines · fuel · EVs</small></button>
+      <button role="tab" data-p="learn" onclick="csTab('learn')"><b>🎓 Learn & Train</b><small>Schools · ASE · by state</small></button>
     </div>
 
     <div class="csPane" id="csPane-top">
@@ -1282,6 +1290,11 @@ function closeAllPopups(){ closeStockChartPopup(); [1,2,3].forEach(closeLeftPopu
       <div class="csList" id="csDealNews"></div>
       <div class="disclaimer">DG317 isn't a dealer and doesn't sell cars. Programs, rules and eligibility are set by each automaker and can change any time. Always confirm with the automaker or dealer before you sign.</div>
     </div>
+
+    <div class="csPane" id="csPane-lights" hidden><div id="csLights"></div></div>
+    <div class="csPane" id="csPane-history" hidden><div id="csHistory"></div></div>
+    <div class="csPane" id="csPane-how" hidden><div id="csHow"></div></div>
+    <div class="csPane" id="csPane-learn" hidden><div id="csLearn"></div></div>
 
     <div class="csPane" id="csPane-guides" hidden>
       <h3 class="premHead">💎 Premium Guides</h3>
@@ -1424,6 +1437,8 @@ function closeAllPopups(){ closeStockChartPopup(); [1,2,3].forEach(closeLeftPopu
     <div class="small-note" style="margin:0 0 8px">Tap a picture to open it, then print it (letter size). Want them all? Grab the whole book.</div>
     <div class="colorGrid"><button class="colorCard" onclick="openLink('coloring/holiday-cruiser.pdf')" title="Print Holiday Cruiser"><img src="coloring/holiday-cruiser.jpg" alt="Holiday Cruiser coloring page" loading="lazy"><span>Holiday Cruiser</span><b>🖨️ Print</b></button><button class="colorCard" onclick="openLink('coloring/winter-race-day.pdf')" title="Print DG's Winter Race Day"><img src="coloring/winter-race-day.jpg" alt="DG's Winter Race Day coloring page" loading="lazy"><span>DG's Winter Race Day</span><b>🖨️ Print</b></button><button class="colorCard" onclick="openLink('coloring/off-road-4x4.pdf')" title="Print Off-Road 4x4"><img src="coloring/off-road-4x4.jpg" alt="Off-Road 4x4 coloring page" loading="lazy"><span>Off-Road 4x4</span><b>🖨️ Print</b></button><button class="colorCard" onclick="openLink('coloring/winged-race-car.pdf')" title="Print Winged Race Car"><img src="coloring/winged-race-car.jpg" alt="Winged Race Car coloring page" loading="lazy"><span>Winged Race Car</span><b>🖨️ Print</b></button><button class="colorCard" onclick="openLink('coloring/checkered-flag-17.pdf')" title="Print Checkered Flag #17"><img src="coloring/checkered-flag-17.jpg" alt="Checkered Flag #17 coloring page" loading="lazy"><span>Checkered Flag #17</span><b>🖨️ Print</b></button><button class="colorCard" onclick="openLink('coloring/forest-road-racer.pdf')" title="Print Racing Through the Forest"><img src="coloring/forest-road-racer.jpg" alt="Racing Through the Forest coloring page" loading="lazy"><span>Racing Through the Forest</span><b>🖨️ Print</b></button><button class="colorCard" onclick="openLink('coloring/endurance-racer.pdf')" title="Print Endurance Racer"><img src="coloring/endurance-racer.jpg" alt="Endurance Racer coloring page" loading="lazy"><span>Endurance Racer</span><b>🖨️ Print</b></button><button class="colorCard" onclick="openLink('coloring/detailguy317s-garage.pdf')" title="Print DetailGuy317's Garage"><img src="coloring/detailguy317s-garage.jpg" alt="DetailGuy317's Garage coloring page" loading="lazy"><span>DetailGuy317's Garage</span><b>🖨️ Print</b></button></div>
     <button onclick="openLink('coloring/DG317-Coloring-Book.pdf')" style="margin-top:10px">📚 Print the whole DG317 Coloring Book (all 8 pages, free)</button>
+    <h3>🎓 Want to be a mechanic someday?</h3>
+    <button onclick="closeModal('kidsModal');openModal('autoInfoModal');csTab('learn')" style="margin-top:4px">🎓 Schools, ASE and training (by state) → CarStuff · Learn &amp; Train</button>
   </div>
 </div>
 
@@ -1503,7 +1518,7 @@ const DG_CONFIG = {
   newsletterFormHeight: 60,
   // EV charger finder (U.S. DOE). "DEMO_KEY" works (about 30 looks an hour per visitor). Free own key: developer.nrel.gov/signup
   nrelKey: "DEMO_KEY",
-  // Where the Dashboard traffic map starts. Never Helena. Visitors can tap "Mine" to see their own area.
+  // Where the Dashboard traffic map starts. Never the owner's town. Visitors can tap "Mine" to see their own area.
   trafficCity: {name:"Detroit", lat:42.3314, lon:-83.0458},
 
   // FREE MODE: true = no prices or memberships anywhere; the guides below are free downloads.
@@ -1586,14 +1601,14 @@ const DG_ENTH=[
   ["🔧 LS1Tech (LS/LT swaps)","https://www.ls1tech.com"],["🏁 CorvetteForum","https://www.corvetteforum.com"],["🐝 Camaro6 Forum","https://www.camaro6.com"],
   ["🛻 GM-Trucks.com","https://www.gm-trucks.com"],["⚫ Pontiac – ForeverPontiac","https://foreverpontiac.com"]]},
  {g:"🔴 Dodge / Mopar / Jeep / Ram", note:"Mopar Muscle magazine closed in 2019 - these are where Mopar folks went.", l:[
-  ["🔧 Mopar (official)","https://www.mopar.com"],["😈 Dodge Direct Connection","https://www.dodge.com/power-broker-direct-connection.html"],["📰 Mopar Insiders","https://moparinsiders.com"],
+  ["🔧 Mopar (official)","https://www.mopar.com"],["😈 Dodge (official)","https://www.dodge.com"],["📰 Mopar Insiders","https://moparinsiders.com"],
   ["🗞️ Mopar Connection Magazine (free)","https://moparconnectionmagazine.com"],["🅰️ For A-Bodies Only","https://www.forabodiesonly.com"],["🐱 Hellcat.org","https://www.hellcat.org"],
   ["🟢 JL Wrangler Forums","https://www.jlwranglerforums.com"],["🐏 Ram Forum","https://www.ramforum.com"]]},
  {g:"⚡ Tesla & EVs", l:[
   ["🔌 Tesla Motors Club (biggest forum)","https://teslamotorsclub.com"],["📰 Teslarati","https://www.teslarati.com"],["⚡ Electrek","https://electrek.co"],
   ["🔋 InsideEVs","https://insideevs.com"],["📘 Tesla service manuals (official)","https://service.tesla.com"],["🗺️ PlugShare (chargers)","https://www.plugshare.com"]]},
  {g:"🛻 Trucks, diesel & off-road", l:[
-  ["🚙 Four Wheeler","https://www.motortrend.com/four-wheeler/"],["📺 TFL (The Fast Lane)","https://tflcar.com"],["⛽ Diesel World","https://www.dieselworldmag.com"],
+  ["🚙 MotorTrend (Four Wheeler)","https://www.motortrend.com"],["📺 TFL (The Fast Lane)","https://tflcar.com"],["⛽ Diesel World","https://www.dieselworldmag.com"],
   ["🏜️ Ultra4 / King of the Hammers","https://www.ultra4racing.com"],["🧭 Expedition Portal","https://expeditionportal.com"]]},
  {g:"🌏 Imports worth knowing", l:[
   ["📸 Speedhunters","https://www.speedhunters.com"],["🇯🇵 Japanese Nostalgic Car","https://japanesenostalgiccar.com"],["🔴 Toyota GR (official)","https://www.toyota.com/grfamily"],
@@ -2112,6 +2127,7 @@ function csTab(p){
   window._csTab=p;
   document.querySelectorAll('#csTabs button').forEach(b=>{const on=b.dataset.p===p; b.classList.toggle('on',on); b.setAttribute('aria-selected',on);});
   document.querySelectorAll('#autoInfoModal .csPane').forEach(el=>el.hidden=el.id!=='csPane-'+p);
+  if(window['csRender_'+p]) window['csRender_'+p]();
 }
 function csTopRender(){
   const items=((window.DG_NEWS||{}).items||[]).slice(0,3);
@@ -2523,13 +2539,13 @@ function buildKids(){
   quizI=0; quizScore=0; quizShow();
 }
 function kidsList(){ return ((window.DG_LIVE||{}).kids||[]).filter(k=>k.id); }
-function kidsShow(){
+function kidsShow(play){
   const L=kidsList(), el=document.getElementById('kidsScreen');
   document.getElementById('kidsCh').textContent='CH '+(L.length?kidsI+1:'--');
-  if(L.length && !IS_PREVIEW){ const k=L[kidsI]; el.innerHTML=`<iframe src="https://www.youtube-nocookie.com/embed/${encodeURIComponent(k.id)}?rel=0" title="${esc(k.title||'Kids video')}" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe>`; }
+  if(L.length && !IS_PREVIEW){ const k=L[kidsI]; el.innerHTML=`<iframe src="https://www.youtube-nocookie.com/embed/${encodeURIComponent(k.id)}?rel=0${play?'&autoplay=1&mute=1':''}" title="${esc(k.title||'Kids video')}" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe>`; }
   else el.innerHTML=`<div class="vid-empty"><b>📺 Junior Mechanics TV</b>${L.length?'Cartoons play here on the live site':'Pick kid videos in admin.html - or tap a channel below'}</div>`;
 }
-function kidsChannel(d){ const n=kidsList().length; if(!n) return; kidsI=(kidsI+d+n)%n; kidsShow(); }
+function kidsChannel(d){ const n=kidsList().length; if(!n) return; kidsI=(kidsI+d+n)%n; kidsShow(true); }
 function quizShow(){
   const box=document.getElementById('kidsQuiz');
   if(quizI>=KIDS_QUIZ.length){ box.innerHTML=`<div class="q">🏆 You got <b>${quizScore}</b> out of ${KIDS_QUIZ.length}! ${quizScore===KIDS_QUIZ.length?'Master Mechanic!':quizScore>=5?'Pit crew pro!':'Keep practicing, racer!'}</div><button style="text-align:center" onclick="quizI=0;quizScore=0;quizShow()">🔁 Play again</button>`; return; }
@@ -3142,16 +3158,19 @@ function dFollow(){ const S=DG_CONFIG.socials||{}; const pick=[['YouTube','▶ Y
     (Object.entries(S).some(([k,u])=>u&&k!=='YouTube'&&k!=='X')?'':'<em>more coming soon</em>'); }
 /* ---- homepage fit for v3 (right stack above the head, scales down on short screens) ---- */
 function dV3Fit(){
-  const rs=document.querySelector('.home-main .right-stack'); if(!rs) return; rs.style.transform='';
+  // uses the CSS "scale" property: the fade-in animation owns "transform", which was wiping out the old scale (Dec 20 fix)
+  const rs=document.querySelector('.home-main .right-stack'); if(!rs) return; rs.style.transform=''; rs.style.scale='';
   if(dMQ.matches) return;
-  const nb=document.getElementById('autoNewsTicker'), top=(nb?nb.getBoundingClientRect().bottom:98)+10, r=rs.getBoundingClientRect();
-  if(r.top<top){ const sc=Math.max(.55,(r.bottom-top)/r.height); rs.style.transform='scale('+sc.toFixed(3)+')'; }
+  const nb=document.getElementById('autoNewsTicker'), top=(nb?nb.getBoundingClientRect().bottom:98)+12, r=rs.getBoundingClientRect();
+  if(r.top<top){ const sc=Math.max(.55,(r.bottom-top)/r.height); rs.style.scale=sc.toFixed(3); }
 }
+addEventListener('load',()=>{ setTimeout(()=>window.dV3Fit&&dV3Fit(),3200); });   // again once the boxes have faded in
 addEventListener('keydown',e=>{ if(e.key==='Escape'){ if(document.getElementById('dgBigMap').classList.contains('show')) dBigMap(false); else if(document.body.classList.contains('dashOpen')&&!document.querySelector('.stock-modal.show')) toggleDash(false); } });
 </script>
 
 <!-- Racing HQ: grouped series, CHAMPION / races-to-go labels, scroll arrows on chip rows (Dec 7) -->
 <script src="racing-hq.js?v=20261216"></script>
+<script src="learn-hub.js?v=20261220b"></script>
 <!-- DG317 app mode (tab bar, side menus, heatmap, pop out to a new tab) - keep this LAST -->
 <link rel="stylesheet" href="app-mode.css">
 <script src="app-mode.js?v=20261216"></script>
