@@ -1,6 +1,6 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-22T06:00+00:00",
+ "updated": "2026-12-22T06:30+00:00",
  "slots": [
   {
    "type": "video",
@@ -9,8 +9,32 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "31",
+   "viewers": "26",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "l6MOJCCFL9c",
+   "title": "First-Time Winner & High-Speed Ardennes Battle | DTM 2022 Spa-Francorchamps Race 2",
+   "channel": "DTM",
+   "kind": "recent",
+   "date": "2026-12-20T13:00:04Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/l6MOJCCFL9c/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "fJ3zxJHoYZI",
+   "title": "WRC More Than Machine S3 E3: No More Excuses | Croatia Rally & Vodafone Rally de Portugal",
+   "channel": "FIA World Rally Championship",
+   "kind": "recent",
+   "date": "2026-12-20T10:00:10Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/fJ3zxJHoYZI/mqdefault.jpg",
    "trusted": true,
    "embed": true
   }
@@ -73,7 +97,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "31",
+   "viewers": "26",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
@@ -101,6 +125,30 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/gdE9a74zB54/mqdefault.jpg",
    "trusted": true,
    "embed": false
+  },
+  {
+   "type": "video",
+   "id": "l6MOJCCFL9c",
+   "title": "First-Time Winner & High-Speed Ardennes Battle | DTM 2022 Spa-Francorchamps Race 2",
+   "channel": "DTM",
+   "kind": "recent",
+   "date": "2026-12-20T13:00:04Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/l6MOJCCFL9c/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "fJ3zxJHoYZI",
+   "title": "WRC More Than Machine S3 E3: No More Excuses | Croatia Rally & Vodafone Rally de Portugal",
+   "channel": "FIA World Rally Championship",
+   "kind": "recent",
+   "date": "2026-12-20T10:00:10Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/fJ3zxJHoYZI/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
   },
   {
    "type": "video",
@@ -140,6 +188,30 @@ window.DG_RACING_AUTO = {
   },
   {
    "type": "video",
+   "id": "dgMJ0NdHgzM",
+   "title": "Eau Rouge Duel & Pit Stop Drama in Changeable Weather! | DTM 2022 Spa-Francorchamps – Race 1",
+   "channel": "DTM",
+   "kind": "recent",
+   "date": "2026-12-19T13:00:05Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/dgMJ0NdHgzM/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "CkNjXrB1_ls",
+   "title": "【R.R.D.】2026 Rd.3/Rd.8 MOTEGI GT 250km RACE",
+   "channel": "SUPER GT Official Channel",
+   "kind": "recent",
+   "date": "2026-12-19T10:00:14Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/CkNjXrB1_ls/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
    "id": "BsLbTRojpmo",
    "title": "F1 Animated 2026 - Part One 🤩",
    "channel": "FORMULA 1",
@@ -161,6 +233,42 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/1_QDZU_scos/mqdefault.jpg",
    "trusted": true,
    "embed": false
+  },
+  {
+   "type": "video",
+   "id": "dY0AE2wC1ss",
+   "title": "Ferrari vs. McLaren going at it in Zandvoort 🚀🏁 #DTM #racing #shorts",
+   "channel": "DTM",
+   "kind": "recent",
+   "date": "2026-12-18T15:00:04Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/dY0AE2wC1ss/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "6G3K0NzQnBA",
+   "title": "【SUPER GT HEROES 2026】ダイジェスト",
+   "channel": "SUPER GT Official Channel",
+   "kind": "recent",
+   "date": "2026-12-18T09:00:28Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/6G3K0NzQnBA/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "t6qCHuEgTXo",
+   "title": "MANABU ORIDO Final run in SUPER GT",
+   "channel": "SUPER GT Official Channel",
+   "kind": "recent",
+   "date": "2026-12-18T03:00:31Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/t6qCHuEgTXo/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
   }
  ],
  "reel": [
