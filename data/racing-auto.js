@@ -1,6 +1,6 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-22T19:00+00:00",
+ "updated": "2026-12-22T19:24+00:00",
  "slots": [
   {
    "type": "video",
@@ -33,7 +33,7 @@ window.DG_RACING_AUTO = {
    "channel": "NTT INDYCAR SERIES",
    "kind": "loop",
    "date": "2026-12-22T01:30:17Z",
-   "viewers": "140",
+   "viewers": "147",
    "thumb": "https://i.ytimg.com/vi/Iqd8GNRtcNI/mqdefault.jpg?v=6b29d042",
    "trusted": true,
    "embed": true
@@ -121,10 +121,34 @@ window.DG_RACING_AUTO = {
    "channel": "NTT INDYCAR SERIES",
    "kind": "loop",
    "date": "2026-12-22T01:30:17Z",
-   "viewers": "140",
+   "viewers": "147",
    "thumb": "https://i.ytimg.com/vi/Iqd8GNRtcNI/mqdefault.jpg?v=6b29d042",
    "trusted": true,
    "embed": true
+  },
+  {
+   "type": "video",
+   "id": "YA1ruaeoZZY",
+   "title": "LIVE NOW: FloRacing 24/7",
+   "channel": "FloRacing",
+   "kind": "loop",
+   "date": "2025-10-14T14:49:37Z",
+   "viewers": "28",
+   "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "nxRhU9Nw-Zc",
+   "title": "The distances covered by F1 teams in 2026! 🏁💨",
+   "channel": "FORMULA 1",
+   "kind": "recent",
+   "date": "2026-12-22T19:00:38Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/nxRhU9Nw-Zc/mqdefault.jpg",
+   "trusted": true,
+   "embed": false
   },
   {
    "type": "video",
@@ -519,30 +543,6 @@ window.DG_RACING_AUTO = {
    "date": "2026-12-18T15:00:04Z",
    "viewers": null,
    "thumb": "https://i.ytimg.com/vi/dY0AE2wC1ss/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "rj95sti8uUU",
-   "title": "Every second of the weekend counts ⏰ #indycar #racing #leavingwork",
-   "channel": "NTT INDYCAR SERIES",
-   "kind": "recent",
-   "date": "2026-12-18T14:30:14Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/rj95sti8uUU/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "6G3K0NzQnBA",
-   "title": "【SUPER GT HEROES 2026】ダイジェスト",
-   "channel": "SUPER GT Official Channel",
-   "kind": "recent",
-   "date": "2026-12-18T09:00:28Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/6G3K0NzQnBA/mqdefault.jpg",
    "trusted": true,
    "embed": true
   }
