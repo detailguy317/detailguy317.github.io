@@ -1,7 +1,19 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-22T12:30+00:00",
+ "updated": "2026-12-22T13:01+00:00",
  "slots": [
+  {
+   "type": "video",
+   "id": "CWVIRs9mLI4",
+   "title": "FULL RACE: Winged Outlaw A-Main | 2026 Tulsa Shootout",
+   "channel": "FloRacing",
+   "kind": "upcoming",
+   "date": "2026-12-24T01:00:00Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/CWVIRs9mLI4/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
+  },
   {
    "type": "video",
    "id": "07ioD-GRCFo",
@@ -21,20 +33,8 @@ window.DG_RACING_AUTO = {
    "channel": "NTT INDYCAR SERIES",
    "kind": "loop",
    "date": "2026-12-22T01:30:17Z",
-   "viewers": "141",
+   "viewers": "150",
    "thumb": "https://i.ytimg.com/vi/Iqd8GNRtcNI/mqdefault.jpg?v=6b29d042",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "YA1ruaeoZZY",
-   "title": "LIVE NOW: FloRacing 24/7",
-   "channel": "FloRacing",
-   "kind": "loop",
-   "date": "2025-10-14T14:49:37Z",
-   "viewers": "23",
-   "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
   }
@@ -92,6 +92,18 @@ window.DG_RACING_AUTO = {
   },
   {
    "type": "video",
+   "id": "CWVIRs9mLI4",
+   "title": "FULL RACE: Winged Outlaw A-Main | 2026 Tulsa Shootout",
+   "channel": "FloRacing",
+   "kind": "upcoming",
+   "date": "2026-12-24T01:00:00Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/CWVIRs9mLI4/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
    "id": "07ioD-GRCFo",
    "title": "FULL RACE: Junior Sprints A-Main | 2026 Tulsa Shootout",
    "channel": "FloRacing",
@@ -109,7 +121,7 @@ window.DG_RACING_AUTO = {
    "channel": "NTT INDYCAR SERIES",
    "kind": "loop",
    "date": "2026-12-22T01:30:17Z",
-   "viewers": "141",
+   "viewers": "150",
    "thumb": "https://i.ytimg.com/vi/Iqd8GNRtcNI/mqdefault.jpg?v=6b29d042",
    "trusted": true,
    "embed": true
@@ -121,7 +133,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "23",
+   "viewers": "21",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
@@ -531,18 +543,6 @@ window.DG_RACING_AUTO = {
    "date": "2026-12-17T22:00:00Z",
    "viewers": null,
    "thumb": "https://i.ytimg.com/vi/eD-YB7eaIVU/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "KleNX8rybPY",
-   "title": "Tell us about the first NHRA event you ever attended! #FanPoll powered by @AMKUSRescueSystems",
-   "channel": "NHRA",
-   "kind": "recent",
-   "date": "2026-12-17T20:51:20Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/KleNX8rybPY/mqdefault.jpg",
    "trusted": true,
    "embed": true
   }
