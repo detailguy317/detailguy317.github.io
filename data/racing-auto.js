@@ -1,6 +1,6 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-22T11:00+00:00",
+ "updated": "2026-12-22T11:30+00:00",
  "slots": [
   {
    "type": "video",
@@ -21,7 +21,7 @@ window.DG_RACING_AUTO = {
    "channel": "NTT INDYCAR SERIES",
    "kind": "loop",
    "date": "2026-12-22T01:30:17Z",
-   "viewers": "143",
+   "viewers": "131",
    "thumb": "https://i.ytimg.com/vi/Iqd8GNRtcNI/mqdefault.jpg?v=6b29d042",
    "trusted": true,
    "embed": true
@@ -33,7 +33,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "23",
+   "viewers": "25",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
@@ -47,7 +47,7 @@ window.DG_RACING_AUTO = {
    "channel": "MRP Lordco TV",
    "kind": "live",
    "date": "2026-12-17T00:59:08Z",
-   "viewers": "1",
+   "viewers": "3",
    "thumb": "https://i.ytimg.com/vi/W-USUz96rQ8/mqdefault.jpg?v=6b233773",
    "trusted": false,
    "embed": true
@@ -73,7 +73,7 @@ window.DG_RACING_AUTO = {
    "channel": "MRP Lordco TV",
    "kind": "live",
    "date": "2026-12-17T00:59:08Z",
-   "viewers": "1",
+   "viewers": "3",
    "thumb": "https://i.ytimg.com/vi/W-USUz96rQ8/mqdefault.jpg?v=6b233773",
    "trusted": false,
    "embed": true
@@ -109,7 +109,7 @@ window.DG_RACING_AUTO = {
    "channel": "NTT INDYCAR SERIES",
    "kind": "loop",
    "date": "2026-12-22T01:30:17Z",
-   "viewers": "143",
+   "viewers": "131",
    "thumb": "https://i.ytimg.com/vi/Iqd8GNRtcNI/mqdefault.jpg?v=6b29d042",
    "trusted": true,
    "embed": true
@@ -121,10 +121,22 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "23",
+   "viewers": "25",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
+  },
+  {
+   "type": "video",
+   "id": "lMZk4Clv6RU",
+   "title": "The Story Of The 2026 F2 Season!",
+   "channel": "FORMULA 1",
+   "kind": "recent",
+   "date": "2026-12-22T11:00:04Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/lMZk4Clv6RU/mqdefault.jpg",
+   "trusted": true,
+   "embed": false
   },
   {
    "type": "video",
@@ -531,18 +543,6 @@ window.DG_RACING_AUTO = {
    "date": "2026-12-17T20:51:20Z",
    "viewers": null,
    "thumb": "https://i.ytimg.com/vi/KleNX8rybPY/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "PNGJGc1m1qc",
-   "title": "Every Race Start of the Season Part 3 🔥",
-   "channel": "FIA World Endurance Championship",
-   "kind": "recent",
-   "date": "2026-12-17T17:00:22Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/PNGJGc1m1qc/mqdefault.jpg",
    "trusted": true,
    "embed": true
   }
