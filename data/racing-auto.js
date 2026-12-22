@@ -1,7 +1,19 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-22T00:30+00:00",
+ "updated": "2026-12-22T01:00+00:00",
  "slots": [
+  {
+   "type": "video",
+   "id": "OhOOer0v8Bs",
+   "title": "FULL RACE: Stock Non-Wing A-Main | 2026 Tulsa Shootout",
+   "channel": "FloRacing",
+   "kind": "live",
+   "date": "2026-12-22T01:00:07Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/OhOOer0v8Bs/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
+  },
   {
    "type": "video",
    "id": "07ioD-GRCFo",
@@ -11,18 +23,6 @@ window.DG_RACING_AUTO = {
    "date": "2026-12-23T01:00:00Z",
    "viewers": null,
    "thumb": "https://i.ytimg.com/vi/07ioD-GRCFo/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "OhOOer0v8Bs",
-   "title": "FULL RACE: Stock Non-Wing A-Main | 2026 Tulsa Shootout",
-   "channel": "FloRacing",
-   "kind": "upcoming",
-   "date": "2026-12-22T01:00:00Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/OhOOer0v8Bs/mqdefault.jpg",
    "trusted": true,
    "embed": true
   },
@@ -42,12 +42,24 @@ window.DG_RACING_AUTO = {
  "live": [
   {
    "type": "video",
+   "id": "OhOOer0v8Bs",
+   "title": "FULL RACE: Stock Non-Wing A-Main | 2026 Tulsa Shootout",
+   "channel": "FloRacing",
+   "kind": "live",
+   "date": "2026-12-22T01:00:07Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/OhOOer0v8Bs/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
    "id": "meWvv4_r1xI",
    "title": "🎄 5th Annual BTE King of the Coast JR. DRAGSTER CHRISTMAS ON THE COAST - Monday 🎄",
    "channel": "MotorManiaTV",
    "kind": "live",
    "date": "2026-12-21T14:13:09Z",
-   "viewers": "321",
+   "viewers": "289",
    "thumb": "https://i.ytimg.com/vi/meWvv4_r1xI/mqdefault.jpg?v=6b286e0e",
    "trusted": false,
    "embed": true
@@ -59,7 +71,7 @@ window.DG_RACING_AUTO = {
    "channel": "MRP Lordco TV",
    "kind": "live",
    "date": "2026-12-17T00:59:08Z",
-   "viewers": "1",
+   "viewers": null,
    "thumb": "https://i.ytimg.com/vi/W-USUz96rQ8/mqdefault.jpg?v=6b233773",
    "trusted": false,
    "embed": true
@@ -80,12 +92,24 @@ window.DG_RACING_AUTO = {
  "found": [
   {
    "type": "video",
+   "id": "OhOOer0v8Bs",
+   "title": "FULL RACE: Stock Non-Wing A-Main | 2026 Tulsa Shootout",
+   "channel": "FloRacing",
+   "kind": "live",
+   "date": "2026-12-22T01:00:07Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/OhOOer0v8Bs/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
    "id": "meWvv4_r1xI",
    "title": "🎄 5th Annual BTE King of the Coast JR. DRAGSTER CHRISTMAS ON THE COAST - Monday 🎄",
    "channel": "MotorManiaTV",
    "kind": "live",
    "date": "2026-12-21T14:13:09Z",
-   "viewers": "321",
+   "viewers": "289",
    "thumb": "https://i.ytimg.com/vi/meWvv4_r1xI/mqdefault.jpg?v=6b286e0e",
    "trusted": false,
    "embed": true
@@ -97,7 +121,7 @@ window.DG_RACING_AUTO = {
    "channel": "MRP Lordco TV",
    "kind": "live",
    "date": "2026-12-17T00:59:08Z",
-   "viewers": "1",
+   "viewers": null,
    "thumb": "https://i.ytimg.com/vi/W-USUz96rQ8/mqdefault.jpg?v=6b233773",
    "trusted": false,
    "embed": true
@@ -123,18 +147,6 @@ window.DG_RACING_AUTO = {
    "date": "2026-12-23T01:00:00Z",
    "viewers": null,
    "thumb": "https://i.ytimg.com/vi/07ioD-GRCFo/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "OhOOer0v8Bs",
-   "title": "FULL RACE: Stock Non-Wing A-Main | 2026 Tulsa Shootout",
-   "channel": "FloRacing",
-   "kind": "upcoming",
-   "date": "2026-12-22T01:00:00Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/OhOOer0v8Bs/mqdefault.jpg",
    "trusted": true,
    "embed": true
   },
