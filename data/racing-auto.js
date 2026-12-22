@@ -1,6 +1,6 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-22T00:00+00:00",
+ "updated": "2026-12-22T00:30+00:00",
  "slots": [
   {
    "type": "video",
@@ -47,7 +47,7 @@ window.DG_RACING_AUTO = {
    "channel": "MotorManiaTV",
    "kind": "live",
    "date": "2026-12-21T14:13:09Z",
-   "viewers": "346",
+   "viewers": "321",
    "thumb": "https://i.ytimg.com/vi/meWvv4_r1xI/mqdefault.jpg?v=6b286e0e",
    "trusted": false,
    "embed": true
@@ -85,7 +85,7 @@ window.DG_RACING_AUTO = {
    "channel": "MotorManiaTV",
    "kind": "live",
    "date": "2026-12-21T14:13:09Z",
-   "viewers": "346",
+   "viewers": "321",
    "thumb": "https://i.ytimg.com/vi/meWvv4_r1xI/mqdefault.jpg?v=6b286e0e",
    "trusted": false,
    "embed": true
@@ -157,7 +157,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "31",
+   "viewers": "35",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
@@ -291,6 +291,18 @@ window.DG_RACING_AUTO = {
    "date": "2026-12-19T20:03:19Z",
    "viewers": null,
    "thumb": "https://i.ytimg.com/vi/tFQMTFqNRxc/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "WPD2ZmcvPbg",
+   "title": "MOPAR NHRA Las Vegas Nationals powered by Dodge Full Braodcast",
+   "channel": "NHRA",
+   "kind": "recent",
+   "date": "2026-12-19T18:00:06Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/WPD2ZmcvPbg/mqdefault.jpg",
    "trusted": true,
    "embed": true
   },
@@ -512,6 +524,18 @@ window.DG_RACING_AUTO = {
   },
   {
    "type": "video",
+   "id": "KleNX8rybPY",
+   "title": "Tell us about the first NHRA event you ever attended! #FanPoll powered by @AMKUSRescueSystems",
+   "channel": "NHRA",
+   "kind": "recent",
+   "date": "2026-12-17T20:51:20Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/KleNX8rybPY/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
    "id": "PNGJGc1m1qc",
    "title": "Every Race Start of the Season Part 3 🔥",
    "channel": "FIA World Endurance Championship",
@@ -531,30 +555,6 @@ window.DG_RACING_AUTO = {
    "date": "2026-12-17T16:30:04Z",
    "viewers": null,
    "thumb": "https://i.ytimg.com/vi/YtvFvNZMj1I/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "EeWHMu9o72o",
-   "title": "Teammate vs. Teammate for the WIN | INDYCAR Film Room",
-   "channel": "NTT INDYCAR SERIES",
-   "kind": "recent",
-   "date": "2026-12-17T15:26:39Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/EeWHMu9o72o/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "KY9oyizENpc",
-   "title": "MORIO NITTA Final run in SUPER GT",
-   "channel": "SUPER GT Official Channel",
-   "kind": "recent",
-   "date": "2026-12-17T03:00:39Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/KY9oyizENpc/mqdefault.jpg",
    "trusted": true,
    "embed": true
   }
