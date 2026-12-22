@@ -1,6 +1,6 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-22T14:30+00:00",
+ "updated": "2026-12-22T15:00+00:00",
  "slots": [
   {
    "type": "video",
@@ -33,13 +33,25 @@ window.DG_RACING_AUTO = {
    "channel": "NTT INDYCAR SERIES",
    "kind": "loop",
    "date": "2026-12-22T01:30:17Z",
-   "viewers": "106",
+   "viewers": "126",
    "thumb": "https://i.ytimg.com/vi/Iqd8GNRtcNI/mqdefault.jpg?v=6b29d042",
    "trusted": true,
    "embed": true
   }
  ],
  "live": [
+  {
+   "type": "video",
+   "id": "7fn9yVuCxEk",
+   "title": "🔴Live - BeamNG Drag racing",
+   "channel": "O'Shea Motorsports ",
+   "kind": "live",
+   "date": "2026-12-22T14:43:37Z",
+   "viewers": "4",
+   "thumb": "https://i.ytimg.com/vi/7fn9yVuCxEk/mqdefault.jpg?v=6b2a8c7f",
+   "trusted": false,
+   "embed": true
+  },
   {
    "type": "video",
    "id": "W-USUz96rQ8",
@@ -66,6 +78,18 @@ window.DG_RACING_AUTO = {
   }
  ],
  "found": [
+  {
+   "type": "video",
+   "id": "7fn9yVuCxEk",
+   "title": "🔴Live - BeamNG Drag racing",
+   "channel": "O'Shea Motorsports ",
+   "kind": "live",
+   "date": "2026-12-22T14:43:37Z",
+   "viewers": "4",
+   "thumb": "https://i.ytimg.com/vi/7fn9yVuCxEk/mqdefault.jpg?v=6b2a8c7f",
+   "trusted": false,
+   "embed": true
+  },
   {
    "type": "video",
    "id": "W-USUz96rQ8",
@@ -121,7 +145,7 @@ window.DG_RACING_AUTO = {
    "channel": "NTT INDYCAR SERIES",
    "kind": "loop",
    "date": "2026-12-22T01:30:17Z",
-   "viewers": "106",
+   "viewers": "126",
    "thumb": "https://i.ytimg.com/vi/Iqd8GNRtcNI/mqdefault.jpg?v=6b29d042",
    "trusted": true,
    "embed": true
@@ -133,7 +157,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "33",
+   "viewers": "23",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
@@ -531,18 +555,6 @@ window.DG_RACING_AUTO = {
    "date": "2026-12-18T03:00:31Z",
    "viewers": null,
    "thumb": "https://i.ytimg.com/vi/t6qCHuEgTXo/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "N77mSf8a2bo",
-   "title": "Top 10 Best Battles | 2026 Repco Supercars Championship",
-   "channel": "Supercars",
-   "kind": "recent",
-   "date": "2026-12-17T22:00:38Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/N77mSf8a2bo/mqdefault.jpg",
    "trusted": true,
    "embed": true
   }
