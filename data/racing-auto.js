@@ -1,6 +1,6 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-22T18:00+00:00",
+ "updated": "2026-12-22T19:00+00:00",
  "slots": [
   {
    "type": "video",
@@ -33,7 +33,7 @@ window.DG_RACING_AUTO = {
    "channel": "NTT INDYCAR SERIES",
    "kind": "loop",
    "date": "2026-12-22T01:30:17Z",
-   "viewers": "144",
+   "viewers": "140",
    "thumb": "https://i.ytimg.com/vi/Iqd8GNRtcNI/mqdefault.jpg?v=6b29d042",
    "trusted": true,
    "embed": true
@@ -121,20 +121,8 @@ window.DG_RACING_AUTO = {
    "channel": "NTT INDYCAR SERIES",
    "kind": "loop",
    "date": "2026-12-22T01:30:17Z",
-   "viewers": "144",
+   "viewers": "140",
    "thumb": "https://i.ytimg.com/vi/Iqd8GNRtcNI/mqdefault.jpg?v=6b29d042",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "YA1ruaeoZZY",
-   "title": "LIVE NOW: FloRacing 24/7",
-   "channel": "FloRacing",
-   "kind": "loop",
-   "date": "2025-10-14T14:49:37Z",
-   "viewers": "33",
-   "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
   },
@@ -543,6 +531,18 @@ window.DG_RACING_AUTO = {
    "date": "2026-12-18T14:30:14Z",
    "viewers": null,
    "thumb": "https://i.ytimg.com/vi/rj95sti8uUU/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "6G3K0NzQnBA",
+   "title": "【SUPER GT HEROES 2026】ダイジェスト",
+   "channel": "SUPER GT Official Channel",
+   "kind": "recent",
+   "date": "2026-12-18T09:00:28Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/6G3K0NzQnBA/mqdefault.jpg",
    "trusted": true,
    "embed": true
   }
