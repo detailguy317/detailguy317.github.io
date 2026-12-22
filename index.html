@@ -2082,7 +2082,7 @@ async function runAsk(){
     const j=await r.json();
     a.classList.remove('thinking');
     if(!j.answer){ a.remove(); if(!quick) box.insertAdjacentHTML('afterbegin',none); return; }   // no AI reply - fall back to the quick list
-    body.textContent=j.answer;
+    body.innerHTML=esc(j.answer).replace(/\*\*(.+?)\*\*/g,'<b>$1</b>').replace(/^#{1,4}\s*(.+)$/gm,'<b>$1</b>').replace(/^\s*[-*] /gm,'• ');   // tidy the AI's markdown (bold, headings, bullets)
     body.insertAdjacentHTML('afterbegin','<b class="aiWho">DG317:</b> ');
     if((j.sources||[]).length) a.insertAdjacentHTML('beforeend','<div class="aiSrc"><b>Sources:</b>'+j.sources.map(x=>`<a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.title)}</a>`).join('')+'</div>');
     if(j.id) a.insertAdjacentHTML('beforeend',`<div class="aiRate">Did this help? <button type="button" onclick="rateAns(${+j.id},true,this)" aria-label="Yes, it helped">👍</button><button type="button" onclick="rateAns(${+j.id},false,this)" aria-label="No, it didn't help">👎</button></div>`);
@@ -3197,7 +3197,7 @@ addEventListener('keydown',e=>{ if(e.key==='Escape'){ if(document.getElementById
 <!-- Racing HQ: grouped series, CHAMPION / races-to-go labels, scroll arrows on chip rows (Dec 7) -->
 <script src="racing-hq.js?v=20261216"></script>
 <script src="learn-hub.js?v=20261221d"></script>
-<script src="season-fx.js?v=20261221"></script>
+<script src="season-fx.js?v=20261221c"></script>
 <!-- DG317 app mode (tab bar, side menus, heatmap, pop out to a new tab) - keep this LAST -->
 <link rel="stylesheet" href="app-mode.css">
 <script src="app-mode.js?v=20261216"></script>
