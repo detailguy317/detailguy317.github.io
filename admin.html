@@ -198,6 +198,15 @@ summary{cursor:pointer;color:#ffb380;font-weight:700;font-size:14px}
   <textarea id="humor"></textarea>
   <div class="note">📺 Kids Garage TV - YouTube links, one per line (optional: link | title). Pick gentle, kid-safe videos.</div>
   <textarea id="kids" style="min-height:80px"></textarea>
+  <div class="note">🌨️ <b>Homepage weather</b> - Auto follows the calendar (Christmas, New Year, Valentine's, St. Patrick's, Easter, July 4th, Halloween, Thanksgiving, Super Bowl Sunday, plus snow / spring / fall in between). Baseball and hockey are pick-them-yourself. Pick one to force it, or Off. Then GO LIVE.</div>
+  <select id="fx" style="padding:8px;border-radius:8px;background:#111;color:#fff;border:1px solid #ff6a00;margin-bottom:10px">
+    <option value="auto">🗓️ Auto (by calendar)</option><option value="snow">❄️ Snow (piles up + snowblower)</option><option value="christmas">🎅 Christmas (snow + Santa)</option><option value="newyear">🎉 New Year (confetti + party horns)</option><option value="valentine">💘 Valentine's hearts</option><option value="stpatrick">☘️ St. Patrick's shamrocks</option><option value="spring">🌸 Spring petals</option><option value="easter">🐰 Easter bunny</option><option value="july4">🎆 July 4th fireworks</option><option value="leaves">🍂 Fall leaves</option><option value="halloween">🦇 Halloween bats</option><option value="thanksgiving">🦃 Thanksgiving (turkey chase + footballs)</option><option value="superbowl">🏈 Football / Super Bowl</option><option value="baseball">⚾ Baseball (opening day, All-Star, World Series)</option><option value="hockey">🏒 Hockey (Stanley Cup, All-Star) + ice resurfacer</option><option value="rain">⛈️ Rain + lightning + super storms</option><option value="off">⛔ Off</option>
+  </select>
+  <div class="note">🧠 <b>Teach DG317 - Shop Notes.</b> Things you want the question bot to know. One note per block, with a line of <b>---</b> between notes.<br>
+  First line: <b>Title | words people might type (commas) | makes it applies to (optional)</b>. Then the answer on the next lines.<br>
+  Example:<br><code>Ford door chime won't stop | door chime, chime keeps, ajar | Ford, Lincoln<br>Check the door ajar switch in the latch...</code><br>
+  The site shows a matching note at the top of DG317's answer, and the AI uses it too. A Ford BMS/battery note is already built in.</div>
+  <textarea id="notes" style="min-height:160px" placeholder="Title | keyword, keyword | Ford&#10;Answer text...&#10;---&#10;Next title | ..."></textarea>
   <div class="note">🎁 Giveaways - one per line:  Name | Prize | Ends | Link to rules/entry</div>
   <textarea id="giveaways" style="min-height:70px"></textarea>
 
@@ -292,6 +301,8 @@ const btn=(L.buttons||[]); $('b1l').value=(btn[0]||{}).label||''; $('b1u').value
 $('weekend').value=(L.weekend||[]).map(w=>[w.day,w.series,w.event,w.time,w.watch,w.url].join(' | ')).join('\n');
 $('channels').value=(L.channels||[]).join('\n');
 $('humor').value=(L.humor||[]).join('\n');
+$('fx').value=L.fx||'auto';
+$('notes').value=(L.notes||[]).map(n=>[n.t,(n.k||[]).join(', '),(n.m||[]).join(', ')].join(' | ').replace(/( \| )+$/,'')+'\n'+n.a).join('\n---\n');
 $('kids').value=(L.kids||[]).map(k=>'https://youtu.be/'+k.id+(k.title?' | '+k.title:'')).join('\n');
 $('favs').value=(L.favorites||[]).map(k=>'https://youtu.be/'+k.id+(k.title?' | '+k.title:'')).join('\n');
 $('giveaways').value=(L.giveaways||[]).map(g=>[g.name,g.prize,g.ends,g.url].join(' | ')).join('\n');
@@ -359,6 +370,9 @@ window.pick=(i,slot)=>{ const f=found[i]; slots[slot]={type:'video',id:f.id,titl
 window.clearSlot=i=>{ slots[i]={type:'',id:'',title:''}; render(); };
 window.pasteLink=(i,v)=>{ const id=vidOf(v); if(id){ slots[i]={type:'video',id,title:'Picked video'}; $('manual').checked=true; render(); } };
 const lines=id=>$(id).value.split('\n').map(l=>{const [u,t]=l.split('|').map(x=>x.trim()); const v=vidOf(u); return v?{id:v,title:t||''}:null;}).filter(Boolean);
+function notesParse(){ return $('notes').value.split(/\n\s*---+\s*\n/).map(b=>b.trim()).filter(Boolean).map(b=>{ const ls=b.split('\n'), h=ls.shift().split('|').map(x=>x.trim());
+  const list=x=>(x||'').split(',').map(y=>y.trim().toLowerCase()).filter(Boolean);
+  return {t:h[0]||'Shop note', k:list(h[1]).length?list(h[1]):list(h[0]), m:list(h[2]), a:ls.join('\n').trim()}; }).filter(n=>n.a); }
 function build(){
   const now=Date.now();
   featured=featured.filter(f=>{ const en=f.end&&f.end!=='finish'?Date.parse(f.end):(f.endBy?Date.parse(f.endBy):null); const keep=f.keepUntil?Date.parse(f.keepUntil):null; return !en||now<en||(keep&&now<keep); });   // drop old ones
@@ -366,12 +380,12 @@ function build(){
   const obj=Object.assign({}, L, {updated:new Date().toISOString().slice(0,10),mode:$('manual').checked?'manual':'auto',slots,
     buttons:[{label:$('b1l').value,url:$('b1u').value,style:'main'},{label:$('b2l').value,url:$('b2u').value,style:'tracking'}].filter(b=>b.label),
     weekend,channels:chans(),humor:$('humor').value.split('\n').map(s=>s.trim()).filter(Boolean),
-    featured, library, favorites:lines('favs'), kids:lines('kids'),
+    featured, library, favorites:lines('favs'), kids:lines('kids'), notes:notesParse(), fx:$('fx').value,
     giveaways:$('giveaways').value.split('\n').map(l=>l.split('|').map(x=>x.trim())).filter(a=>a[0]).map(a=>({name:a[0],prize:a[1]||'',ends:a[2]||'',url:a[3]||''}))});
   $('out').textContent='/* DG317 LIVE CONTENT - made with admin.html on '+new Date().toLocaleString()+'. Edit with admin.html, then GO LIVE (or paste here + Commit). */\nwindow.DG_LIVE = '+JSON.stringify(obj,null,2)+';\n';
   return obj;
 }
-['b1l','b1u','b2l','b2u','weekend','humor','manual','kids','giveaways','favs'].forEach(id=>$(id).addEventListener('input',build));
+['b1l','b1u','b2l','b2u','weekend','humor','manual','kids','notes','fx','giveaways','favs'].forEach(id=>$(id).addEventListener('input',build));
 $('manual').addEventListener('change',build);
 window.copyOut=()=>{ build(); navigator.clipboard.writeText($('out').textContent).then(()=>$('pubMsg').innerHTML='<span class="ok">Copied!</span> GitHub → data/live-content.js → pencil ✏️ → Ctrl+A → paste → Commit changes.',()=>$('pubMsg').innerHTML='<span class="err">Copy blocked - select the text at the bottom of the page and copy it by hand.</span>'); };
 window.downloadOut=()=>{ build(); const a=document.createElement('a'); a.href=URL.createObjectURL(new Blob([$('out').textContent],{type:'text/javascript'})); a.download='live-content.js'; a.click(); };

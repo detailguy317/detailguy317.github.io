@@ -66,7 +66,7 @@ const TL=[
 [1912,'tech','No more hand cranks','Cadillac offers the electric self-starter, invented by Charles Kettering.'],
 [1913,'tech','The moving assembly line','Ford\u2019s Highland Park plant cuts Model T build time from over 12 hours to about 1.5 hours.'],
 [1914,'work','The $5 workday','Ford roughly doubles factory pay to $5 a day. The same year Cleveland gets the first electric traffic light.'],
-[1915,'co','The REO Speed Wagon','REO\u2019s light truck goes on sale. Decades later it gives a famous rock band its name.'],
+[1915,'co','The REO Speed Wagon','REO\u2019s light truck goes on sale. Decades later it gives a famous rock band its name: Mom\u2019s favorite band \u2764\ufe0f Love you Mom!'],
 [1916,'road','Washington pays for roads','The Federal Aid Road Act sends federal money to build roads for the first time.'],
 [1917,'plant','The Rouge begins','Ford starts building the River Rouge complex in Dearborn. Iron ore and coal go in one end and finished cars come out the other. F-150s are still built there today.'],
 [1925,'co','Chrysler is founded','Walter P. Chrysler starts Chrysler Corporation, the third of Detroit\u2019s "Big Three".'],

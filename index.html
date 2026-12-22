@@ -204,6 +204,8 @@ footer{margin-top:.5em;font-size:.72em;color:#aaa;text-align:right}
 .small-note{color:#888;font-size:12px;text-align:center;margin-top:6px}
 
 /* ask a mechanic */
+.ans.shopNote{border-left-color:#ffd166;background:#15120a}
+.ans.shopNote .code{color:#ffd166}
 .ans{background:#111;border-left:3px solid #ff6600;border-radius:6px;padding:12px 14px;margin:8px 0;line-height:1.55}
 .ans .code{color:#ff7f2a;font-weight:800;font-size:1.1em}
 .ans .tip{color:#ccc;font-size:.93em;margin-top:6px}
@@ -2026,6 +2028,31 @@ function dgZapBox(el){
       requestAnimationFrame(frame); })();
   }catch(e){}
 }
+/* ---------- DG317 SHOP NOTES: things the master tech wants everyone to know. Built-in ones below,
+   plus any added in admin.html -> "Teach DG317" (saved in data/live-content.js as notes). m = makes it applies to (blank = all). */
+const DG_SHOP_NOTES=[
+ {t:"Ford battery monitor (BMS) reset + charging AGM batteries", m:["ford","lincoln"],
+  k:["bms","battery monitor","battery management","battery sensor","battery reset","reset the battery","battery light","battery saver","low battery","battery tender","trickle charger","battery charger","maintainer","agm","new battery","replaced battery","battery replacement","state of charge","software update","dead battery"],
+  a:`Newer Fords use a Battery Monitoring System (BMS): a sensor on the negative battery cable that counts the power going in and out of the battery. After a new battery, a dead battery, or before a software update, reset it to baseline (about 80% state of charge) one of these ways:
+
+1) Scan tool: run the BMS reset with a Ford-capable scan tool.
+2) Unplug the sensor: with the key ON or the engine running, unplug the connector on the BMS sensor (on the negative battery cable), then plug it back in. The system goes back to baseline, which is high enough to run software updates.
+3) "High five, low three" (no tools): close all the doors and the hood. Key ON (run, not accessory), engine OFF. Flash the high beams 5 times, then press the brake pedal 3 times. Within about 20 seconds the battery light on the dash flashes 3 times. That means the BMS reset to baseline.
+
+Hooking up a battery tender or charger:
+- Use a charger or tender rated for AGM if your battery is AGM (it says AGM on top of the battery).
+- Charger RED clamp to the battery POSITIVE post. Charger BLACK clamp to a chassis or engine ground, NOT the negative battery post.
+- Why: the BMS sensor sits on the negative cable and only counts current that flows through it. Clamp straight to the negative post and the charging current skips the sensor, so the system only sees power leaving the battery. Its state-of-charge number keeps dropping the longer the charger is on, even though the battery is charging.`}
+];
+function dgShopNotes(q,v){
+  const ql=q.toLowerCase(), mk=String(v.make||'').toLowerCase();
+  return DG_SHOP_NOTES.concat(((window.DG_LIVE||{}).notes)||[]).map(n=>{
+    const makes=(n.m||[]).map(x=>String(x).toLowerCase()).filter(Boolean);
+    if(makes.length&&mk&&!makes.some(x=>mk.includes(x)||x.includes(mk))) return null;      // a Ford note doesn't answer a Chevy question
+    let sc=(n.k||[]).reduce((a,k)=>{ k=String(k).toLowerCase().trim(); return a+(k&&ql.includes(k)?k.split(' ').length+1:0); },0);
+    if(sc&&makes.length&&mk) sc+=2;
+    return sc?{n,sc}:null; }).filter(Boolean).sort((a,b)=>b.sc-a.sc).slice(0,2).map(x=>x.n);
+}
 async function runAsk(){
   const q=document.getElementById('askQuery').value.trim(); const box=document.getElementById('askInstant');
   if(!q){ box.innerHTML=''; return; }
@@ -2036,20 +2063,22 @@ async function runAsk(){
     const m=DG_DTC[c]; const tip=(DG_DTC_TIPS.find(t=>t[0].test(c))||[])[1];
     facts+=`<div class="ans"><div class="code">${c}${v.make?' · '+esc(v.make):''}</div>${m?esc(m)+'<div class="tip" style="color:#bbb">'+dgDecode(c)+'</div>':dgDecode(c)}${tip?`<div class="tip">🔧 ${esc(tip)}</div>`:''}</div>`;
   });
+  const notes=dgShopNotes(q,v);
+  const notesHTML=notes.map(n=>`<div class="ans shopNote"><div class="code">🔧 DG317 Shop Note: ${esc(n.t)}</div><div style="white-space:pre-line">${esc(n.a)}</div></div>`).join('');
   const ql=q.toLowerCase();
   DG_SYMPTOMS.map(s=>({s,score:s.k.reduce((n,k)=>n+(ql.includes(k)?k.split(' ').length+1:0),0)})).filter(x=>x.score>0).sort((a,b)=>b.score-a.score).slice(0,3)
     .forEach(({s})=>{ facts+=`<div class="ans"><div class="code">${esc(s.q)}</div>${esc(s.a)}</div>`; });
-  const quick=!!facts;
+  const quick=!!(facts||notes.length);
   const ai=!!(DG_CONFIG.aiEndpoint && !IS_PREVIEW);
   const factsHTML=quick?`<div class="askFacts"><div class="askFactsH">⚡ Quick facts</div>${facts}</div>`:'';
   const none=`<div class="ans">No instant match in DG317's quick list. ${askTail()}</div>`;
   // DG's answer goes FIRST; the instant lookup sits under it as "Quick facts" (and only shows when it found something)
-  box.innerHTML=(ai?`<div class="ans ai thinking" id="aiAns">${DG_SPK}<div class="aiBody">DG317 is thinking…</div></div>`:'')+(factsHTML||(ai?'':none))+dgHelpLinks(q,v,codes);
+  box.innerHTML=notesHTML+(ai?`<div class="ans ai thinking" id="aiAns">${DG_SPK}<div class="aiBody">DG317 is thinking…</div></div>`:'')+(factsHTML||(ai||notes.length?'':none))+dgHelpLinks(q,v,codes);
   if(!ai) return;
   const a=document.getElementById('aiAns'), body=a.querySelector('.aiBody');
   try{
     const r=await fetch(DG_CONFIG.aiEndpoint.replace(/\/+$/,'')+'/ask',{method:'POST',headers:{'Content-Type':'application/json'},
-      body:JSON.stringify({question:q,vehicle:{year:v.y,make:v.make,model:v.model,engine:v.engine},codes,quick})});
+      body:JSON.stringify({question:q,vehicle:{year:v.y,make:v.make,model:v.model,engine:v.engine},codes,quick,notes:notes.map(n=>n.t+': '+n.a)})});
     const j=await r.json();
     a.classList.remove('thinking');
     if(!j.answer){ a.remove(); if(!quick) box.insertAdjacentHTML('afterbegin',none); return; }   // no AI reply - fall back to the quick list
@@ -3167,7 +3196,8 @@ addEventListener('keydown',e=>{ if(e.key==='Escape'){ if(document.getElementById
 
 <!-- Racing HQ: grouped series, CHAMPION / races-to-go labels, scroll arrows on chip rows (Dec 7) -->
 <script src="racing-hq.js?v=20261216"></script>
-<script src="learn-hub.js?v=20261221c"></script>
+<script src="learn-hub.js?v=20261221d"></script>
+<script src="season-fx.js?v=20261221"></script>
 <!-- DG317 app mode (tab bar, side menus, heatmap, pop out to a new tab) - keep this LAST -->
 <link rel="stylesheet" href="app-mode.css">
 <script src="app-mode.js?v=20261216"></script>
