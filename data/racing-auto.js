@@ -1,6 +1,6 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-23T00:00+00:00",
+ "updated": "2026-12-23T00:30+00:00",
  "slots": [
   {
    "type": "video",
@@ -59,7 +59,7 @@ window.DG_RACING_AUTO = {
    "channel": "MRP Lordco TV",
    "kind": "live",
    "date": "2026-12-17T00:59:08Z",
-   "viewers": "3",
+   "viewers": "1",
    "thumb": "https://i.ytimg.com/vi/W-USUz96rQ8/mqdefault.jpg?v=6b233773",
    "trusted": false,
    "embed": true
@@ -97,7 +97,7 @@ window.DG_RACING_AUTO = {
    "channel": "MRP Lordco TV",
    "kind": "live",
    "date": "2026-12-17T00:59:08Z",
-   "viewers": "3",
+   "viewers": "1",
    "thumb": "https://i.ytimg.com/vi/W-USUz96rQ8/mqdefault.jpg?v=6b233773",
    "trusted": false,
    "embed": true
@@ -145,7 +145,7 @@ window.DG_RACING_AUTO = {
    "channel": "NTT INDYCAR SERIES",
    "kind": "loop",
    "date": "2026-12-22T01:30:17Z",
-   "viewers": "170",
+   "viewers": "141",
    "thumb": "https://i.ytimg.com/vi/Iqd8GNRtcNI/mqdefault.jpg?v=6b29d042",
    "trusted": true,
    "embed": true
@@ -157,8 +157,20 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "38",
+   "viewers": "46",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "XTqxQ7d-tnA",
+   "title": "💙💚 Kyle and Brexton Busch Race Head-to-Head at the Tulsa Shootout",
+   "channel": "FloRacing",
+   "kind": "recent",
+   "date": "2026-12-23T00:00:33Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/XTqxQ7d-tnA/mqdefault.jpg",
    "trusted": true,
    "embed": true
   },
@@ -423,18 +435,6 @@ window.DG_RACING_AUTO = {
    "date": "2026-12-20T10:00:10Z",
    "viewers": null,
    "thumb": "https://i.ytimg.com/vi/fJ3zxJHoYZI/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "DlTFefV2Jks",
-   "title": "Mt. Zion Snocross National Pro Final | Round 2 | AMSOIL Championship Snocross 12/19/26 | Highlights",
-   "channel": "FloRacing",
-   "kind": "recent",
-   "date": "2026-12-20T03:07:02Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/DlTFefV2Jks/mqdefault.jpg",
    "trusted": true,
    "embed": true
   },
