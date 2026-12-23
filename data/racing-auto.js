@@ -1,19 +1,7 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-23T15:00+00:00",
+ "updated": "2026-12-23T16:00+00:00",
  "slots": [
-  {
-   "type": "video",
-   "id": "2x2LvPPXXfg",
-   "title": "Lucas di Grassi: The Last Lap",
-   "channel": "Formula E",
-   "kind": "live",
-   "date": "2026-12-23T15:00:11Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/2x2LvPPXXfg/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
   {
    "type": "video",
    "id": "j83L0x7UOtE",
@@ -37,21 +25,21 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/jok_qRorFSU/mqdefault.jpg?v=6b26ea73",
    "trusted": true,
    "embed": true
+  },
+  {
+   "type": "video",
+   "id": "CWVIRs9mLI4",
+   "title": "FULL RACE: Winged Outlaw A-Main | 2026 Tulsa Shootout",
+   "channel": "FloRacing",
+   "kind": "upcoming",
+   "date": "2026-12-24T01:00:00Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/CWVIRs9mLI4/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
   }
  ],
  "live": [
-  {
-   "type": "video",
-   "id": "2x2LvPPXXfg",
-   "title": "Lucas di Grassi: The Last Lap",
-   "channel": "Formula E",
-   "kind": "live",
-   "date": "2026-12-23T15:00:11Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/2x2LvPPXXfg/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
   {
    "type": "video",
    "id": "W-USUz96rQ8",
@@ -78,18 +66,6 @@ window.DG_RACING_AUTO = {
   }
  ],
  "found": [
-  {
-   "type": "video",
-   "id": "2x2LvPPXXfg",
-   "title": "Lucas di Grassi: The Last Lap",
-   "channel": "Formula E",
-   "kind": "live",
-   "date": "2026-12-23T15:00:11Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/2x2LvPPXXfg/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
   {
    "type": "video",
    "id": "W-USUz96rQ8",
@@ -152,6 +128,18 @@ window.DG_RACING_AUTO = {
   },
   {
    "type": "video",
+   "id": "O70h14rjMOQ",
+   "title": "2026 Wild Rides",
+   "channel": "NHRA",
+   "kind": "upcoming",
+   "date": "2026-12-23T17:00:00Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/O70h14rjMOQ/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
    "id": "MUeY1bwXyXQ",
    "title": "2004 South African GP | MotoGP™ Full Race",
    "channel": "MotoGP",
@@ -169,7 +157,7 @@ window.DG_RACING_AUTO = {
    "channel": "NTT INDYCAR SERIES",
    "kind": "loop",
    "date": "2026-12-22T01:30:17Z",
-   "viewers": "198",
+   "viewers": "145",
    "thumb": "https://i.ytimg.com/vi/Iqd8GNRtcNI/mqdefault.jpg?v=6b29d042",
    "trusted": true,
    "embed": true
@@ -181,10 +169,22 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "25",
+   "viewers": "28",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
+  },
+  {
+   "type": "video",
+   "id": "VauCbJ1lKJA",
+   "title": "The F1 Grid Does Secret Santa 2026!",
+   "channel": "FORMULA 1",
+   "kind": "recent",
+   "date": "2026-12-23T15:00:25Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/VauCbJ1lKJA/mqdefault.jpg",
+   "trusted": true,
+   "embed": false
   },
   {
    "type": "video",
@@ -545,18 +545,6 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/cCkLmUE1wUY/mqdefault.jpg",
    "trusted": true,
    "embed": true
-  },
-  {
-   "type": "video",
-   "id": "js5JJsDLb-U",
-   "title": "F1 Animated 2026 - Part Two 🍿",
-   "channel": "FORMULA 1",
-   "kind": "recent",
-   "date": "2026-12-19T14:00:39Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/js5JJsDLb-U/mqdefault.jpg",
-   "trusted": true,
-   "embed": false
   }
  ],
  "reel": [
