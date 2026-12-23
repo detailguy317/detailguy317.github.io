@@ -1,7 +1,19 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-23T00:30+00:00",
+ "updated": "2026-12-23T01:00+00:00",
  "slots": [
+  {
+   "type": "video",
+   "id": "07ioD-GRCFo",
+   "title": "FULL RACE: Junior Sprints A-Main | 2026 Tulsa Shootout",
+   "channel": "FloRacing",
+   "kind": "live",
+   "date": "2026-12-23T01:00:09Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/07ioD-GRCFo/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
+  },
   {
    "type": "video",
    "id": "hDmcUq7uLWA",
@@ -16,30 +28,30 @@ window.DG_RACING_AUTO = {
   },
   {
    "type": "video",
-   "id": "CWVIRs9mLI4",
-   "title": "FULL RACE: Winged Outlaw A-Main | 2026 Tulsa Shootout",
-   "channel": "FloRacing",
+   "id": "jok_qRorFSU",
+   "title": "MotorWeek 90's Christmas Retro Marathon | Seasons 9-19 (1990-2000)",
+   "channel": "MotorWeek",
    "kind": "upcoming",
-   "date": "2026-12-24T01:00:00Z",
+   "date": "2026-12-24T13:00:00Z",
    "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/CWVIRs9mLI4/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "07ioD-GRCFo",
-   "title": "FULL RACE: Junior Sprints A-Main | 2026 Tulsa Shootout",
-   "channel": "FloRacing",
-   "kind": "upcoming",
-   "date": "2026-12-23T01:00:00Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/07ioD-GRCFo/mqdefault.jpg",
+   "thumb": "https://i.ytimg.com/vi/jok_qRorFSU/mqdefault.jpg?v=6b26ea73",
    "trusted": true,
    "embed": true
   }
  ],
  "live": [
+  {
+   "type": "video",
+   "id": "07ioD-GRCFo",
+   "title": "FULL RACE: Junior Sprints A-Main | 2026 Tulsa Shootout",
+   "channel": "FloRacing",
+   "kind": "live",
+   "date": "2026-12-23T01:00:09Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/07ioD-GRCFo/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
+  },
   {
    "type": "video",
    "id": "hDmcUq7uLWA",
@@ -59,7 +71,7 @@ window.DG_RACING_AUTO = {
    "channel": "MRP Lordco TV",
    "kind": "live",
    "date": "2026-12-17T00:59:08Z",
-   "viewers": "1",
+   "viewers": "4",
    "thumb": "https://i.ytimg.com/vi/W-USUz96rQ8/mqdefault.jpg?v=6b233773",
    "trusted": false,
    "embed": true
@@ -80,6 +92,18 @@ window.DG_RACING_AUTO = {
  "found": [
   {
    "type": "video",
+   "id": "07ioD-GRCFo",
+   "title": "FULL RACE: Junior Sprints A-Main | 2026 Tulsa Shootout",
+   "channel": "FloRacing",
+   "kind": "live",
+   "date": "2026-12-23T01:00:09Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/07ioD-GRCFo/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
    "id": "hDmcUq7uLWA",
    "title": "High Limit Racing Offseason News & Perth Motorplex Preview | (Ep. 91)",
    "channel": "FloRacing",
@@ -97,7 +121,7 @@ window.DG_RACING_AUTO = {
    "channel": "MRP Lordco TV",
    "kind": "live",
    "date": "2026-12-17T00:59:08Z",
-   "viewers": "1",
+   "viewers": "4",
    "thumb": "https://i.ytimg.com/vi/W-USUz96rQ8/mqdefault.jpg?v=6b233773",
    "trusted": false,
    "embed": true
@@ -116,6 +140,18 @@ window.DG_RACING_AUTO = {
   },
   {
    "type": "video",
+   "id": "jok_qRorFSU",
+   "title": "MotorWeek 90's Christmas Retro Marathon | Seasons 9-19 (1990-2000)",
+   "channel": "MotorWeek",
+   "kind": "upcoming",
+   "date": "2026-12-24T13:00:00Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/jok_qRorFSU/mqdefault.jpg?v=6b26ea73",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
    "id": "CWVIRs9mLI4",
    "title": "FULL RACE: Winged Outlaw A-Main | 2026 Tulsa Shootout",
    "channel": "FloRacing",
@@ -128,24 +164,12 @@ window.DG_RACING_AUTO = {
   },
   {
    "type": "video",
-   "id": "07ioD-GRCFo",
-   "title": "FULL RACE: Junior Sprints A-Main | 2026 Tulsa Shootout",
-   "channel": "FloRacing",
-   "kind": "upcoming",
-   "date": "2026-12-23T01:00:00Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/07ioD-GRCFo/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
    "id": "Iqd8GNRtcNI",
    "title": "🔴 Watch Full INDYCAR Races Live | Classic Race Marathon",
    "channel": "NTT INDYCAR SERIES",
    "kind": "loop",
    "date": "2026-12-22T01:30:17Z",
-   "viewers": "141",
+   "viewers": "140",
    "thumb": "https://i.ytimg.com/vi/Iqd8GNRtcNI/mqdefault.jpg?v=6b29d042",
    "trusted": true,
    "embed": true
@@ -157,7 +181,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "46",
+   "viewers": "36",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
@@ -545,18 +569,6 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/Ask8Mlk9arw/mqdefault.jpg",
    "trusted": true,
    "embed": true
-  },
-  {
-   "type": "video",
-   "id": "BsLbTRojpmo",
-   "title": "F1 Animated 2026 - Part One 🤩",
-   "channel": "FORMULA 1",
-   "kind": "recent",
-   "date": "2026-12-18T19:00:39Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/BsLbTRojpmo/mqdefault.jpg",
-   "trusted": true,
-   "embed": false
   }
  ],
  "reel": [
