@@ -1,6 +1,6 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-23T13:00+00:00",
+ "updated": "2026-12-23T14:30+00:00",
  "slots": [
   {
    "type": "video",
@@ -47,7 +47,7 @@ window.DG_RACING_AUTO = {
    "channel": "MRP Lordco TV",
    "kind": "live",
    "date": "2026-12-17T00:59:08Z",
-   "viewers": null,
+   "viewers": "2",
    "thumb": "https://i.ytimg.com/vi/W-USUz96rQ8/mqdefault.jpg?v=6b233773",
    "trusted": false,
    "embed": true
@@ -73,7 +73,7 @@ window.DG_RACING_AUTO = {
    "channel": "MRP Lordco TV",
    "kind": "live",
    "date": "2026-12-17T00:59:08Z",
-   "viewers": null,
+   "viewers": "2",
    "thumb": "https://i.ytimg.com/vi/W-USUz96rQ8/mqdefault.jpg?v=6b233773",
    "trusted": false,
    "embed": true
@@ -128,12 +128,36 @@ window.DG_RACING_AUTO = {
   },
   {
    "type": "video",
+   "id": "MUeY1bwXyXQ",
+   "title": "2004 South African GP | MotoGP™ Full Race",
+   "channel": "MotoGP",
+   "kind": "upcoming",
+   "date": "2026-12-23T16:00:00Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/MUeY1bwXyXQ/mqdefault.jpg?v=6b2bc8b6",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "2x2LvPPXXfg",
+   "title": "Lucas di Grassi: The Last Lap",
+   "channel": "Formula E",
+   "kind": "upcoming",
+   "date": "2026-12-23T15:00:00Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/2x2LvPPXXfg/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
    "id": "Iqd8GNRtcNI",
    "title": "🔴 Watch Full INDYCAR Races Live | Classic Race Marathon",
    "channel": "NTT INDYCAR SERIES",
    "kind": "loop",
    "date": "2026-12-22T01:30:17Z",
-   "viewers": "134",
+   "viewers": "179",
    "thumb": "https://i.ytimg.com/vi/Iqd8GNRtcNI/mqdefault.jpg?v=6b29d042",
    "trusted": true,
    "embed": true
@@ -145,7 +169,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "18",
+   "viewers": "22",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
@@ -521,30 +545,6 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/js5JJsDLb-U/mqdefault.jpg",
    "trusted": true,
    "embed": false
-  },
-  {
-   "type": "video",
-   "id": "eFeqpSTpNCA",
-   "title": "The Best Moves Of The 2026 F3 Season!",
-   "channel": "FORMULA 1",
-   "kind": "recent",
-   "date": "2026-12-19T13:00:34Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/eFeqpSTpNCA/mqdefault.jpg",
-   "trusted": true,
-   "embed": false
-  },
-  {
-   "type": "video",
-   "id": "dgMJ0NdHgzM",
-   "title": "Eau Rouge Duel & Pit Stop Drama in Changeable Weather! | DTM 2022 Spa-Francorchamps – Race 1",
-   "channel": "DTM",
-   "kind": "recent",
-   "date": "2026-12-19T13:00:05Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/dgMJ0NdHgzM/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
   }
  ],
  "reel": [
