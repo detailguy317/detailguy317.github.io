@@ -1,7 +1,31 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-23T16:30+00:00",
+ "updated": "2026-12-23T17:00+00:00",
  "slots": [
+  {
+   "type": "video",
+   "id": "MUeY1bwXyXQ",
+   "title": "2004 South African GP | MotoGP™ Full Race",
+   "channel": "MotoGP",
+   "kind": "live",
+   "date": "2026-12-23T17:00:13Z",
+   "viewers": "16",
+   "thumb": "https://i.ytimg.com/vi/MUeY1bwXyXQ/mqdefault.jpg?v=6b2bdbb0",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "O70h14rjMOQ",
+   "title": "2026 Wild Rides",
+   "channel": "NHRA",
+   "kind": "live",
+   "date": "2026-12-23T17:00:11Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/O70h14rjMOQ/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
+  },
   {
    "type": "video",
    "id": "j83L0x7UOtE",
@@ -13,43 +37,31 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/j83L0x7UOtE/mqdefault.jpg",
    "trusted": true,
    "embed": true
-  },
-  {
-   "type": "video",
-   "id": "jok_qRorFSU",
-   "title": "MotorWeek 90's Christmas Retro Marathon | Seasons 9-19 (1990-2000)",
-   "channel": "MotorWeek",
-   "kind": "upcoming",
-   "date": "2026-12-24T13:00:00Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/jok_qRorFSU/mqdefault.jpg?v=6b26ea73",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "CWVIRs9mLI4",
-   "title": "FULL RACE: Winged Outlaw A-Main | 2026 Tulsa Shootout",
-   "channel": "FloRacing",
-   "kind": "upcoming",
-   "date": "2026-12-24T01:00:00Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/CWVIRs9mLI4/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
   }
  ],
  "live": [
   {
    "type": "video",
-   "id": "K0TQbjjIFiE",
-   "title": "🔴 RACE MAX PRO LIVE 🏎️🔥 | STREET RACING & DRIFT CHALLENGE | AK TheGamerLive",
-   "channel": "AK TheGamer Live",
+   "id": "MUeY1bwXyXQ",
+   "title": "2004 South African GP | MotoGP™ Full Race",
+   "channel": "MotoGP",
    "kind": "live",
-   "date": "2026-12-23T16:18:57Z",
+   "date": "2026-12-23T17:00:13Z",
+   "viewers": "16",
+   "thumb": "https://i.ytimg.com/vi/MUeY1bwXyXQ/mqdefault.jpg?v=6b2bdbb0",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "O70h14rjMOQ",
+   "title": "2026 Wild Rides",
+   "channel": "NHRA",
+   "kind": "live",
+   "date": "2026-12-23T17:00:11Z",
    "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/K0TQbjjIFiE/mqdefault.jpg?v=6b2bf462",
-   "trusted": false,
+   "thumb": "https://i.ytimg.com/vi/O70h14rjMOQ/mqdefault.jpg",
+   "trusted": true,
    "embed": true
   },
   {
@@ -59,7 +71,7 @@ window.DG_RACING_AUTO = {
    "channel": "MRP Lordco TV",
    "kind": "live",
    "date": "2026-12-17T00:59:08Z",
-   "viewers": null,
+   "viewers": "1",
    "thumb": "https://i.ytimg.com/vi/W-USUz96rQ8/mqdefault.jpg?v=6b233773",
    "trusted": false,
    "embed": true
@@ -80,14 +92,26 @@ window.DG_RACING_AUTO = {
  "found": [
   {
    "type": "video",
-   "id": "K0TQbjjIFiE",
-   "title": "🔴 RACE MAX PRO LIVE 🏎️🔥 | STREET RACING & DRIFT CHALLENGE | AK TheGamerLive",
-   "channel": "AK TheGamer Live",
+   "id": "MUeY1bwXyXQ",
+   "title": "2004 South African GP | MotoGP™ Full Race",
+   "channel": "MotoGP",
    "kind": "live",
-   "date": "2026-12-23T16:18:57Z",
+   "date": "2026-12-23T17:00:13Z",
+   "viewers": "16",
+   "thumb": "https://i.ytimg.com/vi/MUeY1bwXyXQ/mqdefault.jpg?v=6b2bdbb0",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "O70h14rjMOQ",
+   "title": "2026 Wild Rides",
+   "channel": "NHRA",
+   "kind": "live",
+   "date": "2026-12-23T17:00:11Z",
    "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/K0TQbjjIFiE/mqdefault.jpg?v=6b2bf462",
-   "trusted": false,
+   "thumb": "https://i.ytimg.com/vi/O70h14rjMOQ/mqdefault.jpg",
+   "trusted": true,
    "embed": true
   },
   {
@@ -97,7 +121,7 @@ window.DG_RACING_AUTO = {
    "channel": "MRP Lordco TV",
    "kind": "live",
    "date": "2026-12-17T00:59:08Z",
-   "viewers": null,
+   "viewers": "1",
    "thumb": "https://i.ytimg.com/vi/W-USUz96rQ8/mqdefault.jpg?v=6b233773",
    "trusted": false,
    "embed": true
@@ -152,36 +176,12 @@ window.DG_RACING_AUTO = {
   },
   {
    "type": "video",
-   "id": "O70h14rjMOQ",
-   "title": "2026 Wild Rides",
-   "channel": "NHRA",
-   "kind": "upcoming",
-   "date": "2026-12-23T17:00:00Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/O70h14rjMOQ/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "MUeY1bwXyXQ",
-   "title": "2004 South African GP | MotoGP™ Full Race",
-   "channel": "MotoGP",
-   "kind": "upcoming",
-   "date": "2026-12-23T17:00:00Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/MUeY1bwXyXQ/mqdefault.jpg?v=6b2bdbb0",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
    "id": "Iqd8GNRtcNI",
    "title": "🔴 Watch Full INDYCAR Races Live | Classic Race Marathon",
    "channel": "NTT INDYCAR SERIES",
    "kind": "loop",
    "date": "2026-12-22T01:30:17Z",
-   "viewers": "149",
+   "viewers": "165",
    "thumb": "https://i.ytimg.com/vi/Iqd8GNRtcNI/mqdefault.jpg?v=6b29d042",
    "trusted": true,
    "embed": true
@@ -193,7 +193,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "31",
+   "viewers": "34",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
@@ -557,6 +557,18 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/EgJy-s1D194/mqdefault.jpg",
    "trusted": true,
    "embed": false
+  },
+  {
+   "type": "video",
+   "id": "cCkLmUE1wUY",
+   "title": "MotoGP HIGHLIGHTS 🧱 2026 Aragon GP",
+   "channel": "MotoGP",
+   "kind": "recent",
+   "date": "2026-12-19T15:00:00Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/cCkLmUE1wUY/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
   }
  ],
  "reel": [
