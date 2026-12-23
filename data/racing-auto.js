@@ -1,6 +1,6 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-23T17:30+00:00",
+ "updated": "2026-12-23T18:00+00:00",
  "slots": [
   {
    "type": "video",
@@ -9,7 +9,7 @@ window.DG_RACING_AUTO = {
    "channel": "MotoGP",
    "kind": "live",
    "date": "2026-12-23T17:00:13Z",
-   "viewers": "382",
+   "viewers": "243",
    "thumb": "https://i.ytimg.com/vi/MUeY1bwXyXQ/mqdefault.jpg?v=6b2bdbb0",
    "trusted": true,
    "embed": true
@@ -47,7 +47,7 @@ window.DG_RACING_AUTO = {
    "channel": "MotoGP",
    "kind": "live",
    "date": "2026-12-23T17:00:13Z",
-   "viewers": "382",
+   "viewers": "243",
    "thumb": "https://i.ytimg.com/vi/MUeY1bwXyXQ/mqdefault.jpg?v=6b2bdbb0",
    "trusted": true,
    "embed": true
@@ -85,7 +85,7 @@ window.DG_RACING_AUTO = {
    "channel": "MotoGP",
    "kind": "live",
    "date": "2026-12-23T17:00:13Z",
-   "viewers": "382",
+   "viewers": "243",
    "thumb": "https://i.ytimg.com/vi/MUeY1bwXyXQ/mqdefault.jpg?v=6b2bdbb0",
    "trusted": true,
    "embed": true
@@ -145,7 +145,7 @@ window.DG_RACING_AUTO = {
    "channel": "NTT INDYCAR SERIES",
    "kind": "loop",
    "date": "2026-12-22T01:30:17Z",
-   "viewers": "164",
+   "viewers": "171",
    "thumb": "https://i.ytimg.com/vi/Iqd8GNRtcNI/mqdefault.jpg?v=6b29d042",
    "trusted": true,
    "embed": true
@@ -157,7 +157,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "27",
+   "viewers": "34",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
