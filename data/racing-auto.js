@@ -1,7 +1,19 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-23T12:30+00:00",
+ "updated": "2026-12-23T13:00+00:00",
  "slots": [
+  {
+   "type": "video",
+   "id": "j83L0x7UOtE",
+   "title": "FULL RACE: Restricted A-Class A-Main | 2026 Tulsa Shootout",
+   "channel": "FloRacing",
+   "kind": "upcoming",
+   "date": "2026-12-25T01:00:00Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/j83L0x7UOtE/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
+  },
   {
    "type": "video",
    "id": "jok_qRorFSU",
@@ -23,18 +35,6 @@ window.DG_RACING_AUTO = {
    "date": "2026-12-24T01:00:00Z",
    "viewers": null,
    "thumb": "https://i.ytimg.com/vi/CWVIRs9mLI4/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "Iqd8GNRtcNI",
-   "title": "🔴 Watch Full INDYCAR Races Live | Classic Race Marathon",
-   "channel": "NTT INDYCAR SERIES",
-   "kind": "loop",
-   "date": "2026-12-22T01:30:17Z",
-   "viewers": "102",
-   "thumb": "https://i.ytimg.com/vi/Iqd8GNRtcNI/mqdefault.jpg?v=6b29d042",
    "trusted": true,
    "embed": true
   }
@@ -92,6 +92,18 @@ window.DG_RACING_AUTO = {
   },
   {
    "type": "video",
+   "id": "j83L0x7UOtE",
+   "title": "FULL RACE: Restricted A-Class A-Main | 2026 Tulsa Shootout",
+   "channel": "FloRacing",
+   "kind": "upcoming",
+   "date": "2026-12-25T01:00:00Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/j83L0x7UOtE/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
    "id": "jok_qRorFSU",
    "title": "MotorWeek 90's Christmas Retro Marathon | Seasons 9-19 (1990-2000)",
    "channel": "MotorWeek",
@@ -121,7 +133,7 @@ window.DG_RACING_AUTO = {
    "channel": "NTT INDYCAR SERIES",
    "kind": "loop",
    "date": "2026-12-22T01:30:17Z",
-   "viewers": "102",
+   "viewers": "134",
    "thumb": "https://i.ytimg.com/vi/Iqd8GNRtcNI/mqdefault.jpg?v=6b29d042",
    "trusted": true,
    "embed": true
@@ -531,18 +543,6 @@ window.DG_RACING_AUTO = {
    "date": "2026-12-19T13:00:05Z",
    "viewers": null,
    "thumb": "https://i.ytimg.com/vi/dgMJ0NdHgzM/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "CkNjXrB1_ls",
-   "title": "【R.R.D.】2026 Rd.3/Rd.8 MOTEGI GT 250km RACE",
-   "channel": "SUPER GT Official Channel",
-   "kind": "recent",
-   "date": "2026-12-19T10:00:14Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/CkNjXrB1_ls/mqdefault.jpg",
    "trusted": true,
    "embed": true
   }
