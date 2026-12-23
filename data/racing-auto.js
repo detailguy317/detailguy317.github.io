@@ -1,6 +1,6 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-23T17:00+00:00",
+ "updated": "2026-12-23T17:30+00:00",
  "slots": [
   {
    "type": "video",
@@ -9,32 +9,32 @@ window.DG_RACING_AUTO = {
    "channel": "MotoGP",
    "kind": "live",
    "date": "2026-12-23T17:00:13Z",
-   "viewers": "16",
+   "viewers": "382",
    "thumb": "https://i.ytimg.com/vi/MUeY1bwXyXQ/mqdefault.jpg?v=6b2bdbb0",
    "trusted": true,
    "embed": true
   },
   {
    "type": "video",
-   "id": "O70h14rjMOQ",
-   "title": "2026 Wild Rides",
-   "channel": "NHRA",
-   "kind": "live",
-   "date": "2026-12-23T17:00:11Z",
+   "id": "jok_qRorFSU",
+   "title": "MotorWeek 90's Christmas Retro Marathon | Seasons 9-19 (1990-2000)",
+   "channel": "MotorWeek",
+   "kind": "upcoming",
+   "date": "2026-12-24T13:00:00Z",
    "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/O70h14rjMOQ/mqdefault.jpg",
+   "thumb": "https://i.ytimg.com/vi/jok_qRorFSU/mqdefault.jpg?v=6b26ea73",
    "trusted": true,
    "embed": true
   },
   {
    "type": "video",
-   "id": "j83L0x7UOtE",
-   "title": "FULL RACE: Restricted A-Class A-Main | 2026 Tulsa Shootout",
+   "id": "CWVIRs9mLI4",
+   "title": "FULL RACE: Winged Outlaw A-Main | 2026 Tulsa Shootout",
    "channel": "FloRacing",
    "kind": "upcoming",
-   "date": "2026-12-25T01:00:00Z",
+   "date": "2026-12-24T01:00:00Z",
    "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/j83L0x7UOtE/mqdefault.jpg",
+   "thumb": "https://i.ytimg.com/vi/CWVIRs9mLI4/mqdefault.jpg",
    "trusted": true,
    "embed": true
   }
@@ -47,20 +47,8 @@ window.DG_RACING_AUTO = {
    "channel": "MotoGP",
    "kind": "live",
    "date": "2026-12-23T17:00:13Z",
-   "viewers": "16",
+   "viewers": "382",
    "thumb": "https://i.ytimg.com/vi/MUeY1bwXyXQ/mqdefault.jpg?v=6b2bdbb0",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "O70h14rjMOQ",
-   "title": "2026 Wild Rides",
-   "channel": "NHRA",
-   "kind": "live",
-   "date": "2026-12-23T17:00:11Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/O70h14rjMOQ/mqdefault.jpg",
    "trusted": true,
    "embed": true
   },
@@ -97,20 +85,8 @@ window.DG_RACING_AUTO = {
    "channel": "MotoGP",
    "kind": "live",
    "date": "2026-12-23T17:00:13Z",
-   "viewers": "16",
+   "viewers": "382",
    "thumb": "https://i.ytimg.com/vi/MUeY1bwXyXQ/mqdefault.jpg?v=6b2bdbb0",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "O70h14rjMOQ",
-   "title": "2026 Wild Rides",
-   "channel": "NHRA",
-   "kind": "live",
-   "date": "2026-12-23T17:00:11Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/O70h14rjMOQ/mqdefault.jpg",
    "trusted": true,
    "embed": true
   },
@@ -136,18 +112,6 @@ window.DG_RACING_AUTO = {
    "viewers": null,
    "thumb": "https://i.ytimg.com/vi/eesYd1DlpvE/mqdefault.jpg?v=6afa41bc",
    "trusted": false,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "j83L0x7UOtE",
-   "title": "FULL RACE: Restricted A-Class A-Main | 2026 Tulsa Shootout",
-   "channel": "FloRacing",
-   "kind": "upcoming",
-   "date": "2026-12-25T01:00:00Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/j83L0x7UOtE/mqdefault.jpg",
-   "trusted": true,
    "embed": true
   },
   {
@@ -181,7 +145,7 @@ window.DG_RACING_AUTO = {
    "channel": "NTT INDYCAR SERIES",
    "kind": "loop",
    "date": "2026-12-22T01:30:17Z",
-   "viewers": "165",
+   "viewers": "164",
    "thumb": "https://i.ytimg.com/vi/Iqd8GNRtcNI/mqdefault.jpg?v=6b29d042",
    "trusted": true,
    "embed": true
@@ -193,8 +157,20 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "34",
+   "viewers": "27",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "EVaquES4a9U",
+   "title": "What racing does to a driver's body 🥵",
+   "channel": "Formula E",
+   "kind": "recent",
+   "date": "2026-12-23T17:00:13Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/EVaquES4a9U/mqdefault.jpg",
    "trusted": true,
    "embed": true
   },
@@ -569,6 +545,18 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/cCkLmUE1wUY/mqdefault.jpg",
    "trusted": true,
    "embed": true
+  },
+  {
+   "type": "video",
+   "id": "js5JJsDLb-U",
+   "title": "F1 Animated 2026 - Part Two 🍿",
+   "channel": "FORMULA 1",
+   "kind": "recent",
+   "date": "2026-12-19T14:00:39Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/js5JJsDLb-U/mqdefault.jpg",
+   "trusted": true,
+   "embed": false
   }
  ],
  "reel": [
