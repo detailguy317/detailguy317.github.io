@@ -1,7 +1,19 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-23T14:30+00:00",
+ "updated": "2026-12-23T15:00+00:00",
  "slots": [
+  {
+   "type": "video",
+   "id": "2x2LvPPXXfg",
+   "title": "Lucas di Grassi: The Last Lap",
+   "channel": "Formula E",
+   "kind": "live",
+   "date": "2026-12-23T15:00:11Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/2x2LvPPXXfg/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
+  },
   {
    "type": "video",
    "id": "j83L0x7UOtE",
@@ -25,21 +37,21 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/jok_qRorFSU/mqdefault.jpg?v=6b26ea73",
    "trusted": true,
    "embed": true
-  },
-  {
-   "type": "video",
-   "id": "CWVIRs9mLI4",
-   "title": "FULL RACE: Winged Outlaw A-Main | 2026 Tulsa Shootout",
-   "channel": "FloRacing",
-   "kind": "upcoming",
-   "date": "2026-12-24T01:00:00Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/CWVIRs9mLI4/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
   }
  ],
  "live": [
+  {
+   "type": "video",
+   "id": "2x2LvPPXXfg",
+   "title": "Lucas di Grassi: The Last Lap",
+   "channel": "Formula E",
+   "kind": "live",
+   "date": "2026-12-23T15:00:11Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/2x2LvPPXXfg/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
+  },
   {
    "type": "video",
    "id": "W-USUz96rQ8",
@@ -47,7 +59,7 @@ window.DG_RACING_AUTO = {
    "channel": "MRP Lordco TV",
    "kind": "live",
    "date": "2026-12-17T00:59:08Z",
-   "viewers": "2",
+   "viewers": "1",
    "thumb": "https://i.ytimg.com/vi/W-USUz96rQ8/mqdefault.jpg?v=6b233773",
    "trusted": false,
    "embed": true
@@ -68,12 +80,24 @@ window.DG_RACING_AUTO = {
  "found": [
   {
    "type": "video",
+   "id": "2x2LvPPXXfg",
+   "title": "Lucas di Grassi: The Last Lap",
+   "channel": "Formula E",
+   "kind": "live",
+   "date": "2026-12-23T15:00:11Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/2x2LvPPXXfg/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
    "id": "W-USUz96rQ8",
    "title": "Mission Raceway Drag Racer Christmas \"Fireplace\" Channel",
    "channel": "MRP Lordco TV",
    "kind": "live",
    "date": "2026-12-17T00:59:08Z",
-   "viewers": "2",
+   "viewers": "1",
    "thumb": "https://i.ytimg.com/vi/W-USUz96rQ8/mqdefault.jpg?v=6b233773",
    "trusted": false,
    "embed": true
@@ -132,21 +156,9 @@ window.DG_RACING_AUTO = {
    "title": "2004 South African GP | MotoGP™ Full Race",
    "channel": "MotoGP",
    "kind": "upcoming",
-   "date": "2026-12-23T16:00:00Z",
+   "date": "2026-12-23T17:00:00Z",
    "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/MUeY1bwXyXQ/mqdefault.jpg?v=6b2bc8b6",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "2x2LvPPXXfg",
-   "title": "Lucas di Grassi: The Last Lap",
-   "channel": "Formula E",
-   "kind": "upcoming",
-   "date": "2026-12-23T15:00:00Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/2x2LvPPXXfg/mqdefault.jpg",
+   "thumb": "https://i.ytimg.com/vi/MUeY1bwXyXQ/mqdefault.jpg?v=6b2bdbb0",
    "trusted": true,
    "embed": true
   },
@@ -157,7 +169,7 @@ window.DG_RACING_AUTO = {
    "channel": "NTT INDYCAR SERIES",
    "kind": "loop",
    "date": "2026-12-22T01:30:17Z",
-   "viewers": "179",
+   "viewers": "198",
    "thumb": "https://i.ytimg.com/vi/Iqd8GNRtcNI/mqdefault.jpg?v=6b29d042",
    "trusted": true,
    "embed": true
@@ -169,7 +181,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "22",
+   "viewers": "25",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
