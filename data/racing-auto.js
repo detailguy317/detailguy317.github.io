@@ -1,19 +1,7 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-23T01:30+00:00",
+ "updated": "2026-12-23T02:00+00:00",
  "slots": [
-  {
-   "type": "video",
-   "id": "hDmcUq7uLWA",
-   "title": "High Limit Racing Offseason News & Perth Motorplex Preview | (Ep. 91)",
-   "channel": "FloRacing",
-   "kind": "live",
-   "date": "2026-12-23T00:00:08Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/hDmcUq7uLWA/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
   {
    "type": "video",
    "id": "jok_qRorFSU",
@@ -37,21 +25,21 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/CWVIRs9mLI4/mqdefault.jpg",
    "trusted": true,
    "embed": true
+  },
+  {
+   "type": "video",
+   "id": "Iqd8GNRtcNI",
+   "title": "🔴 Watch Full INDYCAR Races Live | Classic Race Marathon",
+   "channel": "NTT INDYCAR SERIES",
+   "kind": "loop",
+   "date": "2026-12-22T01:30:17Z",
+   "viewers": "152",
+   "thumb": "https://i.ytimg.com/vi/Iqd8GNRtcNI/mqdefault.jpg?v=6b29d042",
+   "trusted": true,
+   "embed": true
   }
  ],
  "live": [
-  {
-   "type": "video",
-   "id": "hDmcUq7uLWA",
-   "title": "High Limit Racing Offseason News & Perth Motorplex Preview | (Ep. 91)",
-   "channel": "FloRacing",
-   "kind": "live",
-   "date": "2026-12-23T00:00:08Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/hDmcUq7uLWA/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
   {
    "type": "video",
    "id": "W-USUz96rQ8",
@@ -59,7 +47,7 @@ window.DG_RACING_AUTO = {
    "channel": "MRP Lordco TV",
    "kind": "live",
    "date": "2026-12-17T00:59:08Z",
-   "viewers": "2",
+   "viewers": "4",
    "thumb": "https://i.ytimg.com/vi/W-USUz96rQ8/mqdefault.jpg?v=6b233773",
    "trusted": false,
    "embed": true
@@ -80,24 +68,12 @@ window.DG_RACING_AUTO = {
  "found": [
   {
    "type": "video",
-   "id": "hDmcUq7uLWA",
-   "title": "High Limit Racing Offseason News & Perth Motorplex Preview | (Ep. 91)",
-   "channel": "FloRacing",
-   "kind": "live",
-   "date": "2026-12-23T00:00:08Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/hDmcUq7uLWA/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
    "id": "W-USUz96rQ8",
    "title": "Mission Raceway Drag Racer Christmas \"Fireplace\" Channel",
    "channel": "MRP Lordco TV",
    "kind": "live",
    "date": "2026-12-17T00:59:08Z",
-   "viewers": "2",
+   "viewers": "4",
    "thumb": "https://i.ytimg.com/vi/W-USUz96rQ8/mqdefault.jpg?v=6b233773",
    "trusted": false,
    "embed": true
@@ -145,7 +121,7 @@ window.DG_RACING_AUTO = {
    "channel": "NTT INDYCAR SERIES",
    "kind": "loop",
    "date": "2026-12-22T01:30:17Z",
-   "viewers": "158",
+   "viewers": "152",
    "thumb": "https://i.ytimg.com/vi/Iqd8GNRtcNI/mqdefault.jpg?v=6b29d042",
    "trusted": true,
    "embed": true
@@ -157,7 +133,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "36",
+   "viewers": "42",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
@@ -183,6 +159,18 @@ window.DG_RACING_AUTO = {
    "date": "2026-12-23T00:00:33Z",
    "viewers": null,
    "thumb": "https://i.ytimg.com/vi/XTqxQ7d-tnA/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "hDmcUq7uLWA",
+   "title": "High Limit Racing Offseason News & Perth Motorplex Preview | (Ep. 91)",
+   "channel": "FloRacing",
+   "kind": "recent",
+   "date": "2026-12-23T00:00:08Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/hDmcUq7uLWA/mqdefault.jpg",
    "trusted": true,
    "embed": true
   },
