@@ -1,6 +1,6 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-23T16:00+00:00",
+ "updated": "2026-12-23T16:30+00:00",
  "slots": [
   {
    "type": "video",
@@ -42,12 +42,24 @@ window.DG_RACING_AUTO = {
  "live": [
   {
    "type": "video",
+   "id": "K0TQbjjIFiE",
+   "title": "🔴 RACE MAX PRO LIVE 🏎️🔥 | STREET RACING & DRIFT CHALLENGE | AK TheGamerLive",
+   "channel": "AK TheGamer Live",
+   "kind": "live",
+   "date": "2026-12-23T16:18:57Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/K0TQbjjIFiE/mqdefault.jpg?v=6b2bf462",
+   "trusted": false,
+   "embed": true
+  },
+  {
+   "type": "video",
    "id": "W-USUz96rQ8",
    "title": "Mission Raceway Drag Racer Christmas \"Fireplace\" Channel",
    "channel": "MRP Lordco TV",
    "kind": "live",
    "date": "2026-12-17T00:59:08Z",
-   "viewers": "1",
+   "viewers": null,
    "thumb": "https://i.ytimg.com/vi/W-USUz96rQ8/mqdefault.jpg?v=6b233773",
    "trusted": false,
    "embed": true
@@ -68,12 +80,24 @@ window.DG_RACING_AUTO = {
  "found": [
   {
    "type": "video",
+   "id": "K0TQbjjIFiE",
+   "title": "🔴 RACE MAX PRO LIVE 🏎️🔥 | STREET RACING & DRIFT CHALLENGE | AK TheGamerLive",
+   "channel": "AK TheGamer Live",
+   "kind": "live",
+   "date": "2026-12-23T16:18:57Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/K0TQbjjIFiE/mqdefault.jpg?v=6b2bf462",
+   "trusted": false,
+   "embed": true
+  },
+  {
+   "type": "video",
    "id": "W-USUz96rQ8",
    "title": "Mission Raceway Drag Racer Christmas \"Fireplace\" Channel",
    "channel": "MRP Lordco TV",
    "kind": "live",
    "date": "2026-12-17T00:59:08Z",
-   "viewers": "1",
+   "viewers": null,
    "thumb": "https://i.ytimg.com/vi/W-USUz96rQ8/mqdefault.jpg?v=6b233773",
    "trusted": false,
    "embed": true
@@ -157,7 +181,7 @@ window.DG_RACING_AUTO = {
    "channel": "NTT INDYCAR SERIES",
    "kind": "loop",
    "date": "2026-12-22T01:30:17Z",
-   "viewers": "145",
+   "viewers": "149",
    "thumb": "https://i.ytimg.com/vi/Iqd8GNRtcNI/mqdefault.jpg?v=6b29d042",
    "trusted": true,
    "embed": true
@@ -169,7 +193,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "28",
+   "viewers": "31",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
@@ -533,18 +557,6 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/EgJy-s1D194/mqdefault.jpg",
    "trusted": true,
    "embed": false
-  },
-  {
-   "type": "video",
-   "id": "cCkLmUE1wUY",
-   "title": "MotoGP HIGHLIGHTS 🧱 2026 Aragon GP",
-   "channel": "MotoGP",
-   "kind": "recent",
-   "date": "2026-12-19T15:00:00Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/cCkLmUE1wUY/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
   }
  ],
  "reel": [
