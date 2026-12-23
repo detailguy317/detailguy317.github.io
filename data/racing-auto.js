@@ -1,19 +1,7 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-23T01:00+00:00",
+ "updated": "2026-12-23T01:30+00:00",
  "slots": [
-  {
-   "type": "video",
-   "id": "07ioD-GRCFo",
-   "title": "FULL RACE: Junior Sprints A-Main | 2026 Tulsa Shootout",
-   "channel": "FloRacing",
-   "kind": "live",
-   "date": "2026-12-23T01:00:09Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/07ioD-GRCFo/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
   {
    "type": "video",
    "id": "hDmcUq7uLWA",
@@ -37,21 +25,21 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/jok_qRorFSU/mqdefault.jpg?v=6b26ea73",
    "trusted": true,
    "embed": true
+  },
+  {
+   "type": "video",
+   "id": "CWVIRs9mLI4",
+   "title": "FULL RACE: Winged Outlaw A-Main | 2026 Tulsa Shootout",
+   "channel": "FloRacing",
+   "kind": "upcoming",
+   "date": "2026-12-24T01:00:00Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/CWVIRs9mLI4/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
   }
  ],
  "live": [
-  {
-   "type": "video",
-   "id": "07ioD-GRCFo",
-   "title": "FULL RACE: Junior Sprints A-Main | 2026 Tulsa Shootout",
-   "channel": "FloRacing",
-   "kind": "live",
-   "date": "2026-12-23T01:00:09Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/07ioD-GRCFo/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
   {
    "type": "video",
    "id": "hDmcUq7uLWA",
@@ -71,7 +59,7 @@ window.DG_RACING_AUTO = {
    "channel": "MRP Lordco TV",
    "kind": "live",
    "date": "2026-12-17T00:59:08Z",
-   "viewers": "4",
+   "viewers": "2",
    "thumb": "https://i.ytimg.com/vi/W-USUz96rQ8/mqdefault.jpg?v=6b233773",
    "trusted": false,
    "embed": true
@@ -92,18 +80,6 @@ window.DG_RACING_AUTO = {
  "found": [
   {
    "type": "video",
-   "id": "07ioD-GRCFo",
-   "title": "FULL RACE: Junior Sprints A-Main | 2026 Tulsa Shootout",
-   "channel": "FloRacing",
-   "kind": "live",
-   "date": "2026-12-23T01:00:09Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/07ioD-GRCFo/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
    "id": "hDmcUq7uLWA",
    "title": "High Limit Racing Offseason News & Perth Motorplex Preview | (Ep. 91)",
    "channel": "FloRacing",
@@ -121,7 +97,7 @@ window.DG_RACING_AUTO = {
    "channel": "MRP Lordco TV",
    "kind": "live",
    "date": "2026-12-17T00:59:08Z",
-   "viewers": "4",
+   "viewers": "2",
    "thumb": "https://i.ytimg.com/vi/W-USUz96rQ8/mqdefault.jpg?v=6b233773",
    "trusted": false,
    "embed": true
@@ -169,7 +145,7 @@ window.DG_RACING_AUTO = {
    "channel": "NTT INDYCAR SERIES",
    "kind": "loop",
    "date": "2026-12-22T01:30:17Z",
-   "viewers": "140",
+   "viewers": "158",
    "thumb": "https://i.ytimg.com/vi/Iqd8GNRtcNI/mqdefault.jpg?v=6b29d042",
    "trusted": true,
    "embed": true
@@ -183,6 +159,18 @@ window.DG_RACING_AUTO = {
    "date": "2025-10-14T14:49:37Z",
    "viewers": "36",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "07ioD-GRCFo",
+   "title": "FULL RACE: Junior Sprints A-Main | 2026 Tulsa Shootout",
+   "channel": "FloRacing",
+   "kind": "recent",
+   "date": "2026-12-23T01:00:09Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/07ioD-GRCFo/mqdefault.jpg",
    "trusted": true,
    "embed": true
   },
