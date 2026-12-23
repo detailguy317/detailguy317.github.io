@@ -1,19 +1,7 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-23T06:00+00:00",
+ "updated": "2026-12-23T06:30+00:00",
  "slots": [
-  {
-   "type": "video",
-   "id": "CWVIRs9mLI4",
-   "title": "FULL RACE: Winged Outlaw A-Main | 2026 Tulsa Shootout",
-   "channel": "FloRacing",
-   "kind": "upcoming",
-   "date": "2026-12-24T01:00:00Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/CWVIRs9mLI4/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
   {
    "type": "video",
    "id": "YA1ruaeoZZY",
@@ -21,20 +9,32 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "21",
+   "viewers": "19",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
   },
   {
    "type": "video",
-   "id": "07ioD-GRCFo",
-   "title": "FULL RACE: Junior Sprints A-Main | 2026 Tulsa Shootout",
-   "channel": "FloRacing",
+   "id": "dYirnrE0-5w",
+   "title": "24 Hours of Racing Decided in the FINAL Minutes! | 24 Hours of Le Mans 2017 | FIA WEC",
+   "channel": "FIA World Endurance Championship",
    "kind": "recent",
-   "date": "2026-12-23T01:00:09Z",
+   "date": "2026-12-22T17:00:19Z",
    "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/07ioD-GRCFo/mqdefault.jpg",
+   "thumb": "https://i.ytimg.com/vi/dYirnrE0-5w/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "eLfvK3EAvCw",
+   "title": "Every Race Start of the 2026 Season | FIA WEC",
+   "channel": "FIA World Endurance Championship",
+   "kind": "recent",
+   "date": "2026-12-18T17:00:27Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/eLfvK3EAvCw/mqdefault.jpg",
    "trusted": true,
    "embed": true
   }
@@ -47,7 +47,7 @@ window.DG_RACING_AUTO = {
    "channel": "MRP Lordco TV",
    "kind": "live",
    "date": "2026-12-17T00:59:08Z",
-   "viewers": "1",
+   "viewers": "2",
    "thumb": "https://i.ytimg.com/vi/W-USUz96rQ8/mqdefault.jpg?v=6b233773",
    "trusted": false,
    "embed": true
@@ -73,7 +73,7 @@ window.DG_RACING_AUTO = {
    "channel": "MRP Lordco TV",
    "kind": "live",
    "date": "2026-12-17T00:59:08Z",
-   "viewers": "1",
+   "viewers": "2",
    "thumb": "https://i.ytimg.com/vi/W-USUz96rQ8/mqdefault.jpg?v=6b233773",
    "trusted": false,
    "embed": true
@@ -92,73 +92,13 @@ window.DG_RACING_AUTO = {
   },
   {
    "type": "video",
-   "id": "CWVIRs9mLI4",
-   "title": "FULL RACE: Winged Outlaw A-Main | 2026 Tulsa Shootout",
-   "channel": "FloRacing",
-   "kind": "upcoming",
-   "date": "2026-12-24T01:00:00Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/CWVIRs9mLI4/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
    "id": "YA1ruaeoZZY",
    "title": "LIVE NOW: FloRacing 24/7",
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "21",
+   "viewers": "19",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "07ioD-GRCFo",
-   "title": "FULL RACE: Junior Sprints A-Main | 2026 Tulsa Shootout",
-   "channel": "FloRacing",
-   "kind": "recent",
-   "date": "2026-12-23T01:00:09Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/07ioD-GRCFo/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "XTqxQ7d-tnA",
-   "title": "💙💚 Kyle and Brexton Busch Race Head-to-Head at the Tulsa Shootout",
-   "channel": "FloRacing",
-   "kind": "recent",
-   "date": "2026-12-23T00:00:33Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/XTqxQ7d-tnA/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "hDmcUq7uLWA",
-   "title": "High Limit Racing Offseason News & Perth Motorplex Preview | (Ep. 91)",
-   "channel": "FloRacing",
-   "kind": "recent",
-   "date": "2026-12-23T00:00:08Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/hDmcUq7uLWA/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "xInhcaBBLEk",
-   "title": "🇦🇺 Rico Abreu describes what he likes about traveling to #HighLimitRacing International at Perth. 🏁",
-   "channel": "FloRacing",
-   "kind": "recent",
-   "date": "2026-12-22T20:00:26Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/xInhcaBBLEk/mqdefault.jpg",
    "trusted": true,
    "embed": true
   },
@@ -176,6 +116,18 @@ window.DG_RACING_AUTO = {
   },
   {
    "type": "video",
+   "id": "dYirnrE0-5w",
+   "title": "24 Hours of Racing Decided in the FINAL Minutes! | 24 Hours of Le Mans 2017 | FIA WEC",
+   "channel": "FIA World Endurance Championship",
+   "kind": "recent",
+   "date": "2026-12-22T17:00:19Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/dYirnrE0-5w/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
    "id": "ibQvoJZsPYo",
    "title": "Every Opening Lap Of The 2026 F1 Season!",
    "channel": "FORMULA 1",
@@ -188,18 +140,6 @@ window.DG_RACING_AUTO = {
   },
   {
    "type": "video",
-   "id": "yKJKdkWxL6U",
-   "title": "Every Time Monaco Delivered Instant Classic | Formula E",
-   "channel": "Formula E",
-   "kind": "recent",
-   "date": "2026-12-22T14:00:18Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/yKJKdkWxL6U/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
    "id": "lMZk4Clv6RU",
    "title": "The Story Of The 2026 F2 Season!",
    "channel": "FORMULA 1",
@@ -209,66 +149,6 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/lMZk4Clv6RU/mqdefault.jpg",
    "trusted": true,
    "embed": false
-  },
-  {
-   "type": "video",
-   "id": "nh4wZW_5OdA",
-   "title": "Top 5 Crashes of 2026 | Dunlop Super 2 Series | 2026 Repco Supercars Championship",
-   "channel": "Supercars",
-   "kind": "recent",
-   "date": "2026-12-22T07:00:17Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/nh4wZW_5OdA/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "kGcbFirI4HQ",
-   "title": "The precursor to one of the greatest finales EVER?!  🔥",
-   "channel": "Supercars",
-   "kind": "recent",
-   "date": "2026-12-22T05:00:21Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/kGcbFirI4HQ/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "OhOOer0v8Bs",
-   "title": "FULL RACE: Stock Non-Wing A-Main | 2026 Tulsa Shootout",
-   "channel": "FloRacing",
-   "kind": "recent",
-   "date": "2026-12-22T01:00:07Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/OhOOer0v8Bs/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "sR07J2wQQIg",
-   "title": "FULL RACE: RACE 25 | 2017 Newcastle | Supercars Throwback",
-   "channel": "Supercars",
-   "kind": "recent",
-   "date": "2026-12-21T03:00:01Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/sR07J2wQQIg/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "lFK9HhLabqA",
-   "title": "A huge shunt at Forrest's Elbow 🤕 #RepcoSC #Supercars",
-   "channel": "Supercars",
-   "kind": "recent",
-   "date": "2026-12-21T01:00:12Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/lFK9HhLabqA/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
   },
   {
    "type": "video",
@@ -293,30 +173,6 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/gdE9a74zB54/mqdefault.jpg",
    "trusted": true,
    "embed": false
-  },
-  {
-   "type": "video",
-   "id": "fJ3zxJHoYZI",
-   "title": "WRC More Than Machine S3 E3: No More Excuses | Croatia Rally & Vodafone Rally de Portugal",
-   "channel": "FIA World Rally Championship",
-   "kind": "recent",
-   "date": "2026-12-20T10:00:10Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/fJ3zxJHoYZI/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "WPD2ZmcvPbg",
-   "title": "MOPAR NHRA Las Vegas Nationals powered by Dodge Full Braodcast",
-   "channel": "NHRA",
-   "kind": "recent",
-   "date": "2026-12-19T18:00:06Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/WPD2ZmcvPbg/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
   },
   {
    "type": "video",
@@ -365,6 +221,18 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/BsLbTRojpmo/mqdefault.jpg",
    "trusted": true,
    "embed": false
+  },
+  {
+   "type": "video",
+   "id": "eLfvK3EAvCw",
+   "title": "Every Race Start of the 2026 Season | FIA WEC",
+   "channel": "FIA World Endurance Championship",
+   "kind": "recent",
+   "date": "2026-12-18T17:00:27Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/eLfvK3EAvCw/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
   }
  ],
  "reel": [
