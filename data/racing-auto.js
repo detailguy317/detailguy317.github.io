@@ -1,7 +1,19 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-23T07:00+00:00",
+ "updated": "2026-12-23T07:30+00:00",
  "slots": [
+  {
+   "type": "video",
+   "id": "jok_qRorFSU",
+   "title": "MotorWeek 90's Christmas Retro Marathon | Seasons 9-19 (1990-2000)",
+   "channel": "MotorWeek",
+   "kind": "upcoming",
+   "date": "2026-12-24T13:00:00Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/jok_qRorFSU/mqdefault.jpg?v=6b26ea73",
+   "trusted": true,
+   "embed": true
+  },
   {
    "type": "video",
    "id": "YA1ruaeoZZY",
@@ -9,32 +21,20 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "16",
+   "viewers": "12",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
   },
   {
    "type": "video",
-   "id": "yKJKdkWxL6U",
-   "title": "Every Time Monaco Delivered Instant Classic | Formula E",
-   "channel": "Formula E",
+   "id": "fJ3zxJHoYZI",
+   "title": "WRC More Than Machine S3 E3: No More Excuses | Croatia Rally & Vodafone Rally de Portugal",
+   "channel": "FIA World Rally Championship",
    "kind": "recent",
-   "date": "2026-12-22T14:00:18Z",
+   "date": "2026-12-20T10:00:10Z",
    "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/yKJKdkWxL6U/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "CkNjXrB1_ls",
-   "title": "【R.R.D.】2026 Rd.3/Rd.8 MOTEGI GT 250km RACE",
-   "channel": "SUPER GT Official Channel",
-   "kind": "recent",
-   "date": "2026-12-19T10:00:14Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/CkNjXrB1_ls/mqdefault.jpg",
+   "thumb": "https://i.ytimg.com/vi/fJ3zxJHoYZI/mqdefault.jpg",
    "trusted": true,
    "embed": true
   }
@@ -47,7 +47,7 @@ window.DG_RACING_AUTO = {
    "channel": "MRP Lordco TV",
    "kind": "live",
    "date": "2026-12-17T00:59:08Z",
-   "viewers": "1",
+   "viewers": "2",
    "thumb": "https://i.ytimg.com/vi/W-USUz96rQ8/mqdefault.jpg?v=6b233773",
    "trusted": false,
    "embed": true
@@ -73,7 +73,7 @@ window.DG_RACING_AUTO = {
    "channel": "MRP Lordco TV",
    "kind": "live",
    "date": "2026-12-17T00:59:08Z",
-   "viewers": "1",
+   "viewers": "2",
    "thumb": "https://i.ytimg.com/vi/W-USUz96rQ8/mqdefault.jpg?v=6b233773",
    "trusted": false,
    "embed": true
@@ -92,49 +92,37 @@ window.DG_RACING_AUTO = {
   },
   {
    "type": "video",
+   "id": "jok_qRorFSU",
+   "title": "MotorWeek 90's Christmas Retro Marathon | Seasons 9-19 (1990-2000)",
+   "channel": "MotorWeek",
+   "kind": "upcoming",
+   "date": "2026-12-24T13:00:00Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/jok_qRorFSU/mqdefault.jpg?v=6b26ea73",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
    "id": "YA1ruaeoZZY",
    "title": "LIVE NOW: FloRacing 24/7",
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "16",
+   "viewers": "12",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
   },
   {
    "type": "video",
-   "id": "yKJKdkWxL6U",
-   "title": "Every Time Monaco Delivered Instant Classic | Formula E",
-   "channel": "Formula E",
+   "id": "fJ3zxJHoYZI",
+   "title": "WRC More Than Machine S3 E3: No More Excuses | Croatia Rally & Vodafone Rally de Portugal",
+   "channel": "FIA World Rally Championship",
    "kind": "recent",
-   "date": "2026-12-22T14:00:18Z",
+   "date": "2026-12-20T10:00:10Z",
    "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/yKJKdkWxL6U/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "CkNjXrB1_ls",
-   "title": "【R.R.D.】2026 Rd.3/Rd.8 MOTEGI GT 250km RACE",
-   "channel": "SUPER GT Official Channel",
-   "kind": "recent",
-   "date": "2026-12-19T10:00:14Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/CkNjXrB1_ls/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "6G3K0NzQnBA",
-   "title": "【SUPER GT HEROES 2026】ダイジェスト",
-   "channel": "SUPER GT Official Channel",
-   "kind": "recent",
-   "date": "2026-12-18T09:00:28Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/6G3K0NzQnBA/mqdefault.jpg",
+   "thumb": "https://i.ytimg.com/vi/fJ3zxJHoYZI/mqdefault.jpg",
    "trusted": true,
    "embed": true
   }
