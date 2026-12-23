@@ -1,6 +1,6 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-23T05:00+00:00",
+ "updated": "2026-12-23T05:30+00:00",
  "slots": [
   {
    "type": "video",
@@ -9,7 +9,7 @@ window.DG_RACING_AUTO = {
    "channel": "NTT INDYCAR SERIES",
    "kind": "loop",
    "date": "2026-12-22T01:30:17Z",
-   "viewers": "145",
+   "viewers": "144",
    "thumb": "https://i.ytimg.com/vi/Iqd8GNRtcNI/mqdefault.jpg?v=6b29d042",
    "trusted": true,
    "embed": true
@@ -21,7 +21,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "34",
+   "viewers": "27",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
@@ -47,7 +47,7 @@ window.DG_RACING_AUTO = {
    "channel": "MRP Lordco TV",
    "kind": "live",
    "date": "2026-12-17T00:59:08Z",
-   "viewers": "5",
+   "viewers": "3",
    "thumb": "https://i.ytimg.com/vi/W-USUz96rQ8/mqdefault.jpg?v=6b233773",
    "trusted": false,
    "embed": true
@@ -73,7 +73,7 @@ window.DG_RACING_AUTO = {
    "channel": "MRP Lordco TV",
    "kind": "live",
    "date": "2026-12-17T00:59:08Z",
-   "viewers": "5",
+   "viewers": "3",
    "thumb": "https://i.ytimg.com/vi/W-USUz96rQ8/mqdefault.jpg?v=6b233773",
    "trusted": false,
    "embed": true
@@ -97,7 +97,7 @@ window.DG_RACING_AUTO = {
    "channel": "NTT INDYCAR SERIES",
    "kind": "loop",
    "date": "2026-12-22T01:30:17Z",
-   "viewers": "145",
+   "viewers": "144",
    "thumb": "https://i.ytimg.com/vi/Iqd8GNRtcNI/mqdefault.jpg?v=6b29d042",
    "trusted": true,
    "embed": true
@@ -109,7 +109,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "34",
+   "viewers": "27",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
@@ -128,18 +128,6 @@ window.DG_RACING_AUTO = {
   },
   {
    "type": "video",
-   "id": "0feeaUOZdN8",
-   "title": "NASCAR ASMR for People Who Hate Silence",
-   "channel": "NASCAR",
-   "kind": "recent",
-   "date": "2026-12-22T21:00:35Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/0feeaUOZdN8/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
    "id": "nxRhU9Nw-Zc",
    "title": "The distances covered by F1 teams in 2026! 🏁💨",
    "channel": "FORMULA 1",
@@ -149,6 +137,18 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/nxRhU9Nw-Zc/mqdefault.jpg",
    "trusted": true,
    "embed": false
+  },
+  {
+   "type": "video",
+   "id": "FvW2ffSqGek",
+   "title": "International Highlights | DTM Spa-Francorchamps 2022",
+   "channel": "DTM",
+   "kind": "recent",
+   "date": "2026-12-22T17:00:19Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/FvW2ffSqGek/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
   },
   {
    "type": "video",
@@ -164,18 +164,6 @@ window.DG_RACING_AUTO = {
   },
   {
    "type": "video",
-   "id": "yKJKdkWxL6U",
-   "title": "Every Time Monaco Delivered Instant Classic | Formula E",
-   "channel": "Formula E",
-   "kind": "recent",
-   "date": "2026-12-22T14:00:18Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/yKJKdkWxL6U/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
    "id": "lMZk4Clv6RU",
    "title": "The Story Of The 2026 F2 Season!",
    "channel": "FORMULA 1",
@@ -185,6 +173,30 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/lMZk4Clv6RU/mqdefault.jpg",
    "trusted": true,
    "embed": false
+  },
+  {
+   "type": "video",
+   "id": "nh4wZW_5OdA",
+   "title": "Top 5 Crashes of 2026 | Dunlop Super 2 Series | 2026 Repco Supercars Championship",
+   "channel": "Supercars",
+   "kind": "recent",
+   "date": "2026-12-22T07:00:17Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/nh4wZW_5OdA/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "kGcbFirI4HQ",
+   "title": "The precursor to one of the greatest finales EVER?!  🔥",
+   "channel": "Supercars",
+   "kind": "recent",
+   "date": "2026-12-22T05:00:21Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/kGcbFirI4HQ/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
   },
   {
    "type": "video",
@@ -207,6 +219,30 @@ window.DG_RACING_AUTO = {
    "date": "2026-12-21T17:00:04Z",
    "viewers": null,
    "thumb": "https://i.ytimg.com/vi/iVcLkBSfnmM/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "sR07J2wQQIg",
+   "title": "FULL RACE: RACE 25 | 2017 Newcastle | Supercars Throwback",
+   "channel": "Supercars",
+   "kind": "recent",
+   "date": "2026-12-21T03:00:01Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/sR07J2wQQIg/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "lFK9HhLabqA",
+   "title": "A huge shunt at Forrest's Elbow 🤕 #RepcoSC #Supercars",
+   "channel": "Supercars",
+   "kind": "recent",
+   "date": "2026-12-21T01:00:12Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/lFK9HhLabqA/mqdefault.jpg",
    "trusted": true,
    "embed": true
   },
@@ -236,6 +272,18 @@ window.DG_RACING_AUTO = {
   },
   {
    "type": "video",
+   "id": "l6MOJCCFL9c",
+   "title": "First-Time Winner & High-Speed Ardennes Battle | DTM 2022 Spa-Francorchamps Race 2",
+   "channel": "DTM",
+   "kind": "recent",
+   "date": "2026-12-20T13:00:04Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/l6MOJCCFL9c/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
    "id": "tFQMTFqNRxc",
    "title": "INDYCAR drivers come from EVERYWHERE! 🗺️ #indycar #racing",
    "channel": "NTT INDYCAR SERIES",
@@ -243,6 +291,18 @@ window.DG_RACING_AUTO = {
    "date": "2026-12-19T20:03:19Z",
    "viewers": null,
    "thumb": "https://i.ytimg.com/vi/tFQMTFqNRxc/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "WPD2ZmcvPbg",
+   "title": "MOPAR NHRA Las Vegas Nationals powered by Dodge Full Braodcast",
+   "channel": "NHRA",
+   "kind": "recent",
+   "date": "2026-12-19T18:00:06Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/WPD2ZmcvPbg/mqdefault.jpg",
    "trusted": true,
    "embed": true
   },
@@ -284,13 +344,13 @@ window.DG_RACING_AUTO = {
   },
   {
    "type": "video",
-   "id": "CkNjXrB1_ls",
-   "title": "【R.R.D.】2026 Rd.3/Rd.8 MOTEGI GT 250km RACE",
-   "channel": "SUPER GT Official Channel",
+   "id": "dgMJ0NdHgzM",
+   "title": "Eau Rouge Duel & Pit Stop Drama in Changeable Weather! | DTM 2022 Spa-Francorchamps – Race 1",
+   "channel": "DTM",
    "kind": "recent",
-   "date": "2026-12-19T10:00:14Z",
+   "date": "2026-12-19T13:00:05Z",
    "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/CkNjXrB1_ls/mqdefault.jpg",
+   "thumb": "https://i.ytimg.com/vi/dgMJ0NdHgzM/mqdefault.jpg",
    "trusted": true,
    "embed": true
   },
@@ -320,6 +380,18 @@ window.DG_RACING_AUTO = {
   },
   {
    "type": "video",
+   "id": "dY0AE2wC1ss",
+   "title": "Ferrari vs. McLaren going at it in Zandvoort 🚀🏁 #DTM #racing #shorts",
+   "channel": "DTM",
+   "kind": "recent",
+   "date": "2026-12-18T15:00:04Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/dY0AE2wC1ss/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
    "id": "rj95sti8uUU",
    "title": "Every second of the weekend counts ⏰ #indycar #racing #leavingwork",
    "channel": "NTT INDYCAR SERIES",
@@ -327,18 +399,6 @@ window.DG_RACING_AUTO = {
    "date": "2026-12-18T14:30:14Z",
    "viewers": null,
    "thumb": "https://i.ytimg.com/vi/rj95sti8uUU/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "6G3K0NzQnBA",
-   "title": "【SUPER GT HEROES 2026】ダイジェスト",
-   "channel": "SUPER GT Official Channel",
-   "kind": "recent",
-   "date": "2026-12-18T09:00:28Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/6G3K0NzQnBA/mqdefault.jpg",
    "trusted": true,
    "embed": true
   }
