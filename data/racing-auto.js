@@ -1,6 +1,6 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-24T18:00+00:00",
+ "updated": "2026-12-24T18:30+00:00",
  "slots": [
   {
    "type": "video",
@@ -9,7 +9,7 @@ window.DG_RACING_AUTO = {
    "channel": "MotorWeek",
    "kind": "loop",
    "date": "2026-12-24T12:24:12Z",
-   "viewers": "371",
+   "viewers": "336",
    "thumb": "https://i.ytimg.com/vi/jok_qRorFSU/mqdefault.jpg?v=6b26ea73",
    "trusted": true,
    "embed": true
@@ -21,7 +21,7 @@ window.DG_RACING_AUTO = {
    "channel": "NTT INDYCAR SERIES",
    "kind": "loop",
    "date": "2026-12-22T01:30:17Z",
-   "viewers": "189",
+   "viewers": "209",
    "thumb": "https://i.ytimg.com/vi/Iqd8GNRtcNI/mqdefault.jpg?v=6b29d042",
    "trusted": true,
    "embed": true
@@ -33,7 +33,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "35",
+   "viewers": "44",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
@@ -49,6 +49,18 @@ window.DG_RACING_AUTO = {
    "date": "2026-12-17T00:59:08Z",
    "viewers": "4",
    "thumb": "https://i.ytimg.com/vi/W-USUz96rQ8/mqdefault.jpg?v=6b233773",
+   "trusted": false,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "8yT47EEoPYM",
+   "title": "Let’s play marbles drag racing go, LS",
+   "channel": "Car toys racing ",
+   "kind": "live",
+   "date": "2026-12-24T18:03:56Z",
+   "viewers": "1",
+   "thumb": "https://i.ytimg.com/vi/8yT47EEoPYM/mqdefault.jpg?v=6b2d5e76",
    "trusted": false,
    "embed": true
   },
@@ -80,6 +92,18 @@ window.DG_RACING_AUTO = {
   },
   {
    "type": "video",
+   "id": "8yT47EEoPYM",
+   "title": "Let’s play marbles drag racing go, LS",
+   "channel": "Car toys racing ",
+   "kind": "live",
+   "date": "2026-12-24T18:03:56Z",
+   "viewers": "1",
+   "thumb": "https://i.ytimg.com/vi/8yT47EEoPYM/mqdefault.jpg?v=6b2d5e76",
+   "trusted": false,
+   "embed": true
+  },
+  {
+   "type": "video",
    "id": "eesYd1DlpvE",
    "title": "Drag Racing — Muscle Cars, Imports & Exotics | Drag Strips",
    "channel": "Mopar Bro",
@@ -97,7 +121,7 @@ window.DG_RACING_AUTO = {
    "channel": "MotorWeek",
    "kind": "loop",
    "date": "2026-12-24T12:24:12Z",
-   "viewers": "371",
+   "viewers": "336",
    "thumb": "https://i.ytimg.com/vi/jok_qRorFSU/mqdefault.jpg?v=6b26ea73",
    "trusted": true,
    "embed": true
@@ -109,7 +133,7 @@ window.DG_RACING_AUTO = {
    "channel": "NTT INDYCAR SERIES",
    "kind": "loop",
    "date": "2026-12-22T01:30:17Z",
-   "viewers": "189",
+   "viewers": "209",
    "thumb": "https://i.ytimg.com/vi/Iqd8GNRtcNI/mqdefault.jpg?v=6b29d042",
    "trusted": true,
    "embed": true
@@ -121,7 +145,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "35",
+   "viewers": "44",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
@@ -533,18 +557,6 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/lFK9HhLabqA/mqdefault.jpg",
    "trusted": true,
    "embed": true
-  },
-  {
-   "type": "video",
-   "id": "-lhC55rjgf8",
-   "title": "EVERY Sprint Highlight Of The 2026 Season",
-   "channel": "FORMULA 1",
-   "kind": "recent",
-   "date": "2026-12-20T15:00:29Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/-lhC55rjgf8/mqdefault.jpg",
-   "trusted": true,
-   "embed": false
   }
  ],
  "reel": [
