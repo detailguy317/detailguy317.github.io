@@ -1,6 +1,6 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-24T00:00+00:00",
+ "updated": "2026-12-24T00:27+00:00",
  "slots": [
   {
    "type": "video",
@@ -21,7 +21,7 @@ window.DG_RACING_AUTO = {
    "channel": "NTT INDYCAR SERIES",
    "kind": "loop",
    "date": "2026-12-22T01:30:17Z",
-   "viewers": "269",
+   "viewers": "162",
    "thumb": "https://i.ytimg.com/vi/Iqd8GNRtcNI/mqdefault.jpg?v=6b29d042",
    "trusted": true,
    "embed": true
@@ -33,7 +33,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "57",
+   "viewers": "40",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
@@ -47,8 +47,20 @@ window.DG_RACING_AUTO = {
    "channel": "MRP Lordco TV",
    "kind": "live",
    "date": "2026-12-17T00:59:08Z",
-   "viewers": "1",
+   "viewers": "3",
    "thumb": "https://i.ytimg.com/vi/W-USUz96rQ8/mqdefault.jpg?v=6b233773",
+   "trusted": false,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "RJwzEWXSKmI",
+   "title": "The Racing Angle - Episode 55 - Christmas Cheer & Shifting Gears",
+   "channel": "The Racing Angle",
+   "kind": "live",
+   "date": "2026-12-24T00:00:45Z",
+   "viewers": "1",
+   "thumb": "https://i.ytimg.com/vi/RJwzEWXSKmI/mqdefault.jpg?v=6b2c58c4",
    "trusted": false,
    "embed": true
   },
@@ -73,8 +85,20 @@ window.DG_RACING_AUTO = {
    "channel": "MRP Lordco TV",
    "kind": "live",
    "date": "2026-12-17T00:59:08Z",
-   "viewers": "1",
+   "viewers": "3",
    "thumb": "https://i.ytimg.com/vi/W-USUz96rQ8/mqdefault.jpg?v=6b233773",
+   "trusted": false,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "RJwzEWXSKmI",
+   "title": "The Racing Angle - Episode 55 - Christmas Cheer & Shifting Gears",
+   "channel": "The Racing Angle",
+   "kind": "live",
+   "date": "2026-12-24T00:00:45Z",
+   "viewers": "1",
+   "thumb": "https://i.ytimg.com/vi/RJwzEWXSKmI/mqdefault.jpg?v=6b2c58c4",
    "trusted": false,
    "embed": true
   },
@@ -109,7 +133,7 @@ window.DG_RACING_AUTO = {
    "channel": "NTT INDYCAR SERIES",
    "kind": "loop",
    "date": "2026-12-22T01:30:17Z",
-   "viewers": "269",
+   "viewers": "162",
    "thumb": "https://i.ytimg.com/vi/Iqd8GNRtcNI/mqdefault.jpg?v=6b29d042",
    "trusted": true,
    "embed": true
@@ -121,7 +145,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "57",
+   "viewers": "40",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
@@ -531,18 +555,6 @@ window.DG_RACING_AUTO = {
    "date": "2026-12-19T20:03:19Z",
    "viewers": null,
    "thumb": "https://i.ytimg.com/vi/tFQMTFqNRxc/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "WPD2ZmcvPbg",
-   "title": "MOPAR NHRA Las Vegas Nationals powered by Dodge Full Braodcast",
-   "channel": "NHRA",
-   "kind": "recent",
-   "date": "2026-12-19T18:00:06Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/WPD2ZmcvPbg/mqdefault.jpg",
    "trusted": true,
    "embed": true
   }
