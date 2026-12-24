@@ -1,6 +1,6 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-24T15:00+00:00",
+ "updated": "2026-12-24T15:30+00:00",
  "slots": [
   {
    "type": "video",
@@ -9,7 +9,7 @@ window.DG_RACING_AUTO = {
    "channel": "MotorWeek",
    "kind": "loop",
    "date": "2026-12-24T12:24:12Z",
-   "viewers": "321",
+   "viewers": "354",
    "thumb": "https://i.ytimg.com/vi/jok_qRorFSU/mqdefault.jpg?v=6b26ea73",
    "trusted": true,
    "embed": true
@@ -21,7 +21,7 @@ window.DG_RACING_AUTO = {
    "channel": "NTT INDYCAR SERIES",
    "kind": "loop",
    "date": "2026-12-22T01:30:17Z",
-   "viewers": "216",
+   "viewers": "147",
    "thumb": "https://i.ytimg.com/vi/Iqd8GNRtcNI/mqdefault.jpg?v=6b29d042",
    "trusted": true,
    "embed": true
@@ -33,7 +33,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "25",
+   "viewers": "37",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
@@ -47,7 +47,7 @@ window.DG_RACING_AUTO = {
    "channel": "MRP Lordco TV",
    "kind": "live",
    "date": "2026-12-17T00:59:08Z",
-   "viewers": "2",
+   "viewers": "1",
    "thumb": "https://i.ytimg.com/vi/W-USUz96rQ8/mqdefault.jpg?v=6b233773",
    "trusted": false,
    "embed": true
@@ -73,7 +73,7 @@ window.DG_RACING_AUTO = {
    "channel": "MRP Lordco TV",
    "kind": "live",
    "date": "2026-12-17T00:59:08Z",
-   "viewers": "2",
+   "viewers": "1",
    "thumb": "https://i.ytimg.com/vi/W-USUz96rQ8/mqdefault.jpg?v=6b233773",
    "trusted": false,
    "embed": true
@@ -97,7 +97,7 @@ window.DG_RACING_AUTO = {
    "channel": "MotorWeek",
    "kind": "loop",
    "date": "2026-12-24T12:24:12Z",
-   "viewers": "321",
+   "viewers": "354",
    "thumb": "https://i.ytimg.com/vi/jok_qRorFSU/mqdefault.jpg?v=6b26ea73",
    "trusted": true,
    "embed": true
@@ -109,7 +109,7 @@ window.DG_RACING_AUTO = {
    "channel": "NTT INDYCAR SERIES",
    "kind": "loop",
    "date": "2026-12-22T01:30:17Z",
-   "viewers": "216",
+   "viewers": "147",
    "thumb": "https://i.ytimg.com/vi/Iqd8GNRtcNI/mqdefault.jpg?v=6b29d042",
    "trusted": true,
    "embed": true
@@ -121,8 +121,32 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "25",
+   "viewers": "37",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "yldwcQhEUsE",
+   "title": "The ultimate throwback wishlist 🎁 #indycar #racing #gifts",
+   "channel": "NTT INDYCAR SERIES",
+   "kind": "recent",
+   "date": "2026-12-24T15:02:29Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/yldwcQhEUsE/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "OdIbZ6Td3vM",
+   "title": "DTM 2008 Round 3: Mugello | Official International Highlights",
+   "channel": "DTM",
+   "kind": "recent",
+   "date": "2026-12-24T15:00:11Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/OdIbZ6Td3vM/mqdefault.jpg",
    "trusted": true,
    "embed": true
   },
@@ -521,30 +545,6 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/-lhC55rjgf8/mqdefault.jpg",
    "trusted": true,
    "embed": false
-  },
-  {
-   "type": "video",
-   "id": "gdE9a74zB54",
-   "title": "F1 Animated 2026 - Part Three 🤣",
-   "channel": "FORMULA 1",
-   "kind": "recent",
-   "date": "2026-12-20T14:00:36Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/gdE9a74zB54/mqdefault.jpg",
-   "trusted": true,
-   "embed": false
-  },
-  {
-   "type": "video",
-   "id": "l6MOJCCFL9c",
-   "title": "First-Time Winner & High-Speed Ardennes Battle | DTM 2022 Spa-Francorchamps Race 2",
-   "channel": "DTM",
-   "kind": "recent",
-   "date": "2026-12-20T13:00:04Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/l6MOJCCFL9c/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
   }
  ],
  "reel": [
