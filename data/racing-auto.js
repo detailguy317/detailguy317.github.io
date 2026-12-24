@@ -1,6 +1,6 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-24T09:00+00:00",
+ "updated": "2026-12-24T09:30+00:00",
  "slots": [
   {
    "type": "video",
@@ -21,7 +21,7 @@ window.DG_RACING_AUTO = {
    "channel": "NTT INDYCAR SERIES",
    "kind": "loop",
    "date": "2026-12-22T01:30:17Z",
-   "viewers": "116",
+   "viewers": "119",
    "thumb": "https://i.ytimg.com/vi/Iqd8GNRtcNI/mqdefault.jpg?v=6b29d042",
    "trusted": true,
    "embed": true
@@ -33,7 +33,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "27",
+   "viewers": "30",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
@@ -85,7 +85,7 @@ window.DG_RACING_AUTO = {
    "channel": "NTT INDYCAR SERIES",
    "kind": "loop",
    "date": "2026-12-22T01:30:17Z",
-   "viewers": "116",
+   "viewers": "119",
    "thumb": "https://i.ytimg.com/vi/Iqd8GNRtcNI/mqdefault.jpg?v=6b29d042",
    "trusted": true,
    "embed": true
@@ -97,8 +97,20 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "27",
+   "viewers": "30",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "difpJukTD7o",
+   "title": "2026 SUPER GT Summary",
+   "channel": "SUPER GT Official Channel",
+   "kind": "recent",
+   "date": "2026-12-24T09:00:08Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/difpJukTD7o/mqdefault.jpg",
    "trusted": true,
    "embed": true
   },
@@ -519,18 +531,6 @@ window.DG_RACING_AUTO = {
    "date": "2026-12-19T20:03:19Z",
    "viewers": null,
    "thumb": "https://i.ytimg.com/vi/tFQMTFqNRxc/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "WPD2ZmcvPbg",
-   "title": "MOPAR NHRA Las Vegas Nationals powered by Dodge Full Braodcast",
-   "channel": "NHRA",
-   "kind": "recent",
-   "date": "2026-12-19T18:00:06Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/WPD2ZmcvPbg/mqdefault.jpg",
    "trusted": true,
    "embed": true
   }
