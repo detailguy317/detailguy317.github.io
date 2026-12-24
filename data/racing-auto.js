@@ -1,7 +1,19 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-24T02:30+00:00",
+ "updated": "2026-12-24T03:00+00:00",
  "slots": [
+  {
+   "type": "video",
+   "id": "Iqd8GNRtcNI",
+   "title": "🔴 Watch Full INDYCAR Races Live | Classic Race Marathon",
+   "channel": "NTT INDYCAR SERIES",
+   "kind": "loop",
+   "date": "2026-12-22T01:30:17Z",
+   "viewers": "208",
+   "thumb": "https://i.ytimg.com/vi/Iqd8GNRtcNI/mqdefault.jpg?v=6b29d042",
+   "trusted": true,
+   "embed": true
+  },
   {
    "type": "video",
    "id": "YA1ruaeoZZY",
@@ -9,8 +21,20 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "35",
+   "viewers": "40",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "-4MpwGZ0wxc",
+   "title": "He might want to take another look through his post history 🫣 #indycar #tweets #racing #funny",
+   "channel": "NTT INDYCAR SERIES",
+   "kind": "recent",
+   "date": "2026-12-22T23:00:04Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/-4MpwGZ0wxc/mqdefault.jpg",
    "trusted": true,
    "embed": true
   }
@@ -23,7 +47,7 @@ window.DG_RACING_AUTO = {
    "channel": "MRP Lordco TV",
    "kind": "live",
    "date": "2026-12-17T00:59:08Z",
-   "viewers": "4",
+   "viewers": "5",
    "thumb": "https://i.ytimg.com/vi/W-USUz96rQ8/mqdefault.jpg?v=6b233773",
    "trusted": false,
    "embed": true
@@ -49,7 +73,7 @@ window.DG_RACING_AUTO = {
    "channel": "MRP Lordco TV",
    "kind": "live",
    "date": "2026-12-17T00:59:08Z",
-   "viewers": "4",
+   "viewers": "5",
    "thumb": "https://i.ytimg.com/vi/W-USUz96rQ8/mqdefault.jpg?v=6b233773",
    "trusted": false,
    "embed": true
@@ -68,15 +92,183 @@ window.DG_RACING_AUTO = {
   },
   {
    "type": "video",
+   "id": "Iqd8GNRtcNI",
+   "title": "🔴 Watch Full INDYCAR Races Live | Classic Race Marathon",
+   "channel": "NTT INDYCAR SERIES",
+   "kind": "loop",
+   "date": "2026-12-22T01:30:17Z",
+   "viewers": "208",
+   "thumb": "https://i.ytimg.com/vi/Iqd8GNRtcNI/mqdefault.jpg?v=6b29d042",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
    "id": "YA1ruaeoZZY",
    "title": "LIVE NOW: FloRacing 24/7",
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "35",
+   "viewers": "40",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
+  },
+  {
+   "type": "video",
+   "id": "VauCbJ1lKJA",
+   "title": "The F1 Grid Does Secret Santa 2026!",
+   "channel": "FORMULA 1",
+   "kind": "recent",
+   "date": "2026-12-23T15:00:25Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/VauCbJ1lKJA/mqdefault.jpg",
+   "trusted": true,
+   "embed": false
+  },
+  {
+   "type": "video",
+   "id": "-4MpwGZ0wxc",
+   "title": "He might want to take another look through his post history 🫣 #indycar #tweets #racing #funny",
+   "channel": "NTT INDYCAR SERIES",
+   "kind": "recent",
+   "date": "2026-12-22T23:00:04Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/-4MpwGZ0wxc/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "0feeaUOZdN8",
+   "title": "NASCAR ASMR for People Who Hate Silence",
+   "channel": "NASCAR",
+   "kind": "recent",
+   "date": "2026-12-22T21:00:35Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/0feeaUOZdN8/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "nxRhU9Nw-Zc",
+   "title": "The distances covered by F1 teams in 2026! 🏁💨",
+   "channel": "FORMULA 1",
+   "kind": "recent",
+   "date": "2026-12-22T19:00:38Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/nxRhU9Nw-Zc/mqdefault.jpg",
+   "trusted": true,
+   "embed": false
+  },
+  {
+   "type": "video",
+   "id": "ibQvoJZsPYo",
+   "title": "Every Opening Lap Of The 2026 F1 Season!",
+   "channel": "FORMULA 1",
+   "kind": "recent",
+   "date": "2026-12-22T16:00:16Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/ibQvoJZsPYo/mqdefault.jpg",
+   "trusted": true,
+   "embed": false
+  },
+  {
+   "type": "video",
+   "id": "lMZk4Clv6RU",
+   "title": "The Story Of The 2026 F2 Season!",
+   "channel": "FORMULA 1",
+   "kind": "recent",
+   "date": "2026-12-22T11:00:04Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/lMZk4Clv6RU/mqdefault.jpg",
+   "trusted": true,
+   "embed": false
+  },
+  {
+   "type": "video",
+   "id": "V2qKMSidiLQ",
+   "title": "INDYCAR's 2028 Car: The First Big Questions Answered",
+   "channel": "NTT INDYCAR SERIES",
+   "kind": "recent",
+   "date": "2026-12-21T20:00:21Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/V2qKMSidiLQ/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "-lhC55rjgf8",
+   "title": "EVERY Sprint Highlight Of The 2026 Season",
+   "channel": "FORMULA 1",
+   "kind": "recent",
+   "date": "2026-12-20T15:00:29Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/-lhC55rjgf8/mqdefault.jpg",
+   "trusted": true,
+   "embed": false
+  },
+  {
+   "type": "video",
+   "id": "gdE9a74zB54",
+   "title": "F1 Animated 2026 - Part Three 🤣",
+   "channel": "FORMULA 1",
+   "kind": "recent",
+   "date": "2026-12-20T14:00:36Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/gdE9a74zB54/mqdefault.jpg",
+   "trusted": true,
+   "embed": false
+  },
+  {
+   "type": "video",
+   "id": "tFQMTFqNRxc",
+   "title": "INDYCAR drivers come from EVERYWHERE! 🗺️ #indycar #racing",
+   "channel": "NTT INDYCAR SERIES",
+   "kind": "recent",
+   "date": "2026-12-19T20:03:19Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/tFQMTFqNRxc/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "EgJy-s1D194",
+   "title": "The Top Overtakes Of The 2026 F2 Season!",
+   "channel": "FORMULA 1",
+   "kind": "recent",
+   "date": "2026-12-19T16:00:04Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/EgJy-s1D194/mqdefault.jpg",
+   "trusted": true,
+   "embed": false
+  },
+  {
+   "type": "video",
+   "id": "js5JJsDLb-U",
+   "title": "F1 Animated 2026 - Part Two 🍿",
+   "channel": "FORMULA 1",
+   "kind": "recent",
+   "date": "2026-12-19T14:00:39Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/js5JJsDLb-U/mqdefault.jpg",
+   "trusted": true,
+   "embed": false
+  },
+  {
+   "type": "video",
+   "id": "eFeqpSTpNCA",
+   "title": "The Best Moves Of The 2026 F3 Season!",
+   "channel": "FORMULA 1",
+   "kind": "recent",
+   "date": "2026-12-19T13:00:34Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/eFeqpSTpNCA/mqdefault.jpg",
+   "trusted": true,
+   "embed": false
   }
  ],
  "reel": [
