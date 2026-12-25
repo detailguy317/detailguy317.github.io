@@ -1,6 +1,6 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-25T14:00+00:00",
+ "updated": "2026-12-25T14:30+00:00",
  "slots": [
   {
    "type": "video",
@@ -9,7 +9,7 @@ window.DG_RACING_AUTO = {
    "channel": "MotorWeek",
    "kind": "loop",
    "date": "2026-12-24T12:24:12Z",
-   "viewers": "247",
+   "viewers": "257",
    "thumb": "https://i.ytimg.com/vi/jok_qRorFSU/mqdefault.jpg?v=6b26ea73",
    "trusted": true,
    "embed": true
@@ -21,7 +21,7 @@ window.DG_RACING_AUTO = {
    "channel": "NTT INDYCAR SERIES",
    "kind": "loop",
    "date": "2026-12-22T01:30:17Z",
-   "viewers": "205",
+   "viewers": "134",
    "thumb": "https://i.ytimg.com/vi/Iqd8GNRtcNI/mqdefault.jpg?v=6b29d042",
    "trusted": true,
    "embed": true
@@ -47,7 +47,7 @@ window.DG_RACING_AUTO = {
    "channel": "MRP Lordco TV",
    "kind": "live",
    "date": "2026-12-17T00:59:08Z",
-   "viewers": "2",
+   "viewers": "3",
    "thumb": "https://i.ytimg.com/vi/W-USUz96rQ8/mqdefault.jpg?v=6b233773",
    "trusted": false,
    "embed": true
@@ -73,7 +73,7 @@ window.DG_RACING_AUTO = {
    "channel": "MRP Lordco TV",
    "kind": "live",
    "date": "2026-12-17T00:59:08Z",
-   "viewers": "2",
+   "viewers": "3",
    "thumb": "https://i.ytimg.com/vi/W-USUz96rQ8/mqdefault.jpg?v=6b233773",
    "trusted": false,
    "embed": true
@@ -97,7 +97,7 @@ window.DG_RACING_AUTO = {
    "channel": "MotorWeek",
    "kind": "loop",
    "date": "2026-12-24T12:24:12Z",
-   "viewers": "247",
+   "viewers": "257",
    "thumb": "https://i.ytimg.com/vi/jok_qRorFSU/mqdefault.jpg?v=6b26ea73",
    "trusted": true,
    "embed": true
@@ -109,7 +109,7 @@ window.DG_RACING_AUTO = {
    "channel": "NTT INDYCAR SERIES",
    "kind": "loop",
    "date": "2026-12-22T01:30:17Z",
-   "viewers": "205",
+   "viewers": "134",
    "thumb": "https://i.ytimg.com/vi/Iqd8GNRtcNI/mqdefault.jpg?v=6b29d042",
    "trusted": true,
    "embed": true
@@ -123,6 +123,18 @@ window.DG_RACING_AUTO = {
    "date": "2025-10-14T14:49:37Z",
    "viewers": "15",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "VfMQWYpGosE",
+   "title": "Citroën’s first Formula E win in Mexico 🇲🇽",
+   "channel": "Formula E",
+   "kind": "recent",
+   "date": "2026-12-25T14:00:30Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/VfMQWYpGosE/mqdefault.jpg",
    "trusted": true,
    "embed": true
   },
@@ -531,18 +543,6 @@ window.DG_RACING_AUTO = {
    "date": "2026-12-21T17:00:04Z",
    "viewers": null,
    "thumb": "https://i.ytimg.com/vi/iVcLkBSfnmM/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "CmZzj9qaIG4",
-   "title": "MotoGP HIGHLIGHTS 👊 2026 San Marino GP",
-   "channel": "MotoGP",
-   "kind": "recent",
-   "date": "2026-12-21T15:00:11Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/CmZzj9qaIG4/mqdefault.jpg",
    "trusted": true,
    "embed": true
   }
