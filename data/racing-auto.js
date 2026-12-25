@@ -1,19 +1,7 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-25T01:00+00:00",
+ "updated": "2026-12-25T01:30+00:00",
  "slots": [
-  {
-   "type": "video",
-   "id": "j83L0x7UOtE",
-   "title": "FULL RACE: Restricted A-Class A-Main | 2026 Tulsa Shootout",
-   "channel": "FloRacing",
-   "kind": "live",
-   "date": "2026-12-25T01:00:09Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/j83L0x7UOtE/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
   {
    "type": "video",
    "id": "jok_qRorFSU",
@@ -21,7 +9,7 @@ window.DG_RACING_AUTO = {
    "channel": "MotorWeek",
    "kind": "loop",
    "date": "2026-12-24T12:24:12Z",
-   "viewers": "302",
+   "viewers": "284",
    "thumb": "https://i.ytimg.com/vi/jok_qRorFSU/mqdefault.jpg?v=6b26ea73",
    "trusted": true,
    "embed": true
@@ -33,8 +21,20 @@ window.DG_RACING_AUTO = {
    "channel": "NTT INDYCAR SERIES",
    "kind": "loop",
    "date": "2026-12-22T01:30:17Z",
-   "viewers": "230",
+   "viewers": "173",
    "thumb": "https://i.ytimg.com/vi/Iqd8GNRtcNI/mqdefault.jpg?v=6b29d042",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "YA1ruaeoZZY",
+   "title": "LIVE NOW: FloRacing 24/7",
+   "channel": "FloRacing",
+   "kind": "loop",
+   "date": "2025-10-14T14:49:37Z",
+   "viewers": "49",
+   "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
   }
@@ -42,24 +42,12 @@ window.DG_RACING_AUTO = {
  "live": [
   {
    "type": "video",
-   "id": "j83L0x7UOtE",
-   "title": "FULL RACE: Restricted A-Class A-Main | 2026 Tulsa Shootout",
-   "channel": "FloRacing",
-   "kind": "live",
-   "date": "2026-12-25T01:00:09Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/j83L0x7UOtE/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
    "id": "W-USUz96rQ8",
    "title": "Mission Raceway Drag Racer Christmas \"Fireplace\" Channel",
    "channel": "MRP Lordco TV",
    "kind": "live",
    "date": "2026-12-17T00:59:08Z",
-   "viewers": "1",
+   "viewers": "4",
    "thumb": "https://i.ytimg.com/vi/W-USUz96rQ8/mqdefault.jpg?v=6b233773",
    "trusted": false,
    "embed": true
@@ -80,24 +68,12 @@ window.DG_RACING_AUTO = {
  "found": [
   {
    "type": "video",
-   "id": "j83L0x7UOtE",
-   "title": "FULL RACE: Restricted A-Class A-Main | 2026 Tulsa Shootout",
-   "channel": "FloRacing",
-   "kind": "live",
-   "date": "2026-12-25T01:00:09Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/j83L0x7UOtE/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
    "id": "W-USUz96rQ8",
    "title": "Mission Raceway Drag Racer Christmas \"Fireplace\" Channel",
    "channel": "MRP Lordco TV",
    "kind": "live",
    "date": "2026-12-17T00:59:08Z",
-   "viewers": "1",
+   "viewers": "4",
    "thumb": "https://i.ytimg.com/vi/W-USUz96rQ8/mqdefault.jpg?v=6b233773",
    "trusted": false,
    "embed": true
@@ -121,7 +97,7 @@ window.DG_RACING_AUTO = {
    "channel": "MotorWeek",
    "kind": "loop",
    "date": "2026-12-24T12:24:12Z",
-   "viewers": "302",
+   "viewers": "284",
    "thumb": "https://i.ytimg.com/vi/jok_qRorFSU/mqdefault.jpg?v=6b26ea73",
    "trusted": true,
    "embed": true
@@ -133,7 +109,7 @@ window.DG_RACING_AUTO = {
    "channel": "NTT INDYCAR SERIES",
    "kind": "loop",
    "date": "2026-12-22T01:30:17Z",
-   "viewers": "230",
+   "viewers": "173",
    "thumb": "https://i.ytimg.com/vi/Iqd8GNRtcNI/mqdefault.jpg?v=6b29d042",
    "trusted": true,
    "embed": true
@@ -145,8 +121,20 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "55",
+   "viewers": "49",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "j83L0x7UOtE",
+   "title": "FULL RACE: Restricted A-Class A-Main | 2026 Tulsa Shootout",
+   "channel": "FloRacing",
+   "kind": "recent",
+   "date": "2026-12-25T01:00:09Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/j83L0x7UOtE/mqdefault.jpg",
    "trusted": true,
    "embed": true
   },
