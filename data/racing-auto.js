@@ -1,6 +1,6 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-25T07:00+00:00",
+ "updated": "2026-12-25T07:30+00:00",
  "slots": [
   {
    "type": "video",
@@ -9,8 +9,32 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "27",
+   "viewers": "28",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "fBIsTmZSAx8",
+   "title": "Remember the very first Race to Pole? 👀",
+   "channel": "BTCC",
+   "kind": "recent",
+   "date": "2026-12-23T19:38:58Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/fBIsTmZSAx8/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "iVcLkBSfnmM",
+   "title": "Best Racing Moments of 2026 | GT World",
+   "channel": "GTWorld",
+   "kind": "recent",
+   "date": "2026-12-21T17:00:04Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/iVcLkBSfnmM/mqdefault.jpg",
    "trusted": true,
    "embed": true
   }
@@ -23,7 +47,7 @@ window.DG_RACING_AUTO = {
    "channel": "MRP Lordco TV",
    "kind": "live",
    "date": "2026-12-17T00:59:08Z",
-   "viewers": "1",
+   "viewers": null,
    "thumb": "https://i.ytimg.com/vi/W-USUz96rQ8/mqdefault.jpg?v=6b233773",
    "trusted": false,
    "embed": true
@@ -49,7 +73,7 @@ window.DG_RACING_AUTO = {
    "channel": "MRP Lordco TV",
    "kind": "live",
    "date": "2026-12-17T00:59:08Z",
-   "viewers": "1",
+   "viewers": null,
    "thumb": "https://i.ytimg.com/vi/W-USUz96rQ8/mqdefault.jpg?v=6b233773",
    "trusted": false,
    "embed": true
@@ -73,8 +97,44 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "27",
+   "viewers": "28",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "fBIsTmZSAx8",
+   "title": "Remember the very first Race to Pole? 👀",
+   "channel": "BTCC",
+   "kind": "recent",
+   "date": "2026-12-23T19:38:58Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/fBIsTmZSAx8/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "iVcLkBSfnmM",
+   "title": "Best Racing Moments of 2026 | GT World",
+   "channel": "GTWorld",
+   "kind": "recent",
+   "date": "2026-12-21T17:00:04Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/iVcLkBSfnmM/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "fJ3zxJHoYZI",
+   "title": "WRC More Than Machine S3 E3: No More Excuses | Croatia Rally & Vodafone Rally de Portugal",
+   "channel": "FIA World Rally Championship",
+   "kind": "recent",
+   "date": "2026-12-20T10:00:10Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/fJ3zxJHoYZI/mqdefault.jpg",
    "trusted": true,
    "embed": true
   }
