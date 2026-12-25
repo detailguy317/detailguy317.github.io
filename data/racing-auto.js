@@ -1,6 +1,6 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-25T04:30+00:00",
+ "updated": "2026-12-25T05:00+00:00",
  "slots": [
   {
    "type": "video",
@@ -9,32 +9,8 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "34",
+   "viewers": "30",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "XCRBXUOAoEM",
-   "title": "FULL RACE: RACE 26 | 2017 Newcastle | Supercars Throwback",
-   "channel": "Supercars",
-   "kind": "recent",
-   "date": "2026-12-25T03:00:26Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/XCRBXUOAoEM/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "nh4wZW_5OdA",
-   "title": "Top 5 Crashes of 2026 | Dunlop Super 2 Series | 2026 Repco Supercars Championship",
-   "channel": "Supercars",
-   "kind": "recent",
-   "date": "2026-12-22T07:00:17Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/nh4wZW_5OdA/mqdefault.jpg",
    "trusted": true,
    "embed": true
   }
@@ -47,7 +23,7 @@ window.DG_RACING_AUTO = {
    "channel": "MRP Lordco TV",
    "kind": "live",
    "date": "2026-12-17T00:59:08Z",
-   "viewers": "1",
+   "viewers": "5",
    "thumb": "https://i.ytimg.com/vi/W-USUz96rQ8/mqdefault.jpg?v=6b233773",
    "trusted": false,
    "embed": true
@@ -73,7 +49,7 @@ window.DG_RACING_AUTO = {
    "channel": "MRP Lordco TV",
    "kind": "live",
    "date": "2026-12-17T00:59:08Z",
-   "viewers": "1",
+   "viewers": "5",
    "thumb": "https://i.ytimg.com/vi/W-USUz96rQ8/mqdefault.jpg?v=6b233773",
    "trusted": false,
    "embed": true
@@ -97,68 +73,8 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "34",
+   "viewers": "30",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "XCRBXUOAoEM",
-   "title": "FULL RACE: RACE 26 | 2017 Newcastle | Supercars Throwback",
-   "channel": "Supercars",
-   "kind": "recent",
-   "date": "2026-12-25T03:00:26Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/XCRBXUOAoEM/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "nh4wZW_5OdA",
-   "title": "Top 5 Crashes of 2026 | Dunlop Super 2 Series | 2026 Repco Supercars Championship",
-   "channel": "Supercars",
-   "kind": "recent",
-   "date": "2026-12-22T07:00:17Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/nh4wZW_5OdA/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "kGcbFirI4HQ",
-   "title": "The precursor to one of the greatest finales EVER?!  🔥",
-   "channel": "Supercars",
-   "kind": "recent",
-   "date": "2026-12-22T05:00:21Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/kGcbFirI4HQ/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "sR07J2wQQIg",
-   "title": "FULL RACE: RACE 25 | 2017 Newcastle | Supercars Throwback",
-   "channel": "Supercars",
-   "kind": "recent",
-   "date": "2026-12-21T03:00:01Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/sR07J2wQQIg/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "lFK9HhLabqA",
-   "title": "A huge shunt at Forrest's Elbow 🤕 #RepcoSC #Supercars",
-   "channel": "Supercars",
-   "kind": "recent",
-   "date": "2026-12-21T01:00:12Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/lFK9HhLabqA/mqdefault.jpg",
    "trusted": true,
    "embed": true
   }
