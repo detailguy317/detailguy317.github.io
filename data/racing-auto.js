@@ -1,6 +1,6 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-25T03:00+00:00",
+ "updated": "2026-12-25T03:30+00:00",
  "slots": [
   {
    "type": "video",
@@ -9,20 +9,32 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "60",
+   "viewers": "44",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
   },
   {
    "type": "video",
-   "id": "0feeaUOZdN8",
-   "title": "NASCAR ASMR for People Who Hate Silence",
-   "channel": "NASCAR",
+   "id": "EVaquES4a9U",
+   "title": "What racing does to a driver's body 🥵",
+   "channel": "Formula E",
    "kind": "recent",
-   "date": "2026-12-22T21:00:35Z",
+   "date": "2026-12-23T17:00:13Z",
    "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/0feeaUOZdN8/mqdefault.jpg",
+   "thumb": "https://i.ytimg.com/vi/EVaquES4a9U/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "yKJKdkWxL6U",
+   "title": "Every Time Monaco Delivered Instant Classic | Formula E",
+   "channel": "Formula E",
+   "kind": "recent",
+   "date": "2026-12-22T14:00:18Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/yKJKdkWxL6U/mqdefault.jpg",
    "trusted": true,
    "embed": true
   }
@@ -35,7 +47,7 @@ window.DG_RACING_AUTO = {
    "channel": "MRP Lordco TV",
    "kind": "live",
    "date": "2026-12-17T00:59:08Z",
-   "viewers": "3",
+   "viewers": "6",
    "thumb": "https://i.ytimg.com/vi/W-USUz96rQ8/mqdefault.jpg?v=6b233773",
    "trusted": false,
    "embed": true
@@ -47,7 +59,7 @@ window.DG_RACING_AUTO = {
    "channel": "Mopar Bro",
    "kind": "live",
    "date": "2026-11-15T23:36:50Z",
-   "viewers": "2",
+   "viewers": null,
    "thumb": "https://i.ytimg.com/vi/eesYd1DlpvE/mqdefault.jpg?v=6afa41bc",
    "trusted": false,
    "embed": true
@@ -61,7 +73,7 @@ window.DG_RACING_AUTO = {
    "channel": "MRP Lordco TV",
    "kind": "live",
    "date": "2026-12-17T00:59:08Z",
-   "viewers": "3",
+   "viewers": "6",
    "thumb": "https://i.ytimg.com/vi/W-USUz96rQ8/mqdefault.jpg?v=6b233773",
    "trusted": false,
    "embed": true
@@ -73,7 +85,7 @@ window.DG_RACING_AUTO = {
    "channel": "Mopar Bro",
    "kind": "live",
    "date": "2026-11-15T23:36:50Z",
-   "viewers": "2",
+   "viewers": null,
    "thumb": "https://i.ytimg.com/vi/eesYd1DlpvE/mqdefault.jpg?v=6afa41bc",
    "trusted": false,
    "embed": true
@@ -85,22 +97,106 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "60",
+   "viewers": "44",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
   },
   {
    "type": "video",
-   "id": "0feeaUOZdN8",
-   "title": "NASCAR ASMR for People Who Hate Silence",
-   "channel": "NASCAR",
+   "id": "EVaquES4a9U",
+   "title": "What racing does to a driver's body 🥵",
+   "channel": "Formula E",
    "kind": "recent",
-   "date": "2026-12-22T21:00:35Z",
+   "date": "2026-12-23T17:00:13Z",
    "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/0feeaUOZdN8/mqdefault.jpg",
+   "thumb": "https://i.ytimg.com/vi/EVaquES4a9U/mqdefault.jpg",
    "trusted": true,
    "embed": true
+  },
+  {
+   "type": "video",
+   "id": "VauCbJ1lKJA",
+   "title": "The F1 Grid Does Secret Santa 2026!",
+   "channel": "FORMULA 1",
+   "kind": "recent",
+   "date": "2026-12-23T15:00:25Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/VauCbJ1lKJA/mqdefault.jpg",
+   "trusted": true,
+   "embed": false
+  },
+  {
+   "type": "video",
+   "id": "nxRhU9Nw-Zc",
+   "title": "The distances covered by F1 teams in 2026! 🏁💨",
+   "channel": "FORMULA 1",
+   "kind": "recent",
+   "date": "2026-12-22T19:00:38Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/nxRhU9Nw-Zc/mqdefault.jpg",
+   "trusted": true,
+   "embed": false
+  },
+  {
+   "type": "video",
+   "id": "ibQvoJZsPYo",
+   "title": "Every Opening Lap Of The 2026 F1 Season!",
+   "channel": "FORMULA 1",
+   "kind": "recent",
+   "date": "2026-12-22T16:00:16Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/ibQvoJZsPYo/mqdefault.jpg",
+   "trusted": true,
+   "embed": false
+  },
+  {
+   "type": "video",
+   "id": "yKJKdkWxL6U",
+   "title": "Every Time Monaco Delivered Instant Classic | Formula E",
+   "channel": "Formula E",
+   "kind": "recent",
+   "date": "2026-12-22T14:00:18Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/yKJKdkWxL6U/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "lMZk4Clv6RU",
+   "title": "The Story Of The 2026 F2 Season!",
+   "channel": "FORMULA 1",
+   "kind": "recent",
+   "date": "2026-12-22T11:00:04Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/lMZk4Clv6RU/mqdefault.jpg",
+   "trusted": true,
+   "embed": false
+  },
+  {
+   "type": "video",
+   "id": "-lhC55rjgf8",
+   "title": "EVERY Sprint Highlight Of The 2026 Season",
+   "channel": "FORMULA 1",
+   "kind": "recent",
+   "date": "2026-12-20T15:00:29Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/-lhC55rjgf8/mqdefault.jpg",
+   "trusted": true,
+   "embed": false
+  },
+  {
+   "type": "video",
+   "id": "gdE9a74zB54",
+   "title": "F1 Animated 2026 - Part Three 🤣",
+   "channel": "FORMULA 1",
+   "kind": "recent",
+   "date": "2026-12-20T14:00:36Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/gdE9a74zB54/mqdefault.jpg",
+   "trusted": true,
+   "embed": false
   }
  ],
  "reel": [
