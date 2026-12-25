@@ -1,7 +1,19 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-25T06:00+00:00",
+ "updated": "2026-12-25T06:30+00:00",
  "slots": [
+  {
+   "type": "video",
+   "id": "Iqd8GNRtcNI",
+   "title": "🔴 Watch Full INDYCAR Races Live | Classic Race Marathon",
+   "channel": "NTT INDYCAR SERIES",
+   "kind": "loop",
+   "date": "2026-12-22T01:30:17Z",
+   "viewers": "135",
+   "thumb": "https://i.ytimg.com/vi/Iqd8GNRtcNI/mqdefault.jpg?v=6b29d042",
+   "trusted": true,
+   "embed": true
+  },
   {
    "type": "video",
    "id": "YA1ruaeoZZY",
@@ -9,8 +21,20 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "26",
+   "viewers": "24",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "KwHdkjWYUWM",
+   "title": "Merry Christmas, you filthy animals 🎄🗽 #indycar",
+   "channel": "NTT INDYCAR SERIES",
+   "kind": "recent",
+   "date": "2026-12-24T22:10:42Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/KwHdkjWYUWM/mqdefault.jpg",
    "trusted": true,
    "embed": true
   }
@@ -68,13 +92,109 @@ window.DG_RACING_AUTO = {
   },
   {
    "type": "video",
+   "id": "Iqd8GNRtcNI",
+   "title": "🔴 Watch Full INDYCAR Races Live | Classic Race Marathon",
+   "channel": "NTT INDYCAR SERIES",
+   "kind": "loop",
+   "date": "2026-12-22T01:30:17Z",
+   "viewers": "135",
+   "thumb": "https://i.ytimg.com/vi/Iqd8GNRtcNI/mqdefault.jpg?v=6b29d042",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
    "id": "YA1ruaeoZZY",
    "title": "LIVE NOW: FloRacing 24/7",
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "26",
+   "viewers": "24",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "KwHdkjWYUWM",
+   "title": "Merry Christmas, you filthy animals 🎄🗽 #indycar",
+   "channel": "NTT INDYCAR SERIES",
+   "kind": "recent",
+   "date": "2026-12-24T22:10:42Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/KwHdkjWYUWM/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "SyjJLmf5kgY",
+   "title": "INDYCAR Drivers Face the Internet's TOUGHEST Questions",
+   "channel": "NTT INDYCAR SERIES",
+   "kind": "recent",
+   "date": "2026-12-24T19:00:09Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/SyjJLmf5kgY/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "yldwcQhEUsE",
+   "title": "The ultimate throwback wishlist 🎁 #indycar #racing #gifts",
+   "channel": "NTT INDYCAR SERIES",
+   "kind": "recent",
+   "date": "2026-12-24T15:02:29Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/yldwcQhEUsE/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "-4MpwGZ0wxc",
+   "title": "He might want to take another look through his post history 🫣 #indycar #tweets #racing #funny",
+   "channel": "NTT INDYCAR SERIES",
+   "kind": "recent",
+   "date": "2026-12-22T23:00:04Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/-4MpwGZ0wxc/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "0feeaUOZdN8",
+   "title": "NASCAR ASMR for People Who Hate Silence",
+   "channel": "NASCAR",
+   "kind": "recent",
+   "date": "2026-12-22T21:00:35Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/0feeaUOZdN8/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "V2qKMSidiLQ",
+   "title": "INDYCAR's 2028 Car: The First Big Questions Answered",
+   "channel": "NTT INDYCAR SERIES",
+   "kind": "recent",
+   "date": "2026-12-21T20:00:21Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/V2qKMSidiLQ/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "fJ3zxJHoYZI",
+   "title": "WRC More Than Machine S3 E3: No More Excuses | Croatia Rally & Vodafone Rally de Portugal",
+   "channel": "FIA World Rally Championship",
+   "kind": "recent",
+   "date": "2026-12-20T10:00:10Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/fJ3zxJHoYZI/mqdefault.jpg",
    "trusted": true,
    "embed": true
   }
