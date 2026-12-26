@@ -1,7 +1,19 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-26T17:30+00:00",
+ "updated": "2026-12-26T18:00+00:00",
  "slots": [
+  {
+   "type": "video",
+   "id": "tFRrz6lWHhY",
+   "title": "In-N-Out Burger NHRA Finals Full Broadcast",
+   "channel": "NHRA",
+   "kind": "live",
+   "date": "2026-12-26T18:00:08Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/tFRrz6lWHhY/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
+  },
   {
    "type": "video",
    "id": "hc5mxYCSB-I",
@@ -21,25 +33,25 @@ window.DG_RACING_AUTO = {
    "channel": "MotorWeek",
    "kind": "loop",
    "date": "2026-12-24T12:24:12Z",
-   "viewers": "328",
+   "viewers": "308",
    "thumb": "https://i.ytimg.com/vi/jok_qRorFSU/mqdefault.jpg?v=6b26ea73",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "YA1ruaeoZZY",
-   "title": "LIVE NOW: FloRacing 24/7",
-   "channel": "FloRacing",
-   "kind": "loop",
-   "date": "2025-10-14T14:49:37Z",
-   "viewers": "35",
-   "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
   }
  ],
  "live": [
+  {
+   "type": "video",
+   "id": "tFRrz6lWHhY",
+   "title": "In-N-Out Burger NHRA Finals Full Broadcast",
+   "channel": "NHRA",
+   "kind": "live",
+   "date": "2026-12-26T18:00:08Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/tFRrz6lWHhY/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
+  },
   {
    "type": "video",
    "id": "W-USUz96rQ8",
@@ -68,6 +80,18 @@ window.DG_RACING_AUTO = {
  "found": [
   {
    "type": "video",
+   "id": "tFRrz6lWHhY",
+   "title": "In-N-Out Burger NHRA Finals Full Broadcast",
+   "channel": "NHRA",
+   "kind": "live",
+   "date": "2026-12-26T18:00:08Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/tFRrz6lWHhY/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
    "id": "W-USUz96rQ8",
    "title": "Mission Raceway Drag Racer Christmas \"Fireplace\" Channel",
    "channel": "MRP Lordco TV",
@@ -109,7 +133,7 @@ window.DG_RACING_AUTO = {
    "channel": "MotorWeek",
    "kind": "loop",
    "date": "2026-12-24T12:24:12Z",
-   "viewers": "328",
+   "viewers": "308",
    "thumb": "https://i.ytimg.com/vi/jok_qRorFSU/mqdefault.jpg?v=6b26ea73",
    "trusted": true,
    "embed": true
@@ -121,7 +145,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "35",
+   "viewers": "56",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
@@ -533,18 +557,6 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/yKJKdkWxL6U/mqdefault.jpg",
    "trusted": true,
    "embed": true
-  },
-  {
-   "type": "video",
-   "id": "lMZk4Clv6RU",
-   "title": "The Story Of The 2026 F2 Season!",
-   "channel": "FORMULA 1",
-   "kind": "recent",
-   "date": "2026-12-22T11:00:04Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/lMZk4Clv6RU/mqdefault.jpg",
-   "trusted": true,
-   "embed": false
   }
  ],
  "reel": [
