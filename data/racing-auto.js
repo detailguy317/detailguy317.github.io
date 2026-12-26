@@ -1,19 +1,7 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-26T03:30+00:00",
+ "updated": "2026-12-26T04:00+00:00",
  "slots": [
-  {
-   "type": "video",
-   "id": "hc5mxYCSB-I",
-   "title": "WRC More Than Machine S3 E4: Sink or Swim | Croatia Rally & EKO Acropolis Rally Greece",
-   "channel": "FIA World Rally Championship",
-   "kind": "upcoming",
-   "date": "2026-12-27T10:00:00Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/hc5mxYCSB-I/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
   {
    "type": "video",
    "id": "YA1ruaeoZZY",
@@ -21,20 +9,8 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "78",
+   "viewers": "43",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "wU6-7Vs3Vnc",
-   "title": "FULL RACE: Winged A-Class A-Main | 2026 Tulsa Shootout",
-   "channel": "FloRacing",
-   "kind": "recent",
-   "date": "2026-12-26T01:00:10Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/wU6-7Vs3Vnc/mqdefault.jpg",
    "trusted": true,
    "embed": true
   }
@@ -47,7 +23,7 @@ window.DG_RACING_AUTO = {
    "channel": "MRP Lordco TV",
    "kind": "live",
    "date": "2026-12-17T00:59:08Z",
-   "viewers": "2",
+   "viewers": "3",
    "thumb": "https://i.ytimg.com/vi/W-USUz96rQ8/mqdefault.jpg?v=6b233773",
    "trusted": false,
    "embed": true
@@ -59,7 +35,7 @@ window.DG_RACING_AUTO = {
    "channel": "Mopar Bro",
    "kind": "live",
    "date": "2026-11-15T23:36:50Z",
-   "viewers": "1",
+   "viewers": null,
    "thumb": "https://i.ytimg.com/vi/eesYd1DlpvE/mqdefault.jpg?v=6afa41bc",
    "trusted": false,
    "embed": true
@@ -73,7 +49,7 @@ window.DG_RACING_AUTO = {
    "channel": "MRP Lordco TV",
    "kind": "live",
    "date": "2026-12-17T00:59:08Z",
-   "viewers": "2",
+   "viewers": "3",
    "thumb": "https://i.ytimg.com/vi/W-USUz96rQ8/mqdefault.jpg?v=6b233773",
    "trusted": false,
    "embed": true
@@ -85,21 +61,9 @@ window.DG_RACING_AUTO = {
    "channel": "Mopar Bro",
    "kind": "live",
    "date": "2026-11-15T23:36:50Z",
-   "viewers": "1",
+   "viewers": null,
    "thumb": "https://i.ytimg.com/vi/eesYd1DlpvE/mqdefault.jpg?v=6afa41bc",
    "trusted": false,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "hc5mxYCSB-I",
-   "title": "WRC More Than Machine S3 E4: Sink or Swim | Croatia Rally & EKO Acropolis Rally Greece",
-   "channel": "FIA World Rally Championship",
-   "kind": "upcoming",
-   "date": "2026-12-27T10:00:00Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/hc5mxYCSB-I/mqdefault.jpg",
-   "trusted": true,
    "embed": true
   },
   {
@@ -109,116 +73,8 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "78",
+   "viewers": "43",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "wU6-7Vs3Vnc",
-   "title": "FULL RACE: Winged A-Class A-Main | 2026 Tulsa Shootout",
-   "channel": "FloRacing",
-   "kind": "recent",
-   "date": "2026-12-26T01:00:10Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/wU6-7Vs3Vnc/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "uv7_0siwAJM",
-   "title": "Every Race Finish of the 2026 Season | FIA WEC",
-   "channel": "FIA World Endurance Championship",
-   "kind": "recent",
-   "date": "2026-12-25T17:00:31Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/uv7_0siwAJM/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "j83L0x7UOtE",
-   "title": "FULL RACE: Restricted A-Class A-Main | 2026 Tulsa Shootout",
-   "channel": "FloRacing",
-   "kind": "recent",
-   "date": "2026-12-25T01:00:09Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/j83L0x7UOtE/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "CWVIRs9mLI4",
-   "title": "FULL RACE: Winged Outlaw A-Main | 2026 Tulsa Shootout",
-   "channel": "FloRacing",
-   "kind": "recent",
-   "date": "2026-12-24T01:00:11Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/CWVIRs9mLI4/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "vrKIaN9eHNM",
-   "title": "Was Dale Earnhardt Jr. joining Chase Briscoe the biggest sprint car news of decade? #HighLimitRacing",
-   "channel": "FloRacing",
-   "kind": "recent",
-   "date": "2026-12-23T21:00:23Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/vrKIaN9eHNM/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "V805MyOSJP0",
-   "title": "Vegemite gets a “not that bad” review from Rico Abreu. 🤣 🇦🇺 #HighLimitRacing #HighLimitInternational",
-   "channel": "FloRacing",
-   "kind": "recent",
-   "date": "2026-12-23T19:00:34Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/V805MyOSJP0/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "07ioD-GRCFo",
-   "title": "FULL RACE: Junior Sprints A-Main | 2026 Tulsa Shootout",
-   "channel": "FloRacing",
-   "kind": "recent",
-   "date": "2026-12-23T01:00:09Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/07ioD-GRCFo/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "XTqxQ7d-tnA",
-   "title": "💙💚 Kyle and Brexton Busch Race Head-to-Head at the Tulsa Shootout",
-   "channel": "FloRacing",
-   "kind": "recent",
-   "date": "2026-12-23T00:00:33Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/XTqxQ7d-tnA/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "dYirnrE0-5w",
-   "title": "24 Hours of Racing Decided in the FINAL Minutes! | 24 Hours of Le Mans 2017 | FIA WEC",
-   "channel": "FIA World Endurance Championship",
-   "kind": "recent",
-   "date": "2026-12-22T17:00:19Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/dYirnrE0-5w/mqdefault.jpg",
    "trusted": true,
    "embed": true
   }
