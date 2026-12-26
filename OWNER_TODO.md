@@ -193,12 +193,7 @@ Do STEP 1 below first and make sure the site looks right. Then:
 
 ### E. Turn on the money - Ko-fi does all of it on the free plan (30 min)
 - [x] Ko-fi account made (DG317 Garage, Proton email, tips + memberships + shop turned on).
-- [x] **Finish Stripe (started Nov 21 - saved, just pick up where you left off).** Gather first (packed-up desktop PC): **LLC EIN**, **registered agent / SOS business address** (check the agent allows it as a business address - if not, get a PO Box or virtual mailbox), and a business phone (used a free **Google Voice** number - Telnyx was never fully set up).
-  - Business details: M.O.D.S. LLC (single-member LLC) · EIN · DBA DetailGuy317 · business address
-  - Public details: statement descriptor `DETAILGUY317` · shortened `DG317` · support phone = **Google Voice number** (NOT personal cell) · support address = business address (NOT home)
-  - Add bank (LLC business account if you have one) → Review and submit
-  - If ID check fails because of the recent move: upload a driver's license photo / recent bill
-  - Back in Ko-fi → Settings → Payment → Stripe should say **Connected**
+- [x] **Finish Stripe.** Done. (Business details are kept offline, never in this public file.)
 - [x] Ko-fi Settings → Payment: confirm location (US) · tip mode Coffee ($3) or Simple (min $2) · wording **Tip** · thank-you message
 - [x] ko-fi.com → sign up with the DG317 email → page name **DG317 Garage** → connect **Stripe** and/or **PayPal** (Settings → Payments). Payment apps need your real name for taxes, which is normal and private. Set every PUBLIC name to "DG317 Garage".
 - [x] **PICK UP HERE (Nov 22):** Shop setup page is filled out. Finish adding the 4 products - each needs: name, description, **price** (watch it - it defaults to $0), Pay what you want ON, the PDF, the **cover image** (Claude made 4: DG317-cover-*.png - download to your computer first, then click the Preview images box and pick the file), the rights checkbox → Save and publish. Descriptions are in the chat (matched to what's in each PDF).
@@ -276,13 +271,13 @@ NHTSA updates its recall file every day. Keeping copies builds the data for the 
 | `askMode: "bot"` | DG317 answers, nothing lands on you (launch setting) |
 | `askMode: "stumper"` | Adds the optional "Stump the Master Tech" box - you pick a few for the newsletter when YOU want |
 | `askMode: "personal"` | People expect a reply from you |
-| `soon: true` on a tier | Shows it as "Coming soon". Delete `soon:true` and add price + link to turn one on (Stump, Quote 2nd Opinion, Remote Diag) |
+| `soon: true` on a tier | Shows it as "Coming soon". Delete `soon:true` and add price + link to turn one on (Stump, Remote Diag) |
 
 ### M. Bigger upgrades when money allows
 - [ ] **DG317 Recall Center** (ask Claude to build it): a button for each U.S. builder (Ford/Lincoln, GM brands, Stellantis brands, Tesla, plus imports) → look up open recalls by year/make/model, by VIN, or by recall number - NHTSA's numbers AND the carmaker's own recall numbers - with links to each maker's official recall lookup. A nightly robot keeps the data fresh.
 - [ ] ALLDATA / repair-data API for DG317 (ask Claude to wire it into the worker).
 - [ ] beehiiv paid plan + Ad Network once the newsletter list is in the thousands.
-- [ ] Stump the Master Tech → Quote 2nd Opinion → Remote Diag, one at a time, when you have the hours.
+- [ ] Stump the Master Tech → Remote Diag, one at a time, when you have the hours.
 
 ---
 

@@ -1368,7 +1368,7 @@ function closeAllPopups(){ closeStockChartPopup(); [1,2,3].forEach(closeLeftPopu
     </form>
     </div>
     <div id="askBotOnly" style="display:none" class="give"><b id="askBotHead"><span class="dgSpk sm" aria-hidden="true"><img src="dg317-face-left.png" alt=""><img class="lens" src="dg317-face-lens.png" alt=""></span>DG317 answers questions 24/7.</b><br>Still stuck after DG317's answer? A trusted local shop can confirm it hands-on - bring DG317's answer and your codes with you. Dealer-only stuff (software updates, recalls, key programming) goes to your dealer. <a class="member-link" style="text-align:left;display:inline" onclick="openModal('autoInfoModal')">VIN + recall check →</a></div>
-    <a class="member-link humanOnly" style="font-size:.95em" onclick="closeModal('askModal');openModal('memberModal')">💎 Need it fast or want a 2nd opinion on a repair quote? See options</a>
+    <a class="member-link humanOnly" style="font-size:.95em" onclick="closeModal('askModal');openModal('memberModal')">💎 See membership options</a>
     <div class="disclaimer">General info from an ASE Master Tech, not a substitute for a hands-on inspection. Safety items (brakes, steering, tires, overheating, flashing check-engine) - get it looked at in person.<br>
     Car repair questions only - we can't help with phone apps, connected services (remote start apps, Wi-Fi, subscriptions), scan-tool software or website/account issues. For those, contact the automaker's app support, your dealer, or the app/tool maker.</div>
   </div>
@@ -1537,7 +1537,6 @@ const DG_CONFIG = {
     {name:"Free", price:"$0", per:"", perks:["Instant trouble-code lookup","DG317 answers car questions 24/7","VIN decode + recall check","Racing HQ, stock scanner, history, Junior Mechanics","7 free PDF guides + free newsletter"], link:"#ask", cta:"Ask DG317"},
     {name:"Garage Member", price:"$4.20", per:"/month", perks:["Every in-depth guide included - plus each new one","Members-only posts + Market Mechanics extras","First in line when Stump the Master Tech opens","Keeps the free stuff free for everybody","Cancel anytime on Ko-fi - no trial traps, no surprise renewals"], link:"https://ko-fi.com/dg317garage/tiers", cta:"Join the garage"},
     {name:"Stump the Master Tech", soon:true, price:"", per:"", perks:["Send your weird one in","Best stumpers answered in the newsletter / on YouTube (no names)"], link:"", cta:""},
-    {name:"Repair Quote 2nd Opinion", soon:true, price:"", per:"", perks:["Send your shop's estimate","Line-by-line: needed, can wait, or overpriced"], link:"", cta:""},
     {name:"Remote Diag Session", soon:true, price:"", per:"", perks:["Live chat with a Master Tech","Bring your scan data + freeze frame","A game plan you or your shop can follow"], link:"", cta:""}
   ],
   support: [
@@ -1750,7 +1749,7 @@ document.addEventListener('keydown',e=>{ if(e.key==='Escape') document.querySele
 /* ======================= READER BOARD ======================= */
 function loadAutoNews(){
   const real=((window.DG_NEWS||{}).items||[]).slice(0,24);
-  const humor=((window.DG_LIVE||{}).humor||[]);
+  const humor=((window.DG_LIVE||{}).humor||[]).map(j=>/jokes!*\s*$/i.test(j)?j:j+' 😂 haaa jokes!!');   // every made-up headline gets tagged at the end
   const parts=[]; let h=0;
   real.forEach((n,i)=>{
     const icon = n.tag==='RACING'?'🏁':(n.tag==='FORD'?'🔵':'🚗');
