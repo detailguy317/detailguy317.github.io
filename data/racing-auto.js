@@ -1,6 +1,6 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-26T04:00+00:00",
+ "updated": "2026-12-26T04:30+00:00",
  "slots": [
   {
    "type": "video",
@@ -9,8 +9,32 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "43",
+   "viewers": "36",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "uv7_0siwAJM",
+   "title": "Every Race Finish of the 2026 Season | FIA WEC",
+   "channel": "FIA World Endurance Championship",
+   "kind": "recent",
+   "date": "2026-12-25T17:00:31Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/uv7_0siwAJM/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "dYirnrE0-5w",
+   "title": "24 Hours of Racing Decided in the FINAL Minutes! | 24 Hours of Le Mans 2017 | FIA WEC",
+   "channel": "FIA World Endurance Championship",
+   "kind": "recent",
+   "date": "2026-12-22T17:00:19Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/dYirnrE0-5w/mqdefault.jpg",
    "trusted": true,
    "embed": true
   }
@@ -23,7 +47,7 @@ window.DG_RACING_AUTO = {
    "channel": "MRP Lordco TV",
    "kind": "live",
    "date": "2026-12-17T00:59:08Z",
-   "viewers": "3",
+   "viewers": "1",
    "thumb": "https://i.ytimg.com/vi/W-USUz96rQ8/mqdefault.jpg?v=6b233773",
    "trusted": false,
    "embed": true
@@ -49,7 +73,7 @@ window.DG_RACING_AUTO = {
    "channel": "MRP Lordco TV",
    "kind": "live",
    "date": "2026-12-17T00:59:08Z",
-   "viewers": "3",
+   "viewers": "1",
    "thumb": "https://i.ytimg.com/vi/W-USUz96rQ8/mqdefault.jpg?v=6b233773",
    "trusted": false,
    "embed": true
@@ -73,8 +97,32 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "43",
+   "viewers": "36",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "uv7_0siwAJM",
+   "title": "Every Race Finish of the 2026 Season | FIA WEC",
+   "channel": "FIA World Endurance Championship",
+   "kind": "recent",
+   "date": "2026-12-25T17:00:31Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/uv7_0siwAJM/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "dYirnrE0-5w",
+   "title": "24 Hours of Racing Decided in the FINAL Minutes! | 24 Hours of Le Mans 2017 | FIA WEC",
+   "channel": "FIA World Endurance Championship",
+   "kind": "recent",
+   "date": "2026-12-22T17:00:19Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/dYirnrE0-5w/mqdefault.jpg",
    "trusted": true,
    "embed": true
   }
