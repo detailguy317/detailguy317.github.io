@@ -1,19 +1,7 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-26T05:30+00:00",
+ "updated": "2026-12-26T06:00+00:00",
  "slots": [
-  {
-   "type": "video",
-   "id": "jok_qRorFSU",
-   "title": "MotorWeek 90's Christmas Retro Marathon | Seasons 9-19 (1990-2000)",
-   "channel": "MotorWeek",
-   "kind": "loop",
-   "date": "2026-12-24T12:24:12Z",
-   "viewers": "257",
-   "thumb": "https://i.ytimg.com/vi/jok_qRorFSU/mqdefault.jpg?v=6b26ea73",
-   "trusted": true,
-   "embed": true
-  },
   {
    "type": "video",
    "id": "YA1ruaeoZZY",
@@ -21,8 +9,20 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "37",
+   "viewers": "29",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "uv7_0siwAJM",
+   "title": "Every Race Finish of the 2026 Season | FIA WEC",
+   "channel": "FIA World Endurance Championship",
+   "kind": "recent",
+   "date": "2026-12-25T17:00:31Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/uv7_0siwAJM/mqdefault.jpg",
    "trusted": true,
    "embed": true
   },
@@ -47,7 +47,7 @@ window.DG_RACING_AUTO = {
    "channel": "MRP Lordco TV",
    "kind": "live",
    "date": "2026-12-17T00:59:08Z",
-   "viewers": "2",
+   "viewers": "3",
    "thumb": "https://i.ytimg.com/vi/W-USUz96rQ8/mqdefault.jpg?v=6b233773",
    "trusted": false,
    "embed": true
@@ -73,7 +73,7 @@ window.DG_RACING_AUTO = {
    "channel": "MRP Lordco TV",
    "kind": "live",
    "date": "2026-12-17T00:59:08Z",
-   "viewers": "2",
+   "viewers": "3",
    "thumb": "https://i.ytimg.com/vi/W-USUz96rQ8/mqdefault.jpg?v=6b233773",
    "trusted": false,
    "embed": true
@@ -92,25 +92,25 @@ window.DG_RACING_AUTO = {
   },
   {
    "type": "video",
-   "id": "jok_qRorFSU",
-   "title": "MotorWeek 90's Christmas Retro Marathon | Seasons 9-19 (1990-2000)",
-   "channel": "MotorWeek",
-   "kind": "loop",
-   "date": "2026-12-24T12:24:12Z",
-   "viewers": "257",
-   "thumb": "https://i.ytimg.com/vi/jok_qRorFSU/mqdefault.jpg?v=6b26ea73",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
    "id": "YA1ruaeoZZY",
    "title": "LIVE NOW: FloRacing 24/7",
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "37",
+   "viewers": "29",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "uv7_0siwAJM",
+   "title": "Every Race Finish of the 2026 Season | FIA WEC",
+   "channel": "FIA World Endurance Championship",
+   "kind": "recent",
+   "date": "2026-12-25T17:00:31Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/uv7_0siwAJM/mqdefault.jpg",
    "trusted": true,
    "embed": true
   },
@@ -128,78 +128,6 @@ window.DG_RACING_AUTO = {
   },
   {
    "type": "video",
-   "id": "XCRBXUOAoEM",
-   "title": "FULL RACE: RACE 26 | 2017 Newcastle | Supercars Throwback",
-   "channel": "Supercars",
-   "kind": "recent",
-   "date": "2026-12-25T03:00:26Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/XCRBXUOAoEM/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "KwHdkjWYUWM",
-   "title": "Merry Christmas, you filthy animals 🎄🗽 #indycar",
-   "channel": "NTT INDYCAR SERIES",
-   "kind": "recent",
-   "date": "2026-12-24T22:10:42Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/KwHdkjWYUWM/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "SyjJLmf5kgY",
-   "title": "INDYCAR Drivers Face the Internet's TOUGHEST Questions",
-   "channel": "NTT INDYCAR SERIES",
-   "kind": "recent",
-   "date": "2026-12-24T19:00:09Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/SyjJLmf5kgY/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "yldwcQhEUsE",
-   "title": "The ultimate throwback wishlist 🎁 #indycar #racing #gifts",
-   "channel": "NTT INDYCAR SERIES",
-   "kind": "recent",
-   "date": "2026-12-24T15:02:29Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/yldwcQhEUsE/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "difpJukTD7o",
-   "title": "2026 SUPER GT Summary",
-   "channel": "SUPER GT Official Channel",
-   "kind": "recent",
-   "date": "2026-12-24T09:00:08Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/difpJukTD7o/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "fBIsTmZSAx8",
-   "title": "Remember the very first Race to Pole? 👀",
-   "channel": "BTCC",
-   "kind": "recent",
-   "date": "2026-12-23T19:38:58Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/fBIsTmZSAx8/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
    "id": "EVaquES4a9U",
    "title": "What racing does to a driver's body 🥵",
    "channel": "Formula E",
@@ -212,13 +140,13 @@ window.DG_RACING_AUTO = {
   },
   {
    "type": "video",
-   "id": "-4MpwGZ0wxc",
-   "title": "He might want to take another look through his post history 🫣 #indycar #tweets #racing #funny",
-   "channel": "NTT INDYCAR SERIES",
+   "id": "dYirnrE0-5w",
+   "title": "24 Hours of Racing Decided in the FINAL Minutes! | 24 Hours of Le Mans 2017 | FIA WEC",
+   "channel": "FIA World Endurance Championship",
    "kind": "recent",
-   "date": "2026-12-22T23:00:04Z",
+   "date": "2026-12-22T17:00:19Z",
    "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/-4MpwGZ0wxc/mqdefault.jpg",
+   "thumb": "https://i.ytimg.com/vi/dYirnrE0-5w/mqdefault.jpg",
    "trusted": true,
    "embed": true
   },
@@ -231,54 +159,6 @@ window.DG_RACING_AUTO = {
    "date": "2026-12-22T14:00:18Z",
    "viewers": null,
    "thumb": "https://i.ytimg.com/vi/yKJKdkWxL6U/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "nh4wZW_5OdA",
-   "title": "Top 5 Crashes of 2026 | Dunlop Super 2 Series | 2026 Repco Supercars Championship",
-   "channel": "Supercars",
-   "kind": "recent",
-   "date": "2026-12-22T07:00:17Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/nh4wZW_5OdA/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "kGcbFirI4HQ",
-   "title": "The precursor to one of the greatest finales EVER?!  🔥",
-   "channel": "Supercars",
-   "kind": "recent",
-   "date": "2026-12-22T05:00:21Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/kGcbFirI4HQ/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "V2qKMSidiLQ",
-   "title": "INDYCAR's 2028 Car: The First Big Questions Answered",
-   "channel": "NTT INDYCAR SERIES",
-   "kind": "recent",
-   "date": "2026-12-21T20:00:21Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/V2qKMSidiLQ/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "iVcLkBSfnmM",
-   "title": "Best Racing Moments of 2026 | GT World",
-   "channel": "GTWorld",
-   "kind": "recent",
-   "date": "2026-12-21T17:00:04Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/iVcLkBSfnmM/mqdefault.jpg",
    "trusted": true,
    "embed": true
   }
