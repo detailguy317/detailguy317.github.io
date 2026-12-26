@@ -9,7 +9,7 @@ window.DG_DASH = {
    "v": 88.22,
    "chg": -0.26
   },
-  "crude_at": "2026-12-26T14:01Z",
+  "crude_at": "2026-12-26T15:01Z",
   "gas": {
    "v": 3.393,
    "prev": 3.464,
@@ -22,12 +22,12 @@ window.DG_DASH = {
   }
  },
  "newsletter": {
-  "url": "https://themarketmechanics.beehiiv.com/p/more-fuel-dear-oil-swerves-to-90-stellantis-stalls-and-congress-parks-china-for-15-years",
-  "title": "More Fuel Dear! Oil swerves to $90, Stellantis stalls and Congress parks China for 15 years",
-  "image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/065b12c5-f27a-46f6-bf64-b7a7406a4fe1/The_Market_Mechanics_Holiday_Edition.png?t=1797654521",
-  "desc": "Vol. 1 · No. 41 · Saturday, December 19, 2026",
-  "date": "2026-12-19",
-  "issue": 41
+  "url": "https://themarketmechanics.beehiiv.com/p/jingle-bells-car-stocks-swell-batman-charged-his-ride",
+  "title": "Jingle Bells, Car Stocks Swell, Batman Charged His Ride!",
+  "image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/f274ed28-35ea-4587-94e8-3895b9d52440/The_Market_Mechanics__Holiday_Edition.png?t=1798263465",
+  "desc": "Vol. 1 · No. 42 · Saturday, December 26, 2026",
+  "date": "2026-12-26",
+  "issue": 42
  },
- "updated": "2026-12-26T14:01+00:00"
+ "updated": "2026-12-26T15:01+00:00"
 };
