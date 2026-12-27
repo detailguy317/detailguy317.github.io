@@ -1,6 +1,6 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-27T18:30+00:00",
+ "updated": "2026-12-27T19:00+00:00",
  "slots": [
   {
    "type": "video",
@@ -42,18 +42,6 @@ window.DG_RACING_AUTO = {
  "live": [
   {
    "type": "video",
-   "id": "vxZhaews6Qg",
-   "title": "РОЗОВИЯ ГОЛФ Е ТУК ПРЕДИ 2027 - DRAG RACING STREETS",
-   "channel": "H2 Team",
-   "kind": "live",
-   "date": "2026-12-27T18:14:55Z",
-   "viewers": "15",
-   "thumb": "https://i.ytimg.com/vi/vxZhaews6Qg/mqdefault.jpg?v=6b315135",
-   "trusted": false,
-   "embed": true
-  },
-  {
-   "type": "video",
    "id": "W-USUz96rQ8",
    "title": "Mission Raceway Drag Racer Christmas \"Fireplace\" Channel",
    "channel": "MRP Lordco TV",
@@ -78,18 +66,6 @@ window.DG_RACING_AUTO = {
   }
  ],
  "found": [
-  {
-   "type": "video",
-   "id": "vxZhaews6Qg",
-   "title": "РОЗОВИЯ ГОЛФ Е ТУК ПРЕДИ 2027 - DRAG RACING STREETS",
-   "channel": "H2 Team",
-   "kind": "live",
-   "date": "2026-12-27T18:14:55Z",
-   "viewers": "15",
-   "thumb": "https://i.ytimg.com/vi/vxZhaews6Qg/mqdefault.jpg?v=6b315135",
-   "trusted": false,
-   "embed": true
-  },
   {
    "type": "video",
    "id": "W-USUz96rQ8",
@@ -157,7 +133,7 @@ window.DG_RACING_AUTO = {
    "channel": "MotorWeek",
    "kind": "loop",
    "date": "2026-12-24T12:24:12Z",
-   "viewers": "277",
+   "viewers": "239",
    "thumb": "https://i.ytimg.com/vi/jok_qRorFSU/mqdefault.jpg?v=6b26ea73",
    "trusted": true,
    "embed": true
@@ -169,7 +145,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "66",
+   "viewers": "68",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
@@ -509,18 +485,6 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/0feeaUOZdN8/mqdefault.jpg",
    "trusted": true,
    "embed": true
-  },
-  {
-   "type": "video",
-   "id": "nxRhU9Nw-Zc",
-   "title": "The distances covered by F1 teams in 2026! 🏁💨",
-   "channel": "FORMULA 1",
-   "kind": "recent",
-   "date": "2026-12-22T19:00:38Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/nxRhU9Nw-Zc/mqdefault.jpg",
-   "trusted": true,
-   "embed": false
   }
  ],
  "reel": [
