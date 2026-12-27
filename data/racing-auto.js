@@ -1,6 +1,6 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-27T02:30+00:00",
+ "updated": "2026-12-27T03:00+00:00",
  "slots": [
   {
    "type": "video",
@@ -21,7 +21,7 @@ window.DG_RACING_AUTO = {
    "channel": "MotorWeek",
    "kind": "loop",
    "date": "2026-12-24T12:24:12Z",
-   "viewers": "289",
+   "viewers": "278",
    "thumb": "https://i.ytimg.com/vi/jok_qRorFSU/mqdefault.jpg?v=6b26ea73",
    "trusted": true,
    "embed": true
@@ -33,13 +33,25 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "60",
+   "viewers": "56",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
   }
  ],
  "live": [
+  {
+   "type": "video",
+   "id": "W-USUz96rQ8",
+   "title": "Mission Raceway Drag Racer Christmas \"Fireplace\" Channel",
+   "channel": "MRP Lordco TV",
+   "kind": "live",
+   "date": "2026-12-17T00:59:08Z",
+   "viewers": "2",
+   "thumb": "https://i.ytimg.com/vi/W-USUz96rQ8/mqdefault.jpg?v=6b233773",
+   "trusted": false,
+   "embed": true
+  },
   {
    "type": "video",
    "id": "pTirQKu0iyU",
@@ -49,18 +61,6 @@ window.DG_RACING_AUTO = {
    "date": "2026-12-27T01:38:29Z",
    "viewers": null,
    "thumb": "https://i.ytimg.com/vi/pTirQKu0iyU/mqdefault.jpg?v=6b306c05",
-   "trusted": false,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "W-USUz96rQ8",
-   "title": "Mission Raceway Drag Racer Christmas \"Fireplace\" Channel",
-   "channel": "MRP Lordco TV",
-   "kind": "live",
-   "date": "2026-12-17T00:59:08Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/W-USUz96rQ8/mqdefault.jpg?v=6b233773",
    "trusted": false,
    "embed": true
   },
@@ -80,6 +80,18 @@ window.DG_RACING_AUTO = {
  "found": [
   {
    "type": "video",
+   "id": "W-USUz96rQ8",
+   "title": "Mission Raceway Drag Racer Christmas \"Fireplace\" Channel",
+   "channel": "MRP Lordco TV",
+   "kind": "live",
+   "date": "2026-12-17T00:59:08Z",
+   "viewers": "2",
+   "thumb": "https://i.ytimg.com/vi/W-USUz96rQ8/mqdefault.jpg?v=6b233773",
+   "trusted": false,
+   "embed": true
+  },
+  {
+   "type": "video",
    "id": "pTirQKu0iyU",
    "title": "Mariokart rainbow road hot wheels go to drag racing",
    "channel": "Marble run race & Toys ",
@@ -87,18 +99,6 @@ window.DG_RACING_AUTO = {
    "date": "2026-12-27T01:38:29Z",
    "viewers": null,
    "thumb": "https://i.ytimg.com/vi/pTirQKu0iyU/mqdefault.jpg?v=6b306c05",
-   "trusted": false,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "W-USUz96rQ8",
-   "title": "Mission Raceway Drag Racer Christmas \"Fireplace\" Channel",
-   "channel": "MRP Lordco TV",
-   "kind": "live",
-   "date": "2026-12-17T00:59:08Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/W-USUz96rQ8/mqdefault.jpg?v=6b233773",
    "trusted": false,
    "embed": true
   },
@@ -133,7 +133,7 @@ window.DG_RACING_AUTO = {
    "channel": "MotorWeek",
    "kind": "loop",
    "date": "2026-12-24T12:24:12Z",
-   "viewers": "289",
+   "viewers": "278",
    "thumb": "https://i.ytimg.com/vi/jok_qRorFSU/mqdefault.jpg?v=6b26ea73",
    "trusted": true,
    "embed": true
@@ -145,7 +145,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "60",
+   "viewers": "56",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
