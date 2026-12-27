@@ -1,6 +1,6 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-27T06:30+00:00",
+ "updated": "2026-12-27T07:00+00:00",
  "slots": [
   {
    "type": "video",
@@ -9,25 +9,13 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "34",
+   "viewers": "26",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
   }
  ],
  "live": [
-  {
-   "type": "video",
-   "id": "a88yB-PBX24",
-   "title": "🔴 LIVE! MODIF ONTHEL RACING & BALAP DRAG! | Onthel Life: Street Bike #bocilfm",
-   "channel": "ArdhiFM",
-   "kind": "live",
-   "date": "2026-12-27T05:38:27Z",
-   "viewers": "508",
-   "thumb": "https://i.ytimg.com/vi/a88yB-PBX24/mqdefault.jpg?v=6b30a2d9",
-   "trusted": false,
-   "embed": true
-  },
   {
    "type": "video",
    "id": "W-USUz96rQ8",
@@ -56,18 +44,6 @@ window.DG_RACING_AUTO = {
  "found": [
   {
    "type": "video",
-   "id": "a88yB-PBX24",
-   "title": "🔴 LIVE! MODIF ONTHEL RACING & BALAP DRAG! | Onthel Life: Street Bike #bocilfm",
-   "channel": "ArdhiFM",
-   "kind": "live",
-   "date": "2026-12-27T05:38:27Z",
-   "viewers": "508",
-   "thumb": "https://i.ytimg.com/vi/a88yB-PBX24/mqdefault.jpg?v=6b30a2d9",
-   "trusted": false,
-   "embed": true
-  },
-  {
-   "type": "video",
    "id": "W-USUz96rQ8",
    "title": "Mission Raceway Drag Racer Christmas \"Fireplace\" Channel",
    "channel": "MRP Lordco TV",
@@ -97,7 +73,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "34",
+   "viewers": "26",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
