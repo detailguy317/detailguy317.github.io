@@ -1,6 +1,6 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-27T09:00+00:00",
+ "updated": "2026-12-27T09:30+00:00",
  "slots": [
   {
    "type": "video",
@@ -145,7 +145,7 @@ window.DG_RACING_AUTO = {
    "channel": "MotorWeek",
    "kind": "loop",
    "date": "2026-12-24T12:24:12Z",
-   "viewers": "253",
+   "viewers": "242",
    "thumb": "https://i.ytimg.com/vi/jok_qRorFSU/mqdefault.jpg?v=6b26ea73",
    "trusted": true,
    "embed": true
@@ -157,7 +157,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "26",
+   "viewers": "32",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
@@ -535,20 +535,7 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/lgO-lYHe2Oc/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 1731491
-  },
-  {
-   "type": "video",
-   "id": "wxfBR3cesis",
-   "title": "MotoGP HIGHLIGHTS 🧊 2026 Dutch GP",
-   "channel": "MotoGP",
-   "kind": "reel",
-   "date": "2026-07-29T15:00:15Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/wxfBR3cesis/mqdefault.jpg",
-   "trusted": true,
-   "embed": true,
-   "views": 1525277
+   "views": 1732928
   },
   {
    "type": "video",
@@ -561,7 +548,7 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/AKPTv_wZepY/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 849239
+   "views": 850123
   },
   {
    "type": "video",
@@ -574,7 +561,7 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/31e7EOvEBU4/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 731963
+   "views": 732845
   },
   {
    "type": "video",
@@ -587,7 +574,7 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/s3l5PoEnotA/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 556438
+   "views": 556795
   },
   {
    "type": "video",
@@ -600,7 +587,7 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/LjZesf_XlFg/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 555301
+   "views": 555396
   },
   {
    "type": "video",
@@ -613,7 +600,7 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/NzwInFiJnM4/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 540699
+   "views": 541134
   },
   {
    "type": "video",
@@ -626,7 +613,7 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/uo7kW6MY7IU/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 382064
+   "views": 382093
   },
   {
    "type": "video",
@@ -639,7 +626,7 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/nwKQc9eLdII/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 357600
+   "views": 357771
   },
   {
    "type": "video",
@@ -652,7 +639,7 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/8vuhYERNz6s/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 295161
+   "views": 295254
   },
   {
    "type": "video",
@@ -665,7 +652,7 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/iSJu_6wSELU/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 134459
+   "views": 134530
   },
   {
    "type": "video",
@@ -678,7 +665,7 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/b0hPiakCUHI/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 99965
+   "views": 100179
   },
   {
    "type": "video",
@@ -691,7 +678,7 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/W7VE6CyayRc/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 70859
+   "views": 70860
   },
   {
    "type": "video",
@@ -704,7 +691,7 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/XQik0crDeSQ/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 65436
+   "views": 65487
   },
   {
    "type": "video",
@@ -717,7 +704,7 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/0LjMyEys340/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 37331
+   "views": 37430
   },
   {
    "type": "video",
@@ -730,7 +717,7 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/c07cPE-xUxk/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 804622
+   "views": 804728
   },
   {
    "type": "video",
@@ -743,7 +730,7 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/9UCklJGdvxc/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 686696
+   "views": 687846
   },
   {
    "type": "video",
@@ -756,7 +743,7 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/RZx0wH9tTRc/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 519876
+   "views": 520208
   },
   {
    "type": "video",
@@ -769,7 +756,7 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/IxyeVpIej6Y/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 274417
+   "views": 274476
   },
   {
    "type": "video",
@@ -782,7 +769,7 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/7UQZagV0TVk/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 538276
+   "views": 538465
   },
   {
    "type": "video",
@@ -795,20 +782,20 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/SgNlZa0mgX4/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 228149
+   "views": 228174
   },
   {
    "type": "video",
-   "id": "WHQfdtyY8kQ",
-   "title": "American Flat Track at Peoria TT 8/22/26 | Highlights",
+   "id": "BYbLlrHg0Fs",
+   "title": "$75,000-to-Win Late Model Finale | Eibach Gateway Dirt Nationals 12/5/26 | Highlights",
    "channel": "FloRacing",
    "kind": "reel",
-   "date": "2026-08-23T00:56:44Z",
+   "date": "2026-12-06T04:11:07Z",
    "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/WHQfdtyY8kQ/mqdefault.jpg",
+   "thumb": "https://i.ytimg.com/vi/BYbLlrHg0Fs/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 325596
+   "views": 179193
   },
   {
    "type": "video",
@@ -821,7 +808,7 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/eFf-MlHak6E/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 270194
+   "views": 270537
   },
   {
    "type": "video",
@@ -834,7 +821,7 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/SrjHq0NwtPA/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 133935
+   "views": 133984
   },
   {
    "type": "video",
@@ -847,7 +834,7 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/uzA35UfOyxY/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 58400
+   "views": 58406
   },
   {
    "type": "video",
@@ -860,7 +847,7 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/pQUF9vbcZcQ/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 59322
+   "views": 59338
   },
   {
    "type": "video",
@@ -873,7 +860,7 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/-j6neuJiokg/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 34685
+   "views": 34691
   },
   {
    "type": "video",
@@ -886,7 +873,7 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/1iatULgMcRU/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 637180
+   "views": 637389
   },
   {
    "type": "video",
@@ -899,7 +886,7 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/_LxhNkPpR8o/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 617450
+   "views": 618349
   },
   {
    "type": "video",
@@ -912,8 +899,21 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/KZ5lTKdIUkw/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 444981
+   "views": 445408
+  },
+  {
+   "type": "video",
+   "id": "lLlZKrHf3DY",
+   "title": "Day 3 Highlights | WRC Secto Rally Finland 2026",
+   "channel": "FIA World Rally Championship",
+   "kind": "reel",
+   "date": "2026-08-01T20:54:33Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/lLlZKrHf3DY/mqdefault.jpg",
+   "trusted": true,
+   "embed": true,
+   "views": 251053
   }
  ],
- "reel_at": "2026-12-26T13:30+00:00"
+ "reel_at": "2026-12-27T09:30+00:00"
 };
