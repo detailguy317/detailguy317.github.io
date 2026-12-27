@@ -1,6 +1,6 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-27T11:00+00:00",
+ "updated": "2026-12-27T15:00+00:00",
  "slots": [
   {
    "type": "video",
@@ -47,7 +47,7 @@ window.DG_RACING_AUTO = {
    "channel": "MRP Lordco TV",
    "kind": "live",
    "date": "2026-12-17T00:59:08Z",
-   "viewers": null,
+   "viewers": "3",
    "thumb": "https://i.ytimg.com/vi/W-USUz96rQ8/mqdefault.jpg?v=6b233773",
    "trusted": false,
    "embed": true
@@ -73,7 +73,7 @@ window.DG_RACING_AUTO = {
    "channel": "MRP Lordco TV",
    "kind": "live",
    "date": "2026-12-17T00:59:08Z",
-   "viewers": null,
+   "viewers": "3",
    "thumb": "https://i.ytimg.com/vi/W-USUz96rQ8/mqdefault.jpg?v=6b233773",
    "trusted": false,
    "embed": true
@@ -133,7 +133,7 @@ window.DG_RACING_AUTO = {
    "channel": "MotorWeek",
    "kind": "loop",
    "date": "2026-12-24T12:24:12Z",
-   "viewers": "232",
+   "viewers": "230",
    "thumb": "https://i.ytimg.com/vi/jok_qRorFSU/mqdefault.jpg?v=6b26ea73",
    "trusted": true,
    "embed": true
@@ -145,8 +145,44 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "35",
+   "viewers": "27",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "yp9Xk4PSCaU",
+   "title": "Go ONBOARD for Ricky's Race 2 charge through the field 🔥",
+   "channel": "BTCC",
+   "kind": "recent",
+   "date": "2026-12-27T15:00:05Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/yp9Xk4PSCaU/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "17p7QCJafZE",
+   "title": "Can our drivers guess the race tracks?",
+   "channel": "Formula E",
+   "kind": "recent",
+   "date": "2026-12-27T13:30:04Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/17p7QCJafZE/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "1AxXjbXkxmo",
+   "title": "Home Glory & Title Shock in Spielberg! | Highlights DTM Race 2 – Red Bull Ring 2022",
+   "channel": "DTM",
+   "kind": "recent",
+   "date": "2026-12-27T13:00:13Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/1AxXjbXkxmo/mqdefault.jpg",
    "trusted": true,
    "embed": true
   },
@@ -485,30 +521,6 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/ibQvoJZsPYo/mqdefault.jpg",
    "trusted": true,
    "embed": false
-  },
-  {
-   "type": "video",
-   "id": "fG2dPZsjnY4",
-   "title": "The Rituals of MotoGP",
-   "channel": "MotoGP",
-   "kind": "recent",
-   "date": "2026-12-22T15:00:36Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/fG2dPZsjnY4/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "yKJKdkWxL6U",
-   "title": "Every Time Monaco Delivered Instant Classic | Formula E",
-   "channel": "Formula E",
-   "kind": "recent",
-   "date": "2026-12-22T14:00:18Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/yKJKdkWxL6U/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
   }
  ],
  "reel": [
