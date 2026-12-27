@@ -1,28 +1,16 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-27T03:00+00:00",
+ "updated": "2026-12-27T03:30+00:00",
  "slots": [
   {
    "type": "video",
-   "id": "hc5mxYCSB-I",
-   "title": "WRC More Than Machine S3 E4: Sink or Swim | Croatia Rally & EKO Acropolis Rally Greece",
-   "channel": "FIA World Rally Championship",
+   "id": "b4dCB7ez-TQ",
+   "title": "Wildest Moments From The 41st Tulsa Shootout",
+   "channel": "FloRacing",
    "kind": "upcoming",
-   "date": "2026-12-27T10:00:00Z",
+   "date": "2026-12-28T00:00:00Z",
    "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/hc5mxYCSB-I/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "jok_qRorFSU",
-   "title": "MotorWeek 90's Christmas Retro Marathon | Seasons 9-19 (1990-2000)",
-   "channel": "MotorWeek",
-   "kind": "loop",
-   "date": "2026-12-24T12:24:12Z",
-   "viewers": "278",
-   "thumb": "https://i.ytimg.com/vi/jok_qRorFSU/mqdefault.jpg?v=6b26ea73",
+   "thumb": "https://i.ytimg.com/vi/b4dCB7ez-TQ/mqdefault.jpg",
    "trusted": true,
    "embed": true
   },
@@ -33,8 +21,20 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "56",
+   "viewers": "40",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "DPH9nNiIMc0",
+   "title": "FULL RACE: Outlaw Non-Wing A-Main | 2026 Tulsa Shootout",
+   "channel": "FloRacing",
+   "kind": "recent",
+   "date": "2026-12-27T01:00:11Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/DPH9nNiIMc0/mqdefault.jpg",
    "trusted": true,
    "embed": true
   }
@@ -47,20 +47,8 @@ window.DG_RACING_AUTO = {
    "channel": "MRP Lordco TV",
    "kind": "live",
    "date": "2026-12-17T00:59:08Z",
-   "viewers": "2",
+   "viewers": "1",
    "thumb": "https://i.ytimg.com/vi/W-USUz96rQ8/mqdefault.jpg?v=6b233773",
-   "trusted": false,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "pTirQKu0iyU",
-   "title": "Mariokart rainbow road hot wheels go to drag racing",
-   "channel": "Marble run race & Toys ",
-   "kind": "live",
-   "date": "2026-12-27T01:38:29Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/pTirQKu0iyU/mqdefault.jpg?v=6b306c05",
    "trusted": false,
    "embed": true
   },
@@ -85,20 +73,8 @@ window.DG_RACING_AUTO = {
    "channel": "MRP Lordco TV",
    "kind": "live",
    "date": "2026-12-17T00:59:08Z",
-   "viewers": "2",
+   "viewers": "1",
    "thumb": "https://i.ytimg.com/vi/W-USUz96rQ8/mqdefault.jpg?v=6b233773",
-   "trusted": false,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "pTirQKu0iyU",
-   "title": "Mariokart rainbow road hot wheels go to drag racing",
-   "channel": "Marble run race & Toys ",
-   "kind": "live",
-   "date": "2026-12-27T01:38:29Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/pTirQKu0iyU/mqdefault.jpg?v=6b306c05",
    "trusted": false,
    "embed": true
   },
@@ -116,25 +92,13 @@ window.DG_RACING_AUTO = {
   },
   {
    "type": "video",
-   "id": "hc5mxYCSB-I",
-   "title": "WRC More Than Machine S3 E4: Sink or Swim | Croatia Rally & EKO Acropolis Rally Greece",
-   "channel": "FIA World Rally Championship",
+   "id": "b4dCB7ez-TQ",
+   "title": "Wildest Moments From The 41st Tulsa Shootout",
+   "channel": "FloRacing",
    "kind": "upcoming",
-   "date": "2026-12-27T10:00:00Z",
+   "date": "2026-12-28T00:00:00Z",
    "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/hc5mxYCSB-I/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "jok_qRorFSU",
-   "title": "MotorWeek 90's Christmas Retro Marathon | Seasons 9-19 (1990-2000)",
-   "channel": "MotorWeek",
-   "kind": "loop",
-   "date": "2026-12-24T12:24:12Z",
-   "viewers": "278",
-   "thumb": "https://i.ytimg.com/vi/jok_qRorFSU/mqdefault.jpg?v=6b26ea73",
+   "thumb": "https://i.ytimg.com/vi/b4dCB7ez-TQ/mqdefault.jpg",
    "trusted": true,
    "embed": true
   },
@@ -145,7 +109,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "56",
+   "viewers": "40",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
@@ -164,54 +128,6 @@ window.DG_RACING_AUTO = {
   },
   {
    "type": "video",
-   "id": "tFRrz6lWHhY",
-   "title": "In-N-Out Burger NHRA Finals Full Broadcast",
-   "channel": "NHRA",
-   "kind": "recent",
-   "date": "2026-12-26T18:00:08Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/tFRrz6lWHhY/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "JrtROBxg62w",
-   "title": "MotoGP HIGHLIGHTS 🏯 2026 Japanese GP",
-   "channel": "MotoGP",
-   "kind": "recent",
-   "date": "2026-12-26T15:00:37Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/JrtROBxg62w/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "9KEbSQU8Idg",
-   "title": "Rast Back in the Title Fight? | Highlights DTM Race 1 – Red Bull Ring 2022",
-   "channel": "DTM",
-   "kind": "recent",
-   "date": "2026-12-26T13:00:31Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/9KEbSQU8Idg/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "wYzXigFNLZQ",
-   "title": "2027 Slate Truck Prototype | Quick Spin",
-   "channel": "MotorWeek",
-   "kind": "recent",
-   "date": "2026-12-26T11:00:09Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/wYzXigFNLZQ/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
    "id": "wU6-7Vs3Vnc",
    "title": "FULL RACE: Winged A-Class A-Main | 2026 Tulsa Shootout",
    "channel": "FloRacing",
@@ -224,42 +140,6 @@ window.DG_RACING_AUTO = {
   },
   {
    "type": "video",
-   "id": "uv7_0siwAJM",
-   "title": "Every Race Finish of the 2026 Season | FIA WEC",
-   "channel": "FIA World Endurance Championship",
-   "kind": "recent",
-   "date": "2026-12-25T17:00:31Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/uv7_0siwAJM/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "VfMQWYpGosE",
-   "title": "Citroën’s first Formula E win in Mexico 🇲🇽",
-   "channel": "Formula E",
-   "kind": "recent",
-   "date": "2026-12-25T14:00:30Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/VfMQWYpGosE/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "XCRBXUOAoEM",
-   "title": "FULL RACE: RACE 26 | 2017 Newcastle | Supercars Throwback",
-   "channel": "Supercars",
-   "kind": "recent",
-   "date": "2026-12-25T03:00:26Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/XCRBXUOAoEM/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
    "id": "j83L0x7UOtE",
    "title": "FULL RACE: Restricted A-Class A-Main | 2026 Tulsa Shootout",
    "channel": "FloRacing",
@@ -267,18 +147,6 @@ window.DG_RACING_AUTO = {
    "date": "2026-12-25T01:00:09Z",
    "viewers": null,
    "thumb": "https://i.ytimg.com/vi/j83L0x7UOtE/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "N51T1s_Xphs",
-   "title": "An NHRA Night Before Christmas",
-   "channel": "NHRA",
-   "kind": "recent",
-   "date": "2026-12-24T23:00:12Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/N51T1s_Xphs/mqdefault.jpg",
    "trusted": true,
    "embed": true
   },
@@ -315,42 +183,6 @@ window.DG_RACING_AUTO = {
    "date": "2026-12-24T15:02:29Z",
    "viewers": null,
    "thumb": "https://i.ytimg.com/vi/yldwcQhEUsE/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "OdIbZ6Td3vM",
-   "title": "DTM 2008 Round 3: Mugello | Official International Highlights",
-   "channel": "DTM",
-   "kind": "recent",
-   "date": "2026-12-24T15:00:11Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/OdIbZ6Td3vM/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "oHGJWmEHs8w",
-   "title": "MotoGP™ Christmas Wrapping Challenge! 🧤🎁",
-   "channel": "MotoGP",
-   "kind": "recent",
-   "date": "2026-12-24T14:00:31Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/oHGJWmEHs8w/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "difpJukTD7o",
-   "title": "2026 SUPER GT Summary",
-   "channel": "SUPER GT Official Channel",
-   "kind": "recent",
-   "date": "2026-12-24T09:00:08Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/difpJukTD7o/mqdefault.jpg",
    "trusted": true,
    "embed": true
   },
@@ -404,42 +236,6 @@ window.DG_RACING_AUTO = {
   },
   {
    "type": "video",
-   "id": "qzqvWzmWKmA",
-   "title": "MotoGP HIGHLIGHTS 🐂 2026 Austrian GP",
-   "channel": "MotoGP",
-   "kind": "recent",
-   "date": "2026-12-23T18:00:14Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/qzqvWzmWKmA/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "EVaquES4a9U",
-   "title": "What racing does to a driver's body 🥵",
-   "channel": "Formula E",
-   "kind": "recent",
-   "date": "2026-12-23T17:00:13Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/EVaquES4a9U/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "MUeY1bwXyXQ",
-   "title": "2004 South African GP | MotoGP™ Full Race",
-   "channel": "MotoGP",
-   "kind": "recent",
-   "date": "2026-12-23T17:00:13Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/MUeY1bwXyXQ/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
    "id": "VauCbJ1lKJA",
    "title": "The F1 Grid Does Secret Santa 2026!",
    "channel": "FORMULA 1",
@@ -449,18 +245,6 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/VauCbJ1lKJA/mqdefault.jpg",
    "trusted": true,
    "embed": false
-  },
-  {
-   "type": "video",
-   "id": "uIBCZo9ojpI",
-   "title": "From the Inside: Pedro Acosta's maiden MotoGP win 🏆 | 2026 Austrian GP",
-   "channel": "MotoGP",
-   "kind": "recent",
-   "date": "2026-12-23T07:00:22Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/uIBCZo9ojpI/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
   },
   {
    "type": "video",
@@ -500,30 +284,6 @@ window.DG_RACING_AUTO = {
   },
   {
    "type": "video",
-   "id": "dYirnrE0-5w",
-   "title": "24 Hours of Racing Decided in the FINAL Minutes! | 24 Hours of Le Mans 2017 | FIA WEC",
-   "channel": "FIA World Endurance Championship",
-   "kind": "recent",
-   "date": "2026-12-22T17:00:19Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/dYirnrE0-5w/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "FvW2ffSqGek",
-   "title": "International Highlights | DTM Spa-Francorchamps 2022",
-   "channel": "DTM",
-   "kind": "recent",
-   "date": "2026-12-22T17:00:19Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/FvW2ffSqGek/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
    "id": "ibQvoJZsPYo",
    "title": "Every Opening Lap Of The 2026 F1 Season!",
    "channel": "FORMULA 1",
@@ -536,27 +296,15 @@ window.DG_RACING_AUTO = {
   },
   {
    "type": "video",
-   "id": "fG2dPZsjnY4",
-   "title": "The Rituals of MotoGP",
-   "channel": "MotoGP",
+   "id": "lMZk4Clv6RU",
+   "title": "The Story Of The 2026 F2 Season!",
+   "channel": "FORMULA 1",
    "kind": "recent",
-   "date": "2026-12-22T15:00:36Z",
+   "date": "2026-12-22T11:00:04Z",
    "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/fG2dPZsjnY4/mqdefault.jpg",
+   "thumb": "https://i.ytimg.com/vi/lMZk4Clv6RU/mqdefault.jpg",
    "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "yKJKdkWxL6U",
-   "title": "Every Time Monaco Delivered Instant Classic | Formula E",
-   "channel": "Formula E",
-   "kind": "recent",
-   "date": "2026-12-22T14:00:18Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/yKJKdkWxL6U/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
+   "embed": false
   }
  ],
  "reel": [
