@@ -1,19 +1,7 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-27T01:30+00:00",
+ "updated": "2026-12-27T02:00+00:00",
  "slots": [
-  {
-   "type": "video",
-   "id": "DPH9nNiIMc0",
-   "title": "FULL RACE: Outlaw Non-Wing A-Main | 2026 Tulsa Shootout",
-   "channel": "FloRacing",
-   "kind": "live",
-   "date": "2026-12-27T01:00:11Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/DPH9nNiIMc0/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
   {
    "type": "video",
    "id": "hc5mxYCSB-I",
@@ -33,8 +21,20 @@ window.DG_RACING_AUTO = {
    "channel": "MotorWeek",
    "kind": "loop",
    "date": "2026-12-24T12:24:12Z",
-   "viewers": "257",
+   "viewers": "246",
    "thumb": "https://i.ytimg.com/vi/jok_qRorFSU/mqdefault.jpg?v=6b26ea73",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "YA1ruaeoZZY",
+   "title": "LIVE NOW: FloRacing 24/7",
+   "channel": "FloRacing",
+   "kind": "loop",
+   "date": "2025-10-14T14:49:37Z",
+   "viewers": "62",
+   "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
   }
@@ -42,25 +42,13 @@ window.DG_RACING_AUTO = {
  "live": [
   {
    "type": "video",
-   "id": "DPH9nNiIMc0",
-   "title": "FULL RACE: Outlaw Non-Wing A-Main | 2026 Tulsa Shootout",
-   "channel": "FloRacing",
+   "id": "pTirQKu0iyU",
+   "title": "Mariokart rainbow road hot wheels go to drag racing",
+   "channel": "Marble run race & Toys ",
    "kind": "live",
-   "date": "2026-12-27T01:00:11Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/DPH9nNiIMc0/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "ZLVx146-_9s",
-   "title": "She’s No Ordinary Queen! Loves DIY and Racing! - LaLaFox92 🏁🙌🏾   (S01EO37)",
-   "channel": "OG Superfly Garage",
-   "kind": "live",
-   "date": "2026-12-27T01:09:06Z",
-   "viewers": "24",
-   "thumb": "https://i.ytimg.com/vi/ZLVx146-_9s/mqdefault.jpg?v=6b2ef655",
+   "date": "2026-12-27T01:38:29Z",
+   "viewers": "1",
+   "thumb": "https://i.ytimg.com/vi/pTirQKu0iyU/mqdefault.jpg?v=6b306c05",
    "trusted": false,
    "embed": true
   },
@@ -92,25 +80,13 @@ window.DG_RACING_AUTO = {
  "found": [
   {
    "type": "video",
-   "id": "DPH9nNiIMc0",
-   "title": "FULL RACE: Outlaw Non-Wing A-Main | 2026 Tulsa Shootout",
-   "channel": "FloRacing",
+   "id": "pTirQKu0iyU",
+   "title": "Mariokart rainbow road hot wheels go to drag racing",
+   "channel": "Marble run race & Toys ",
    "kind": "live",
-   "date": "2026-12-27T01:00:11Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/DPH9nNiIMc0/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "ZLVx146-_9s",
-   "title": "She’s No Ordinary Queen! Loves DIY and Racing! - LaLaFox92 🏁🙌🏾   (S01EO37)",
-   "channel": "OG Superfly Garage",
-   "kind": "live",
-   "date": "2026-12-27T01:09:06Z",
-   "viewers": "24",
-   "thumb": "https://i.ytimg.com/vi/ZLVx146-_9s/mqdefault.jpg?v=6b2ef655",
+   "date": "2026-12-27T01:38:29Z",
+   "viewers": "1",
+   "thumb": "https://i.ytimg.com/vi/pTirQKu0iyU/mqdefault.jpg?v=6b306c05",
    "trusted": false,
    "embed": true
   },
@@ -157,7 +133,7 @@ window.DG_RACING_AUTO = {
    "channel": "MotorWeek",
    "kind": "loop",
    "date": "2026-12-24T12:24:12Z",
-   "viewers": "257",
+   "viewers": "246",
    "thumb": "https://i.ytimg.com/vi/jok_qRorFSU/mqdefault.jpg?v=6b26ea73",
    "trusted": true,
    "embed": true
@@ -169,8 +145,20 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "78",
+   "viewers": "62",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "DPH9nNiIMc0",
+   "title": "FULL RACE: Outlaw Non-Wing A-Main | 2026 Tulsa Shootout",
+   "channel": "FloRacing",
+   "kind": "recent",
+   "date": "2026-12-27T01:00:11Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/DPH9nNiIMc0/mqdefault.jpg",
    "trusted": true,
    "embed": true
   },
