@@ -1,19 +1,7 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-27T10:00+00:00",
+ "updated": "2026-12-27T11:00+00:00",
  "slots": [
-  {
-   "type": "video",
-   "id": "hc5mxYCSB-I",
-   "title": "WRC More Than Machine S3 E4: Sink or Swim | Croatia Rally & EKO Acropolis Rally Greece",
-   "channel": "FIA World Rally Championship",
-   "kind": "live",
-   "date": "2026-12-27T10:00:06Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/hc5mxYCSB-I/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
   {
    "type": "video",
    "id": "cdmWcopHnq8",
@@ -37,21 +25,21 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/xSHg8OsrYEQ/mqdefault.jpg?v=6b309619",
    "trusted": true,
    "embed": true
+  },
+  {
+   "type": "video",
+   "id": "b4dCB7ez-TQ",
+   "title": "Wildest Moments From The 41st Tulsa Shootout",
+   "channel": "FloRacing",
+   "kind": "upcoming",
+   "date": "2026-12-28T00:00:00Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/b4dCB7ez-TQ/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
   }
  ],
  "live": [
-  {
-   "type": "video",
-   "id": "hc5mxYCSB-I",
-   "title": "WRC More Than Machine S3 E4: Sink or Swim | Croatia Rally & EKO Acropolis Rally Greece",
-   "channel": "FIA World Rally Championship",
-   "kind": "live",
-   "date": "2026-12-27T10:00:06Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/hc5mxYCSB-I/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
   {
    "type": "video",
    "id": "W-USUz96rQ8",
@@ -78,18 +66,6 @@ window.DG_RACING_AUTO = {
   }
  ],
  "found": [
-  {
-   "type": "video",
-   "id": "hc5mxYCSB-I",
-   "title": "WRC More Than Machine S3 E4: Sink or Swim | Croatia Rally & EKO Acropolis Rally Greece",
-   "channel": "FIA World Rally Championship",
-   "kind": "live",
-   "date": "2026-12-27T10:00:06Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/hc5mxYCSB-I/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
   {
    "type": "video",
    "id": "W-USUz96rQ8",
@@ -157,7 +133,7 @@ window.DG_RACING_AUTO = {
    "channel": "MotorWeek",
    "kind": "loop",
    "date": "2026-12-24T12:24:12Z",
-   "viewers": "247",
+   "viewers": "232",
    "thumb": "https://i.ytimg.com/vi/jok_qRorFSU/mqdefault.jpg?v=6b26ea73",
    "trusted": true,
    "embed": true
@@ -169,8 +145,20 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "28",
+   "viewers": "35",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "hc5mxYCSB-I",
+   "title": "WRC More Than Machine S3 E4: Sink or Swim | Croatia Rally & EKO Acropolis Rally Greece",
+   "channel": "FIA World Rally Championship",
+   "kind": "recent",
+   "date": "2026-12-27T10:00:06Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/hc5mxYCSB-I/mqdefault.jpg",
    "trusted": true,
    "embed": true
   },
@@ -521,18 +509,6 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/yKJKdkWxL6U/mqdefault.jpg",
    "trusted": true,
    "embed": true
-  },
-  {
-   "type": "video",
-   "id": "lMZk4Clv6RU",
-   "title": "The Story Of The 2026 F2 Season!",
-   "channel": "FORMULA 1",
-   "kind": "recent",
-   "date": "2026-12-22T11:00:04Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/lMZk4Clv6RU/mqdefault.jpg",
-   "trusted": true,
-   "embed": false
   }
  ],
  "reel": [
