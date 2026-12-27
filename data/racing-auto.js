@@ -1,7 +1,19 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-27T08:30+00:00",
+ "updated": "2026-12-27T09:00+00:00",
  "slots": [
+  {
+   "type": "video",
+   "id": "cdmWcopHnq8",
+   "title": "LIVE PREVIEW: 2027 Tulsa Shootout - Monday",
+   "channel": "FloRacing",
+   "kind": "upcoming",
+   "date": "2026-12-28T21:00:00Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/cdmWcopHnq8/mqdefault.jpg?v=6b3089ad",
+   "trusted": true,
+   "embed": true
+  },
   {
    "type": "video",
    "id": "xSHg8OsrYEQ",
@@ -23,18 +35,6 @@ window.DG_RACING_AUTO = {
    "date": "2026-12-28T00:00:00Z",
    "viewers": null,
    "thumb": "https://i.ytimg.com/vi/b4dCB7ez-TQ/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "hc5mxYCSB-I",
-   "title": "WRC More Than Machine S3 E4: Sink or Swim | Croatia Rally & EKO Acropolis Rally Greece",
-   "channel": "FIA World Rally Championship",
-   "kind": "upcoming",
-   "date": "2026-12-27T10:00:00Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/hc5mxYCSB-I/mqdefault.jpg",
    "trusted": true,
    "embed": true
   }
@@ -92,6 +92,18 @@ window.DG_RACING_AUTO = {
   },
   {
    "type": "video",
+   "id": "cdmWcopHnq8",
+   "title": "LIVE PREVIEW: 2027 Tulsa Shootout - Monday",
+   "channel": "FloRacing",
+   "kind": "upcoming",
+   "date": "2026-12-28T21:00:00Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/cdmWcopHnq8/mqdefault.jpg?v=6b3089ad",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
    "id": "xSHg8OsrYEQ",
    "title": "LIVE PREVIEW: High Limit International at Perth Motorplex - Day 1",
    "channel": "FloRacing",
@@ -133,7 +145,7 @@ window.DG_RACING_AUTO = {
    "channel": "MotorWeek",
    "kind": "loop",
    "date": "2026-12-24T12:24:12Z",
-   "viewers": "232",
+   "viewers": "253",
    "thumb": "https://i.ytimg.com/vi/jok_qRorFSU/mqdefault.jpg?v=6b26ea73",
    "trusted": true,
    "embed": true
@@ -145,7 +157,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "31",
+   "viewers": "26",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
