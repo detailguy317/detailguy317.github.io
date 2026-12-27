@@ -1,7 +1,19 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-27T20:43+00:00",
+ "updated": "2026-12-27T21:00+00:00",
  "slots": [
+  {
+   "type": "video",
+   "id": "_LwaR7dzTGU",
+   "title": "LIVE PREVIEW: High Limit International at Perth Motorplex - Day 2",
+   "channel": "FloRacing",
+   "kind": "upcoming",
+   "date": "2026-12-29T08:45:00Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/_LwaR7dzTGU/mqdefault.jpg?v=6b3097f5",
+   "trusted": true,
+   "embed": true
+  },
   {
    "type": "video",
    "id": "cdmWcopHnq8",
@@ -25,18 +37,6 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/xSHg8OsrYEQ/mqdefault.jpg?v=6b309619",
    "trusted": true,
    "embed": true
-  },
-  {
-   "type": "video",
-   "id": "b4dCB7ez-TQ",
-   "title": "Wildest Moments From The 41st Tulsa Shootout",
-   "channel": "FloRacing",
-   "kind": "upcoming",
-   "date": "2026-12-28T00:00:00Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/b4dCB7ez-TQ/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
   }
  ],
  "live": [
@@ -47,7 +47,7 @@ window.DG_RACING_AUTO = {
    "channel": "MRP Lordco TV",
    "kind": "live",
    "date": "2026-12-17T00:59:08Z",
-   "viewers": null,
+   "viewers": "1",
    "thumb": "https://i.ytimg.com/vi/W-USUz96rQ8/mqdefault.jpg?v=6b233773",
    "trusted": false,
    "embed": true
@@ -73,7 +73,7 @@ window.DG_RACING_AUTO = {
    "channel": "MRP Lordco TV",
    "kind": "live",
    "date": "2026-12-17T00:59:08Z",
-   "viewers": null,
+   "viewers": "1",
    "thumb": "https://i.ytimg.com/vi/W-USUz96rQ8/mqdefault.jpg?v=6b233773",
    "trusted": false,
    "embed": true
@@ -88,6 +88,18 @@ window.DG_RACING_AUTO = {
    "viewers": null,
    "thumb": "https://i.ytimg.com/vi/eesYd1DlpvE/mqdefault.jpg?v=6afa41bc",
    "trusted": false,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "_LwaR7dzTGU",
+   "title": "LIVE PREVIEW: High Limit International at Perth Motorplex - Day 2",
+   "channel": "FloRacing",
+   "kind": "upcoming",
+   "date": "2026-12-29T08:45:00Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/_LwaR7dzTGU/mqdefault.jpg?v=6b3097f5",
+   "trusted": true,
    "embed": true
   },
   {
@@ -133,7 +145,7 @@ window.DG_RACING_AUTO = {
    "channel": "MotorWeek",
    "kind": "loop",
    "date": "2026-12-24T12:24:12Z",
-   "viewers": "238",
+   "viewers": "225",
    "thumb": "https://i.ytimg.com/vi/jok_qRorFSU/mqdefault.jpg?v=6b26ea73",
    "trusted": true,
    "embed": true
@@ -145,7 +157,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "43",
+   "viewers": "48",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
@@ -471,18 +483,6 @@ window.DG_RACING_AUTO = {
    "date": "2026-12-22T23:00:04Z",
    "viewers": null,
    "thumb": "https://i.ytimg.com/vi/-4MpwGZ0wxc/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "0feeaUOZdN8",
-   "title": "NASCAR ASMR for People Who Hate Silence",
-   "channel": "NASCAR",
-   "kind": "recent",
-   "date": "2026-12-22T21:00:35Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/0feeaUOZdN8/mqdefault.jpg",
    "trusted": true,
    "embed": true
   }
