@@ -1,6 +1,6 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-27T00:00+00:00",
+ "updated": "2026-12-27T00:30+00:00",
  "slots": [
   {
    "type": "video",
@@ -21,7 +21,7 @@ window.DG_RACING_AUTO = {
    "channel": "MotorWeek",
    "kind": "loop",
    "date": "2026-12-24T12:24:12Z",
-   "viewers": "241",
+   "viewers": "238",
    "thumb": "https://i.ytimg.com/vi/jok_qRorFSU/mqdefault.jpg?v=6b26ea73",
    "trusted": true,
    "embed": true
@@ -33,7 +33,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "63",
+   "viewers": "59",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
@@ -109,7 +109,7 @@ window.DG_RACING_AUTO = {
    "channel": "MotorWeek",
    "kind": "loop",
    "date": "2026-12-24T12:24:12Z",
-   "viewers": "241",
+   "viewers": "238",
    "thumb": "https://i.ytimg.com/vi/jok_qRorFSU/mqdefault.jpg?v=6b26ea73",
    "trusted": true,
    "embed": true
@@ -121,7 +121,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "63",
+   "viewers": "59",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
@@ -440,18 +440,6 @@ window.DG_RACING_AUTO = {
   },
   {
    "type": "video",
-   "id": "XTqxQ7d-tnA",
-   "title": "💙💚 Kyle and Brexton Busch Race Head-to-Head at the Tulsa Shootout",
-   "channel": "FloRacing",
-   "kind": "recent",
-   "date": "2026-12-23T00:00:33Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/XTqxQ7d-tnA/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
    "id": "-4MpwGZ0wxc",
    "title": "He might want to take another look through his post history 🫣 #indycar #tweets #racing #funny",
    "channel": "NTT INDYCAR SERIES",
@@ -545,6 +533,18 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/yKJKdkWxL6U/mqdefault.jpg",
    "trusted": true,
    "embed": true
+  },
+  {
+   "type": "video",
+   "id": "lMZk4Clv6RU",
+   "title": "The Story Of The 2026 F2 Season!",
+   "channel": "FORMULA 1",
+   "kind": "recent",
+   "date": "2026-12-22T11:00:04Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/lMZk4Clv6RU/mqdefault.jpg",
+   "trusted": true,
+   "embed": false
   }
  ],
  "reel": [
