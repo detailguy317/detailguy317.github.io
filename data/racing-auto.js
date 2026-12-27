@@ -1,6 +1,6 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-27T22:00+00:00",
+ "updated": "2026-12-27T23:00+00:00",
  "slots": [
   {
    "type": "video",
@@ -47,7 +47,7 @@ window.DG_RACING_AUTO = {
    "channel": "MRP Lordco TV",
    "kind": "live",
    "date": "2026-12-17T00:59:08Z",
-   "viewers": "2",
+   "viewers": "4",
    "thumb": "https://i.ytimg.com/vi/W-USUz96rQ8/mqdefault.jpg?v=6b233773",
    "trusted": false,
    "embed": true
@@ -73,7 +73,7 @@ window.DG_RACING_AUTO = {
    "channel": "MRP Lordco TV",
    "kind": "live",
    "date": "2026-12-17T00:59:08Z",
-   "viewers": "2",
+   "viewers": "4",
    "thumb": "https://i.ytimg.com/vi/W-USUz96rQ8/mqdefault.jpg?v=6b233773",
    "trusted": false,
    "embed": true
@@ -145,7 +145,7 @@ window.DG_RACING_AUTO = {
    "channel": "MotorWeek",
    "kind": "loop",
    "date": "2026-12-24T12:24:12Z",
-   "viewers": "233",
+   "viewers": "209",
    "thumb": "https://i.ytimg.com/vi/jok_qRorFSU/mqdefault.jpg?v=6b26ea73",
    "trusted": true,
    "embed": true
@@ -157,8 +157,20 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "47",
+   "viewers": "61",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "yW0pb4K1FGk",
+   "title": "🎤 🏁 FloRacing #TulsaShootout broadcaster Chris Wilner will be racing this year. A solid draw. 👍",
+   "channel": "FloRacing",
+   "kind": "recent",
+   "date": "2026-12-27T22:47:47Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/yW0pb4K1FGk/mqdefault.jpg",
    "trusted": true,
    "embed": true
   },
@@ -219,18 +231,6 @@ window.DG_RACING_AUTO = {
    "date": "2026-12-27T10:00:06Z",
    "viewers": null,
    "thumb": "https://i.ytimg.com/vi/hc5mxYCSB-I/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "DPH9nNiIMc0",
-   "title": "FULL RACE: Outlaw Non-Wing A-Main | 2026 Tulsa Shootout",
-   "channel": "FloRacing",
-   "kind": "recent",
-   "date": "2026-12-27T01:00:11Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/DPH9nNiIMc0/mqdefault.jpg",
    "trusted": true,
    "embed": true
   },
@@ -471,18 +471,6 @@ window.DG_RACING_AUTO = {
    "date": "2026-12-23T07:00:22Z",
    "viewers": null,
    "thumb": "https://i.ytimg.com/vi/uIBCZo9ojpI/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "-4MpwGZ0wxc",
-   "title": "He might want to take another look through his post history 🫣 #indycar #tweets #racing #funny",
-   "channel": "NTT INDYCAR SERIES",
-   "kind": "recent",
-   "date": "2026-12-22T23:00:04Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/-4MpwGZ0wxc/mqdefault.jpg",
    "trusted": true,
    "embed": true
   }
