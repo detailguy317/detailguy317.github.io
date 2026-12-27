@@ -1,6 +1,6 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-27T04:30+00:00",
+ "updated": "2026-12-27T05:00+00:00",
  "slots": [
   {
    "type": "video",
@@ -9,32 +9,8 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "34",
+   "viewers": "32",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "VfMQWYpGosE",
-   "title": "Citroën’s first Formula E win in Mexico 🇲🇽",
-   "channel": "Formula E",
-   "kind": "recent",
-   "date": "2026-12-25T14:00:30Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/VfMQWYpGosE/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "EVaquES4a9U",
-   "title": "What racing does to a driver's body 🥵",
-   "channel": "Formula E",
-   "kind": "recent",
-   "date": "2026-12-23T17:00:13Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/EVaquES4a9U/mqdefault.jpg",
    "trusted": true,
    "embed": true
   }
@@ -47,7 +23,7 @@ window.DG_RACING_AUTO = {
    "channel": "MRP Lordco TV",
    "kind": "live",
    "date": "2026-12-17T00:59:08Z",
-   "viewers": "1",
+   "viewers": null,
    "thumb": "https://i.ytimg.com/vi/W-USUz96rQ8/mqdefault.jpg?v=6b233773",
    "trusted": false,
    "embed": true
@@ -73,7 +49,7 @@ window.DG_RACING_AUTO = {
    "channel": "MRP Lordco TV",
    "kind": "live",
    "date": "2026-12-17T00:59:08Z",
-   "viewers": "1",
+   "viewers": null,
    "thumb": "https://i.ytimg.com/vi/W-USUz96rQ8/mqdefault.jpg?v=6b233773",
    "trusted": false,
    "embed": true
@@ -97,44 +73,8 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "34",
+   "viewers": "32",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "VfMQWYpGosE",
-   "title": "Citroën’s first Formula E win in Mexico 🇲🇽",
-   "channel": "Formula E",
-   "kind": "recent",
-   "date": "2026-12-25T14:00:30Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/VfMQWYpGosE/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "EVaquES4a9U",
-   "title": "What racing does to a driver's body 🥵",
-   "channel": "Formula E",
-   "kind": "recent",
-   "date": "2026-12-23T17:00:13Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/EVaquES4a9U/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "yKJKdkWxL6U",
-   "title": "Every Time Monaco Delivered Instant Classic | Formula E",
-   "channel": "Formula E",
-   "kind": "recent",
-   "date": "2026-12-22T14:00:18Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/yKJKdkWxL6U/mqdefault.jpg",
    "trusted": true,
    "embed": true
   }
