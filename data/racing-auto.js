@@ -1,6 +1,6 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-28T18:00+00:00",
+ "updated": "2026-12-28T18:30+00:00",
  "slots": [
   {
    "type": "video",
@@ -9,7 +9,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "live",
    "date": "2026-12-28T14:02:01Z",
-   "viewers": "1329",
+   "viewers": "1487",
    "thumb": "https://i.ytimg.com/vi/cdmWcopHnq8/mqdefault.jpg?v=6b3089ad",
    "trusted": true,
    "embed": true
@@ -28,13 +28,13 @@ window.DG_RACING_AUTO = {
   },
   {
    "type": "video",
-   "id": "LATll7CZhb8",
-   "title": "2013 Qatar GP | MotoGP™ Full Race",
-   "channel": "MotoGP",
+   "id": "AUbGntNQhVY",
+   "title": "FULL RACE: Speedcar Triple Crown at Perth Motorplex 12/28/2026 | Sweet Mfg. Race of the Week",
+   "channel": "FloRacing",
    "kind": "upcoming",
-   "date": "2026-12-28T19:00:00Z",
+   "date": "2026-12-28T23:00:00Z",
    "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/LATll7CZhb8/mqdefault.jpg?v=6b32204a",
+   "thumb": "https://i.ytimg.com/vi/AUbGntNQhVY/mqdefault.jpg",
    "trusted": true,
    "embed": true
   }
@@ -47,7 +47,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "live",
    "date": "2026-12-28T14:02:01Z",
-   "viewers": "1329",
+   "viewers": "1487",
    "thumb": "https://i.ytimg.com/vi/cdmWcopHnq8/mqdefault.jpg?v=6b3089ad",
    "trusted": true,
    "embed": true
@@ -85,7 +85,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "live",
    "date": "2026-12-28T14:02:01Z",
-   "viewers": "1329",
+   "viewers": "1487",
    "thumb": "https://i.ytimg.com/vi/cdmWcopHnq8/mqdefault.jpg?v=6b3089ad",
    "trusted": true,
    "embed": true
@@ -128,6 +128,18 @@ window.DG_RACING_AUTO = {
   },
   {
    "type": "video",
+   "id": "AUbGntNQhVY",
+   "title": "FULL RACE: Speedcar Triple Crown at Perth Motorplex 12/28/2026 | Sweet Mfg. Race of the Week",
+   "channel": "FloRacing",
+   "kind": "upcoming",
+   "date": "2026-12-28T23:00:00Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/AUbGntNQhVY/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
    "id": "LATll7CZhb8",
    "title": "2013 Qatar GP | MotoGP™ Full Race",
    "channel": "MotoGP",
@@ -145,7 +157,7 @@ window.DG_RACING_AUTO = {
    "channel": "MotorWeek",
    "kind": "loop",
    "date": "2026-12-24T12:24:12Z",
-   "viewers": "183",
+   "viewers": "191",
    "thumb": "https://i.ytimg.com/vi/jok_qRorFSU/mqdefault.jpg?v=6b26ea73",
    "trusted": true,
    "embed": true
@@ -157,8 +169,20 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "28",
+   "viewers": "27",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "IiW9ze2jLRw",
+   "title": "Issac Newton never met Dennis Hauger 😏  #indycar #racing #crazy #highlights",
+   "channel": "NTT INDYCAR SERIES",
+   "kind": "recent",
+   "date": "2026-12-28T18:00:06Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/IiW9ze2jLRw/mqdefault.jpg",
    "trusted": true,
    "embed": true
   },
@@ -459,18 +483,6 @@ window.DG_RACING_AUTO = {
    "date": "2026-12-23T19:38:58Z",
    "viewers": null,
    "thumb": "https://i.ytimg.com/vi/fBIsTmZSAx8/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "MUeY1bwXyXQ",
-   "title": "2004 South African GP | MotoGP™ Full Race",
-   "channel": "MotoGP",
-   "kind": "recent",
-   "date": "2026-12-23T17:00:13Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/MUeY1bwXyXQ/mqdefault.jpg",
    "trusted": true,
    "embed": true
   }
