@@ -1,6 +1,6 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-28T05:00+00:00",
+ "updated": "2026-12-28T05:30+00:00",
  "slots": [
   {
    "type": "video",
@@ -9,32 +9,32 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "27",
+   "viewers": "30",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
   },
   {
    "type": "video",
-   "id": "yp9Xk4PSCaU",
-   "title": "Go ONBOARD for Ricky's Race 2 charge through the field 🔥",
-   "channel": "BTCC",
+   "id": "hc5mxYCSB-I",
+   "title": "WRC More Than Machine S3 E4: Sink or Swim | Croatia Rally & EKO Acropolis Rally Greece",
+   "channel": "FIA World Rally Championship",
    "kind": "recent",
-   "date": "2026-12-27T15:00:05Z",
+   "date": "2026-12-27T10:00:06Z",
    "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/yp9Xk4PSCaU/mqdefault.jpg",
+   "thumb": "https://i.ytimg.com/vi/hc5mxYCSB-I/mqdefault.jpg",
    "trusted": true,
    "embed": true
   },
   {
    "type": "video",
-   "id": "fBIsTmZSAx8",
-   "title": "Remember the very first Race to Pole? 👀",
-   "channel": "BTCC",
+   "id": "JrtROBxg62w",
+   "title": "MotoGP HIGHLIGHTS 🏯 2026 Japanese GP",
+   "channel": "MotoGP",
    "kind": "recent",
-   "date": "2026-12-23T19:38:58Z",
+   "date": "2026-12-26T15:00:37Z",
    "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/fBIsTmZSAx8/mqdefault.jpg",
+   "thumb": "https://i.ytimg.com/vi/JrtROBxg62w/mqdefault.jpg",
    "trusted": true,
    "embed": true
   }
@@ -48,7 +48,7 @@ window.DG_RACING_AUTO = {
    "kind": "live",
    "date": "2026-12-28T04:47:11Z",
    "viewers": "1",
-   "thumb": "https://i.ytimg.com/vi/x4UQ3vGnp94/mqdefault.jpg?v=4",
+   "thumb": "https://i.ytimg.com/vi/x4UQ3vGnp94/mqdefault.jpg?v=a",
    "trusted": false,
    "embed": false
   },
@@ -86,7 +86,7 @@ window.DG_RACING_AUTO = {
    "kind": "live",
    "date": "2026-12-28T04:47:11Z",
    "viewers": "1",
-   "thumb": "https://i.ytimg.com/vi/x4UQ3vGnp94/mqdefault.jpg?v=4",
+   "thumb": "https://i.ytimg.com/vi/x4UQ3vGnp94/mqdefault.jpg?v=a",
    "trusted": false,
    "embed": false
   },
@@ -121,32 +121,104 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "27",
+   "viewers": "30",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
   },
   {
    "type": "video",
-   "id": "yp9Xk4PSCaU",
-   "title": "Go ONBOARD for Ricky's Race 2 charge through the field 🔥",
-   "channel": "BTCC",
+   "id": "mU-B9I7pnGc",
+   "title": "Best of Team Radios 2026 | Formula 1",
+   "channel": "FORMULA 1",
    "kind": "recent",
-   "date": "2026-12-27T15:00:05Z",
+   "date": "2026-12-27T15:00:21Z",
    "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/yp9Xk4PSCaU/mqdefault.jpg",
+   "thumb": "https://i.ytimg.com/vi/mU-B9I7pnGc/mqdefault.jpg",
+   "trusted": true,
+   "embed": false
+  },
+  {
+   "type": "video",
+   "id": "hc5mxYCSB-I",
+   "title": "WRC More Than Machine S3 E4: Sink or Swim | Croatia Rally & EKO Acropolis Rally Greece",
+   "channel": "FIA World Rally Championship",
+   "kind": "recent",
+   "date": "2026-12-27T10:00:06Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/hc5mxYCSB-I/mqdefault.jpg",
    "trusted": true,
    "embed": true
   },
   {
    "type": "video",
-   "id": "fBIsTmZSAx8",
-   "title": "Remember the very first Race to Pole? 👀",
-   "channel": "BTCC",
+   "id": "JrtROBxg62w",
+   "title": "MotoGP HIGHLIGHTS 🏯 2026 Japanese GP",
+   "channel": "MotoGP",
    "kind": "recent",
-   "date": "2026-12-23T19:38:58Z",
+   "date": "2026-12-26T15:00:37Z",
    "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/fBIsTmZSAx8/mqdefault.jpg",
+   "thumb": "https://i.ytimg.com/vi/JrtROBxg62w/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "oHGJWmEHs8w",
+   "title": "MotoGP™ Christmas Wrapping Challenge! 🧤🎁",
+   "channel": "MotoGP",
+   "kind": "recent",
+   "date": "2026-12-24T14:00:31Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/oHGJWmEHs8w/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "qzqvWzmWKmA",
+   "title": "MotoGP HIGHLIGHTS 🐂 2026 Austrian GP",
+   "channel": "MotoGP",
+   "kind": "recent",
+   "date": "2026-12-23T18:00:14Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/qzqvWzmWKmA/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "MUeY1bwXyXQ",
+   "title": "2004 South African GP | MotoGP™ Full Race",
+   "channel": "MotoGP",
+   "kind": "recent",
+   "date": "2026-12-23T17:00:13Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/MUeY1bwXyXQ/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "VauCbJ1lKJA",
+   "title": "The F1 Grid Does Secret Santa 2026!",
+   "channel": "FORMULA 1",
+   "kind": "recent",
+   "date": "2026-12-23T15:00:25Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/VauCbJ1lKJA/mqdefault.jpg",
+   "trusted": true,
+   "embed": false
+  },
+  {
+   "type": "video",
+   "id": "uIBCZo9ojpI",
+   "title": "From the Inside: Pedro Acosta's maiden MotoGP win 🏆 | 2026 Austrian GP",
+   "channel": "MotoGP",
+   "kind": "recent",
+   "date": "2026-12-23T07:00:22Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/uIBCZo9ojpI/mqdefault.jpg",
    "trusted": true,
    "embed": true
   }
@@ -163,7 +235,7 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/lgO-lYHe2Oc/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 1732928
+   "views": 1734196
   },
   {
    "type": "video",
@@ -176,7 +248,7 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/AKPTv_wZepY/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 850123
+   "views": 851060
   },
   {
    "type": "video",
@@ -189,7 +261,7 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/31e7EOvEBU4/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 732845
+   "views": 733532
   },
   {
    "type": "video",
@@ -202,7 +274,7 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/s3l5PoEnotA/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 556795
+   "views": 557185
   },
   {
    "type": "video",
@@ -215,7 +287,7 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/LjZesf_XlFg/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 555396
+   "views": 555511
   },
   {
    "type": "video",
@@ -228,7 +300,7 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/NzwInFiJnM4/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 541134
+   "views": 541470
   },
   {
    "type": "video",
@@ -241,7 +313,7 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/uo7kW6MY7IU/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 382093
+   "views": 382119
   },
   {
    "type": "video",
@@ -254,7 +326,7 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/nwKQc9eLdII/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 357771
+   "views": 357927
   },
   {
    "type": "video",
@@ -267,7 +339,7 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/8vuhYERNz6s/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 295254
+   "views": 295349
   },
   {
    "type": "video",
@@ -280,7 +352,7 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/iSJu_6wSELU/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 134530
+   "views": 134583
   },
   {
    "type": "video",
@@ -293,7 +365,7 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/b0hPiakCUHI/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 100179
+   "views": 100373
   },
   {
    "type": "video",
@@ -306,7 +378,7 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/W7VE6CyayRc/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 70860
+   "views": 70862
   },
   {
    "type": "video",
@@ -319,7 +391,7 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/XQik0crDeSQ/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 65487
+   "views": 65551
   },
   {
    "type": "video",
@@ -332,7 +404,7 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/0LjMyEys340/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 37430
+   "views": 37521
   },
   {
    "type": "video",
@@ -345,7 +417,7 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/c07cPE-xUxk/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 804728
+   "views": 804799
   },
   {
    "type": "video",
@@ -358,7 +430,7 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/9UCklJGdvxc/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 687846
+   "views": 688977
   },
   {
    "type": "video",
@@ -371,7 +443,7 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/RZx0wH9tTRc/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 520208
+   "views": 520560
   },
   {
    "type": "video",
@@ -384,7 +456,7 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/IxyeVpIej6Y/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 274476
+   "views": 274510
   },
   {
    "type": "video",
@@ -397,7 +469,7 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/7UQZagV0TVk/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 538465
+   "views": 538625
   },
   {
    "type": "video",
@@ -410,7 +482,7 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/SgNlZa0mgX4/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 228174
+   "views": 228189
   },
   {
    "type": "video",
@@ -423,7 +495,7 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/BYbLlrHg0Fs/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 179193
+   "views": 179309
   },
   {
    "type": "video",
@@ -436,7 +508,7 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/eFf-MlHak6E/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 270537
+   "views": 270791
   },
   {
    "type": "video",
@@ -449,20 +521,7 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/SrjHq0NwtPA/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 133984
-  },
-  {
-   "type": "video",
-   "id": "uzA35UfOyxY",
-   "title": "2026 BFGoodrich 59th SCORE Baja 1000 Presented by Sylvania Off Road — Finish Line Cam, Part 3",
-   "channel": "SCORE International Off-Road Racing",
-   "kind": "reel",
-   "date": "2026-11-14T08:08:25Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/uzA35UfOyxY/mqdefault.jpg",
-   "trusted": true,
-   "embed": true,
-   "views": 58406
+   "views": 134027
   },
   {
    "type": "video",
@@ -475,7 +534,7 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/pQUF9vbcZcQ/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 59338
+   "views": 59368
   },
   {
    "type": "video",
@@ -488,7 +547,7 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/-j6neuJiokg/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 34691
+   "views": 34705
   },
   {
    "type": "video",
@@ -501,7 +560,7 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/1iatULgMcRU/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 637389
+   "views": 637571
   },
   {
    "type": "video",
@@ -514,7 +573,7 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/_LxhNkPpR8o/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 618349
+   "views": 619283
   },
   {
    "type": "video",
@@ -527,7 +586,7 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/KZ5lTKdIUkw/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 445408
+   "views": 445863
   },
   {
    "type": "video",
@@ -540,8 +599,21 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/lLlZKrHf3DY/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 251053
+   "views": 251105
+  },
+  {
+   "type": "video",
+   "id": "WxZo8KzXyXs",
+   "title": "Race Highlights | 6 Hours of COTA 2026 | FIA WEC",
+   "channel": "FIA World Endurance Championship",
+   "kind": "reel",
+   "date": "2026-09-07T17:55:51Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/WxZo8KzXyXs/mqdefault.jpg",
+   "trusted": true,
+   "embed": true,
+   "views": 536969
   }
  ],
- "reel_at": "2026-12-27T09:30+00:00"
+ "reel_at": "2026-12-28T05:30+00:00"
 };
