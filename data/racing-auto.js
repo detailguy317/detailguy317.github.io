@@ -1,16 +1,16 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-28T14:00+00:00",
+ "updated": "2026-12-28T14:30+00:00",
  "slots": [
   {
    "type": "video",
-   "id": "ZEnZRen57bE",
-   "title": "LIVE PREVIEW: 2027 Tulsa Shootout - Tuesday",
+   "id": "cdmWcopHnq8",
+   "title": "LIVE PREVIEW: 2027 Tulsa Shootout - Monday",
    "channel": "FloRacing",
-   "kind": "upcoming",
-   "date": "2026-12-29T20:00:00Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/ZEnZRen57bE/mqdefault.jpg?v=6b3090c7",
+   "kind": "live",
+   "date": "2026-12-28T14:02:01Z",
+   "viewers": "331",
+   "thumb": "https://i.ytimg.com/vi/cdmWcopHnq8/mqdefault.jpg?v=6b3089ad",
    "trusted": true,
    "embed": true
   },
@@ -42,12 +42,24 @@ window.DG_RACING_AUTO = {
  "live": [
   {
    "type": "video",
+   "id": "cdmWcopHnq8",
+   "title": "LIVE PREVIEW: 2027 Tulsa Shootout - Monday",
+   "channel": "FloRacing",
+   "kind": "live",
+   "date": "2026-12-28T14:02:01Z",
+   "viewers": "331",
+   "thumb": "https://i.ytimg.com/vi/cdmWcopHnq8/mqdefault.jpg?v=6b3089ad",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
    "id": "W-USUz96rQ8",
    "title": "Mission Raceway Drag Racer Christmas \"Fireplace\" Channel",
    "channel": "MRP Lordco TV",
    "kind": "live",
    "date": "2026-12-17T00:59:08Z",
-   "viewers": "1",
+   "viewers": null,
    "thumb": "https://i.ytimg.com/vi/W-USUz96rQ8/mqdefault.jpg?v=6b233773",
    "trusted": false,
    "embed": true
@@ -68,12 +80,24 @@ window.DG_RACING_AUTO = {
  "found": [
   {
    "type": "video",
+   "id": "cdmWcopHnq8",
+   "title": "LIVE PREVIEW: 2027 Tulsa Shootout - Monday",
+   "channel": "FloRacing",
+   "kind": "live",
+   "date": "2026-12-28T14:02:01Z",
+   "viewers": "331",
+   "thumb": "https://i.ytimg.com/vi/cdmWcopHnq8/mqdefault.jpg?v=6b3089ad",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
    "id": "W-USUz96rQ8",
    "title": "Mission Raceway Drag Racer Christmas \"Fireplace\" Channel",
    "channel": "MRP Lordco TV",
    "kind": "live",
    "date": "2026-12-17T00:59:08Z",
-   "viewers": "1",
+   "viewers": null,
    "thumb": "https://i.ytimg.com/vi/W-USUz96rQ8/mqdefault.jpg?v=6b233773",
    "trusted": false,
    "embed": true
@@ -88,18 +112,6 @@ window.DG_RACING_AUTO = {
    "viewers": null,
    "thumb": "https://i.ytimg.com/vi/eesYd1DlpvE/mqdefault.jpg?v=6afa41bc",
    "trusted": false,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "ZEnZRen57bE",
-   "title": "LIVE PREVIEW: 2027 Tulsa Shootout - Tuesday",
-   "channel": "FloRacing",
-   "kind": "upcoming",
-   "date": "2026-12-29T20:00:00Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/ZEnZRen57bE/mqdefault.jpg?v=6b3090c7",
-   "trusted": true,
    "embed": true
   },
   {
@@ -133,7 +145,7 @@ window.DG_RACING_AUTO = {
    "channel": "MotorWeek",
    "kind": "loop",
    "date": "2026-12-24T12:24:12Z",
-   "viewers": "187",
+   "viewers": "185",
    "thumb": "https://i.ytimg.com/vi/jok_qRorFSU/mqdefault.jpg?v=6b26ea73",
    "trusted": true,
    "embed": true
@@ -145,7 +157,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "39",
+   "viewers": "28",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
