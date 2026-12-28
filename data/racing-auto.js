@@ -1,7 +1,19 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-28T22:30+00:00",
+ "updated": "2026-12-28T23:00+00:00",
  "slots": [
+  {
+   "type": "video",
+   "id": "AUbGntNQhVY",
+   "title": "FULL RACE: Speedcar Triple Crown at Perth Motorplex 12/28/2026 | Sweet Mfg. Race of the Week",
+   "channel": "FloRacing",
+   "kind": "live",
+   "date": "2026-12-28T23:00:10Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/AUbGntNQhVY/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
+  },
   {
    "type": "video",
    "id": "BusMYOi-6uk",
@@ -16,11 +28,25 @@ window.DG_RACING_AUTO = {
   },
   {
    "type": "video",
+   "id": "jok_qRorFSU",
+   "title": "MotorWeek 90's Christmas Retro Marathon | Seasons 9-19 (1990-2000)",
+   "channel": "MotorWeek",
+   "kind": "loop",
+   "date": "2026-12-24T12:24:12Z",
+   "viewers": "174",
+   "thumb": "https://i.ytimg.com/vi/jok_qRorFSU/mqdefault.jpg?v=6b26ea73",
+   "trusted": true,
+   "embed": true
+  }
+ ],
+ "live": [
+  {
+   "type": "video",
    "id": "AUbGntNQhVY",
    "title": "FULL RACE: Speedcar Triple Crown at Perth Motorplex 12/28/2026 | Sweet Mfg. Race of the Week",
    "channel": "FloRacing",
-   "kind": "upcoming",
-   "date": "2026-12-28T23:00:00Z",
+   "kind": "live",
+   "date": "2026-12-28T23:00:10Z",
    "viewers": null,
    "thumb": "https://i.ytimg.com/vi/AUbGntNQhVY/mqdefault.jpg",
    "trusted": true,
@@ -28,18 +54,16 @@ window.DG_RACING_AUTO = {
   },
   {
    "type": "video",
-   "id": "jok_qRorFSU",
-   "title": "MotorWeek 90's Christmas Retro Marathon | Seasons 9-19 (1990-2000)",
-   "channel": "MotorWeek",
-   "kind": "loop",
-   "date": "2026-12-24T12:24:12Z",
-   "viewers": "175",
-   "thumb": "https://i.ytimg.com/vi/jok_qRorFSU/mqdefault.jpg?v=6b26ea73",
-   "trusted": true,
+   "id": "w6_ctTF98ew",
+   "title": "Chill GT7 Drag Racing Stream",
+   "channel": "OblivionRider_-_",
+   "kind": "live",
+   "date": "2026-12-28T22:45:24Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/w6_ctTF98ew/mqdefault.jpg?v=3",
+   "trusted": false,
    "embed": true
-  }
- ],
- "live": [
+  },
   {
    "type": "video",
    "id": "W-USUz96rQ8",
@@ -68,6 +92,30 @@ window.DG_RACING_AUTO = {
  "found": [
   {
    "type": "video",
+   "id": "AUbGntNQhVY",
+   "title": "FULL RACE: Speedcar Triple Crown at Perth Motorplex 12/28/2026 | Sweet Mfg. Race of the Week",
+   "channel": "FloRacing",
+   "kind": "live",
+   "date": "2026-12-28T23:00:10Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/AUbGntNQhVY/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "w6_ctTF98ew",
+   "title": "Chill GT7 Drag Racing Stream",
+   "channel": "OblivionRider_-_",
+   "kind": "live",
+   "date": "2026-12-28T22:45:24Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/w6_ctTF98ew/mqdefault.jpg?v=3",
+   "trusted": false,
+   "embed": true
+  },
+  {
+   "type": "video",
    "id": "W-USUz96rQ8",
    "title": "Mission Raceway Drag Racer Christmas \"Fireplace\" Channel",
    "channel": "MRP Lordco TV",
@@ -104,24 +152,12 @@ window.DG_RACING_AUTO = {
   },
   {
    "type": "video",
-   "id": "AUbGntNQhVY",
-   "title": "FULL RACE: Speedcar Triple Crown at Perth Motorplex 12/28/2026 | Sweet Mfg. Race of the Week",
-   "channel": "FloRacing",
-   "kind": "upcoming",
-   "date": "2026-12-28T23:00:00Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/AUbGntNQhVY/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
    "id": "jok_qRorFSU",
    "title": "MotorWeek 90's Christmas Retro Marathon | Seasons 9-19 (1990-2000)",
    "channel": "MotorWeek",
    "kind": "loop",
    "date": "2026-12-24T12:24:12Z",
-   "viewers": "175",
+   "viewers": "174",
    "thumb": "https://i.ytimg.com/vi/jok_qRorFSU/mqdefault.jpg?v=6b26ea73",
    "trusted": true,
    "embed": true
@@ -133,7 +169,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "66",
+   "viewers": "81",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
@@ -195,6 +231,18 @@ window.DG_RACING_AUTO = {
    "date": "2026-12-28T14:22:40Z",
    "viewers": null,
    "thumb": "https://i.ytimg.com/vi/fxRFvA5xU0M/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "cdmWcopHnq8",
+   "title": "LIVE PREVIEW: 2027 Tulsa Shootout - Monday Practice",
+   "channel": "FloRacing",
+   "kind": "recent",
+   "date": "2026-12-28T14:02:01Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/cdmWcopHnq8/mqdefault.jpg",
    "trusted": true,
    "embed": true
   },
