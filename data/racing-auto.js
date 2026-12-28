@@ -1,7 +1,31 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-28T03:00+00:00",
+ "updated": "2026-12-28T03:30+00:00",
  "slots": [
+  {
+   "type": "video",
+   "id": "_LwaR7dzTGU",
+   "title": "LIVE PREVIEW: High Limit International at Perth Motorplex - Day 2",
+   "channel": "FloRacing",
+   "kind": "upcoming",
+   "date": "2026-12-29T08:45:00Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/_LwaR7dzTGU/mqdefault.jpg?v=6b3097f5",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "xSHg8OsrYEQ",
+   "title": "LIVE PREVIEW: High Limit International at Perth Motorplex - Day 1",
+   "channel": "FloRacing",
+   "kind": "upcoming",
+   "date": "2026-12-28T08:45:00Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/xSHg8OsrYEQ/mqdefault.jpg?v=6b309619",
+   "trusted": true,
+   "embed": true
+  },
   {
    "type": "video",
    "id": "YA1ruaeoZZY",
@@ -9,7 +33,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "27",
+   "viewers": "36",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
@@ -18,13 +42,37 @@ window.DG_RACING_AUTO = {
  "live": [
   {
    "type": "video",
+   "id": "h_g0XoiMDlc",
+   "title": "🔴 LIVE! MODIF ONTHEL RACING & BALAP DRAG! | Onthel Life: Street Bike #bocilfm",
+   "channel": "ArdhiFM",
+   "kind": "live",
+   "date": "2026-12-28T03:11:50Z",
+   "viewers": "741",
+   "thumb": "https://i.ytimg.com/vi/h_g0XoiMDlc/mqdefault.jpg?v=6b31c2b7",
+   "trusted": false,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "WeieyGG9Qgw",
+   "title": "No limit Drag Racing live bracket racing",
+   "channel": "Rogelio Hernandez",
+   "kind": "live",
+   "date": "2026-12-28T03:25:01Z",
+   "viewers": "2",
+   "thumb": "https://i.ytimg.com/vi/WeieyGG9Qgw/mqdefault.jpg?v=2",
+   "trusted": false,
+   "embed": false
+  },
+  {
+   "type": "video",
    "id": "XjVSsHWdKlc",
    "title": "DRAG🚦RACING 🏎️🏍️ TX 🤘🏿STYLE ‼️LIVE ‼️IN THA GUT📍🗣️ SUNDAY FUNDAY TNT GRUDGE‼️MUST L👀K👍🏿🔔SUB 12-27-26",
    "channel": "The Kings World 🌍 (MrTopOffJking)",
    "kind": "live",
    "date": "2026-12-28T01:23:18Z",
-   "viewers": "14",
-   "thumb": "https://i.ytimg.com/vi/XjVSsHWdKlc/mqdefault.jpg?v=6b31a1f2",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/XjVSsHWdKlc/mqdefault.jpg?v=6b31d47f",
    "trusted": false,
    "embed": true
   },
@@ -35,7 +83,7 @@ window.DG_RACING_AUTO = {
    "channel": "MRP Lordco TV",
    "kind": "live",
    "date": "2026-12-17T00:59:08Z",
-   "viewers": "1",
+   "viewers": null,
    "thumb": "https://i.ytimg.com/vi/W-USUz96rQ8/mqdefault.jpg?v=6b233773",
    "trusted": false,
    "embed": true
@@ -56,13 +104,37 @@ window.DG_RACING_AUTO = {
  "found": [
   {
    "type": "video",
+   "id": "h_g0XoiMDlc",
+   "title": "🔴 LIVE! MODIF ONTHEL RACING & BALAP DRAG! | Onthel Life: Street Bike #bocilfm",
+   "channel": "ArdhiFM",
+   "kind": "live",
+   "date": "2026-12-28T03:11:50Z",
+   "viewers": "741",
+   "thumb": "https://i.ytimg.com/vi/h_g0XoiMDlc/mqdefault.jpg?v=6b31c2b7",
+   "trusted": false,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "WeieyGG9Qgw",
+   "title": "No limit Drag Racing live bracket racing",
+   "channel": "Rogelio Hernandez",
+   "kind": "live",
+   "date": "2026-12-28T03:25:01Z",
+   "viewers": "2",
+   "thumb": "https://i.ytimg.com/vi/WeieyGG9Qgw/mqdefault.jpg?v=2",
+   "trusted": false,
+   "embed": false
+  },
+  {
+   "type": "video",
    "id": "XjVSsHWdKlc",
    "title": "DRAG🚦RACING 🏎️🏍️ TX 🤘🏿STYLE ‼️LIVE ‼️IN THA GUT📍🗣️ SUNDAY FUNDAY TNT GRUDGE‼️MUST L👀K👍🏿🔔SUB 12-27-26",
    "channel": "The Kings World 🌍 (MrTopOffJking)",
    "kind": "live",
    "date": "2026-12-28T01:23:18Z",
-   "viewers": "14",
-   "thumb": "https://i.ytimg.com/vi/XjVSsHWdKlc/mqdefault.jpg?v=6b31a1f2",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/XjVSsHWdKlc/mqdefault.jpg?v=6b31d47f",
    "trusted": false,
    "embed": true
   },
@@ -73,7 +145,7 @@ window.DG_RACING_AUTO = {
    "channel": "MRP Lordco TV",
    "kind": "live",
    "date": "2026-12-17T00:59:08Z",
-   "viewers": "1",
+   "viewers": null,
    "thumb": "https://i.ytimg.com/vi/W-USUz96rQ8/mqdefault.jpg?v=6b233773",
    "trusted": false,
    "embed": true
@@ -92,13 +164,73 @@ window.DG_RACING_AUTO = {
   },
   {
    "type": "video",
+   "id": "_LwaR7dzTGU",
+   "title": "LIVE PREVIEW: High Limit International at Perth Motorplex - Day 2",
+   "channel": "FloRacing",
+   "kind": "upcoming",
+   "date": "2026-12-29T08:45:00Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/_LwaR7dzTGU/mqdefault.jpg?v=6b3097f5",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "xSHg8OsrYEQ",
+   "title": "LIVE PREVIEW: High Limit International at Perth Motorplex - Day 1",
+   "channel": "FloRacing",
+   "kind": "upcoming",
+   "date": "2026-12-28T08:45:00Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/xSHg8OsrYEQ/mqdefault.jpg?v=6b309619",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
    "id": "YA1ruaeoZZY",
    "title": "LIVE NOW: FloRacing 24/7",
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "27",
+   "viewers": "36",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "cQISLOEPzOs",
+   "title": "High Limit Racing 2026 Recap: The Moments That Made the Season",
+   "channel": "FloRacing",
+   "kind": "recent",
+   "date": "2026-12-28T01:00:07Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/cQISLOEPzOs/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "yW0pb4K1FGk",
+   "title": "🎤 🏁 FloRacing #TulsaShootout broadcaster Chris Wilner will be racing this year. A solid draw. 👍",
+   "channel": "FloRacing",
+   "kind": "recent",
+   "date": "2026-12-27T22:47:47Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/yW0pb4K1FGk/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "uv7_0siwAJM",
+   "title": "Every Race Finish of the 2026 Season | FIA WEC",
+   "channel": "FIA World Endurance Championship",
+   "kind": "recent",
+   "date": "2026-12-25T17:00:31Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/uv7_0siwAJM/mqdefault.jpg",
    "trusted": true,
    "embed": true
   }
