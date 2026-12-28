@@ -1,19 +1,7 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-28T01:30+00:00",
+ "updated": "2026-12-28T02:00+00:00",
  "slots": [
-  {
-   "type": "video",
-   "id": "cQISLOEPzOs",
-   "title": "High Limit Racing 2026 Recap: The Moments That Made the Season",
-   "channel": "FloRacing",
-   "kind": "live",
-   "date": "2026-12-28T01:00:07Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/cQISLOEPzOs/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
   {
    "type": "video",
    "id": "_LwaR7dzTGU",
@@ -37,19 +25,31 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/xSHg8OsrYEQ/mqdefault.jpg?v=6b309619",
    "trusted": true,
    "embed": true
+  },
+  {
+   "type": "video",
+   "id": "jok_qRorFSU",
+   "title": "MotorWeek 90's Christmas Retro Marathon | Seasons 9-19 (1990-2000)",
+   "channel": "MotorWeek",
+   "kind": "loop",
+   "date": "2026-12-24T12:24:12Z",
+   "viewers": "189",
+   "thumb": "https://i.ytimg.com/vi/jok_qRorFSU/mqdefault.jpg?v=6b26ea73",
+   "trusted": true,
+   "embed": true
   }
  ],
  "live": [
   {
    "type": "video",
-   "id": "cQISLOEPzOs",
-   "title": "High Limit Racing 2026 Recap: The Moments That Made the Season",
-   "channel": "FloRacing",
+   "id": "XjVSsHWdKlc",
+   "title": "DRAG🚦RACING 🏎️🏍️ TX 🤘🏿STYLE ‼️LIVE ‼️IN THA GUT📍🗣️ SUNDAY FUNDAY TNT GRUDGE‼️MUST L👀K👍🏿🔔SUB 12-27-26",
+   "channel": "The Kings World 🌍 (MrTopOffJking)",
    "kind": "live",
-   "date": "2026-12-28T01:00:07Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/cQISLOEPzOs/mqdefault.jpg",
-   "trusted": true,
+   "date": "2026-12-28T01:23:18Z",
+   "viewers": "9",
+   "thumb": "https://i.ytimg.com/vi/XjVSsHWdKlc/mqdefault.jpg?v=6b31a1f2",
+   "trusted": false,
    "embed": true
   },
   {
@@ -59,20 +59,8 @@ window.DG_RACING_AUTO = {
    "channel": "MRP Lordco TV",
    "kind": "live",
    "date": "2026-12-17T00:59:08Z",
-   "viewers": "4",
+   "viewers": null,
    "thumb": "https://i.ytimg.com/vi/W-USUz96rQ8/mqdefault.jpg?v=6b233773",
-   "trusted": false,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "XjVSsHWdKlc",
-   "title": "DRAG🚦RACING 🏎️🏍️ TX 🤘🏿STYLE ‼️LIVE ‼️IN THA GUT📍🗣️ SUNDAY FUNDAY TNT GRUDGE‼️MUST L👀K👍🏿🔔SUB 12-27-26",
-   "channel": "The Kings World 🌍 (MrTopOffJking)",
-   "kind": "live",
-   "date": "2026-12-28T01:23:18Z",
-   "viewers": "1",
-   "thumb": "https://i.ytimg.com/vi/XjVSsHWdKlc/mqdefault.jpg?v=6b31a1f2",
    "trusted": false,
    "embed": true
   },
@@ -92,14 +80,14 @@ window.DG_RACING_AUTO = {
  "found": [
   {
    "type": "video",
-   "id": "cQISLOEPzOs",
-   "title": "High Limit Racing 2026 Recap: The Moments That Made the Season",
-   "channel": "FloRacing",
+   "id": "XjVSsHWdKlc",
+   "title": "DRAG🚦RACING 🏎️🏍️ TX 🤘🏿STYLE ‼️LIVE ‼️IN THA GUT📍🗣️ SUNDAY FUNDAY TNT GRUDGE‼️MUST L👀K👍🏿🔔SUB 12-27-26",
+   "channel": "The Kings World 🌍 (MrTopOffJking)",
    "kind": "live",
-   "date": "2026-12-28T01:00:07Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/cQISLOEPzOs/mqdefault.jpg",
-   "trusted": true,
+   "date": "2026-12-28T01:23:18Z",
+   "viewers": "9",
+   "thumb": "https://i.ytimg.com/vi/XjVSsHWdKlc/mqdefault.jpg?v=6b31a1f2",
+   "trusted": false,
    "embed": true
   },
   {
@@ -109,20 +97,8 @@ window.DG_RACING_AUTO = {
    "channel": "MRP Lordco TV",
    "kind": "live",
    "date": "2026-12-17T00:59:08Z",
-   "viewers": "4",
+   "viewers": null,
    "thumb": "https://i.ytimg.com/vi/W-USUz96rQ8/mqdefault.jpg?v=6b233773",
-   "trusted": false,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "XjVSsHWdKlc",
-   "title": "DRAG🚦RACING 🏎️🏍️ TX 🤘🏿STYLE ‼️LIVE ‼️IN THA GUT📍🗣️ SUNDAY FUNDAY TNT GRUDGE‼️MUST L👀K👍🏿🔔SUB 12-27-26",
-   "channel": "The Kings World 🌍 (MrTopOffJking)",
-   "kind": "live",
-   "date": "2026-12-28T01:23:18Z",
-   "viewers": "1",
-   "thumb": "https://i.ytimg.com/vi/XjVSsHWdKlc/mqdefault.jpg?v=6b31a1f2",
    "trusted": false,
    "embed": true
   },
@@ -169,7 +145,7 @@ window.DG_RACING_AUTO = {
    "channel": "MotorWeek",
    "kind": "loop",
    "date": "2026-12-24T12:24:12Z",
-   "viewers": "205",
+   "viewers": "189",
    "thumb": "https://i.ytimg.com/vi/jok_qRorFSU/mqdefault.jpg?v=6b26ea73",
    "trusted": true,
    "embed": true
@@ -181,8 +157,20 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "43",
+   "viewers": "45",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "cQISLOEPzOs",
+   "title": "High Limit Racing 2026 Recap: The Moments That Made the Season",
+   "channel": "FloRacing",
+   "kind": "recent",
+   "date": "2026-12-28T01:00:07Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/cQISLOEPzOs/mqdefault.jpg",
    "trusted": true,
    "embed": true
   },
