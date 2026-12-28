@@ -1,7 +1,19 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-28T08:30+00:00",
+ "updated": "2026-12-28T09:00+00:00",
  "slots": [
+  {
+   "type": "video",
+   "id": "xSHg8OsrYEQ",
+   "title": "LIVE PREVIEW: High Limit International at Perth Motorplex - Day 1",
+   "channel": "FloRacing",
+   "kind": "live",
+   "date": "2026-12-28T08:49:22Z",
+   "viewers": "321",
+   "thumb": "https://i.ytimg.com/vi/xSHg8OsrYEQ/mqdefault.jpg?v=6b309619",
+   "trusted": true,
+   "embed": true
+  },
   {
    "type": "video",
    "id": "ZEnZRen57bE",
@@ -25,21 +37,21 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/_LwaR7dzTGU/mqdefault.jpg?v=6b3097f5",
    "trusted": true,
    "embed": true
-  },
+  }
+ ],
+ "live": [
   {
    "type": "video",
    "id": "xSHg8OsrYEQ",
    "title": "LIVE PREVIEW: High Limit International at Perth Motorplex - Day 1",
    "channel": "FloRacing",
-   "kind": "upcoming",
-   "date": "2026-12-28T08:45:00Z",
-   "viewers": null,
+   "kind": "live",
+   "date": "2026-12-28T08:49:22Z",
+   "viewers": "321",
    "thumb": "https://i.ytimg.com/vi/xSHg8OsrYEQ/mqdefault.jpg?v=6b309619",
    "trusted": true,
    "embed": true
-  }
- ],
- "live": [
+  },
   {
    "type": "video",
    "id": "W-USUz96rQ8",
@@ -68,6 +80,18 @@ window.DG_RACING_AUTO = {
  "found": [
   {
    "type": "video",
+   "id": "xSHg8OsrYEQ",
+   "title": "LIVE PREVIEW: High Limit International at Perth Motorplex - Day 1",
+   "channel": "FloRacing",
+   "kind": "live",
+   "date": "2026-12-28T08:49:22Z",
+   "viewers": "321",
+   "thumb": "https://i.ytimg.com/vi/xSHg8OsrYEQ/mqdefault.jpg?v=6b309619",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
    "id": "W-USUz96rQ8",
    "title": "Mission Raceway Drag Racer Christmas \"Fireplace\" Channel",
    "channel": "MRP Lordco TV",
@@ -116,13 +140,13 @@ window.DG_RACING_AUTO = {
   },
   {
    "type": "video",
-   "id": "xSHg8OsrYEQ",
-   "title": "LIVE PREVIEW: High Limit International at Perth Motorplex - Day 1",
-   "channel": "FloRacing",
+   "id": "LATll7CZhb8",
+   "title": "2013 Qatar GP | MotoGP™ Full Race",
+   "channel": "MotoGP",
    "kind": "upcoming",
-   "date": "2026-12-28T08:45:00Z",
+   "date": "2026-12-28T19:00:00Z",
    "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/xSHg8OsrYEQ/mqdefault.jpg?v=6b309619",
+   "thumb": "https://i.ytimg.com/vi/LATll7CZhb8/mqdefault.jpg?v=6b32204a",
    "trusted": true,
    "embed": true
   },
@@ -133,7 +157,7 @@ window.DG_RACING_AUTO = {
    "channel": "MotorWeek",
    "kind": "loop",
    "date": "2026-12-24T12:24:12Z",
-   "viewers": "204",
+   "viewers": "223",
    "thumb": "https://i.ytimg.com/vi/jok_qRorFSU/mqdefault.jpg?v=6b26ea73",
    "trusted": true,
    "embed": true
@@ -145,7 +169,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "28",
+   "viewers": "35",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
