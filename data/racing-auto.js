@@ -1,7 +1,19 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-28T00:30+00:00",
+ "updated": "2026-12-28T01:00+00:00",
  "slots": [
+  {
+   "type": "video",
+   "id": "cQISLOEPzOs",
+   "title": "High Limit Racing 2026 Recap: The Moments That Made the Season",
+   "channel": "FloRacing",
+   "kind": "live",
+   "date": "2026-12-28T01:00:07Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/cQISLOEPzOs/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
+  },
   {
    "type": "video",
    "id": "_LwaR7dzTGU",
@@ -25,21 +37,21 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/xSHg8OsrYEQ/mqdefault.jpg?v=6b309619",
    "trusted": true,
    "embed": true
-  },
+  }
+ ],
+ "live": [
   {
    "type": "video",
    "id": "cQISLOEPzOs",
    "title": "High Limit Racing 2026 Recap: The Moments That Made the Season",
    "channel": "FloRacing",
-   "kind": "upcoming",
-   "date": "2026-12-28T01:00:00Z",
+   "kind": "live",
+   "date": "2026-12-28T01:00:07Z",
    "viewers": null,
    "thumb": "https://i.ytimg.com/vi/cQISLOEPzOs/mqdefault.jpg",
    "trusted": true,
    "embed": true
-  }
- ],
- "live": [
+  },
   {
    "type": "video",
    "id": "W-USUz96rQ8",
@@ -47,7 +59,7 @@ window.DG_RACING_AUTO = {
    "channel": "MRP Lordco TV",
    "kind": "live",
    "date": "2026-12-17T00:59:08Z",
-   "viewers": "1",
+   "viewers": "3",
    "thumb": "https://i.ytimg.com/vi/W-USUz96rQ8/mqdefault.jpg?v=6b233773",
    "trusted": false,
    "embed": true
@@ -68,12 +80,24 @@ window.DG_RACING_AUTO = {
  "found": [
   {
    "type": "video",
+   "id": "cQISLOEPzOs",
+   "title": "High Limit Racing 2026 Recap: The Moments That Made the Season",
+   "channel": "FloRacing",
+   "kind": "live",
+   "date": "2026-12-28T01:00:07Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/cQISLOEPzOs/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
    "id": "W-USUz96rQ8",
    "title": "Mission Raceway Drag Racer Christmas \"Fireplace\" Channel",
    "channel": "MRP Lordco TV",
    "kind": "live",
    "date": "2026-12-17T00:59:08Z",
-   "viewers": "1",
+   "viewers": "3",
    "thumb": "https://i.ytimg.com/vi/W-USUz96rQ8/mqdefault.jpg?v=6b233773",
    "trusted": false,
    "embed": true
@@ -116,24 +140,12 @@ window.DG_RACING_AUTO = {
   },
   {
    "type": "video",
-   "id": "cQISLOEPzOs",
-   "title": "High Limit Racing 2026 Recap: The Moments That Made the Season",
-   "channel": "FloRacing",
-   "kind": "upcoming",
-   "date": "2026-12-28T01:00:00Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/cQISLOEPzOs/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
    "id": "jok_qRorFSU",
    "title": "MotorWeek 90's Christmas Retro Marathon | Seasons 9-19 (1990-2000)",
    "channel": "MotorWeek",
    "kind": "loop",
    "date": "2026-12-24T12:24:12Z",
-   "viewers": "198",
+   "viewers": "180",
    "thumb": "https://i.ytimg.com/vi/jok_qRorFSU/mqdefault.jpg?v=6b26ea73",
    "trusted": true,
    "embed": true
@@ -145,7 +157,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "41",
+   "viewers": "37",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
