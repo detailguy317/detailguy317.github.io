@@ -1,6 +1,6 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-28T07:00+00:00",
+ "updated": "2026-12-28T07:30+00:00",
  "slots": [
   {
    "type": "video",
@@ -11,30 +11,6 @@ window.DG_RACING_AUTO = {
    "date": "2025-10-14T14:49:37Z",
    "viewers": "25",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "17p7QCJafZE",
-   "title": "Can our drivers guess the race tracks?",
-   "channel": "Formula E",
-   "kind": "recent",
-   "date": "2026-12-27T13:30:04Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/17p7QCJafZE/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "VfMQWYpGosE",
-   "title": "Citroën’s first Formula E win in Mexico 🇲🇽",
-   "channel": "Formula E",
-   "kind": "recent",
-   "date": "2026-12-25T14:00:30Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/VfMQWYpGosE/mqdefault.jpg",
    "trusted": true,
    "embed": true
   }
@@ -99,42 +75,6 @@ window.DG_RACING_AUTO = {
    "date": "2025-10-14T14:49:37Z",
    "viewers": "25",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "17p7QCJafZE",
-   "title": "Can our drivers guess the race tracks?",
-   "channel": "Formula E",
-   "kind": "recent",
-   "date": "2026-12-27T13:30:04Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/17p7QCJafZE/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "VfMQWYpGosE",
-   "title": "Citroën’s first Formula E win in Mexico 🇲🇽",
-   "channel": "Formula E",
-   "kind": "recent",
-   "date": "2026-12-25T14:00:30Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/VfMQWYpGosE/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "EVaquES4a9U",
-   "title": "What racing does to a driver's body 🥵",
-   "channel": "Formula E",
-   "kind": "recent",
-   "date": "2026-12-23T17:00:13Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/EVaquES4a9U/mqdefault.jpg",
    "trusted": true,
    "embed": true
   }
