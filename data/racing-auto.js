@@ -1,6 +1,6 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-28T05:30+00:00",
+ "updated": "2026-12-28T06:00+00:00",
  "slots": [
   {
    "type": "video",
@@ -9,32 +9,8 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "30",
+   "viewers": "28",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "hc5mxYCSB-I",
-   "title": "WRC More Than Machine S3 E4: Sink or Swim | Croatia Rally & EKO Acropolis Rally Greece",
-   "channel": "FIA World Rally Championship",
-   "kind": "recent",
-   "date": "2026-12-27T10:00:06Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/hc5mxYCSB-I/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "JrtROBxg62w",
-   "title": "MotoGP HIGHLIGHTS 🏯 2026 Japanese GP",
-   "channel": "MotoGP",
-   "kind": "recent",
-   "date": "2026-12-26T15:00:37Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/JrtROBxg62w/mqdefault.jpg",
    "trusted": true,
    "embed": true
   }
@@ -42,24 +18,12 @@ window.DG_RACING_AUTO = {
  "live": [
   {
    "type": "video",
-   "id": "x4UQ3vGnp94",
-   "title": "no limit drag racing finals",
-   "channel": "Rogelio Hernandez",
-   "kind": "live",
-   "date": "2026-12-28T04:47:11Z",
-   "viewers": "1",
-   "thumb": "https://i.ytimg.com/vi/x4UQ3vGnp94/mqdefault.jpg?v=a",
-   "trusted": false,
-   "embed": false
-  },
-  {
-   "type": "video",
    "id": "W-USUz96rQ8",
    "title": "Mission Raceway Drag Racer Christmas \"Fireplace\" Channel",
    "channel": "MRP Lordco TV",
    "kind": "live",
    "date": "2026-12-17T00:59:08Z",
-   "viewers": null,
+   "viewers": "2",
    "thumb": "https://i.ytimg.com/vi/W-USUz96rQ8/mqdefault.jpg?v=6b233773",
    "trusted": false,
    "embed": true
@@ -80,24 +44,12 @@ window.DG_RACING_AUTO = {
  "found": [
   {
    "type": "video",
-   "id": "x4UQ3vGnp94",
-   "title": "no limit drag racing finals",
-   "channel": "Rogelio Hernandez",
-   "kind": "live",
-   "date": "2026-12-28T04:47:11Z",
-   "viewers": "1",
-   "thumb": "https://i.ytimg.com/vi/x4UQ3vGnp94/mqdefault.jpg?v=a",
-   "trusted": false,
-   "embed": false
-  },
-  {
-   "type": "video",
    "id": "W-USUz96rQ8",
    "title": "Mission Raceway Drag Racer Christmas \"Fireplace\" Channel",
    "channel": "MRP Lordco TV",
    "kind": "live",
    "date": "2026-12-17T00:59:08Z",
-   "viewers": null,
+   "viewers": "2",
    "thumb": "https://i.ytimg.com/vi/W-USUz96rQ8/mqdefault.jpg?v=6b233773",
    "trusted": false,
    "embed": true
@@ -121,104 +73,8 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "30",
+   "viewers": "28",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "mU-B9I7pnGc",
-   "title": "Best of Team Radios 2026 | Formula 1",
-   "channel": "FORMULA 1",
-   "kind": "recent",
-   "date": "2026-12-27T15:00:21Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/mU-B9I7pnGc/mqdefault.jpg",
-   "trusted": true,
-   "embed": false
-  },
-  {
-   "type": "video",
-   "id": "hc5mxYCSB-I",
-   "title": "WRC More Than Machine S3 E4: Sink or Swim | Croatia Rally & EKO Acropolis Rally Greece",
-   "channel": "FIA World Rally Championship",
-   "kind": "recent",
-   "date": "2026-12-27T10:00:06Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/hc5mxYCSB-I/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "JrtROBxg62w",
-   "title": "MotoGP HIGHLIGHTS 🏯 2026 Japanese GP",
-   "channel": "MotoGP",
-   "kind": "recent",
-   "date": "2026-12-26T15:00:37Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/JrtROBxg62w/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "oHGJWmEHs8w",
-   "title": "MotoGP™ Christmas Wrapping Challenge! 🧤🎁",
-   "channel": "MotoGP",
-   "kind": "recent",
-   "date": "2026-12-24T14:00:31Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/oHGJWmEHs8w/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "qzqvWzmWKmA",
-   "title": "MotoGP HIGHLIGHTS 🐂 2026 Austrian GP",
-   "channel": "MotoGP",
-   "kind": "recent",
-   "date": "2026-12-23T18:00:14Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/qzqvWzmWKmA/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "MUeY1bwXyXQ",
-   "title": "2004 South African GP | MotoGP™ Full Race",
-   "channel": "MotoGP",
-   "kind": "recent",
-   "date": "2026-12-23T17:00:13Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/MUeY1bwXyXQ/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "VauCbJ1lKJA",
-   "title": "The F1 Grid Does Secret Santa 2026!",
-   "channel": "FORMULA 1",
-   "kind": "recent",
-   "date": "2026-12-23T15:00:25Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/VauCbJ1lKJA/mqdefault.jpg",
-   "trusted": true,
-   "embed": false
-  },
-  {
-   "type": "video",
-   "id": "uIBCZo9ojpI",
-   "title": "From the Inside: Pedro Acosta's maiden MotoGP win 🏆 | 2026 Austrian GP",
-   "channel": "MotoGP",
-   "kind": "recent",
-   "date": "2026-12-23T07:00:22Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/uIBCZo9ojpI/mqdefault.jpg",
    "trusted": true,
    "embed": true
   }
