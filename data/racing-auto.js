@@ -1,6 +1,6 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-28T19:00+00:00",
+ "updated": "2026-12-28T19:10+00:00",
  "slots": [
   {
    "type": "video",
@@ -9,7 +9,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "live",
    "date": "2026-12-28T14:02:01Z",
-   "viewers": "1616",
+   "viewers": "1648",
    "thumb": "https://i.ytimg.com/vi/cdmWcopHnq8/mqdefault.jpg?v=6b3089ad",
    "trusted": true,
    "embed": true
@@ -21,7 +21,7 @@ window.DG_RACING_AUTO = {
    "channel": "MotoGP",
    "kind": "live",
    "date": "2026-12-28T19:00:13Z",
-   "viewers": "41",
+   "viewers": "392",
    "thumb": "https://i.ytimg.com/vi/LATll7CZhb8/mqdefault.jpg?v=6b32204a",
    "trusted": true,
    "embed": true
@@ -47,7 +47,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "live",
    "date": "2026-12-28T14:02:01Z",
-   "viewers": "1616",
+   "viewers": "1648",
    "thumb": "https://i.ytimg.com/vi/cdmWcopHnq8/mqdefault.jpg?v=6b3089ad",
    "trusted": true,
    "embed": true
@@ -59,7 +59,7 @@ window.DG_RACING_AUTO = {
    "channel": "MotoGP",
    "kind": "live",
    "date": "2026-12-28T19:00:13Z",
-   "viewers": "41",
+   "viewers": "392",
    "thumb": "https://i.ytimg.com/vi/LATll7CZhb8/mqdefault.jpg?v=6b32204a",
    "trusted": true,
    "embed": true
@@ -97,7 +97,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "live",
    "date": "2026-12-28T14:02:01Z",
-   "viewers": "1616",
+   "viewers": "1648",
    "thumb": "https://i.ytimg.com/vi/cdmWcopHnq8/mqdefault.jpg?v=6b3089ad",
    "trusted": true,
    "embed": true
@@ -109,7 +109,7 @@ window.DG_RACING_AUTO = {
    "channel": "MotoGP",
    "kind": "live",
    "date": "2026-12-28T19:00:13Z",
-   "viewers": "41",
+   "viewers": "392",
    "thumb": "https://i.ytimg.com/vi/LATll7CZhb8/mqdefault.jpg?v=6b32204a",
    "trusted": true,
    "embed": true
@@ -169,7 +169,7 @@ window.DG_RACING_AUTO = {
    "channel": "MotorWeek",
    "kind": "loop",
    "date": "2026-12-24T12:24:12Z",
-   "viewers": "186",
+   "viewers": "189",
    "thumb": "https://i.ytimg.com/vi/jok_qRorFSU/mqdefault.jpg?v=6b26ea73",
    "trusted": true,
    "embed": true
@@ -181,7 +181,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "21",
+   "viewers": "29",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
