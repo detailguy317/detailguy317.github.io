@@ -1,19 +1,7 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-28T10:00+00:00",
+ "updated": "2026-12-28T10:30+00:00",
  "slots": [
-  {
-   "type": "video",
-   "id": "xSHg8OsrYEQ",
-   "title": "LIVE PREVIEW: High Limit International at Perth Motorplex - Day 1",
-   "channel": "FloRacing",
-   "kind": "live",
-   "date": "2026-12-28T08:49:22Z",
-   "viewers": "1245",
-   "thumb": "https://i.ytimg.com/vi/xSHg8OsrYEQ/mqdefault.jpg?v=6b309619",
-   "trusted": true,
-   "embed": true
-  },
   {
    "type": "video",
    "id": "ZEnZRen57bE",
@@ -37,21 +25,21 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/_LwaR7dzTGU/mqdefault.jpg?v=6b3097f5",
    "trusted": true,
    "embed": true
+  },
+  {
+   "type": "video",
+   "id": "LATll7CZhb8",
+   "title": "2013 Qatar GP | MotoGP™ Full Race",
+   "channel": "MotoGP",
+   "kind": "upcoming",
+   "date": "2026-12-28T19:00:00Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/LATll7CZhb8/mqdefault.jpg?v=6b32204a",
+   "trusted": true,
+   "embed": true
   }
  ],
  "live": [
-  {
-   "type": "video",
-   "id": "xSHg8OsrYEQ",
-   "title": "LIVE PREVIEW: High Limit International at Perth Motorplex - Day 1",
-   "channel": "FloRacing",
-   "kind": "live",
-   "date": "2026-12-28T08:49:22Z",
-   "viewers": "1245",
-   "thumb": "https://i.ytimg.com/vi/xSHg8OsrYEQ/mqdefault.jpg?v=6b309619",
-   "trusted": true,
-   "embed": true
-  },
   {
    "type": "video",
    "id": "W-USUz96rQ8",
@@ -78,18 +66,6 @@ window.DG_RACING_AUTO = {
   }
  ],
  "found": [
-  {
-   "type": "video",
-   "id": "xSHg8OsrYEQ",
-   "title": "LIVE PREVIEW: High Limit International at Perth Motorplex - Day 1",
-   "channel": "FloRacing",
-   "kind": "live",
-   "date": "2026-12-28T08:49:22Z",
-   "viewers": "1245",
-   "thumb": "https://i.ytimg.com/vi/xSHg8OsrYEQ/mqdefault.jpg?v=6b309619",
-   "trusted": true,
-   "embed": true
-  },
   {
    "type": "video",
    "id": "W-USUz96rQ8",
@@ -157,7 +133,7 @@ window.DG_RACING_AUTO = {
    "channel": "MotorWeek",
    "kind": "loop",
    "date": "2026-12-24T12:24:12Z",
-   "viewers": "211",
+   "viewers": "205",
    "thumb": "https://i.ytimg.com/vi/jok_qRorFSU/mqdefault.jpg?v=6b26ea73",
    "trusted": true,
    "embed": true
@@ -169,7 +145,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "26",
+   "viewers": "40",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
