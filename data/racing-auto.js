@@ -1,7 +1,31 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-28T04:00+00:00",
+ "updated": "2026-12-28T04:30+00:00",
  "slots": [
+  {
+   "type": "video",
+   "id": "_LwaR7dzTGU",
+   "title": "LIVE PREVIEW: High Limit International at Perth Motorplex - Day 2",
+   "channel": "FloRacing",
+   "kind": "upcoming",
+   "date": "2026-12-29T08:45:00Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/_LwaR7dzTGU/mqdefault.jpg?v=6b3097f5",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "xSHg8OsrYEQ",
+   "title": "LIVE PREVIEW: High Limit International at Perth Motorplex - Day 1",
+   "channel": "FloRacing",
+   "kind": "upcoming",
+   "date": "2026-12-28T08:45:00Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/xSHg8OsrYEQ/mqdefault.jpg?v=6b309619",
+   "trusted": true,
+   "embed": true
+  },
   {
    "type": "video",
    "id": "jok_qRorFSU",
@@ -9,32 +33,8 @@ window.DG_RACING_AUTO = {
    "channel": "MotorWeek",
    "kind": "loop",
    "date": "2026-12-24T12:24:12Z",
-   "viewers": "233",
+   "viewers": "238",
    "thumb": "https://i.ytimg.com/vi/jok_qRorFSU/mqdefault.jpg?v=6b26ea73",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "YA1ruaeoZZY",
-   "title": "LIVE NOW: FloRacing 24/7",
-   "channel": "FloRacing",
-   "kind": "loop",
-   "date": "2025-10-14T14:49:37Z",
-   "viewers": "40",
-   "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "VEkzjDlKZuc",
-   "title": "【R.R.D.】Rd.3 #17 Qualifying",
-   "channel": "SUPER GT Official Channel",
-   "kind": "recent",
-   "date": "2026-12-28T03:00:14Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/VEkzjDlKZuc/mqdefault.jpg",
    "trusted": true,
    "embed": true
   }
@@ -42,25 +42,13 @@ window.DG_RACING_AUTO = {
  "live": [
   {
    "type": "video",
-   "id": "h_g0XoiMDlc",
-   "title": "🔴 LIVE! MODIF ONTHEL RACING & BALAP DRAG! | Onthel Life: Street Bike #bocilfm",
-   "channel": "ArdhiFM",
-   "kind": "live",
-   "date": "2026-12-28T03:11:50Z",
-   "viewers": "657",
-   "thumb": "https://i.ytimg.com/vi/h_g0XoiMDlc/mqdefault.jpg?v=6b31c2b7",
-   "trusted": false,
-   "embed": true
-  },
-  {
-   "type": "video",
    "id": "hHdHGVtSVeY",
    "title": "No limit Drag Racing live bracket racing",
    "channel": "Rogelio Hernandez",
    "kind": "live",
    "date": "2026-12-28T03:43:19Z",
-   "viewers": "1",
-   "thumb": "https://i.ytimg.com/vi/hHdHGVtSVeY/mqdefault.jpg?v=6",
+   "viewers": "2",
+   "thumb": "https://i.ytimg.com/vi/hHdHGVtSVeY/mqdefault.jpg?v=c",
    "trusted": false,
    "embed": false
   },
@@ -71,7 +59,7 @@ window.DG_RACING_AUTO = {
    "channel": "MRP Lordco TV",
    "kind": "live",
    "date": "2026-12-17T00:59:08Z",
-   "viewers": null,
+   "viewers": "1",
    "thumb": "https://i.ytimg.com/vi/W-USUz96rQ8/mqdefault.jpg?v=6b233773",
    "trusted": false,
    "embed": true
@@ -92,25 +80,13 @@ window.DG_RACING_AUTO = {
  "found": [
   {
    "type": "video",
-   "id": "h_g0XoiMDlc",
-   "title": "🔴 LIVE! MODIF ONTHEL RACING & BALAP DRAG! | Onthel Life: Street Bike #bocilfm",
-   "channel": "ArdhiFM",
-   "kind": "live",
-   "date": "2026-12-28T03:11:50Z",
-   "viewers": "657",
-   "thumb": "https://i.ytimg.com/vi/h_g0XoiMDlc/mqdefault.jpg?v=6b31c2b7",
-   "trusted": false,
-   "embed": true
-  },
-  {
-   "type": "video",
    "id": "hHdHGVtSVeY",
    "title": "No limit Drag Racing live bracket racing",
    "channel": "Rogelio Hernandez",
    "kind": "live",
    "date": "2026-12-28T03:43:19Z",
-   "viewers": "1",
-   "thumb": "https://i.ytimg.com/vi/hHdHGVtSVeY/mqdefault.jpg?v=6",
+   "viewers": "2",
+   "thumb": "https://i.ytimg.com/vi/hHdHGVtSVeY/mqdefault.jpg?v=c",
    "trusted": false,
    "embed": false
   },
@@ -121,7 +97,7 @@ window.DG_RACING_AUTO = {
    "channel": "MRP Lordco TV",
    "kind": "live",
    "date": "2026-12-17T00:59:08Z",
-   "viewers": null,
+   "viewers": "1",
    "thumb": "https://i.ytimg.com/vi/W-USUz96rQ8/mqdefault.jpg?v=6b233773",
    "trusted": false,
    "embed": true
@@ -140,12 +116,36 @@ window.DG_RACING_AUTO = {
   },
   {
    "type": "video",
+   "id": "_LwaR7dzTGU",
+   "title": "LIVE PREVIEW: High Limit International at Perth Motorplex - Day 2",
+   "channel": "FloRacing",
+   "kind": "upcoming",
+   "date": "2026-12-29T08:45:00Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/_LwaR7dzTGU/mqdefault.jpg?v=6b3097f5",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "xSHg8OsrYEQ",
+   "title": "LIVE PREVIEW: High Limit International at Perth Motorplex - Day 1",
+   "channel": "FloRacing",
+   "kind": "upcoming",
+   "date": "2026-12-28T08:45:00Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/xSHg8OsrYEQ/mqdefault.jpg?v=6b309619",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
    "id": "jok_qRorFSU",
    "title": "MotorWeek 90's Christmas Retro Marathon | Seasons 9-19 (1990-2000)",
    "channel": "MotorWeek",
    "kind": "loop",
    "date": "2026-12-24T12:24:12Z",
-   "viewers": "233",
+   "viewers": "238",
    "thumb": "https://i.ytimg.com/vi/jok_qRorFSU/mqdefault.jpg?v=6b26ea73",
    "trusted": true,
    "embed": true
@@ -157,7 +157,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "40",
+   "viewers": "28",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
@@ -176,6 +176,30 @@ window.DG_RACING_AUTO = {
   },
   {
    "type": "video",
+   "id": "cQISLOEPzOs",
+   "title": "High Limit Racing 2026 Recap: The Moments That Made the Season",
+   "channel": "FloRacing",
+   "kind": "recent",
+   "date": "2026-12-28T01:00:07Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/cQISLOEPzOs/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "yW0pb4K1FGk",
+   "title": "🎤 🏁 FloRacing #TulsaShootout broadcaster Chris Wilner will be racing this year. A solid draw. 👍",
+   "channel": "FloRacing",
+   "kind": "recent",
+   "date": "2026-12-27T22:47:47Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/yW0pb4K1FGk/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
    "id": "mU-B9I7pnGc",
    "title": "Best of Team Radios 2026 | Formula 1",
    "channel": "FORMULA 1",
@@ -185,6 +209,54 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/mU-B9I7pnGc/mqdefault.jpg",
    "trusted": true,
    "embed": false
+  },
+  {
+   "type": "video",
+   "id": "yp9Xk4PSCaU",
+   "title": "Go ONBOARD for Ricky's Race 2 charge through the field 🔥",
+   "channel": "BTCC",
+   "kind": "recent",
+   "date": "2026-12-27T15:00:05Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/yp9Xk4PSCaU/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "17p7QCJafZE",
+   "title": "Can our drivers guess the race tracks?",
+   "channel": "Formula E",
+   "kind": "recent",
+   "date": "2026-12-27T13:30:04Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/17p7QCJafZE/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "1AxXjbXkxmo",
+   "title": "Home Glory & Title Shock in Spielberg! | Highlights DTM Race 2 – Red Bull Ring 2022",
+   "channel": "DTM",
+   "kind": "recent",
+   "date": "2026-12-27T13:00:13Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/1AxXjbXkxmo/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "hc5mxYCSB-I",
+   "title": "WRC More Than Machine S3 E4: Sink or Swim | Croatia Rally & EKO Acropolis Rally Greece",
+   "channel": "FIA World Rally Championship",
+   "kind": "recent",
+   "date": "2026-12-27T10:00:06Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/hc5mxYCSB-I/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
   },
   {
    "type": "video",
@@ -212,6 +284,18 @@ window.DG_RACING_AUTO = {
   },
   {
    "type": "video",
+   "id": "9KEbSQU8Idg",
+   "title": "Rast Back in the Title Fight? | Highlights DTM Race 1 – Red Bull Ring 2022",
+   "channel": "DTM",
+   "kind": "recent",
+   "date": "2026-12-26T13:00:31Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/9KEbSQU8Idg/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
    "id": "wYzXigFNLZQ",
    "title": "2027 Slate Truck Prototype | Quick Spin",
    "channel": "MotorWeek",
@@ -219,6 +303,30 @@ window.DG_RACING_AUTO = {
    "date": "2026-12-26T11:00:09Z",
    "viewers": null,
    "thumb": "https://i.ytimg.com/vi/wYzXigFNLZQ/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "uv7_0siwAJM",
+   "title": "Every Race Finish of the 2026 Season | FIA WEC",
+   "channel": "FIA World Endurance Championship",
+   "kind": "recent",
+   "date": "2026-12-25T17:00:31Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/uv7_0siwAJM/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "VfMQWYpGosE",
+   "title": "Citroën’s first Formula E win in Mexico 🇲🇽",
+   "channel": "Formula E",
+   "kind": "recent",
+   "date": "2026-12-25T14:00:30Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/VfMQWYpGosE/mqdefault.jpg",
    "trusted": true,
    "embed": true
   },
@@ -248,6 +356,54 @@ window.DG_RACING_AUTO = {
   },
   {
    "type": "video",
+   "id": "KwHdkjWYUWM",
+   "title": "Merry Christmas, you filthy animals 🎄🗽 #indycar",
+   "channel": "NTT INDYCAR SERIES",
+   "kind": "recent",
+   "date": "2026-12-24T22:10:42Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/KwHdkjWYUWM/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "SyjJLmf5kgY",
+   "title": "INDYCAR Drivers Face the Internet's TOUGHEST Questions",
+   "channel": "NTT INDYCAR SERIES",
+   "kind": "recent",
+   "date": "2026-12-24T19:00:09Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/SyjJLmf5kgY/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "yldwcQhEUsE",
+   "title": "The ultimate throwback wishlist 🎁 #indycar #racing #gifts",
+   "channel": "NTT INDYCAR SERIES",
+   "kind": "recent",
+   "date": "2026-12-24T15:02:29Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/yldwcQhEUsE/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "OdIbZ6Td3vM",
+   "title": "DTM 2008 Round 3: Mugello | Official International Highlights",
+   "channel": "DTM",
+   "kind": "recent",
+   "date": "2026-12-24T15:00:11Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/OdIbZ6Td3vM/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
    "id": "oHGJWmEHs8w",
    "title": "MotoGP™ Christmas Wrapping Challenge! 🧤🎁",
    "channel": "MotoGP",
@@ -272,6 +428,18 @@ window.DG_RACING_AUTO = {
   },
   {
    "type": "video",
+   "id": "fBIsTmZSAx8",
+   "title": "Remember the very first Race to Pole? 👀",
+   "channel": "BTCC",
+   "kind": "recent",
+   "date": "2026-12-23T19:38:58Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/fBIsTmZSAx8/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
    "id": "qzqvWzmWKmA",
    "title": "MotoGP HIGHLIGHTS 🐂 2026 Austrian GP",
    "channel": "MotoGP",
@@ -279,6 +447,18 @@ window.DG_RACING_AUTO = {
    "date": "2026-12-23T18:00:14Z",
    "viewers": null,
    "thumb": "https://i.ytimg.com/vi/qzqvWzmWKmA/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "EVaquES4a9U",
+   "title": "What racing does to a driver's body 🥵",
+   "channel": "Formula E",
+   "kind": "recent",
+   "date": "2026-12-23T17:00:13Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/EVaquES4a9U/mqdefault.jpg",
    "trusted": true,
    "embed": true
   },
