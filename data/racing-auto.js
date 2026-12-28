@@ -1,6 +1,6 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-28T20:00+00:00",
+ "updated": "2026-12-28T20:30+00:00",
  "slots": [
   {
    "type": "video",
@@ -9,20 +9,8 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "live",
    "date": "2026-12-28T14:02:01Z",
-   "viewers": "1433",
+   "viewers": "1535",
    "thumb": "https://i.ytimg.com/vi/cdmWcopHnq8/mqdefault.jpg?v=6b3089ad",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "LATll7CZhb8",
-   "title": "2013 Qatar GP | MotoGP™ Full Race",
-   "channel": "MotoGP",
-   "kind": "live",
-   "date": "2026-12-28T19:00:13Z",
-   "viewers": "427",
-   "thumb": "https://i.ytimg.com/vi/LATll7CZhb8/mqdefault.jpg?v=6b32204a",
    "trusted": true,
    "embed": true
   },
@@ -37,6 +25,18 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/_LwaR7dzTGU/mqdefault.jpg?v=6b3097f5",
    "trusted": true,
    "embed": true
+  },
+  {
+   "type": "video",
+   "id": "AUbGntNQhVY",
+   "title": "FULL RACE: Speedcar Triple Crown at Perth Motorplex 12/28/2026 | Sweet Mfg. Race of the Week",
+   "channel": "FloRacing",
+   "kind": "upcoming",
+   "date": "2026-12-28T23:00:00Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/AUbGntNQhVY/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
   }
  ],
  "live": [
@@ -47,20 +47,8 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "live",
    "date": "2026-12-28T14:02:01Z",
-   "viewers": "1433",
+   "viewers": "1535",
    "thumb": "https://i.ytimg.com/vi/cdmWcopHnq8/mqdefault.jpg?v=6b3089ad",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "LATll7CZhb8",
-   "title": "2013 Qatar GP | MotoGP™ Full Race",
-   "channel": "MotoGP",
-   "kind": "live",
-   "date": "2026-12-28T19:00:13Z",
-   "viewers": "427",
-   "thumb": "https://i.ytimg.com/vi/LATll7CZhb8/mqdefault.jpg?v=6b32204a",
    "trusted": true,
    "embed": true
   },
@@ -97,20 +85,8 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "live",
    "date": "2026-12-28T14:02:01Z",
-   "viewers": "1433",
+   "viewers": "1535",
    "thumb": "https://i.ytimg.com/vi/cdmWcopHnq8/mqdefault.jpg?v=6b3089ad",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "LATll7CZhb8",
-   "title": "2013 Qatar GP | MotoGP™ Full Race",
-   "channel": "MotoGP",
-   "kind": "live",
-   "date": "2026-12-28T19:00:13Z",
-   "viewers": "427",
-   "thumb": "https://i.ytimg.com/vi/LATll7CZhb8/mqdefault.jpg?v=6b32204a",
    "trusted": true,
    "embed": true
   },
@@ -169,7 +145,7 @@ window.DG_RACING_AUTO = {
    "channel": "MotorWeek",
    "kind": "loop",
    "date": "2026-12-24T12:24:12Z",
-   "viewers": "196",
+   "viewers": "171",
    "thumb": "https://i.ytimg.com/vi/jok_qRorFSU/mqdefault.jpg?v=6b26ea73",
    "trusted": true,
    "embed": true
@@ -181,8 +157,20 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "25",
+   "viewers": "22",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "LATll7CZhb8",
+   "title": "2013 Qatar GP | MotoGP™ Full Race",
+   "channel": "MotoGP",
+   "kind": "recent",
+   "date": "2026-12-28T19:00:13Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/LATll7CZhb8/mqdefault.jpg",
    "trusted": true,
    "embed": true
   },
