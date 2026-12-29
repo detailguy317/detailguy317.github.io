@@ -1,19 +1,7 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-28T23:30+00:00",
+ "updated": "2026-12-29T00:00+00:00",
  "slots": [
-  {
-   "type": "video",
-   "id": "yiHrgr_DaxA",
-   "title": "LIVE PREVIEW: 2027 Tulsa Shootout - Monday Heat Races",
-   "channel": "FloRacing",
-   "kind": "live",
-   "date": "2026-12-28T23:01:28Z",
-   "viewers": "2158",
-   "thumb": "https://i.ytimg.com/vi/yiHrgr_DaxA/mqdefault.jpg?v=6b32e854",
-   "trusted": true,
-   "embed": true
-  },
   {
    "type": "video",
    "id": "jok_qRorFSU",
@@ -21,7 +9,7 @@ window.DG_RACING_AUTO = {
    "channel": "MotorWeek",
    "kind": "loop",
    "date": "2026-12-24T12:24:12Z",
-   "viewers": "178",
+   "viewers": "177",
    "thumb": "https://i.ytimg.com/vi/jok_qRorFSU/mqdefault.jpg?v=6b26ea73",
    "trusted": true,
    "embed": true
@@ -33,8 +21,20 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "44",
+   "viewers": "64",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "GwpJPNH2e-c",
+   "title": "Ride on-board with Ricky Thornton Jr. as he dials in his winged outlaw micro sprint during practice.",
+   "channel": "FloRacing",
+   "kind": "recent",
+   "date": "2026-12-28T23:15:09Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/GwpJPNH2e-c/mqdefault.jpg",
    "trusted": true,
    "embed": true
   }
@@ -42,24 +42,12 @@ window.DG_RACING_AUTO = {
  "live": [
   {
    "type": "video",
-   "id": "yiHrgr_DaxA",
-   "title": "LIVE PREVIEW: 2027 Tulsa Shootout - Monday Heat Races",
-   "channel": "FloRacing",
-   "kind": "live",
-   "date": "2026-12-28T23:01:28Z",
-   "viewers": "2158",
-   "thumb": "https://i.ytimg.com/vi/yiHrgr_DaxA/mqdefault.jpg?v=6b32e854",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
    "id": "W-USUz96rQ8",
    "title": "Mission Raceway Drag Racer Christmas \"Fireplace\" Channel",
    "channel": "MRP Lordco TV",
    "kind": "live",
    "date": "2026-12-17T00:59:08Z",
-   "viewers": "1",
+   "viewers": null,
    "thumb": "https://i.ytimg.com/vi/W-USUz96rQ8/mqdefault.jpg?v=6b233773",
    "trusted": false,
    "embed": true
@@ -80,24 +68,12 @@ window.DG_RACING_AUTO = {
  "found": [
   {
    "type": "video",
-   "id": "yiHrgr_DaxA",
-   "title": "LIVE PREVIEW: 2027 Tulsa Shootout - Monday Heat Races",
-   "channel": "FloRacing",
-   "kind": "live",
-   "date": "2026-12-28T23:01:28Z",
-   "viewers": "2158",
-   "thumb": "https://i.ytimg.com/vi/yiHrgr_DaxA/mqdefault.jpg?v=6b32e854",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
    "id": "W-USUz96rQ8",
    "title": "Mission Raceway Drag Racer Christmas \"Fireplace\" Channel",
    "channel": "MRP Lordco TV",
    "kind": "live",
    "date": "2026-12-17T00:59:08Z",
-   "viewers": "1",
+   "viewers": null,
    "thumb": "https://i.ytimg.com/vi/W-USUz96rQ8/mqdefault.jpg?v=6b233773",
    "trusted": false,
    "embed": true
@@ -121,7 +97,7 @@ window.DG_RACING_AUTO = {
    "channel": "MotorWeek",
    "kind": "loop",
    "date": "2026-12-24T12:24:12Z",
-   "viewers": "178",
+   "viewers": "177",
    "thumb": "https://i.ytimg.com/vi/jok_qRorFSU/mqdefault.jpg?v=6b26ea73",
    "trusted": true,
    "embed": true
@@ -133,8 +109,32 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "44",
+   "viewers": "64",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "GwpJPNH2e-c",
+   "title": "Ride on-board with Ricky Thornton Jr. as he dials in his winged outlaw micro sprint during practice.",
+   "channel": "FloRacing",
+   "kind": "recent",
+   "date": "2026-12-28T23:15:09Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/GwpJPNH2e-c/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "yiHrgr_DaxA",
+   "title": "LIVE PREVIEW: 2027 Tulsa Shootout - Monday Heat Races",
+   "channel": "FloRacing",
+   "kind": "recent",
+   "date": "2026-12-28T23:01:28Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/yiHrgr_DaxA/mqdefault.jpg?v=6b32e854",
    "trusted": true,
    "embed": true
   },
