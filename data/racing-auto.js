@@ -1,6 +1,6 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-29T09:00+00:00",
+ "updated": "2026-12-29T09:30+00:00",
  "slots": [
   {
    "type": "video",
@@ -9,7 +9,7 @@ window.DG_RACING_AUTO = {
    "channel": "MotorWeek",
    "kind": "loop",
    "date": "2026-12-24T12:24:12Z",
-   "viewers": "195",
+   "viewers": "176",
    "thumb": "https://i.ytimg.com/vi/jok_qRorFSU/mqdefault.jpg?v=6b26ea73",
    "trusted": true,
    "embed": true
@@ -21,37 +21,25 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "63",
+   "viewers": "43",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
   },
   {
    "type": "video",
-   "id": "5Chr8wInhIo",
-   "title": "【R.R.D.】Rd.3 #36 Qualifying",
+   "id": "8E9MY_Fo6Xc",
+   "title": "【R.R.D.】Rd.8 Final",
    "channel": "SUPER GT Official Channel",
    "kind": "recent",
-   "date": "2026-12-29T03:00:13Z",
+   "date": "2026-12-29T09:00:00Z",
    "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/5Chr8wInhIo/mqdefault.jpg",
+   "thumb": "https://i.ytimg.com/vi/8E9MY_Fo6Xc/mqdefault.jpg",
    "trusted": true,
    "embed": true
   }
  ],
  "live": [
-  {
-   "type": "video",
-   "id": "7rsh0uGx-10",
-   "title": "Drag racing with my mustang boss 302 🔥🏁🏁",
-   "channel": "freestyle 🎤🔥",
-   "kind": "live",
-   "date": "2026-12-29T08:50:55Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/7rsh0uGx-10/mqdefault.jpg?v=6b33744b",
-   "trusted": false,
-   "embed": false
-  },
   {
    "type": "video",
    "id": "W-USUz96rQ8",
@@ -80,18 +68,6 @@ window.DG_RACING_AUTO = {
  "found": [
   {
    "type": "video",
-   "id": "7rsh0uGx-10",
-   "title": "Drag racing with my mustang boss 302 🔥🏁🏁",
-   "channel": "freestyle 🎤🔥",
-   "kind": "live",
-   "date": "2026-12-29T08:50:55Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/7rsh0uGx-10/mqdefault.jpg?v=6b33744b",
-   "trusted": false,
-   "embed": false
-  },
-  {
-   "type": "video",
    "id": "W-USUz96rQ8",
    "title": "Mission Raceway Drag Racer Christmas \"Fireplace\" Channel",
    "channel": "MRP Lordco TV",
@@ -121,7 +97,7 @@ window.DG_RACING_AUTO = {
    "channel": "MotorWeek",
    "kind": "loop",
    "date": "2026-12-24T12:24:12Z",
-   "viewers": "195",
+   "viewers": "176",
    "thumb": "https://i.ytimg.com/vi/jok_qRorFSU/mqdefault.jpg?v=6b26ea73",
    "trusted": true,
    "embed": true
@@ -133,8 +109,20 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "63",
+   "viewers": "43",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "8E9MY_Fo6Xc",
+   "title": "【R.R.D.】Rd.8 Final",
+   "channel": "SUPER GT Official Channel",
+   "kind": "recent",
+   "date": "2026-12-29T09:00:00Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/8E9MY_Fo6Xc/mqdefault.jpg",
    "trusted": true,
    "embed": true
   },
