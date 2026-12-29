@@ -1,6 +1,6 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-29T01:00+00:00",
+ "updated": "2026-12-29T01:30+00:00",
  "slots": [
   {
    "type": "video",
@@ -9,7 +9,7 @@ window.DG_RACING_AUTO = {
    "channel": "MotorWeek",
    "kind": "loop",
    "date": "2026-12-24T12:24:12Z",
-   "viewers": "195",
+   "viewers": "170",
    "thumb": "https://i.ytimg.com/vi/jok_qRorFSU/mqdefault.jpg?v=6b26ea73",
    "trusted": true,
    "embed": true
@@ -21,20 +21,20 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "84",
+   "viewers": "90",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
   },
   {
    "type": "video",
-   "id": "p_mxW5-6Adc",
-   "title": "🪰 Logan Seavey loves racing in Australia but does not love the flies #HighLimitRacing.",
+   "id": "-ZlUlMb8HWg",
+   "title": "🇦🇺 Buddy Kofoid enjoys racing with #HighLimitRacing at Perth to stay fresh behind the wheel. 🏁",
    "channel": "FloRacing",
    "kind": "recent",
-   "date": "2026-12-29T00:00:17Z",
+   "date": "2026-12-29T00:49:17Z",
    "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/p_mxW5-6Adc/mqdefault.jpg",
+   "thumb": "https://i.ytimg.com/vi/-ZlUlMb8HWg/mqdefault.jpg",
    "trusted": true,
    "embed": true
   }
@@ -47,7 +47,7 @@ window.DG_RACING_AUTO = {
    "channel": "MRP Lordco TV",
    "kind": "live",
    "date": "2026-12-17T00:59:08Z",
-   "viewers": null,
+   "viewers": "1",
    "thumb": "https://i.ytimg.com/vi/W-USUz96rQ8/mqdefault.jpg?v=6b233773",
    "trusted": false,
    "embed": true
@@ -73,7 +73,7 @@ window.DG_RACING_AUTO = {
    "channel": "MRP Lordco TV",
    "kind": "live",
    "date": "2026-12-17T00:59:08Z",
-   "viewers": null,
+   "viewers": "1",
    "thumb": "https://i.ytimg.com/vi/W-USUz96rQ8/mqdefault.jpg?v=6b233773",
    "trusted": false,
    "embed": true
@@ -97,7 +97,7 @@ window.DG_RACING_AUTO = {
    "channel": "MotorWeek",
    "kind": "loop",
    "date": "2026-12-24T12:24:12Z",
-   "viewers": "195",
+   "viewers": "170",
    "thumb": "https://i.ytimg.com/vi/jok_qRorFSU/mqdefault.jpg?v=6b26ea73",
    "trusted": true,
    "embed": true
@@ -109,8 +109,20 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "84",
+   "viewers": "90",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "-ZlUlMb8HWg",
+   "title": "🇦🇺 Buddy Kofoid enjoys racing with #HighLimitRacing at Perth to stay fresh behind the wheel. 🏁",
+   "channel": "FloRacing",
+   "kind": "recent",
+   "date": "2026-12-29T00:49:17Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/-ZlUlMb8HWg/mqdefault.jpg",
    "trusted": true,
    "embed": true
   },
@@ -499,7 +511,7 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/lgO-lYHe2Oc/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 1734196
+   "views": 1735174
   },
   {
    "type": "video",
@@ -512,7 +524,7 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/AKPTv_wZepY/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 851060
+   "views": 851768
   },
   {
    "type": "video",
@@ -525,7 +537,7 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/31e7EOvEBU4/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 733532
+   "views": 734078
   },
   {
    "type": "video",
@@ -538,7 +550,7 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/s3l5PoEnotA/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 557185
+   "views": 557581
   },
   {
    "type": "video",
@@ -551,7 +563,7 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/LjZesf_XlFg/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 555511
+   "views": 555570
   },
   {
    "type": "video",
@@ -564,7 +576,7 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/NzwInFiJnM4/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 541470
+   "views": 541828
   },
   {
    "type": "video",
@@ -577,7 +589,7 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/uo7kW6MY7IU/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 382119
+   "views": 382132
   },
   {
    "type": "video",
@@ -590,7 +602,7 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/nwKQc9eLdII/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 357927
+   "views": 358072
   },
   {
    "type": "video",
@@ -603,7 +615,7 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/8vuhYERNz6s/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 295349
+   "views": 295455
   },
   {
    "type": "video",
@@ -616,7 +628,7 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/iSJu_6wSELU/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 134583
+   "views": 134657
   },
   {
    "type": "video",
@@ -629,7 +641,7 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/b0hPiakCUHI/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 100373
+   "views": 100533
   },
   {
    "type": "video",
@@ -642,7 +654,7 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/W7VE6CyayRc/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 70862
+   "views": 70869
   },
   {
    "type": "video",
@@ -655,7 +667,7 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/XQik0crDeSQ/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 65551
+   "views": 65606
   },
   {
    "type": "video",
@@ -668,7 +680,7 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/0LjMyEys340/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 37521
+   "views": 37631
   },
   {
    "type": "video",
@@ -681,7 +693,7 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/c07cPE-xUxk/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 804799
+   "views": 804893
   },
   {
    "type": "video",
@@ -694,7 +706,7 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/9UCklJGdvxc/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 688977
+   "views": 690101
   },
   {
    "type": "video",
@@ -707,20 +719,20 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/RZx0wH9tTRc/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 520560
+   "views": 520921
   },
   {
    "type": "video",
-   "id": "IxyeVpIej6Y",
-   "title": "Day 2 Highlights | WRC Secto Rally Finland 2026",
+   "id": "9Bw8W_LuGYc",
+   "title": "Final Day Highlights | WRC Rally Italia Sardegna 2026",
    "channel": "FIA World Rally Championship",
    "kind": "reel",
-   "date": "2026-07-31T20:35:00Z",
+   "date": "2026-10-04T19:58:32Z",
    "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/IxyeVpIej6Y/mqdefault.jpg",
+   "thumb": "https://i.ytimg.com/vi/9Bw8W_LuGYc/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 274510
+   "views": 453364
   },
   {
    "type": "video",
@@ -733,7 +745,7 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/7UQZagV0TVk/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 538625
+   "views": 538799
   },
   {
    "type": "video",
@@ -746,7 +758,7 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/SgNlZa0mgX4/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 228189
+   "views": 228208
   },
   {
    "type": "video",
@@ -759,7 +771,7 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/BYbLlrHg0Fs/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 179309
+   "views": 179396
   },
   {
    "type": "video",
@@ -772,7 +784,7 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/eFf-MlHak6E/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 270791
+   "views": 271151
   },
   {
    "type": "video",
@@ -785,7 +797,7 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/SrjHq0NwtPA/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 134027
+   "views": 134071
   },
   {
    "type": "video",
@@ -798,7 +810,7 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/pQUF9vbcZcQ/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 59368
+   "views": 59382
   },
   {
    "type": "video",
@@ -811,7 +823,7 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/-j6neuJiokg/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 34705
+   "views": 34717
   },
   {
    "type": "video",
@@ -824,7 +836,7 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/1iatULgMcRU/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 637571
+   "views": 637760
   },
   {
    "type": "video",
@@ -837,7 +849,7 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/_LxhNkPpR8o/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 619283
+   "views": 620066
   },
   {
    "type": "video",
@@ -850,7 +862,7 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/KZ5lTKdIUkw/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 445863
+   "views": 446277
   },
   {
    "type": "video",
@@ -863,7 +875,7 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/lLlZKrHf3DY/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 251105
+   "views": 251141
   },
   {
    "type": "video",
@@ -876,8 +888,8 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/WxZo8KzXyXs/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 536969
+   "views": 537106
   }
  ],
- "reel_at": "2026-12-28T05:30+00:00"
+ "reel_at": "2026-12-29T01:30+00:00"
 };
