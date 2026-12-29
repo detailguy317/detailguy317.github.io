@@ -1,6 +1,6 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-29T05:30+00:00",
+ "updated": "2026-12-29T06:00+00:00",
  "slots": [
   {
    "type": "video",
@@ -9,32 +9,8 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "57",
+   "viewers": "43",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "FGm4Gq-xVmk",
-   "title": "FULL RACE: RACE 28 | 2018 Auckland | Supercars Throwback",
-   "channel": "Supercars",
-   "kind": "recent",
-   "date": "2026-12-29T03:00:12Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/FGm4Gq-xVmk/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "yp9Xk4PSCaU",
-   "title": "Go ONBOARD for Ricky's Race 2 charge through the field 🔥",
-   "channel": "BTCC",
-   "kind": "recent",
-   "date": "2026-12-27T15:00:05Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/yp9Xk4PSCaU/mqdefault.jpg",
    "trusted": true,
    "embed": true
   }
@@ -97,44 +73,8 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "57",
+   "viewers": "43",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "FGm4Gq-xVmk",
-   "title": "FULL RACE: RACE 28 | 2018 Auckland | Supercars Throwback",
-   "channel": "Supercars",
-   "kind": "recent",
-   "date": "2026-12-29T03:00:12Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/FGm4Gq-xVmk/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "yp9Xk4PSCaU",
-   "title": "Go ONBOARD for Ricky's Race 2 charge through the field 🔥",
-   "channel": "BTCC",
-   "kind": "recent",
-   "date": "2026-12-27T15:00:05Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/yp9Xk4PSCaU/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "XCRBXUOAoEM",
-   "title": "FULL RACE: RACE 26 | 2017 Newcastle | Supercars Throwback",
-   "channel": "Supercars",
-   "kind": "recent",
-   "date": "2026-12-25T03:00:26Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/XCRBXUOAoEM/mqdefault.jpg",
    "trusted": true,
    "embed": true
   }
