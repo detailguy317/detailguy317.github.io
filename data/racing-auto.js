@@ -1,6 +1,6 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-29T15:00+00:00",
+ "updated": "2026-12-29T15:30+00:00",
  "slots": [
   {
    "type": "video",
@@ -9,7 +9,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "live",
    "date": "2026-12-29T14:01:02Z",
-   "viewers": "1331",
+   "viewers": "1913",
    "thumb": "https://i.ytimg.com/vi/ZEnZRen57bE/mqdefault.jpg?v=6b3090c7",
    "trusted": true,
    "embed": true
@@ -21,7 +21,7 @@ window.DG_RACING_AUTO = {
    "channel": "MotorWeek",
    "kind": "loop",
    "date": "2026-12-24T12:24:12Z",
-   "viewers": "178",
+   "viewers": "185",
    "thumb": "https://i.ytimg.com/vi/jok_qRorFSU/mqdefault.jpg?v=6b26ea73",
    "trusted": true,
    "embed": true
@@ -33,7 +33,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "56",
+   "viewers": "43",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
@@ -47,7 +47,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "live",
    "date": "2026-12-29T14:01:02Z",
-   "viewers": "1331",
+   "viewers": "1913",
    "thumb": "https://i.ytimg.com/vi/ZEnZRen57bE/mqdefault.jpg?v=6b3090c7",
    "trusted": true,
    "embed": true
@@ -85,7 +85,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "live",
    "date": "2026-12-29T14:01:02Z",
-   "viewers": "1331",
+   "viewers": "1913",
    "thumb": "https://i.ytimg.com/vi/ZEnZRen57bE/mqdefault.jpg?v=6b3090c7",
    "trusted": true,
    "embed": true
@@ -121,7 +121,7 @@ window.DG_RACING_AUTO = {
    "channel": "MotorWeek",
    "kind": "loop",
    "date": "2026-12-24T12:24:12Z",
-   "viewers": "178",
+   "viewers": "185",
    "thumb": "https://i.ytimg.com/vi/jok_qRorFSU/mqdefault.jpg?v=6b26ea73",
    "trusted": true,
    "embed": true
@@ -133,10 +133,34 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "56",
+   "viewers": "43",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
+  },
+  {
+   "type": "video",
+   "id": "Gq8MD-QUTbc",
+   "title": "🎥 Christopher Bell goes from fifth to second in a stacked winged outlaw heat race. #TulsaShootout",
+   "channel": "FloRacing",
+   "kind": "recent",
+   "date": "2026-12-29T15:23:39Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/Gq8MD-QUTbc/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "pzDQfewsGlo",
+   "title": "Explained: Manufacturing | F1 Car vs Road Car | Aramco",
+   "channel": "FORMULA 1",
+   "kind": "recent",
+   "date": "2026-12-29T15:00:13Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/pzDQfewsGlo/mqdefault.jpg",
+   "trusted": true,
+   "embed": false
   },
   {
    "type": "video",
@@ -507,18 +531,6 @@ window.DG_RACING_AUTO = {
    "date": "2026-12-24T19:00:09Z",
    "viewers": null,
    "thumb": "https://i.ytimg.com/vi/SyjJLmf5kgY/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "yldwcQhEUsE",
-   "title": "The ultimate throwback wishlist 🎁 #indycar #racing #gifts",
-   "channel": "NTT INDYCAR SERIES",
-   "kind": "recent",
-   "date": "2026-12-24T15:02:29Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/yldwcQhEUsE/mqdefault.jpg",
    "trusted": true,
    "embed": true
   }
