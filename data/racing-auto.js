@@ -1,19 +1,7 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-29T22:00+00:00",
+ "updated": "2026-12-29T22:15+00:00",
  "slots": [
-  {
-   "type": "video",
-   "id": "YA1ruaeoZZY",
-   "title": "LIVE NOW: FloRacing 24/7",
-   "channel": "FloRacing",
-   "kind": "loop",
-   "date": "2025-10-14T14:49:37Z",
-   "viewers": "274",
-   "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
-   "trusted": true,
-   "embed": true
-  },
   {
    "type": "video",
    "id": "jok_qRorFSU",
@@ -21,8 +9,20 @@ window.DG_RACING_AUTO = {
    "channel": "MotorWeek",
    "kind": "loop",
    "date": "2026-12-24T12:24:12Z",
-   "viewers": "181",
+   "viewers": "184",
    "thumb": "https://i.ytimg.com/vi/jok_qRorFSU/mqdefault.jpg?v=6b26ea73",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "YA1ruaeoZZY",
+   "title": "LIVE NOW: FloRacing 24/7",
+   "channel": "FloRacing",
+   "kind": "loop",
+   "date": "2025-10-14T14:49:37Z",
+   "viewers": "180",
+   "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
   },
@@ -47,7 +47,7 @@ window.DG_RACING_AUTO = {
    "channel": "MotorManiaTV",
    "kind": "live",
    "date": "2026-12-29T16:30:30Z",
-   "viewers": "1189",
+   "viewers": "1120",
    "thumb": "https://i.ytimg.com/vi/bKEzTQ-P6Eg/mqdefault.jpg?v=6b3141c9",
    "trusted": false,
    "embed": true
@@ -85,7 +85,7 @@ window.DG_RACING_AUTO = {
    "channel": "MotorManiaTV",
    "kind": "live",
    "date": "2026-12-29T16:30:30Z",
-   "viewers": "1189",
+   "viewers": "1120",
    "thumb": "https://i.ytimg.com/vi/bKEzTQ-P6Eg/mqdefault.jpg?v=6b3141c9",
    "trusted": false,
    "embed": true
@@ -116,25 +116,25 @@ window.DG_RACING_AUTO = {
   },
   {
    "type": "video",
-   "id": "YA1ruaeoZZY",
-   "title": "LIVE NOW: FloRacing 24/7",
-   "channel": "FloRacing",
-   "kind": "loop",
-   "date": "2025-10-14T14:49:37Z",
-   "viewers": "274",
-   "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
    "id": "jok_qRorFSU",
    "title": "MotorWeek 90's Christmas Retro Marathon | Seasons 9-19 (1990-2000)",
    "channel": "MotorWeek",
    "kind": "loop",
    "date": "2026-12-24T12:24:12Z",
-   "viewers": "181",
+   "viewers": "184",
    "thumb": "https://i.ytimg.com/vi/jok_qRorFSU/mqdefault.jpg?v=6b26ea73",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "YA1ruaeoZZY",
+   "title": "LIVE NOW: FloRacing 24/7",
+   "channel": "FloRacing",
+   "kind": "loop",
+   "date": "2025-10-14T14:49:37Z",
+   "viewers": "180",
+   "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
   },
@@ -531,18 +531,6 @@ window.DG_RACING_AUTO = {
    "date": "2026-12-24T23:00:12Z",
    "viewers": null,
    "thumb": "https://i.ytimg.com/vi/N51T1s_Xphs/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "KwHdkjWYUWM",
-   "title": "Merry Christmas, you filthy animals 🎄🗽 #indycar",
-   "channel": "NTT INDYCAR SERIES",
-   "kind": "recent",
-   "date": "2026-12-24T22:10:42Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/KwHdkjWYUWM/mqdefault.jpg",
    "trusted": true,
    "embed": true
   }
