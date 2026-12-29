@@ -1,19 +1,7 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-29T07:00+00:00",
+ "updated": "2026-12-29T07:30+00:00",
  "slots": [
-  {
-   "type": "video",
-   "id": "jok_qRorFSU",
-   "title": "MotorWeek 90's Christmas Retro Marathon | Seasons 9-19 (1990-2000)",
-   "channel": "MotorWeek",
-   "kind": "loop",
-   "date": "2026-12-24T12:24:12Z",
-   "viewers": "186",
-   "thumb": "https://i.ytimg.com/vi/jok_qRorFSU/mqdefault.jpg?v=6b26ea73",
-   "trusted": true,
-   "embed": true
-  },
   {
    "type": "video",
    "id": "YA1ruaeoZZY",
@@ -21,20 +9,8 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "37",
+   "viewers": "33",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "5Chr8wInhIo",
-   "title": "【R.R.D.】Rd.3 #36 Qualifying",
-   "channel": "SUPER GT Official Channel",
-   "kind": "recent",
-   "date": "2026-12-29T03:00:13Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/5Chr8wInhIo/mqdefault.jpg",
    "trusted": true,
    "embed": true
   }
@@ -92,133 +68,13 @@ window.DG_RACING_AUTO = {
   },
   {
    "type": "video",
-   "id": "jok_qRorFSU",
-   "title": "MotorWeek 90's Christmas Retro Marathon | Seasons 9-19 (1990-2000)",
-   "channel": "MotorWeek",
-   "kind": "loop",
-   "date": "2026-12-24T12:24:12Z",
-   "viewers": "186",
-   "thumb": "https://i.ytimg.com/vi/jok_qRorFSU/mqdefault.jpg?v=6b26ea73",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
    "id": "YA1ruaeoZZY",
    "title": "LIVE NOW: FloRacing 24/7",
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "37",
+   "viewers": "33",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "5Chr8wInhIo",
-   "title": "【R.R.D.】Rd.3 #36 Qualifying",
-   "channel": "SUPER GT Official Channel",
-   "kind": "recent",
-   "date": "2026-12-29T03:00:13Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/5Chr8wInhIo/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "VEkzjDlKZuc",
-   "title": "【R.R.D.】Rd.3 #17 Qualifying",
-   "channel": "SUPER GT Official Channel",
-   "kind": "recent",
-   "date": "2026-12-28T03:00:14Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/VEkzjDlKZuc/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "17p7QCJafZE",
-   "title": "Can our drivers guess the race tracks?",
-   "channel": "Formula E",
-   "kind": "recent",
-   "date": "2026-12-27T13:30:04Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/17p7QCJafZE/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "1AxXjbXkxmo",
-   "title": "Home Glory & Title Shock in Spielberg! | Highlights DTM Race 2 – Red Bull Ring 2022",
-   "channel": "DTM",
-   "kind": "recent",
-   "date": "2026-12-27T13:00:13Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/1AxXjbXkxmo/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "9KEbSQU8Idg",
-   "title": "Rast Back in the Title Fight? | Highlights DTM Race 1 – Red Bull Ring 2022",
-   "channel": "DTM",
-   "kind": "recent",
-   "date": "2026-12-26T13:00:31Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/9KEbSQU8Idg/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "wYzXigFNLZQ",
-   "title": "2027 Slate Truck Prototype | Quick Spin",
-   "channel": "MotorWeek",
-   "kind": "recent",
-   "date": "2026-12-26T11:00:09Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/wYzXigFNLZQ/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "VfMQWYpGosE",
-   "title": "Citroën’s first Formula E win in Mexico 🇲🇽",
-   "channel": "Formula E",
-   "kind": "recent",
-   "date": "2026-12-25T14:00:30Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/VfMQWYpGosE/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "OdIbZ6Td3vM",
-   "title": "DTM 2008 Round 3: Mugello | Official International Highlights",
-   "channel": "DTM",
-   "kind": "recent",
-   "date": "2026-12-24T15:00:11Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/OdIbZ6Td3vM/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "difpJukTD7o",
-   "title": "2026 SUPER GT Summary",
-   "channel": "SUPER GT Official Channel",
-   "kind": "recent",
-   "date": "2026-12-24T09:00:08Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/difpJukTD7o/mqdefault.jpg",
    "trusted": true,
    "embed": true
   }
