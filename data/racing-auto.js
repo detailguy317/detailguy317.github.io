@@ -1,6 +1,6 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-29T08:30+00:00",
+ "updated": "2026-12-29T09:00+00:00",
  "slots": [
   {
    "type": "video",
@@ -9,7 +9,7 @@ window.DG_RACING_AUTO = {
    "channel": "MotorWeek",
    "kind": "loop",
    "date": "2026-12-24T12:24:12Z",
-   "viewers": "188",
+   "viewers": "195",
    "thumb": "https://i.ytimg.com/vi/jok_qRorFSU/mqdefault.jpg?v=6b26ea73",
    "trusted": true,
    "embed": true
@@ -21,7 +21,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "39",
+   "viewers": "63",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
@@ -40,6 +40,18 @@ window.DG_RACING_AUTO = {
   }
  ],
  "live": [
+  {
+   "type": "video",
+   "id": "7rsh0uGx-10",
+   "title": "Drag racing with my mustang boss 302 🔥🏁🏁",
+   "channel": "freestyle 🎤🔥",
+   "kind": "live",
+   "date": "2026-12-29T08:50:55Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/7rsh0uGx-10/mqdefault.jpg?v=6b33744b",
+   "trusted": false,
+   "embed": false
+  },
   {
    "type": "video",
    "id": "W-USUz96rQ8",
@@ -68,6 +80,18 @@ window.DG_RACING_AUTO = {
  "found": [
   {
    "type": "video",
+   "id": "7rsh0uGx-10",
+   "title": "Drag racing with my mustang boss 302 🔥🏁🏁",
+   "channel": "freestyle 🎤🔥",
+   "kind": "live",
+   "date": "2026-12-29T08:50:55Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/7rsh0uGx-10/mqdefault.jpg?v=6b33744b",
+   "trusted": false,
+   "embed": false
+  },
+  {
+   "type": "video",
    "id": "W-USUz96rQ8",
    "title": "Mission Raceway Drag Racer Christmas \"Fireplace\" Channel",
    "channel": "MRP Lordco TV",
@@ -97,7 +121,7 @@ window.DG_RACING_AUTO = {
    "channel": "MotorWeek",
    "kind": "loop",
    "date": "2026-12-24T12:24:12Z",
-   "viewers": "188",
+   "viewers": "195",
    "thumb": "https://i.ytimg.com/vi/jok_qRorFSU/mqdefault.jpg?v=6b26ea73",
    "trusted": true,
    "embed": true
@@ -109,7 +133,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "39",
+   "viewers": "63",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
@@ -507,18 +531,6 @@ window.DG_RACING_AUTO = {
    "date": "2026-12-24T14:00:31Z",
    "viewers": null,
    "thumb": "https://i.ytimg.com/vi/oHGJWmEHs8w/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "difpJukTD7o",
-   "title": "2026 SUPER GT Summary",
-   "channel": "SUPER GT Official Channel",
-   "kind": "recent",
-   "date": "2026-12-24T09:00:08Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/difpJukTD7o/mqdefault.jpg",
    "trusted": true,
    "embed": true
   }
