@@ -1,6 +1,6 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-29T15:30+00:00",
+ "updated": "2026-12-29T16:00+00:00",
  "slots": [
   {
    "type": "video",
@@ -9,7 +9,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "live",
    "date": "2026-12-29T14:01:02Z",
-   "viewers": "1913",
+   "viewers": "2232",
    "thumb": "https://i.ytimg.com/vi/ZEnZRen57bE/mqdefault.jpg?v=6b3090c7",
    "trusted": true,
    "embed": true
@@ -21,7 +21,7 @@ window.DG_RACING_AUTO = {
    "channel": "MotorWeek",
    "kind": "loop",
    "date": "2026-12-24T12:24:12Z",
-   "viewers": "185",
+   "viewers": "196",
    "thumb": "https://i.ytimg.com/vi/jok_qRorFSU/mqdefault.jpg?v=6b26ea73",
    "trusted": true,
    "embed": true
@@ -33,7 +33,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "43",
+   "viewers": "51",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
@@ -47,7 +47,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "live",
    "date": "2026-12-29T14:01:02Z",
-   "viewers": "1913",
+   "viewers": "2232",
    "thumb": "https://i.ytimg.com/vi/ZEnZRen57bE/mqdefault.jpg?v=6b3090c7",
    "trusted": true,
    "embed": true
@@ -85,7 +85,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "live",
    "date": "2026-12-29T14:01:02Z",
-   "viewers": "1913",
+   "viewers": "2232",
    "thumb": "https://i.ytimg.com/vi/ZEnZRen57bE/mqdefault.jpg?v=6b3090c7",
    "trusted": true,
    "embed": true
@@ -121,7 +121,7 @@ window.DG_RACING_AUTO = {
    "channel": "MotorWeek",
    "kind": "loop",
    "date": "2026-12-24T12:24:12Z",
-   "viewers": "185",
+   "viewers": "196",
    "thumb": "https://i.ytimg.com/vi/jok_qRorFSU/mqdefault.jpg?v=6b26ea73",
    "trusted": true,
    "embed": true
@@ -133,7 +133,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "43",
+   "viewers": "51",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
