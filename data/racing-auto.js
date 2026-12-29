@@ -1,6 +1,6 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-29T13:30+00:00",
+ "updated": "2026-12-29T14:00+00:00",
  "slots": [
   {
    "type": "video",
@@ -9,7 +9,7 @@ window.DG_RACING_AUTO = {
    "channel": "MotorWeek",
    "kind": "loop",
    "date": "2026-12-24T12:24:12Z",
-   "viewers": "183",
+   "viewers": "194",
    "thumb": "https://i.ytimg.com/vi/jok_qRorFSU/mqdefault.jpg?v=6b26ea73",
    "trusted": true,
    "embed": true
@@ -21,20 +21,20 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "32",
+   "viewers": "38",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
   },
   {
    "type": "video",
-   "id": "8E9MY_Fo6Xc",
-   "title": "【R.R.D.】Rd.8 Final",
-   "channel": "SUPER GT Official Channel",
+   "id": "u6K0GnHHh7I",
+   "title": "High Limit International Night #2 at Perth Motorplex 12/29/26 | Highlights",
+   "channel": "FloRacing",
    "kind": "recent",
-   "date": "2026-12-29T09:00:00Z",
+   "date": "2026-12-29T13:27:13Z",
    "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/8E9MY_Fo6Xc/mqdefault.jpg",
+   "thumb": "https://i.ytimg.com/vi/u6K0GnHHh7I/mqdefault.jpg",
    "trusted": true,
    "embed": true
   }
@@ -42,6 +42,18 @@ window.DG_RACING_AUTO = {
  "live": [
   {
    "type": "video",
+   "id": "eesYd1DlpvE",
+   "title": "Drag Racing — Muscle Cars, Imports & Exotics | Drag Strips",
+   "channel": "Mopar Bro",
+   "kind": "live",
+   "date": "2026-11-15T23:36:50Z",
+   "viewers": "1",
+   "thumb": "https://i.ytimg.com/vi/eesYd1DlpvE/mqdefault.jpg?v=6afa41bc",
+   "trusted": false,
+   "embed": true
+  },
+  {
+   "type": "video",
    "id": "W-USUz96rQ8",
    "title": "Mission Raceway Drag Racer Christmas \"Fireplace\" Channel",
    "channel": "MRP Lordco TV",
@@ -49,18 +61,6 @@ window.DG_RACING_AUTO = {
    "date": "2026-12-17T00:59:08Z",
    "viewers": null,
    "thumb": "https://i.ytimg.com/vi/W-USUz96rQ8/mqdefault.jpg?v=6b233773",
-   "trusted": false,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "eesYd1DlpvE",
-   "title": "Drag Racing — Muscle Cars, Imports & Exotics | Drag Strips",
-   "channel": "Mopar Bro",
-   "kind": "live",
-   "date": "2026-11-15T23:36:50Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/eesYd1DlpvE/mqdefault.jpg?v=6afa41bc",
    "trusted": false,
    "embed": true
   }
@@ -68,6 +68,18 @@ window.DG_RACING_AUTO = {
  "found": [
   {
    "type": "video",
+   "id": "eesYd1DlpvE",
+   "title": "Drag Racing — Muscle Cars, Imports & Exotics | Drag Strips",
+   "channel": "Mopar Bro",
+   "kind": "live",
+   "date": "2026-11-15T23:36:50Z",
+   "viewers": "1",
+   "thumb": "https://i.ytimg.com/vi/eesYd1DlpvE/mqdefault.jpg?v=6afa41bc",
+   "trusted": false,
+   "embed": true
+  },
+  {
+   "type": "video",
    "id": "W-USUz96rQ8",
    "title": "Mission Raceway Drag Racer Christmas \"Fireplace\" Channel",
    "channel": "MRP Lordco TV",
@@ -75,18 +87,6 @@ window.DG_RACING_AUTO = {
    "date": "2026-12-17T00:59:08Z",
    "viewers": null,
    "thumb": "https://i.ytimg.com/vi/W-USUz96rQ8/mqdefault.jpg?v=6b233773",
-   "trusted": false,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "eesYd1DlpvE",
-   "title": "Drag Racing — Muscle Cars, Imports & Exotics | Drag Strips",
-   "channel": "Mopar Bro",
-   "kind": "live",
-   "date": "2026-11-15T23:36:50Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/eesYd1DlpvE/mqdefault.jpg?v=6afa41bc",
    "trusted": false,
    "embed": true
   },
@@ -97,7 +97,7 @@ window.DG_RACING_AUTO = {
    "channel": "MotorWeek",
    "kind": "loop",
    "date": "2026-12-24T12:24:12Z",
-   "viewers": "183",
+   "viewers": "194",
    "thumb": "https://i.ytimg.com/vi/jok_qRorFSU/mqdefault.jpg?v=6b26ea73",
    "trusted": true,
    "embed": true
@@ -109,8 +109,20 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "32",
+   "viewers": "38",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "u6K0GnHHh7I",
+   "title": "High Limit International Night #2 at Perth Motorplex 12/29/26 | Highlights",
+   "channel": "FloRacing",
+   "kind": "recent",
+   "date": "2026-12-29T13:27:13Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/u6K0GnHHh7I/mqdefault.jpg",
    "trusted": true,
    "embed": true
   },
@@ -267,18 +279,6 @@ window.DG_RACING_AUTO = {
    "date": "2026-12-28T17:00:13Z",
    "viewers": null,
    "thumb": "https://i.ytimg.com/vi/NIauyjAkXUk/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "fxRFvA5xU0M",
-   "title": "High Limit International Night #1 at Perth Motorplex 12/28/26 | Highlights",
-   "channel": "FloRacing",
-   "kind": "recent",
-   "date": "2026-12-28T14:22:40Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/fxRFvA5xU0M/mqdefault.jpg",
    "trusted": true,
    "embed": true
   },
@@ -507,18 +507,6 @@ window.DG_RACING_AUTO = {
    "date": "2026-12-24T15:00:11Z",
    "viewers": null,
    "thumb": "https://i.ytimg.com/vi/OdIbZ6Td3vM/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "oHGJWmEHs8w",
-   "title": "MotoGP™ Christmas Wrapping Challenge! 🧤🎁",
-   "channel": "MotoGP",
-   "kind": "recent",
-   "date": "2026-12-24T14:00:31Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/oHGJWmEHs8w/mqdefault.jpg",
    "trusted": true,
    "embed": true
   }
