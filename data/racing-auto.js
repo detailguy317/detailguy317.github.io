@@ -1,6 +1,6 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-29T02:00+00:00",
+ "updated": "2026-12-29T02:30+00:00",
  "slots": [
   {
    "type": "video",
@@ -9,7 +9,7 @@ window.DG_RACING_AUTO = {
    "channel": "MotorWeek",
    "kind": "loop",
    "date": "2026-12-24T12:24:12Z",
-   "viewers": "194",
+   "viewers": "216",
    "thumb": "https://i.ytimg.com/vi/jok_qRorFSU/mqdefault.jpg?v=6b26ea73",
    "trusted": true,
    "embed": true
@@ -21,20 +21,20 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "169",
+   "viewers": "200",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
   },
   {
    "type": "video",
-   "id": "-ZlUlMb8HWg",
-   "title": "🇦🇺 Buddy Kofoid enjoys racing with #HighLimitRacing at Perth to stay fresh behind the wheel. 🏁",
+   "id": "wdHvVkYcoYU",
+   "title": "🫡 Owen Larson calls his shot on wanting to race dad Kyle Larson in qualifiers. 🏁 #TulsaShootout",
    "channel": "FloRacing",
    "kind": "recent",
-   "date": "2026-12-29T00:49:17Z",
+   "date": "2026-12-29T02:23:14Z",
    "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/-ZlUlMb8HWg/mqdefault.jpg",
+   "thumb": "https://i.ytimg.com/vi/wdHvVkYcoYU/mqdefault.jpg",
    "trusted": true,
    "embed": true
   }
@@ -42,25 +42,25 @@ window.DG_RACING_AUTO = {
  "live": [
   {
    "type": "video",
-   "id": "W-USUz96rQ8",
-   "title": "Mission Raceway Drag Racer Christmas \"Fireplace\" Channel",
-   "channel": "MRP Lordco TV",
-   "kind": "live",
-   "date": "2026-12-17T00:59:08Z",
-   "viewers": "3",
-   "thumb": "https://i.ytimg.com/vi/W-USUz96rQ8/mqdefault.jpg?v=6b233773",
-   "trusted": false,
-   "embed": true
-  },
-  {
-   "type": "video",
    "id": "ckngc0qHAH0",
    "title": "Funny Car Drag Racing 🏁 Pleiades 🏁 giggles 💜 #SecondLife",
    "channel": "Layla Anis",
    "kind": "live",
    "date": "2026-12-29T02:01:04Z",
-   "viewers": null,
+   "viewers": "4",
    "thumb": "https://i.ytimg.com/vi/ckngc0qHAH0/mqdefault.jpg?v=6b331456",
+   "trusted": false,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "W-USUz96rQ8",
+   "title": "Mission Raceway Drag Racer Christmas \"Fireplace\" Channel",
+   "channel": "MRP Lordco TV",
+   "kind": "live",
+   "date": "2026-12-17T00:59:08Z",
+   "viewers": "2",
+   "thumb": "https://i.ytimg.com/vi/W-USUz96rQ8/mqdefault.jpg?v=6b233773",
    "trusted": false,
    "embed": true
   },
@@ -80,25 +80,25 @@ window.DG_RACING_AUTO = {
  "found": [
   {
    "type": "video",
-   "id": "W-USUz96rQ8",
-   "title": "Mission Raceway Drag Racer Christmas \"Fireplace\" Channel",
-   "channel": "MRP Lordco TV",
-   "kind": "live",
-   "date": "2026-12-17T00:59:08Z",
-   "viewers": "3",
-   "thumb": "https://i.ytimg.com/vi/W-USUz96rQ8/mqdefault.jpg?v=6b233773",
-   "trusted": false,
-   "embed": true
-  },
-  {
-   "type": "video",
    "id": "ckngc0qHAH0",
    "title": "Funny Car Drag Racing 🏁 Pleiades 🏁 giggles 💜 #SecondLife",
    "channel": "Layla Anis",
    "kind": "live",
    "date": "2026-12-29T02:01:04Z",
-   "viewers": null,
+   "viewers": "4",
    "thumb": "https://i.ytimg.com/vi/ckngc0qHAH0/mqdefault.jpg?v=6b331456",
+   "trusted": false,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "W-USUz96rQ8",
+   "title": "Mission Raceway Drag Racer Christmas \"Fireplace\" Channel",
+   "channel": "MRP Lordco TV",
+   "kind": "live",
+   "date": "2026-12-17T00:59:08Z",
+   "viewers": "2",
+   "thumb": "https://i.ytimg.com/vi/W-USUz96rQ8/mqdefault.jpg?v=6b233773",
    "trusted": false,
    "embed": true
   },
@@ -121,7 +121,7 @@ window.DG_RACING_AUTO = {
    "channel": "MotorWeek",
    "kind": "loop",
    "date": "2026-12-24T12:24:12Z",
-   "viewers": "194",
+   "viewers": "216",
    "thumb": "https://i.ytimg.com/vi/jok_qRorFSU/mqdefault.jpg?v=6b26ea73",
    "trusted": true,
    "embed": true
@@ -133,8 +133,20 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "169",
+   "viewers": "200",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "wdHvVkYcoYU",
+   "title": "🫡 Owen Larson calls his shot on wanting to race dad Kyle Larson in qualifiers. 🏁 #TulsaShootout",
+   "channel": "FloRacing",
+   "kind": "recent",
+   "date": "2026-12-29T02:23:14Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/wdHvVkYcoYU/mqdefault.jpg",
    "trusted": true,
    "embed": true
   },
@@ -279,18 +291,6 @@ window.DG_RACING_AUTO = {
    "date": "2026-12-28T03:00:14Z",
    "viewers": null,
    "thumb": "https://i.ytimg.com/vi/VEkzjDlKZuc/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "cQISLOEPzOs",
-   "title": "High Limit Racing 2026 Recap: The Moments That Made the Season",
-   "channel": "FloRacing",
-   "kind": "recent",
-   "date": "2026-12-28T01:00:07Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/cQISLOEPzOs/mqdefault.jpg",
    "trusted": true,
    "embed": true
   },
