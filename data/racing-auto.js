@@ -1,7 +1,19 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-29T14:00+00:00",
+ "updated": "2026-12-29T14:30+00:00",
  "slots": [
+  {
+   "type": "video",
+   "id": "ZEnZRen57bE",
+   "title": "LIVE PREVIEW: 2027 Tulsa Shootout - Tuesday",
+   "channel": "FloRacing",
+   "kind": "live",
+   "date": "2026-12-29T14:01:02Z",
+   "viewers": "769",
+   "thumb": "https://i.ytimg.com/vi/ZEnZRen57bE/mqdefault.jpg?v=6b3090c7",
+   "trusted": true,
+   "embed": true
+  },
   {
    "type": "video",
    "id": "jok_qRorFSU",
@@ -9,7 +21,7 @@ window.DG_RACING_AUTO = {
    "channel": "MotorWeek",
    "kind": "loop",
    "date": "2026-12-24T12:24:12Z",
-   "viewers": "194",
+   "viewers": "175",
    "thumb": "https://i.ytimg.com/vi/jok_qRorFSU/mqdefault.jpg?v=6b26ea73",
    "trusted": true,
    "embed": true
@@ -21,20 +33,8 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "38",
+   "viewers": "61",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "u6K0GnHHh7I",
-   "title": "High Limit International Night #2 at Perth Motorplex 12/29/26 | Highlights",
-   "channel": "FloRacing",
-   "kind": "recent",
-   "date": "2026-12-29T13:27:13Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/u6K0GnHHh7I/mqdefault.jpg",
    "trusted": true,
    "embed": true
   }
@@ -42,14 +42,14 @@ window.DG_RACING_AUTO = {
  "live": [
   {
    "type": "video",
-   "id": "eesYd1DlpvE",
-   "title": "Drag Racing — Muscle Cars, Imports & Exotics | Drag Strips",
-   "channel": "Mopar Bro",
+   "id": "ZEnZRen57bE",
+   "title": "LIVE PREVIEW: 2027 Tulsa Shootout - Tuesday",
+   "channel": "FloRacing",
    "kind": "live",
-   "date": "2026-11-15T23:36:50Z",
-   "viewers": "1",
-   "thumb": "https://i.ytimg.com/vi/eesYd1DlpvE/mqdefault.jpg?v=6afa41bc",
-   "trusted": false,
+   "date": "2026-12-29T14:01:02Z",
+   "viewers": "769",
+   "thumb": "https://i.ytimg.com/vi/ZEnZRen57bE/mqdefault.jpg?v=6b3090c7",
+   "trusted": true,
    "embed": true
   },
   {
@@ -61,6 +61,18 @@ window.DG_RACING_AUTO = {
    "date": "2026-12-17T00:59:08Z",
    "viewers": null,
    "thumb": "https://i.ytimg.com/vi/W-USUz96rQ8/mqdefault.jpg?v=6b233773",
+   "trusted": false,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "eesYd1DlpvE",
+   "title": "Drag Racing — Muscle Cars, Imports & Exotics | Drag Strips",
+   "channel": "Mopar Bro",
+   "kind": "live",
+   "date": "2026-11-15T23:36:50Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/eesYd1DlpvE/mqdefault.jpg?v=6afa41bc",
    "trusted": false,
    "embed": true
   }
@@ -68,14 +80,14 @@ window.DG_RACING_AUTO = {
  "found": [
   {
    "type": "video",
-   "id": "eesYd1DlpvE",
-   "title": "Drag Racing — Muscle Cars, Imports & Exotics | Drag Strips",
-   "channel": "Mopar Bro",
+   "id": "ZEnZRen57bE",
+   "title": "LIVE PREVIEW: 2027 Tulsa Shootout - Tuesday",
+   "channel": "FloRacing",
    "kind": "live",
-   "date": "2026-11-15T23:36:50Z",
-   "viewers": "1",
-   "thumb": "https://i.ytimg.com/vi/eesYd1DlpvE/mqdefault.jpg?v=6afa41bc",
-   "trusted": false,
+   "date": "2026-12-29T14:01:02Z",
+   "viewers": "769",
+   "thumb": "https://i.ytimg.com/vi/ZEnZRen57bE/mqdefault.jpg?v=6b3090c7",
+   "trusted": true,
    "embed": true
   },
   {
@@ -87,6 +99,18 @@ window.DG_RACING_AUTO = {
    "date": "2026-12-17T00:59:08Z",
    "viewers": null,
    "thumb": "https://i.ytimg.com/vi/W-USUz96rQ8/mqdefault.jpg?v=6b233773",
+   "trusted": false,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "eesYd1DlpvE",
+   "title": "Drag Racing — Muscle Cars, Imports & Exotics | Drag Strips",
+   "channel": "Mopar Bro",
+   "kind": "live",
+   "date": "2026-11-15T23:36:50Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/eesYd1DlpvE/mqdefault.jpg?v=6afa41bc",
    "trusted": false,
    "embed": true
   },
@@ -97,7 +121,7 @@ window.DG_RACING_AUTO = {
    "channel": "MotorWeek",
    "kind": "loop",
    "date": "2026-12-24T12:24:12Z",
-   "viewers": "194",
+   "viewers": "175",
    "thumb": "https://i.ytimg.com/vi/jok_qRorFSU/mqdefault.jpg?v=6b26ea73",
    "trusted": true,
    "embed": true
@@ -109,7 +133,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "38",
+   "viewers": "61",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
