@@ -1,6 +1,6 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-29T20:01+00:00",
+ "updated": "2026-12-29T20:30+00:00",
  "slots": [
   {
    "type": "video",
@@ -9,7 +9,7 @@ window.DG_RACING_AUTO = {
    "channel": "MotorWeek",
    "kind": "loop",
    "date": "2026-12-24T12:24:12Z",
-   "viewers": "196",
+   "viewers": "198",
    "thumb": "https://i.ytimg.com/vi/jok_qRorFSU/mqdefault.jpg?v=6b26ea73",
    "trusted": true,
    "embed": true
@@ -21,20 +21,20 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "98",
+   "viewers": "174",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
   },
   {
    "type": "video",
-   "id": "2buWhEz2Xr0",
-   "title": "😬 James McFadden explains what happened with he and Corey Day Tuesday at Perth. #HighLimitRacing 🇦🇺",
-   "channel": "FloRacing",
+   "id": "wASedqiE3fA",
+   "title": "What’s your favorite race day tradition?",
+   "channel": "NHRA",
    "kind": "recent",
-   "date": "2026-12-29T19:23:38Z",
+   "date": "2026-12-29T20:00:35Z",
    "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/2buWhEz2Xr0/mqdefault.jpg",
+   "thumb": "https://i.ytimg.com/vi/wASedqiE3fA/mqdefault.jpg",
    "trusted": true,
    "embed": true
   }
@@ -47,7 +47,7 @@ window.DG_RACING_AUTO = {
    "channel": "MotorManiaTV",
    "kind": "live",
    "date": "2026-12-29T16:30:30Z",
-   "viewers": "1011",
+   "viewers": "1019",
    "thumb": "https://i.ytimg.com/vi/bKEzTQ-P6Eg/mqdefault.jpg?v=6b3141c9",
    "trusted": false,
    "embed": true
@@ -59,20 +59,8 @@ window.DG_RACING_AUTO = {
    "channel": "MRP Lordco TV",
    "kind": "live",
    "date": "2026-12-17T00:59:08Z",
-   "viewers": "3",
+   "viewers": "1",
    "thumb": "https://i.ytimg.com/vi/W-USUz96rQ8/mqdefault.jpg?v=6b233773",
-   "trusted": false,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "AJnL6iYkpkg",
-   "title": "Race Max Pro LIVE | Extreme Racing, Drag & Drift Challenges! 🏎️🔥\nDescriere",
-   "channel": "Gaming and Let's Play videos",
-   "kind": "live",
-   "date": "2026-12-29T19:55:12Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/AJnL6iYkpkg/mqdefault.jpg?v=6b340ffa",
    "trusted": false,
    "embed": true
   },
@@ -97,7 +85,7 @@ window.DG_RACING_AUTO = {
    "channel": "MotorManiaTV",
    "kind": "live",
    "date": "2026-12-29T16:30:30Z",
-   "viewers": "1011",
+   "viewers": "1019",
    "thumb": "https://i.ytimg.com/vi/bKEzTQ-P6Eg/mqdefault.jpg?v=6b3141c9",
    "trusted": false,
    "embed": true
@@ -109,20 +97,8 @@ window.DG_RACING_AUTO = {
    "channel": "MRP Lordco TV",
    "kind": "live",
    "date": "2026-12-17T00:59:08Z",
-   "viewers": "3",
+   "viewers": "1",
    "thumb": "https://i.ytimg.com/vi/W-USUz96rQ8/mqdefault.jpg?v=6b233773",
-   "trusted": false,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "AJnL6iYkpkg",
-   "title": "Race Max Pro LIVE | Extreme Racing, Drag & Drift Challenges! 🏎️🔥\nDescriere",
-   "channel": "Gaming and Let's Play videos",
-   "kind": "live",
-   "date": "2026-12-29T19:55:12Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/AJnL6iYkpkg/mqdefault.jpg?v=6b340ffa",
    "trusted": false,
    "embed": true
   },
@@ -145,7 +121,7 @@ window.DG_RACING_AUTO = {
    "channel": "MotorWeek",
    "kind": "loop",
    "date": "2026-12-24T12:24:12Z",
-   "viewers": "196",
+   "viewers": "198",
    "thumb": "https://i.ytimg.com/vi/jok_qRorFSU/mqdefault.jpg?v=6b26ea73",
    "trusted": true,
    "embed": true
@@ -157,8 +133,32 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "98",
+   "viewers": "174",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "wASedqiE3fA",
+   "title": "What’s your favorite race day tradition?",
+   "channel": "NHRA",
+   "kind": "recent",
+   "date": "2026-12-29T20:00:35Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/wASedqiE3fA/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "z0qHx1cDUyQ",
+   "title": "Nothing Can Prepare an INDYCAR Driver for These Questions",
+   "channel": "NTT INDYCAR SERIES",
+   "kind": "recent",
+   "date": "2026-12-29T20:00:10Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/z0qHx1cDUyQ/mqdefault.jpg",
    "trusted": true,
    "embed": true
   },
