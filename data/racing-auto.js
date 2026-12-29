@@ -1,19 +1,7 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-29T11:00+00:00",
+ "updated": "2026-12-29T11:30+00:00",
  "slots": [
-  {
-   "type": "video",
-   "id": "_LwaR7dzTGU",
-   "title": "LIVE PREVIEW: High Limit International at Perth Motorplex - Day 2",
-   "channel": "FloRacing",
-   "kind": "live",
-   "date": "2026-12-29T10:18:12Z",
-   "viewers": "854",
-   "thumb": "https://i.ytimg.com/vi/_LwaR7dzTGU/mqdefault.jpg?v=6b3097f5",
-   "trusted": true,
-   "embed": true
-  },
   {
    "type": "video",
    "id": "jok_qRorFSU",
@@ -21,7 +9,7 @@ window.DG_RACING_AUTO = {
    "channel": "MotorWeek",
    "kind": "loop",
    "date": "2026-12-24T12:24:12Z",
-   "viewers": "205",
+   "viewers": "166",
    "thumb": "https://i.ytimg.com/vi/jok_qRorFSU/mqdefault.jpg?v=6b26ea73",
    "trusted": true,
    "embed": true
@@ -33,8 +21,20 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "19",
+   "viewers": "30",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "8E9MY_Fo6Xc",
+   "title": "【R.R.D.】Rd.8 Final",
+   "channel": "SUPER GT Official Channel",
+   "kind": "recent",
+   "date": "2026-12-29T09:00:00Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/8E9MY_Fo6Xc/mqdefault.jpg",
    "trusted": true,
    "embed": true
   }
@@ -42,24 +42,12 @@ window.DG_RACING_AUTO = {
  "live": [
   {
    "type": "video",
-   "id": "_LwaR7dzTGU",
-   "title": "LIVE PREVIEW: High Limit International at Perth Motorplex - Day 2",
-   "channel": "FloRacing",
-   "kind": "live",
-   "date": "2026-12-29T10:18:12Z",
-   "viewers": "854",
-   "thumb": "https://i.ytimg.com/vi/_LwaR7dzTGU/mqdefault.jpg?v=6b3097f5",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
    "id": "W-USUz96rQ8",
    "title": "Mission Raceway Drag Racer Christmas \"Fireplace\" Channel",
    "channel": "MRP Lordco TV",
    "kind": "live",
    "date": "2026-12-17T00:59:08Z",
-   "viewers": null,
+   "viewers": "2",
    "thumb": "https://i.ytimg.com/vi/W-USUz96rQ8/mqdefault.jpg?v=6b233773",
    "trusted": false,
    "embed": true
@@ -80,24 +68,12 @@ window.DG_RACING_AUTO = {
  "found": [
   {
    "type": "video",
-   "id": "_LwaR7dzTGU",
-   "title": "LIVE PREVIEW: High Limit International at Perth Motorplex - Day 2",
-   "channel": "FloRacing",
-   "kind": "live",
-   "date": "2026-12-29T10:18:12Z",
-   "viewers": "854",
-   "thumb": "https://i.ytimg.com/vi/_LwaR7dzTGU/mqdefault.jpg?v=6b3097f5",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
    "id": "W-USUz96rQ8",
    "title": "Mission Raceway Drag Racer Christmas \"Fireplace\" Channel",
    "channel": "MRP Lordco TV",
    "kind": "live",
    "date": "2026-12-17T00:59:08Z",
-   "viewers": null,
+   "viewers": "2",
    "thumb": "https://i.ytimg.com/vi/W-USUz96rQ8/mqdefault.jpg?v=6b233773",
    "trusted": false,
    "embed": true
@@ -121,7 +97,7 @@ window.DG_RACING_AUTO = {
    "channel": "MotorWeek",
    "kind": "loop",
    "date": "2026-12-24T12:24:12Z",
-   "viewers": "205",
+   "viewers": "166",
    "thumb": "https://i.ytimg.com/vi/jok_qRorFSU/mqdefault.jpg?v=6b26ea73",
    "trusted": true,
    "embed": true
@@ -133,7 +109,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "19",
+   "viewers": "30",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
