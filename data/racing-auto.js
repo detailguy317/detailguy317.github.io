@@ -1,6 +1,6 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-29T03:01+00:00",
+ "updated": "2026-12-29T03:30+00:00",
  "slots": [
   {
    "type": "video",
@@ -9,7 +9,7 @@ window.DG_RACING_AUTO = {
    "channel": "MotorWeek",
    "kind": "loop",
    "date": "2026-12-24T12:24:12Z",
-   "viewers": "204",
+   "viewers": "202",
    "thumb": "https://i.ytimg.com/vi/jok_qRorFSU/mqdefault.jpg?v=6b26ea73",
    "trusted": true,
    "embed": true
@@ -21,20 +21,20 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "151",
+   "viewers": "170",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
   },
   {
    "type": "video",
-   "id": "wdHvVkYcoYU",
-   "title": "🫡 Owen Larson calls his shot on wanting to race dad Kyle Larson in qualifiers. 🏁 #TulsaShootout",
-   "channel": "FloRacing",
+   "id": "5Chr8wInhIo",
+   "title": "【R.R.D.】Rd.3 #36 Qualifying",
+   "channel": "SUPER GT Official Channel",
    "kind": "recent",
-   "date": "2026-12-29T02:23:14Z",
+   "date": "2026-12-29T03:00:13Z",
    "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/wdHvVkYcoYU/mqdefault.jpg",
+   "thumb": "https://i.ytimg.com/vi/5Chr8wInhIo/mqdefault.jpg",
    "trusted": true,
    "embed": true
   }
@@ -42,12 +42,24 @@ window.DG_RACING_AUTO = {
  "live": [
   {
    "type": "video",
+   "id": "jYGfU2gl23w",
+   "title": "🔴 LIVE! MODIF ONTHEL RACING & BALAP DRAG! | Onthel Life: Street Bike #bocilfm",
+   "channel": "ArdhiFM",
+   "kind": "live",
+   "date": "2026-12-29T03:12:42Z",
+   "viewers": "1059",
+   "thumb": "https://i.ytimg.com/vi/jYGfU2gl23w/mqdefault.jpg?v=6b33230b",
+   "trusted": false,
+   "embed": true
+  },
+  {
+   "type": "video",
    "id": "W-USUz96rQ8",
    "title": "Mission Raceway Drag Racer Christmas \"Fireplace\" Channel",
    "channel": "MRP Lordco TV",
    "kind": "live",
    "date": "2026-12-17T00:59:08Z",
-   "viewers": "3",
+   "viewers": "2",
    "thumb": "https://i.ytimg.com/vi/W-USUz96rQ8/mqdefault.jpg?v=6b233773",
    "trusted": false,
    "embed": true
@@ -68,12 +80,24 @@ window.DG_RACING_AUTO = {
  "found": [
   {
    "type": "video",
+   "id": "jYGfU2gl23w",
+   "title": "🔴 LIVE! MODIF ONTHEL RACING & BALAP DRAG! | Onthel Life: Street Bike #bocilfm",
+   "channel": "ArdhiFM",
+   "kind": "live",
+   "date": "2026-12-29T03:12:42Z",
+   "viewers": "1059",
+   "thumb": "https://i.ytimg.com/vi/jYGfU2gl23w/mqdefault.jpg?v=6b33230b",
+   "trusted": false,
+   "embed": true
+  },
+  {
+   "type": "video",
    "id": "W-USUz96rQ8",
    "title": "Mission Raceway Drag Racer Christmas \"Fireplace\" Channel",
    "channel": "MRP Lordco TV",
    "kind": "live",
    "date": "2026-12-17T00:59:08Z",
-   "viewers": "3",
+   "viewers": "2",
    "thumb": "https://i.ytimg.com/vi/W-USUz96rQ8/mqdefault.jpg?v=6b233773",
    "trusted": false,
    "embed": true
@@ -97,7 +121,7 @@ window.DG_RACING_AUTO = {
    "channel": "MotorWeek",
    "kind": "loop",
    "date": "2026-12-24T12:24:12Z",
-   "viewers": "204",
+   "viewers": "202",
    "thumb": "https://i.ytimg.com/vi/jok_qRorFSU/mqdefault.jpg?v=6b26ea73",
    "trusted": true,
    "embed": true
@@ -109,8 +133,32 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "151",
+   "viewers": "170",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "5Chr8wInhIo",
+   "title": "【R.R.D.】Rd.3 #36 Qualifying",
+   "channel": "SUPER GT Official Channel",
+   "kind": "recent",
+   "date": "2026-12-29T03:00:13Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/5Chr8wInhIo/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "FGm4Gq-xVmk",
+   "title": "FULL RACE: RACE 28 | 2018 Auckland | Supercars Throwback",
+   "channel": "Supercars",
+   "kind": "recent",
+   "date": "2026-12-29T03:00:12Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/FGm4Gq-xVmk/mqdefault.jpg",
    "trusted": true,
    "embed": true
   },
@@ -308,18 +356,6 @@ window.DG_RACING_AUTO = {
   },
   {
    "type": "video",
-   "id": "1AxXjbXkxmo",
-   "title": "Home Glory & Title Shock in Spielberg! | Highlights DTM Race 2 – Red Bull Ring 2022",
-   "channel": "DTM",
-   "kind": "recent",
-   "date": "2026-12-27T13:00:13Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/1AxXjbXkxmo/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
    "id": "hc5mxYCSB-I",
    "title": "WRC More Than Machine S3 E4: Sink or Swim | Croatia Rally & EKO Acropolis Rally Greece",
    "channel": "FIA World Rally Championship",
@@ -351,18 +387,6 @@ window.DG_RACING_AUTO = {
    "date": "2026-12-26T15:00:37Z",
    "viewers": null,
    "thumb": "https://i.ytimg.com/vi/JrtROBxg62w/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "9KEbSQU8Idg",
-   "title": "Rast Back in the Title Fight? | Highlights DTM Race 1 – Red Bull Ring 2022",
-   "channel": "DTM",
-   "kind": "recent",
-   "date": "2026-12-26T13:00:31Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/9KEbSQU8Idg/mqdefault.jpg",
    "trusted": true,
    "embed": true
   },
@@ -459,18 +483,6 @@ window.DG_RACING_AUTO = {
    "date": "2026-12-24T15:02:29Z",
    "viewers": null,
    "thumb": "https://i.ytimg.com/vi/yldwcQhEUsE/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "OdIbZ6Td3vM",
-   "title": "DTM 2008 Round 3: Mugello | Official International Highlights",
-   "channel": "DTM",
-   "kind": "recent",
-   "date": "2026-12-24T15:00:11Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/OdIbZ6Td3vM/mqdefault.jpg",
    "trusted": true,
    "embed": true
   },
