@@ -1,16 +1,16 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-29T17:00+00:00",
+ "updated": "2026-12-29T17:31+00:00",
  "slots": [
   {
    "type": "video",
-   "id": "ZEnZRen57bE",
-   "title": "LIVE PREVIEW: 2027 Tulsa Shootout - Tuesday",
+   "id": "YA1ruaeoZZY",
+   "title": "LIVE NOW: FloRacing 24/7",
    "channel": "FloRacing",
-   "kind": "live",
-   "date": "2026-12-29T14:01:02Z",
-   "viewers": "3046",
-   "thumb": "https://i.ytimg.com/vi/ZEnZRen57bE/mqdefault.jpg?v=6b3090c7",
+   "kind": "loop",
+   "date": "2025-10-14T14:49:37Z",
+   "viewers": "409",
+   "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
   },
@@ -21,20 +21,20 @@ window.DG_RACING_AUTO = {
    "channel": "MotorWeek",
    "kind": "loop",
    "date": "2026-12-24T12:24:12Z",
-   "viewers": "171",
+   "viewers": "179",
    "thumb": "https://i.ytimg.com/vi/jok_qRorFSU/mqdefault.jpg?v=6b26ea73",
    "trusted": true,
    "embed": true
   },
   {
    "type": "video",
-   "id": "YA1ruaeoZZY",
-   "title": "LIVE NOW: FloRacing 24/7",
+   "id": "U7bi71k3qdU",
+   "title": "✅ Slider cleared. Brexton Busch made some moves in his #TulsaShootout heat race Monday. 🫡",
    "channel": "FloRacing",
-   "kind": "loop",
-   "date": "2025-10-14T14:49:37Z",
-   "viewers": "74",
-   "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
+   "kind": "recent",
+   "date": "2026-12-29T17:14:08Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/U7bi71k3qdU/mqdefault.jpg",
    "trusted": true,
    "embed": true
   }
@@ -42,14 +42,14 @@ window.DG_RACING_AUTO = {
  "live": [
   {
    "type": "video",
-   "id": "ZEnZRen57bE",
-   "title": "LIVE PREVIEW: 2027 Tulsa Shootout - Tuesday",
-   "channel": "FloRacing",
+   "id": "bKEzTQ-P6Eg",
+   "title": "🎆 The 2027 New Year Resolution Race LIVE from Bradenton Motorsports Park!  - Tuesday🎆",
+   "channel": "MotorManiaTV",
    "kind": "live",
-   "date": "2026-12-29T14:01:02Z",
-   "viewers": "3046",
-   "thumb": "https://i.ytimg.com/vi/ZEnZRen57bE/mqdefault.jpg?v=6b3090c7",
-   "trusted": true,
+   "date": "2026-12-29T16:30:30Z",
+   "viewers": "613",
+   "thumb": "https://i.ytimg.com/vi/bKEzTQ-P6Eg/mqdefault.jpg?v=6b3141c9",
+   "trusted": false,
    "embed": true
   },
   {
@@ -59,7 +59,7 @@ window.DG_RACING_AUTO = {
    "channel": "MRP Lordco TV",
    "kind": "live",
    "date": "2026-12-17T00:59:08Z",
-   "viewers": null,
+   "viewers": "3",
    "thumb": "https://i.ytimg.com/vi/W-USUz96rQ8/mqdefault.jpg?v=6b233773",
    "trusted": false,
    "embed": true
@@ -80,14 +80,14 @@ window.DG_RACING_AUTO = {
  "found": [
   {
    "type": "video",
-   "id": "ZEnZRen57bE",
-   "title": "LIVE PREVIEW: 2027 Tulsa Shootout - Tuesday",
-   "channel": "FloRacing",
+   "id": "bKEzTQ-P6Eg",
+   "title": "🎆 The 2027 New Year Resolution Race LIVE from Bradenton Motorsports Park!  - Tuesday🎆",
+   "channel": "MotorManiaTV",
    "kind": "live",
-   "date": "2026-12-29T14:01:02Z",
-   "viewers": "3046",
-   "thumb": "https://i.ytimg.com/vi/ZEnZRen57bE/mqdefault.jpg?v=6b3090c7",
-   "trusted": true,
+   "date": "2026-12-29T16:30:30Z",
+   "viewers": "613",
+   "thumb": "https://i.ytimg.com/vi/bKEzTQ-P6Eg/mqdefault.jpg?v=6b3141c9",
+   "trusted": false,
    "embed": true
   },
   {
@@ -97,7 +97,7 @@ window.DG_RACING_AUTO = {
    "channel": "MRP Lordco TV",
    "kind": "live",
    "date": "2026-12-17T00:59:08Z",
-   "viewers": null,
+   "viewers": "3",
    "thumb": "https://i.ytimg.com/vi/W-USUz96rQ8/mqdefault.jpg?v=6b233773",
    "trusted": false,
    "embed": true
@@ -116,25 +116,73 @@ window.DG_RACING_AUTO = {
   },
   {
    "type": "video",
+   "id": "YA1ruaeoZZY",
+   "title": "LIVE NOW: FloRacing 24/7",
+   "channel": "FloRacing",
+   "kind": "loop",
+   "date": "2025-10-14T14:49:37Z",
+   "viewers": "409",
+   "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
    "id": "jok_qRorFSU",
    "title": "MotorWeek 90's Christmas Retro Marathon | Seasons 9-19 (1990-2000)",
    "channel": "MotorWeek",
    "kind": "loop",
    "date": "2026-12-24T12:24:12Z",
-   "viewers": "171",
+   "viewers": "179",
    "thumb": "https://i.ytimg.com/vi/jok_qRorFSU/mqdefault.jpg?v=6b26ea73",
    "trusted": true,
    "embed": true
   },
   {
    "type": "video",
-   "id": "YA1ruaeoZZY",
-   "title": "LIVE NOW: FloRacing 24/7",
+   "id": "U7bi71k3qdU",
+   "title": "✅ Slider cleared. Brexton Busch made some moves in his #TulsaShootout heat race Monday. 🫡",
    "channel": "FloRacing",
-   "kind": "loop",
-   "date": "2025-10-14T14:49:37Z",
-   "viewers": "74",
-   "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
+   "kind": "recent",
+   "date": "2026-12-29T17:14:08Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/U7bi71k3qdU/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "3nytrm6it5M",
+   "title": "Porsche and Ferrari COLLIDE in Championship Decider! | 8 Hours of Bahrain 2021 | FIA WEC",
+   "channel": "FIA World Endurance Championship",
+   "kind": "recent",
+   "date": "2026-12-29T17:00:39Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/3nytrm6it5M/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "SFuABvypggw",
+   "title": "The MotoGP riders' Dream Instagram Collab 📲😎",
+   "channel": "MotoGP",
+   "kind": "recent",
+   "date": "2026-12-29T17:00:21Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/SFuABvypggw/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "JFI5q2_9puM",
+   "title": "Championship Chaos in Austria! | DTM 2022 Red Bull Ring Race Highlight",
+   "channel": "DTM",
+   "kind": "recent",
+   "date": "2026-12-29T17:00:13Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/JFI5q2_9puM/mqdefault.jpg",
    "trusted": true,
    "embed": true
   },
@@ -315,18 +363,6 @@ window.DG_RACING_AUTO = {
    "date": "2026-12-28T17:00:13Z",
    "viewers": null,
    "thumb": "https://i.ytimg.com/vi/NIauyjAkXUk/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "cdmWcopHnq8",
-   "title": "LIVE PREVIEW: 2027 Tulsa Shootout - Monday Practice",
-   "channel": "FloRacing",
-   "kind": "recent",
-   "date": "2026-12-28T14:02:01Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/cdmWcopHnq8/mqdefault.jpg",
    "trusted": true,
    "embed": true
   },
