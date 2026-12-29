@@ -1,6 +1,6 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-29T16:30+00:00",
+ "updated": "2026-12-29T17:00+00:00",
  "slots": [
   {
    "type": "video",
@@ -9,7 +9,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "live",
    "date": "2026-12-29T14:01:02Z",
-   "viewers": "2505",
+   "viewers": "3046",
    "thumb": "https://i.ytimg.com/vi/ZEnZRen57bE/mqdefault.jpg?v=6b3090c7",
    "trusted": true,
    "embed": true
@@ -21,7 +21,7 @@ window.DG_RACING_AUTO = {
    "channel": "MotorWeek",
    "kind": "loop",
    "date": "2026-12-24T12:24:12Z",
-   "viewers": "180",
+   "viewers": "171",
    "thumb": "https://i.ytimg.com/vi/jok_qRorFSU/mqdefault.jpg?v=6b26ea73",
    "trusted": true,
    "embed": true
@@ -33,7 +33,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "55",
+   "viewers": "74",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
@@ -47,21 +47,9 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "live",
    "date": "2026-12-29T14:01:02Z",
-   "viewers": "2505",
+   "viewers": "3046",
    "thumb": "https://i.ytimg.com/vi/ZEnZRen57bE/mqdefault.jpg?v=6b3090c7",
    "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "86hls2cjyC8",
-   "title": "Beamng drag Racing",
-   "channel": "Car Freak",
-   "kind": "live",
-   "date": "2026-12-29T16:02:00Z",
-   "viewers": "5",
-   "thumb": "https://i.ytimg.com/vi/86hls2cjyC8/mqdefault.jpg?v=7",
-   "trusted": false,
    "embed": true
   },
   {
@@ -71,7 +59,7 @@ window.DG_RACING_AUTO = {
    "channel": "MRP Lordco TV",
    "kind": "live",
    "date": "2026-12-17T00:59:08Z",
-   "viewers": "1",
+   "viewers": null,
    "thumb": "https://i.ytimg.com/vi/W-USUz96rQ8/mqdefault.jpg?v=6b233773",
    "trusted": false,
    "embed": true
@@ -97,21 +85,9 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "live",
    "date": "2026-12-29T14:01:02Z",
-   "viewers": "2505",
+   "viewers": "3046",
    "thumb": "https://i.ytimg.com/vi/ZEnZRen57bE/mqdefault.jpg?v=6b3090c7",
    "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "86hls2cjyC8",
-   "title": "Beamng drag Racing",
-   "channel": "Car Freak",
-   "kind": "live",
-   "date": "2026-12-29T16:02:00Z",
-   "viewers": "5",
-   "thumb": "https://i.ytimg.com/vi/86hls2cjyC8/mqdefault.jpg?v=7",
-   "trusted": false,
    "embed": true
   },
   {
@@ -121,7 +97,7 @@ window.DG_RACING_AUTO = {
    "channel": "MRP Lordco TV",
    "kind": "live",
    "date": "2026-12-17T00:59:08Z",
-   "viewers": "1",
+   "viewers": null,
    "thumb": "https://i.ytimg.com/vi/W-USUz96rQ8/mqdefault.jpg?v=6b233773",
    "trusted": false,
    "embed": true
@@ -145,7 +121,7 @@ window.DG_RACING_AUTO = {
    "channel": "MotorWeek",
    "kind": "loop",
    "date": "2026-12-24T12:24:12Z",
-   "viewers": "180",
+   "viewers": "171",
    "thumb": "https://i.ytimg.com/vi/jok_qRorFSU/mqdefault.jpg?v=6b26ea73",
    "trusted": true,
    "embed": true
@@ -157,7 +133,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "55",
+   "viewers": "74",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
@@ -303,18 +279,6 @@ window.DG_RACING_AUTO = {
    "date": "2026-12-28T23:00:10Z",
    "viewers": null,
    "thumb": "https://i.ytimg.com/vi/AUbGntNQhVY/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "-gc9IwzPNsg",
-   "title": "🔥 Practice has been busy, to say the least. But we are racing tonight. #TulsaShootout 👍 🏁",
-   "channel": "FloRacing",
-   "kind": "recent",
-   "date": "2026-12-28T20:31:23Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/-gc9IwzPNsg/mqdefault.jpg",
    "trusted": true,
    "embed": true
   },
