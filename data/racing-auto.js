@@ -1,6 +1,6 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-29T00:00+00:00",
+ "updated": "2026-12-29T00:30+00:00",
  "slots": [
   {
    "type": "video",
@@ -9,7 +9,7 @@ window.DG_RACING_AUTO = {
    "channel": "MotorWeek",
    "kind": "loop",
    "date": "2026-12-24T12:24:12Z",
-   "viewers": "177",
+   "viewers": "178",
    "thumb": "https://i.ytimg.com/vi/jok_qRorFSU/mqdefault.jpg?v=6b26ea73",
    "trusted": true,
    "embed": true
@@ -21,20 +21,20 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "64",
+   "viewers": "98",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
   },
   {
    "type": "video",
-   "id": "GwpJPNH2e-c",
-   "title": "Ride on-board with Ricky Thornton Jr. as he dials in his winged outlaw micro sprint during practice.",
+   "id": "p_mxW5-6Adc",
+   "title": "🪰 Logan Seavey loves racing in Australia but does not love the flies #HighLimitRacing.",
    "channel": "FloRacing",
    "kind": "recent",
-   "date": "2026-12-28T23:15:09Z",
+   "date": "2026-12-29T00:00:17Z",
    "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/GwpJPNH2e-c/mqdefault.jpg",
+   "thumb": "https://i.ytimg.com/vi/p_mxW5-6Adc/mqdefault.jpg",
    "trusted": true,
    "embed": true
   }
@@ -47,7 +47,7 @@ window.DG_RACING_AUTO = {
    "channel": "MRP Lordco TV",
    "kind": "live",
    "date": "2026-12-17T00:59:08Z",
-   "viewers": null,
+   "viewers": "2",
    "thumb": "https://i.ytimg.com/vi/W-USUz96rQ8/mqdefault.jpg?v=6b233773",
    "trusted": false,
    "embed": true
@@ -73,7 +73,7 @@ window.DG_RACING_AUTO = {
    "channel": "MRP Lordco TV",
    "kind": "live",
    "date": "2026-12-17T00:59:08Z",
-   "viewers": null,
+   "viewers": "2",
    "thumb": "https://i.ytimg.com/vi/W-USUz96rQ8/mqdefault.jpg?v=6b233773",
    "trusted": false,
    "embed": true
@@ -97,7 +97,7 @@ window.DG_RACING_AUTO = {
    "channel": "MotorWeek",
    "kind": "loop",
    "date": "2026-12-24T12:24:12Z",
-   "viewers": "177",
+   "viewers": "178",
    "thumb": "https://i.ytimg.com/vi/jok_qRorFSU/mqdefault.jpg?v=6b26ea73",
    "trusted": true,
    "embed": true
@@ -109,8 +109,20 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "64",
+   "viewers": "98",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "p_mxW5-6Adc",
+   "title": "🪰 Logan Seavey loves racing in Australia but does not love the flies #HighLimitRacing.",
+   "channel": "FloRacing",
+   "kind": "recent",
+   "date": "2026-12-29T00:00:17Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/p_mxW5-6Adc/mqdefault.jpg",
    "trusted": true,
    "embed": true
   },
@@ -134,7 +146,7 @@ window.DG_RACING_AUTO = {
    "kind": "recent",
    "date": "2026-12-28T23:01:28Z",
    "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/yiHrgr_DaxA/mqdefault.jpg?v=6b32e854",
+   "thumb": "https://i.ytimg.com/vi/yiHrgr_DaxA/mqdefault.jpg",
    "trusted": true,
    "embed": true
   },
@@ -243,18 +255,6 @@ window.DG_RACING_AUTO = {
    "date": "2026-12-28T01:00:07Z",
    "viewers": null,
    "thumb": "https://i.ytimg.com/vi/cQISLOEPzOs/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "yW0pb4K1FGk",
-   "title": "🎤 🏁 FloRacing #TulsaShootout broadcaster Chris Wilner will be racing this year. A solid draw. 👍",
-   "channel": "FloRacing",
-   "kind": "recent",
-   "date": "2026-12-27T22:47:47Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/yW0pb4K1FGk/mqdefault.jpg",
    "trusted": true,
    "embed": true
   },
