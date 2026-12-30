@@ -1,7 +1,19 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-30T08:30+00:00",
+ "updated": "2026-12-30T09:00+00:00",
  "slots": [
+  {
+   "type": "video",
+   "id": "BusMYOi-6uk",
+   "title": "LIVE PREVIEW: High Limit International at Perth Motorplex - Day 3",
+   "channel": "FloRacing",
+   "kind": "live",
+   "date": "2026-12-30T08:54:16Z",
+   "viewers": "174",
+   "thumb": "https://i.ytimg.com/vi/BusMYOi-6uk/mqdefault.jpg?v=6b309850",
+   "trusted": true,
+   "embed": true
+  },
   {
    "type": "video",
    "id": "jok_qRorFSU",
@@ -9,7 +21,7 @@ window.DG_RACING_AUTO = {
    "channel": "MotorWeek",
    "kind": "loop",
    "date": "2026-12-24T12:24:12Z",
-   "viewers": "245",
+   "viewers": "251",
    "thumb": "https://i.ytimg.com/vi/jok_qRorFSU/mqdefault.jpg?v=6b26ea73",
    "trusted": true,
    "embed": true
@@ -21,20 +33,8 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "53",
+   "viewers": "45",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "K5ifrdXARRo",
-   "title": "【R.R.D.】Rd.8 #100 Final",
-   "channel": "SUPER GT Official Channel",
-   "kind": "recent",
-   "date": "2026-12-30T03:00:10Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/K5ifrdXARRo/mqdefault.jpg",
    "trusted": true,
    "embed": true
   }
@@ -42,12 +42,24 @@ window.DG_RACING_AUTO = {
  "live": [
   {
    "type": "video",
+   "id": "BusMYOi-6uk",
+   "title": "LIVE PREVIEW: High Limit International at Perth Motorplex - Day 3",
+   "channel": "FloRacing",
+   "kind": "live",
+   "date": "2026-12-30T08:54:16Z",
+   "viewers": "174",
+   "thumb": "https://i.ytimg.com/vi/BusMYOi-6uk/mqdefault.jpg?v=6b309850",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
    "id": "W-USUz96rQ8",
    "title": "Mission Raceway Drag Racer Christmas \"Fireplace\" Channel",
    "channel": "MRP Lordco TV",
    "kind": "live",
    "date": "2026-12-17T00:59:08Z",
-   "viewers": "3",
+   "viewers": "5",
    "thumb": "https://i.ytimg.com/vi/W-USUz96rQ8/mqdefault.jpg?v=6b233773",
    "trusted": false,
    "embed": true
@@ -68,12 +80,24 @@ window.DG_RACING_AUTO = {
  "found": [
   {
    "type": "video",
+   "id": "BusMYOi-6uk",
+   "title": "LIVE PREVIEW: High Limit International at Perth Motorplex - Day 3",
+   "channel": "FloRacing",
+   "kind": "live",
+   "date": "2026-12-30T08:54:16Z",
+   "viewers": "174",
+   "thumb": "https://i.ytimg.com/vi/BusMYOi-6uk/mqdefault.jpg?v=6b309850",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
    "id": "W-USUz96rQ8",
    "title": "Mission Raceway Drag Racer Christmas \"Fireplace\" Channel",
    "channel": "MRP Lordco TV",
    "kind": "live",
    "date": "2026-12-17T00:59:08Z",
-   "viewers": "3",
+   "viewers": "5",
    "thumb": "https://i.ytimg.com/vi/W-USUz96rQ8/mqdefault.jpg?v=6b233773",
    "trusted": false,
    "embed": true
@@ -97,7 +121,7 @@ window.DG_RACING_AUTO = {
    "channel": "MotorWeek",
    "kind": "loop",
    "date": "2026-12-24T12:24:12Z",
-   "viewers": "245",
+   "viewers": "251",
    "thumb": "https://i.ytimg.com/vi/jok_qRorFSU/mqdefault.jpg?v=6b26ea73",
    "trusted": true,
    "embed": true
@@ -109,7 +133,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "53",
+   "viewers": "45",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
@@ -233,18 +257,6 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/pzDQfewsGlo/mqdefault.jpg",
    "trusted": true,
    "embed": false
-  },
-  {
-   "type": "video",
-   "id": "u6K0GnHHh7I",
-   "title": "High Limit International Night #2 at Perth Motorplex 12/29/26 | Highlights",
-   "channel": "FloRacing",
-   "kind": "recent",
-   "date": "2026-12-29T13:27:13Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/u6K0GnHHh7I/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
   },
   {
    "type": "video",
