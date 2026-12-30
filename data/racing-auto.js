@@ -1,6 +1,6 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-30T15:30+00:00",
+ "updated": "2026-12-30T16:00+00:00",
  "slots": [
   {
    "type": "video",
@@ -9,20 +9,8 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "live",
    "date": "2026-12-30T14:00:57Z",
-   "viewers": "1977",
+   "viewers": "2389",
    "thumb": "https://i.ytimg.com/vi/v4CB4sxXfqw/mqdefault.jpg?v=6b309126",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "dBAYSQ2xll8",
-   "title": "🔴 Watch Full INDYCAR Races Live | Classic Race Marathon",
-   "channel": "NTT INDYCAR SERIES",
-   "kind": "upcoming",
-   "date": "2026-12-30T16:00:00Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/dBAYSQ2xll8/mqdefault.jpg?v=6b35206b",
    "trusted": true,
    "embed": true
   },
@@ -33,8 +21,20 @@ window.DG_RACING_AUTO = {
    "channel": "MotorWeek",
    "kind": "loop",
    "date": "2026-12-24T12:24:12Z",
-   "viewers": "240",
+   "viewers": "222",
    "thumb": "https://i.ytimg.com/vi/jok_qRorFSU/mqdefault.jpg?v=6b26ea73",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "YA1ruaeoZZY",
+   "title": "LIVE NOW: FloRacing 24/7",
+   "channel": "FloRacing",
+   "kind": "loop",
+   "date": "2025-10-14T14:49:37Z",
+   "viewers": "77",
+   "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
   }
@@ -47,9 +47,21 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "live",
    "date": "2026-12-30T14:00:57Z",
-   "viewers": "1977",
+   "viewers": "2389",
    "thumb": "https://i.ytimg.com/vi/v4CB4sxXfqw/mqdefault.jpg?v=6b309126",
    "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "1KHZOq-rjQg",
+   "title": "🎆 The 2027 New Year Resolution Race LIVE from Bradenton Motorsports Park!  - Wednesday🎆",
+   "channel": "MotorManiaTV",
+   "kind": "live",
+   "date": "2026-12-30T14:59:59Z",
+   "viewers": "906",
+   "thumb": "https://i.ytimg.com/vi/1KHZOq-rjQg/mqdefault.jpg?v=6b314356",
+   "trusted": false,
    "embed": true
   },
   {
@@ -59,7 +71,7 @@ window.DG_RACING_AUTO = {
    "channel": "MRP Lordco TV",
    "kind": "live",
    "date": "2026-12-17T00:59:08Z",
-   "viewers": "3",
+   "viewers": "1",
    "thumb": "https://i.ytimg.com/vi/W-USUz96rQ8/mqdefault.jpg?v=6b233773",
    "trusted": false,
    "embed": true
@@ -85,9 +97,21 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "live",
    "date": "2026-12-30T14:00:57Z",
-   "viewers": "1977",
+   "viewers": "2389",
    "thumb": "https://i.ytimg.com/vi/v4CB4sxXfqw/mqdefault.jpg?v=6b309126",
    "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "1KHZOq-rjQg",
+   "title": "🎆 The 2027 New Year Resolution Race LIVE from Bradenton Motorsports Park!  - Wednesday🎆",
+   "channel": "MotorManiaTV",
+   "kind": "live",
+   "date": "2026-12-30T14:59:59Z",
+   "viewers": "906",
+   "thumb": "https://i.ytimg.com/vi/1KHZOq-rjQg/mqdefault.jpg?v=6b314356",
+   "trusted": false,
    "embed": true
   },
   {
@@ -97,7 +121,7 @@ window.DG_RACING_AUTO = {
    "channel": "MRP Lordco TV",
    "kind": "live",
    "date": "2026-12-17T00:59:08Z",
-   "viewers": "3",
+   "viewers": "1",
    "thumb": "https://i.ytimg.com/vi/W-USUz96rQ8/mqdefault.jpg?v=6b233773",
    "trusted": false,
    "embed": true
@@ -116,24 +140,12 @@ window.DG_RACING_AUTO = {
   },
   {
    "type": "video",
-   "id": "dBAYSQ2xll8",
-   "title": "🔴 Watch Full INDYCAR Races Live | Classic Race Marathon",
-   "channel": "NTT INDYCAR SERIES",
-   "kind": "upcoming",
-   "date": "2026-12-30T16:00:00Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/dBAYSQ2xll8/mqdefault.jpg?v=6b35206b",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
    "id": "jok_qRorFSU",
    "title": "MotorWeek 90's Christmas Retro Marathon | Seasons 9-19 (1990-2000)",
    "channel": "MotorWeek",
    "kind": "loop",
    "date": "2026-12-24T12:24:12Z",
-   "viewers": "240",
+   "viewers": "222",
    "thumb": "https://i.ytimg.com/vi/jok_qRorFSU/mqdefault.jpg?v=6b26ea73",
    "trusted": true,
    "embed": true
@@ -145,8 +157,20 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "73",
+   "viewers": "77",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "dBAYSQ2xll8",
+   "title": "🔴 Watch Full INDYCAR Races Live | Classic Race Marathon",
+   "channel": "NTT INDYCAR SERIES",
+   "kind": "loop",
+   "date": "2026-12-30T16:00:18Z",
+   "viewers": "11",
+   "thumb": "https://i.ytimg.com/vi/dBAYSQ2xll8/mqdefault.jpg?v=6b35206b",
    "trusted": true,
    "embed": true
   },
