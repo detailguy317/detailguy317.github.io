@@ -1,6 +1,6 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-30T17:30+00:00",
+ "updated": "2026-12-30T18:00+00:00",
  "slots": [
   {
    "type": "video",
@@ -9,7 +9,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "live",
    "date": "2026-12-30T14:00:57Z",
-   "viewers": "3266",
+   "viewers": "3287",
    "thumb": "https://i.ytimg.com/vi/v4CB4sxXfqw/mqdefault.jpg?v=6b309126",
    "trusted": true,
    "embed": true
@@ -21,7 +21,7 @@ window.DG_RACING_AUTO = {
    "channel": "MotorWeek",
    "kind": "loop",
    "date": "2026-12-24T12:24:12Z",
-   "viewers": "231",
+   "viewers": "233",
    "thumb": "https://i.ytimg.com/vi/jok_qRorFSU/mqdefault.jpg?v=6b26ea73",
    "trusted": true,
    "embed": true
@@ -33,7 +33,7 @@ window.DG_RACING_AUTO = {
    "channel": "NTT INDYCAR SERIES",
    "kind": "loop",
    "date": "2026-12-30T16:00:18Z",
-   "viewers": "186",
+   "viewers": "200",
    "thumb": "https://i.ytimg.com/vi/dBAYSQ2xll8/mqdefault.jpg?v=6b35206b",
    "trusted": true,
    "embed": true
@@ -47,7 +47,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "live",
    "date": "2026-12-30T14:00:57Z",
-   "viewers": "3266",
+   "viewers": "3287",
    "thumb": "https://i.ytimg.com/vi/v4CB4sxXfqw/mqdefault.jpg?v=6b309126",
    "trusted": true,
    "embed": true
@@ -59,8 +59,20 @@ window.DG_RACING_AUTO = {
    "channel": "MotorManiaTV",
    "kind": "live",
    "date": "2026-12-30T14:59:59Z",
-   "viewers": "1341",
+   "viewers": "1499",
    "thumb": "https://i.ytimg.com/vi/1KHZOq-rjQg/mqdefault.jpg?v=6b314356",
+   "trusted": false,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "3Z01qzHa2bs",
+   "title": "НОВИЯ ЕВЕНТ В DRAG RACING STREETS 🤯",
+   "channel": "H2 Team",
+   "kind": "live",
+   "date": "2026-12-30T17:31:05Z",
+   "viewers": "7",
+   "thumb": "https://i.ytimg.com/vi/3Z01qzHa2bs/mqdefault.jpg?v=6b353dac",
    "trusted": false,
    "embed": true
   },
@@ -71,7 +83,7 @@ window.DG_RACING_AUTO = {
    "channel": "MRP Lordco TV",
    "kind": "live",
    "date": "2026-12-17T00:59:08Z",
-   "viewers": null,
+   "viewers": "1",
    "thumb": "https://i.ytimg.com/vi/W-USUz96rQ8/mqdefault.jpg?v=6b233773",
    "trusted": false,
    "embed": true
@@ -97,7 +109,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "live",
    "date": "2026-12-30T14:00:57Z",
-   "viewers": "3266",
+   "viewers": "3287",
    "thumb": "https://i.ytimg.com/vi/v4CB4sxXfqw/mqdefault.jpg?v=6b309126",
    "trusted": true,
    "embed": true
@@ -109,8 +121,20 @@ window.DG_RACING_AUTO = {
    "channel": "MotorManiaTV",
    "kind": "live",
    "date": "2026-12-30T14:59:59Z",
-   "viewers": "1341",
+   "viewers": "1499",
    "thumb": "https://i.ytimg.com/vi/1KHZOq-rjQg/mqdefault.jpg?v=6b314356",
+   "trusted": false,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "3Z01qzHa2bs",
+   "title": "НОВИЯ ЕВЕНТ В DRAG RACING STREETS 🤯",
+   "channel": "H2 Team",
+   "kind": "live",
+   "date": "2026-12-30T17:31:05Z",
+   "viewers": "7",
+   "thumb": "https://i.ytimg.com/vi/3Z01qzHa2bs/mqdefault.jpg?v=6b353dac",
    "trusted": false,
    "embed": true
   },
@@ -121,7 +145,7 @@ window.DG_RACING_AUTO = {
    "channel": "MRP Lordco TV",
    "kind": "live",
    "date": "2026-12-17T00:59:08Z",
-   "viewers": null,
+   "viewers": "1",
    "thumb": "https://i.ytimg.com/vi/W-USUz96rQ8/mqdefault.jpg?v=6b233773",
    "trusted": false,
    "embed": true
@@ -145,7 +169,7 @@ window.DG_RACING_AUTO = {
    "channel": "MotorWeek",
    "kind": "loop",
    "date": "2026-12-24T12:24:12Z",
-   "viewers": "231",
+   "viewers": "233",
    "thumb": "https://i.ytimg.com/vi/jok_qRorFSU/mqdefault.jpg?v=6b26ea73",
    "trusted": true,
    "embed": true
@@ -157,7 +181,7 @@ window.DG_RACING_AUTO = {
    "channel": "NTT INDYCAR SERIES",
    "kind": "loop",
    "date": "2026-12-30T16:00:18Z",
-   "viewers": "186",
+   "viewers": "200",
    "thumb": "https://i.ytimg.com/vi/dBAYSQ2xll8/mqdefault.jpg?v=6b35206b",
    "trusted": true,
    "embed": true
@@ -169,7 +193,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "91",
+   "viewers": "97",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
@@ -555,18 +579,6 @@ window.DG_RACING_AUTO = {
    "date": "2026-12-26T13:00:31Z",
    "viewers": null,
    "thumb": "https://i.ytimg.com/vi/9KEbSQU8Idg/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "wYzXigFNLZQ",
-   "title": "2027 Slate Truck Prototype | Quick Spin",
-   "channel": "MotorWeek",
-   "kind": "recent",
-   "date": "2026-12-26T11:00:09Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/wYzXigFNLZQ/mqdefault.jpg",
    "trusted": true,
    "embed": true
   }
