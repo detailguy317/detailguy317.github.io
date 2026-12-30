@@ -1,6 +1,6 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-30T16:00+00:00",
+ "updated": "2026-12-30T16:14+00:00",
  "slots": [
   {
    "type": "video",
@@ -9,7 +9,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "live",
    "date": "2026-12-30T14:00:57Z",
-   "viewers": "2389",
+   "viewers": "2262",
    "thumb": "https://i.ytimg.com/vi/v4CB4sxXfqw/mqdefault.jpg?v=6b309126",
    "trusted": true,
    "embed": true
@@ -21,20 +21,20 @@ window.DG_RACING_AUTO = {
    "channel": "MotorWeek",
    "kind": "loop",
    "date": "2026-12-24T12:24:12Z",
-   "viewers": "222",
+   "viewers": "219",
    "thumb": "https://i.ytimg.com/vi/jok_qRorFSU/mqdefault.jpg?v=6b26ea73",
    "trusted": true,
    "embed": true
   },
   {
    "type": "video",
-   "id": "YA1ruaeoZZY",
-   "title": "LIVE NOW: FloRacing 24/7",
-   "channel": "FloRacing",
+   "id": "dBAYSQ2xll8",
+   "title": "🔴 Watch Full INDYCAR Races Live | Classic Race Marathon",
+   "channel": "NTT INDYCAR SERIES",
    "kind": "loop",
-   "date": "2025-10-14T14:49:37Z",
-   "viewers": "77",
-   "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
+   "date": "2026-12-30T16:00:18Z",
+   "viewers": "112",
+   "thumb": "https://i.ytimg.com/vi/dBAYSQ2xll8/mqdefault.jpg?v=6b35206b",
    "trusted": true,
    "embed": true
   }
@@ -47,7 +47,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "live",
    "date": "2026-12-30T14:00:57Z",
-   "viewers": "2389",
+   "viewers": "2262",
    "thumb": "https://i.ytimg.com/vi/v4CB4sxXfqw/mqdefault.jpg?v=6b309126",
    "trusted": true,
    "embed": true
@@ -59,7 +59,7 @@ window.DG_RACING_AUTO = {
    "channel": "MotorManiaTV",
    "kind": "live",
    "date": "2026-12-30T14:59:59Z",
-   "viewers": "906",
+   "viewers": "1080",
    "thumb": "https://i.ytimg.com/vi/1KHZOq-rjQg/mqdefault.jpg?v=6b314356",
    "trusted": false,
    "embed": true
@@ -71,7 +71,7 @@ window.DG_RACING_AUTO = {
    "channel": "MRP Lordco TV",
    "kind": "live",
    "date": "2026-12-17T00:59:08Z",
-   "viewers": "1",
+   "viewers": null,
    "thumb": "https://i.ytimg.com/vi/W-USUz96rQ8/mqdefault.jpg?v=6b233773",
    "trusted": false,
    "embed": true
@@ -97,7 +97,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "live",
    "date": "2026-12-30T14:00:57Z",
-   "viewers": "2389",
+   "viewers": "2262",
    "thumb": "https://i.ytimg.com/vi/v4CB4sxXfqw/mqdefault.jpg?v=6b309126",
    "trusted": true,
    "embed": true
@@ -109,7 +109,7 @@ window.DG_RACING_AUTO = {
    "channel": "MotorManiaTV",
    "kind": "live",
    "date": "2026-12-30T14:59:59Z",
-   "viewers": "906",
+   "viewers": "1080",
    "thumb": "https://i.ytimg.com/vi/1KHZOq-rjQg/mqdefault.jpg?v=6b314356",
    "trusted": false,
    "embed": true
@@ -121,7 +121,7 @@ window.DG_RACING_AUTO = {
    "channel": "MRP Lordco TV",
    "kind": "live",
    "date": "2026-12-17T00:59:08Z",
-   "viewers": "1",
+   "viewers": null,
    "thumb": "https://i.ytimg.com/vi/W-USUz96rQ8/mqdefault.jpg?v=6b233773",
    "trusted": false,
    "embed": true
@@ -145,20 +145,8 @@ window.DG_RACING_AUTO = {
    "channel": "MotorWeek",
    "kind": "loop",
    "date": "2026-12-24T12:24:12Z",
-   "viewers": "222",
+   "viewers": "219",
    "thumb": "https://i.ytimg.com/vi/jok_qRorFSU/mqdefault.jpg?v=6b26ea73",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "YA1ruaeoZZY",
-   "title": "LIVE NOW: FloRacing 24/7",
-   "channel": "FloRacing",
-   "kind": "loop",
-   "date": "2025-10-14T14:49:37Z",
-   "viewers": "77",
-   "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
   },
@@ -169,8 +157,44 @@ window.DG_RACING_AUTO = {
    "channel": "NTT INDYCAR SERIES",
    "kind": "loop",
    "date": "2026-12-30T16:00:18Z",
-   "viewers": "11",
+   "viewers": "112",
    "thumb": "https://i.ytimg.com/vi/dBAYSQ2xll8/mqdefault.jpg?v=6b35206b",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "YA1ruaeoZZY",
+   "title": "LIVE NOW: FloRacing 24/7",
+   "channel": "FloRacing",
+   "kind": "loop",
+   "date": "2025-10-14T14:49:37Z",
+   "viewers": "74",
+   "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "g_1MGnU2NbM",
+   "title": "Biggest moments from the 2026 NHRA Season",
+   "channel": "NHRA",
+   "kind": "recent",
+   "date": "2026-12-30T16:00:27Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/g_1MGnU2NbM/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "xeK4ztMl8HU",
+   "title": "MotoGP Tissot Sprint HIGHLIGHTS ⚔️ 2026 Australian GP",
+   "channel": "MotoGP",
+   "kind": "recent",
+   "date": "2026-12-30T16:00:13Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/xeK4ztMl8HU/mqdefault.jpg",
    "trusted": true,
    "embed": true
   },
@@ -543,18 +567,6 @@ window.DG_RACING_AUTO = {
    "date": "2026-12-26T11:00:09Z",
    "viewers": null,
    "thumb": "https://i.ytimg.com/vi/wYzXigFNLZQ/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "uv7_0siwAJM",
-   "title": "Every Race Finish of the 2026 Season | FIA WEC",
-   "channel": "FIA World Endurance Championship",
-   "kind": "recent",
-   "date": "2026-12-25T17:00:31Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/uv7_0siwAJM/mqdefault.jpg",
    "trusted": true,
    "embed": true
   }
