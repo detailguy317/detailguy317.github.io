@@ -1,19 +1,7 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-30T00:00+00:00",
+ "updated": "2026-12-30T00:30+00:00",
  "slots": [
-  {
-   "type": "video",
-   "id": "fxFBBEF1Ooo",
-   "title": "LIVE PREVIEW: 2027 Tulsa Shootout - Tuesday Evening",
-   "channel": "FloRacing",
-   "kind": "live",
-   "date": "2026-12-29T23:21:10Z",
-   "viewers": "2373",
-   "thumb": "https://i.ytimg.com/vi/fxFBBEF1Ooo/mqdefault.jpg?v=6b343f61",
-   "trusted": true,
-   "embed": true
-  },
   {
    "type": "video",
    "id": "jok_qRorFSU",
@@ -21,7 +9,7 @@ window.DG_RACING_AUTO = {
    "channel": "MotorWeek",
    "kind": "loop",
    "date": "2026-12-24T12:24:12Z",
-   "viewers": "202",
+   "viewers": "207",
    "thumb": "https://i.ytimg.com/vi/jok_qRorFSU/mqdefault.jpg?v=6b26ea73",
    "trusted": true,
    "embed": true
@@ -33,8 +21,20 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "62",
+   "viewers": "87",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "wASedqiE3fA",
+   "title": "What’s your favorite race day tradition?",
+   "channel": "NHRA",
+   "kind": "recent",
+   "date": "2026-12-29T20:00:35Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/wASedqiE3fA/mqdefault.jpg",
    "trusted": true,
    "embed": true
   }
@@ -42,24 +42,12 @@ window.DG_RACING_AUTO = {
  "live": [
   {
    "type": "video",
-   "id": "fxFBBEF1Ooo",
-   "title": "LIVE PREVIEW: 2027 Tulsa Shootout - Tuesday Evening",
-   "channel": "FloRacing",
-   "kind": "live",
-   "date": "2026-12-29T23:21:10Z",
-   "viewers": "2373",
-   "thumb": "https://i.ytimg.com/vi/fxFBBEF1Ooo/mqdefault.jpg?v=6b343f61",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
    "id": "bKEzTQ-P6Eg",
    "title": "🎆 The 2027 New Year Resolution Race LIVE from Bradenton Motorsports Park!  - Tuesday🎆",
    "channel": "MotorManiaTV",
    "kind": "live",
    "date": "2026-12-29T16:30:30Z",
-   "viewers": "1176",
+   "viewers": "647",
    "thumb": "https://i.ytimg.com/vi/bKEzTQ-P6Eg/mqdefault.jpg?v=6b3141c9",
    "trusted": false,
    "embed": true
@@ -71,7 +59,7 @@ window.DG_RACING_AUTO = {
    "channel": "MRP Lordco TV",
    "kind": "live",
    "date": "2026-12-17T00:59:08Z",
-   "viewers": "2",
+   "viewers": "1",
    "thumb": "https://i.ytimg.com/vi/W-USUz96rQ8/mqdefault.jpg?v=6b233773",
    "trusted": false,
    "embed": true
@@ -92,24 +80,12 @@ window.DG_RACING_AUTO = {
  "found": [
   {
    "type": "video",
-   "id": "fxFBBEF1Ooo",
-   "title": "LIVE PREVIEW: 2027 Tulsa Shootout - Tuesday Evening",
-   "channel": "FloRacing",
-   "kind": "live",
-   "date": "2026-12-29T23:21:10Z",
-   "viewers": "2373",
-   "thumb": "https://i.ytimg.com/vi/fxFBBEF1Ooo/mqdefault.jpg?v=6b343f61",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
    "id": "bKEzTQ-P6Eg",
    "title": "🎆 The 2027 New Year Resolution Race LIVE from Bradenton Motorsports Park!  - Tuesday🎆",
    "channel": "MotorManiaTV",
    "kind": "live",
    "date": "2026-12-29T16:30:30Z",
-   "viewers": "1176",
+   "viewers": "647",
    "thumb": "https://i.ytimg.com/vi/bKEzTQ-P6Eg/mqdefault.jpg?v=6b3141c9",
    "trusted": false,
    "embed": true
@@ -121,7 +97,7 @@ window.DG_RACING_AUTO = {
    "channel": "MRP Lordco TV",
    "kind": "live",
    "date": "2026-12-17T00:59:08Z",
-   "viewers": "2",
+   "viewers": "1",
    "thumb": "https://i.ytimg.com/vi/W-USUz96rQ8/mqdefault.jpg?v=6b233773",
    "trusted": false,
    "embed": true
@@ -145,7 +121,7 @@ window.DG_RACING_AUTO = {
    "channel": "MotorWeek",
    "kind": "loop",
    "date": "2026-12-24T12:24:12Z",
-   "viewers": "202",
+   "viewers": "207",
    "thumb": "https://i.ytimg.com/vi/jok_qRorFSU/mqdefault.jpg?v=6b26ea73",
    "trusted": true,
    "embed": true
@@ -157,7 +133,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "62",
+   "viewers": "87",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
