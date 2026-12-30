@@ -1,6 +1,6 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-30T03:00+00:00",
+ "updated": "2026-12-30T03:30+00:00",
  "slots": [
   {
    "type": "video",
@@ -9,37 +9,49 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "75",
+   "viewers": "111",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
   },
   {
    "type": "video",
-   "id": "SFuABvypggw",
-   "title": "The MotoGP riders' Dream Instagram Collab 📲😎",
-   "channel": "MotoGP",
+   "id": "z0qHx1cDUyQ",
+   "title": "Nothing Can Prepare an INDYCAR Driver for These Questions",
+   "channel": "NTT INDYCAR SERIES",
    "kind": "recent",
-   "date": "2026-12-29T17:00:21Z",
+   "date": "2026-12-29T20:00:10Z",
    "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/SFuABvypggw/mqdefault.jpg",
+   "thumb": "https://i.ytimg.com/vi/z0qHx1cDUyQ/mqdefault.jpg",
    "trusted": true,
    "embed": true
   },
   {
    "type": "video",
-   "id": "LATll7CZhb8",
-   "title": "2013 Qatar GP | MotoGP™ Full Race",
-   "channel": "MotoGP",
+   "id": "FGm4Gq-xVmk",
+   "title": "FULL RACE: RACE 28 | 2018 Auckland | Supercars Throwback",
+   "channel": "Supercars",
    "kind": "recent",
-   "date": "2026-12-28T19:00:13Z",
+   "date": "2026-12-29T03:00:12Z",
    "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/LATll7CZhb8/mqdefault.jpg",
+   "thumb": "https://i.ytimg.com/vi/FGm4Gq-xVmk/mqdefault.jpg",
    "trusted": true,
    "embed": true
   }
  ],
  "live": [
+  {
+   "type": "video",
+   "id": "C1vYpKUbGNk",
+   "title": "🔴 LIVE! MODIF ONTHEL RACING & BALAP DRAG! | Onthel Life: Street Bike #bocilfm",
+   "channel": "ArdhiFM",
+   "kind": "live",
+   "date": "2026-12-30T03:28:17Z",
+   "viewers": "16",
+   "thumb": "https://i.ytimg.com/vi/C1vYpKUbGNk/mqdefault.jpg?v=6b3473cd",
+   "trusted": false,
+   "embed": true
+  },
   {
    "type": "video",
    "id": "W-USUz96rQ8",
@@ -59,7 +71,7 @@ window.DG_RACING_AUTO = {
    "channel": "Mopar Bro",
    "kind": "live",
    "date": "2026-11-15T23:36:50Z",
-   "viewers": null,
+   "viewers": "1",
    "thumb": "https://i.ytimg.com/vi/eesYd1DlpvE/mqdefault.jpg?v=6afa41bc",
    "trusted": false,
    "embed": true
@@ -68,6 +80,18 @@ window.DG_RACING_AUTO = {
  "found": [
   {
    "type": "video",
+   "id": "C1vYpKUbGNk",
+   "title": "🔴 LIVE! MODIF ONTHEL RACING & BALAP DRAG! | Onthel Life: Street Bike #bocilfm",
+   "channel": "ArdhiFM",
+   "kind": "live",
+   "date": "2026-12-30T03:28:17Z",
+   "viewers": "16",
+   "thumb": "https://i.ytimg.com/vi/C1vYpKUbGNk/mqdefault.jpg?v=6b3473cd",
+   "trusted": false,
+   "embed": true
+  },
+  {
+   "type": "video",
    "id": "W-USUz96rQ8",
    "title": "Mission Raceway Drag Racer Christmas \"Fireplace\" Channel",
    "channel": "MRP Lordco TV",
@@ -85,7 +109,7 @@ window.DG_RACING_AUTO = {
    "channel": "Mopar Bro",
    "kind": "live",
    "date": "2026-11-15T23:36:50Z",
-   "viewers": null,
+   "viewers": "1",
    "thumb": "https://i.ytimg.com/vi/eesYd1DlpvE/mqdefault.jpg?v=6afa41bc",
    "trusted": false,
    "embed": true
@@ -97,20 +121,20 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "75",
+   "viewers": "111",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
   },
   {
    "type": "video",
-   "id": "SFuABvypggw",
-   "title": "The MotoGP riders' Dream Instagram Collab 📲😎",
-   "channel": "MotoGP",
+   "id": "z0qHx1cDUyQ",
+   "title": "Nothing Can Prepare an INDYCAR Driver for These Questions",
+   "channel": "NTT INDYCAR SERIES",
    "kind": "recent",
-   "date": "2026-12-29T17:00:21Z",
+   "date": "2026-12-29T20:00:10Z",
    "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/SFuABvypggw/mqdefault.jpg",
+   "thumb": "https://i.ytimg.com/vi/z0qHx1cDUyQ/mqdefault.jpg",
    "trusted": true,
    "embed": true
   },
@@ -128,25 +152,25 @@ window.DG_RACING_AUTO = {
   },
   {
    "type": "video",
-   "id": "LATll7CZhb8",
-   "title": "2013 Qatar GP | MotoGP™ Full Race",
-   "channel": "MotoGP",
+   "id": "FGm4Gq-xVmk",
+   "title": "FULL RACE: RACE 28 | 2018 Auckland | Supercars Throwback",
+   "channel": "Supercars",
    "kind": "recent",
-   "date": "2026-12-28T19:00:13Z",
+   "date": "2026-12-29T03:00:12Z",
    "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/LATll7CZhb8/mqdefault.jpg",
+   "thumb": "https://i.ytimg.com/vi/FGm4Gq-xVmk/mqdefault.jpg",
    "trusted": true,
    "embed": true
   },
   {
    "type": "video",
-   "id": "NIauyjAkXUk",
-   "title": "MotoGP HIGHLIGHTS 💪 2026 Indonesian GP",
-   "channel": "MotoGP",
+   "id": "IiW9ze2jLRw",
+   "title": "Issac Newton never met Dennis Hauger 😏  #indycar #racing #crazy #highlights",
+   "channel": "NTT INDYCAR SERIES",
    "kind": "recent",
-   "date": "2026-12-28T17:00:13Z",
+   "date": "2026-12-28T18:00:06Z",
    "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/NIauyjAkXUk/mqdefault.jpg",
+   "thumb": "https://i.ytimg.com/vi/IiW9ze2jLRw/mqdefault.jpg",
    "trusted": true,
    "embed": true
   },
@@ -161,30 +185,6 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/mU-B9I7pnGc/mqdefault.jpg",
    "trusted": true,
    "embed": false
-  },
-  {
-   "type": "video",
-   "id": "hc5mxYCSB-I",
-   "title": "WRC More Than Machine S3 E4: Sink or Swim | Croatia Rally & EKO Acropolis Rally Greece",
-   "channel": "FIA World Rally Championship",
-   "kind": "recent",
-   "date": "2026-12-27T10:00:06Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/hc5mxYCSB-I/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "JrtROBxg62w",
-   "title": "MotoGP HIGHLIGHTS 🏯 2026 Japanese GP",
-   "channel": "MotoGP",
-   "kind": "recent",
-   "date": "2026-12-26T15:00:37Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/JrtROBxg62w/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
   }
  ],
  "reel": [
