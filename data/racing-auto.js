@@ -1,6 +1,6 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-30T12:30+00:00",
+ "updated": "2026-12-30T13:00+00:00",
  "slots": [
   {
    "type": "video",
@@ -9,7 +9,7 @@ window.DG_RACING_AUTO = {
    "channel": "MotorWeek",
    "kind": "loop",
    "date": "2026-12-24T12:24:12Z",
-   "viewers": "260",
+   "viewers": "236",
    "thumb": "https://i.ytimg.com/vi/jok_qRorFSU/mqdefault.jpg?v=6b26ea73",
    "trusted": true,
    "embed": true
@@ -21,20 +21,20 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "48",
+   "viewers": "56",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
   },
   {
    "type": "video",
-   "id": "PcakXSyEw-k",
-   "title": "【R.R.D.】Rd.8 Final02",
-   "channel": "SUPER GT Official Channel",
+   "id": "OphVFIuXzWk",
+   "title": "Enjoy 90 seconds of what goes on when the BTCC drivers aren't racing 😂 #BTCC",
+   "channel": "BTCC",
    "kind": "recent",
-   "date": "2026-12-30T09:00:07Z",
+   "date": "2026-12-30T13:00:22Z",
    "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/PcakXSyEw-k/mqdefault.jpg",
+   "thumb": "https://i.ytimg.com/vi/OphVFIuXzWk/mqdefault.jpg",
    "trusted": true,
    "embed": true
   }
@@ -49,18 +49,6 @@ window.DG_RACING_AUTO = {
    "date": "2026-12-17T00:59:08Z",
    "viewers": "6",
    "thumb": "https://i.ytimg.com/vi/W-USUz96rQ8/mqdefault.jpg?v=6b233773",
-   "trusted": false,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "hzgyZ2gaRNg",
-   "title": "Flywheel's Drag Racing  Live Stream",
-   "channel": "Flywheel's Drag Racing ",
-   "kind": "live",
-   "date": "2026-12-30T10:10:16Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/hzgyZ2gaRNg/mqdefault.jpg?v=64a3c5c2",
    "trusted": false,
    "embed": true
   },
@@ -92,18 +80,6 @@ window.DG_RACING_AUTO = {
   },
   {
    "type": "video",
-   "id": "hzgyZ2gaRNg",
-   "title": "Flywheel's Drag Racing  Live Stream",
-   "channel": "Flywheel's Drag Racing ",
-   "kind": "live",
-   "date": "2026-12-30T10:10:16Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/hzgyZ2gaRNg/mqdefault.jpg?v=64a3c5c2",
-   "trusted": false,
-   "embed": true
-  },
-  {
-   "type": "video",
    "id": "eesYd1DlpvE",
    "title": "Drag Racing — Muscle Cars, Imports & Exotics | Drag Strips",
    "channel": "Mopar Bro",
@@ -121,7 +97,7 @@ window.DG_RACING_AUTO = {
    "channel": "MotorWeek",
    "kind": "loop",
    "date": "2026-12-24T12:24:12Z",
-   "viewers": "260",
+   "viewers": "236",
    "thumb": "https://i.ytimg.com/vi/jok_qRorFSU/mqdefault.jpg?v=6b26ea73",
    "trusted": true,
    "embed": true
@@ -133,8 +109,20 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "48",
+   "viewers": "56",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "OphVFIuXzWk",
+   "title": "Enjoy 90 seconds of what goes on when the BTCC drivers aren't racing 😂 #BTCC",
+   "channel": "BTCC",
+   "kind": "recent",
+   "date": "2026-12-30T13:00:22Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/OphVFIuXzWk/mqdefault.jpg",
    "trusted": true,
    "embed": true
   },
