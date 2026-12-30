@@ -1,6 +1,6 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-30T03:30+00:00",
+ "updated": "2026-12-30T04:00+00:00",
  "slots": [
   {
    "type": "video",
@@ -9,32 +9,8 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "111",
+   "viewers": "128",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "z0qHx1cDUyQ",
-   "title": "Nothing Can Prepare an INDYCAR Driver for These Questions",
-   "channel": "NTT INDYCAR SERIES",
-   "kind": "recent",
-   "date": "2026-12-29T20:00:10Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/z0qHx1cDUyQ/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "FGm4Gq-xVmk",
-   "title": "FULL RACE: RACE 28 | 2018 Auckland | Supercars Throwback",
-   "channel": "Supercars",
-   "kind": "recent",
-   "date": "2026-12-29T03:00:12Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/FGm4Gq-xVmk/mqdefault.jpg",
    "trusted": true,
    "embed": true
   }
@@ -47,7 +23,7 @@ window.DG_RACING_AUTO = {
    "channel": "ArdhiFM",
    "kind": "live",
    "date": "2026-12-30T03:28:17Z",
-   "viewers": "16",
+   "viewers": "701",
    "thumb": "https://i.ytimg.com/vi/C1vYpKUbGNk/mqdefault.jpg?v=6b3473cd",
    "trusted": false,
    "embed": true
@@ -59,7 +35,7 @@ window.DG_RACING_AUTO = {
    "channel": "MRP Lordco TV",
    "kind": "live",
    "date": "2026-12-17T00:59:08Z",
-   "viewers": "4",
+   "viewers": "5",
    "thumb": "https://i.ytimg.com/vi/W-USUz96rQ8/mqdefault.jpg?v=6b233773",
    "trusted": false,
    "embed": true
@@ -71,7 +47,7 @@ window.DG_RACING_AUTO = {
    "channel": "Mopar Bro",
    "kind": "live",
    "date": "2026-11-15T23:36:50Z",
-   "viewers": "1",
+   "viewers": null,
    "thumb": "https://i.ytimg.com/vi/eesYd1DlpvE/mqdefault.jpg?v=6afa41bc",
    "trusted": false,
    "embed": true
@@ -85,7 +61,7 @@ window.DG_RACING_AUTO = {
    "channel": "ArdhiFM",
    "kind": "live",
    "date": "2026-12-30T03:28:17Z",
-   "viewers": "16",
+   "viewers": "701",
    "thumb": "https://i.ytimg.com/vi/C1vYpKUbGNk/mqdefault.jpg?v=6b3473cd",
    "trusted": false,
    "embed": true
@@ -97,7 +73,7 @@ window.DG_RACING_AUTO = {
    "channel": "MRP Lordco TV",
    "kind": "live",
    "date": "2026-12-17T00:59:08Z",
-   "viewers": "4",
+   "viewers": "5",
    "thumb": "https://i.ytimg.com/vi/W-USUz96rQ8/mqdefault.jpg?v=6b233773",
    "trusted": false,
    "embed": true
@@ -109,7 +85,7 @@ window.DG_RACING_AUTO = {
    "channel": "Mopar Bro",
    "kind": "live",
    "date": "2026-11-15T23:36:50Z",
-   "viewers": "1",
+   "viewers": null,
    "thumb": "https://i.ytimg.com/vi/eesYd1DlpvE/mqdefault.jpg?v=6afa41bc",
    "trusted": false,
    "embed": true
@@ -121,70 +97,10 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "111",
+   "viewers": "128",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
-  },
-  {
-   "type": "video",
-   "id": "z0qHx1cDUyQ",
-   "title": "Nothing Can Prepare an INDYCAR Driver for These Questions",
-   "channel": "NTT INDYCAR SERIES",
-   "kind": "recent",
-   "date": "2026-12-29T20:00:10Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/z0qHx1cDUyQ/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "pzDQfewsGlo",
-   "title": "Explained: Manufacturing | F1 Car vs Road Car | Aramco",
-   "channel": "FORMULA 1",
-   "kind": "recent",
-   "date": "2026-12-29T15:00:13Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/pzDQfewsGlo/mqdefault.jpg",
-   "trusted": true,
-   "embed": false
-  },
-  {
-   "type": "video",
-   "id": "FGm4Gq-xVmk",
-   "title": "FULL RACE: RACE 28 | 2018 Auckland | Supercars Throwback",
-   "channel": "Supercars",
-   "kind": "recent",
-   "date": "2026-12-29T03:00:12Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/FGm4Gq-xVmk/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "IiW9ze2jLRw",
-   "title": "Issac Newton never met Dennis Hauger 😏  #indycar #racing #crazy #highlights",
-   "channel": "NTT INDYCAR SERIES",
-   "kind": "recent",
-   "date": "2026-12-28T18:00:06Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/IiW9ze2jLRw/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "mU-B9I7pnGc",
-   "title": "Best of Team Radios 2026 | Formula 1",
-   "channel": "FORMULA 1",
-   "kind": "recent",
-   "date": "2026-12-27T15:00:21Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/mU-B9I7pnGc/mqdefault.jpg",
-   "trusted": true,
-   "embed": false
   }
  ],
  "reel": [
