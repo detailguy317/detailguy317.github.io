@@ -1,6 +1,6 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-30T04:30+00:00",
+ "updated": "2026-12-30T05:00+00:00",
  "slots": [
   {
    "type": "video",
@@ -9,32 +9,8 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "109",
+   "viewers": "125",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "wASedqiE3fA",
-   "title": "What’s your favorite race day tradition?",
-   "channel": "NHRA",
-   "kind": "recent",
-   "date": "2026-12-29T20:00:35Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/wASedqiE3fA/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "2buWhEz2Xr0",
-   "title": "😬 James McFadden explains what happened with he and Corey Day Tuesday at Perth. #HighLimitRacing 🇦🇺",
-   "channel": "FloRacing",
-   "kind": "recent",
-   "date": "2026-12-29T19:23:38Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/2buWhEz2Xr0/mqdefault.jpg",
    "trusted": true,
    "embed": true
   }
@@ -42,24 +18,12 @@ window.DG_RACING_AUTO = {
  "live": [
   {
    "type": "video",
-   "id": "C1vYpKUbGNk",
-   "title": "🔴 LIVE! MODIF ONTHEL RACING & BALAP DRAG! | Onthel Life: Street Bike #bocilfm",
-   "channel": "ArdhiFM",
-   "kind": "live",
-   "date": "2026-12-30T03:28:17Z",
-   "viewers": "673",
-   "thumb": "https://i.ytimg.com/vi/C1vYpKUbGNk/mqdefault.jpg?v=6b3473cd",
-   "trusted": false,
-   "embed": true
-  },
-  {
-   "type": "video",
    "id": "W-USUz96rQ8",
    "title": "Mission Raceway Drag Racer Christmas \"Fireplace\" Channel",
    "channel": "MRP Lordco TV",
    "kind": "live",
    "date": "2026-12-17T00:59:08Z",
-   "viewers": "2",
+   "viewers": "1",
    "thumb": "https://i.ytimg.com/vi/W-USUz96rQ8/mqdefault.jpg?v=6b233773",
    "trusted": false,
    "embed": true
@@ -71,7 +35,7 @@ window.DG_RACING_AUTO = {
    "channel": "Mopar Bro",
    "kind": "live",
    "date": "2026-11-15T23:36:50Z",
-   "viewers": null,
+   "viewers": "1",
    "thumb": "https://i.ytimg.com/vi/eesYd1DlpvE/mqdefault.jpg?v=6afa41bc",
    "trusted": false,
    "embed": true
@@ -80,24 +44,12 @@ window.DG_RACING_AUTO = {
  "found": [
   {
    "type": "video",
-   "id": "C1vYpKUbGNk",
-   "title": "🔴 LIVE! MODIF ONTHEL RACING & BALAP DRAG! | Onthel Life: Street Bike #bocilfm",
-   "channel": "ArdhiFM",
-   "kind": "live",
-   "date": "2026-12-30T03:28:17Z",
-   "viewers": "673",
-   "thumb": "https://i.ytimg.com/vi/C1vYpKUbGNk/mqdefault.jpg?v=6b3473cd",
-   "trusted": false,
-   "embed": true
-  },
-  {
-   "type": "video",
    "id": "W-USUz96rQ8",
    "title": "Mission Raceway Drag Racer Christmas \"Fireplace\" Channel",
    "channel": "MRP Lordco TV",
    "kind": "live",
    "date": "2026-12-17T00:59:08Z",
-   "viewers": "2",
+   "viewers": "1",
    "thumb": "https://i.ytimg.com/vi/W-USUz96rQ8/mqdefault.jpg?v=6b233773",
    "trusted": false,
    "embed": true
@@ -109,7 +61,7 @@ window.DG_RACING_AUTO = {
    "channel": "Mopar Bro",
    "kind": "live",
    "date": "2026-11-15T23:36:50Z",
-   "viewers": null,
+   "viewers": "1",
    "thumb": "https://i.ytimg.com/vi/eesYd1DlpvE/mqdefault.jpg?v=6afa41bc",
    "trusted": false,
    "embed": true
@@ -121,164 +73,8 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "109",
+   "viewers": "125",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "wASedqiE3fA",
-   "title": "What’s your favorite race day tradition?",
-   "channel": "NHRA",
-   "kind": "recent",
-   "date": "2026-12-29T20:00:35Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/wASedqiE3fA/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "2buWhEz2Xr0",
-   "title": "😬 James McFadden explains what happened with he and Corey Day Tuesday at Perth. #HighLimitRacing 🇦🇺",
-   "channel": "FloRacing",
-   "kind": "recent",
-   "date": "2026-12-29T19:23:38Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/2buWhEz2Xr0/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "U7bi71k3qdU",
-   "title": "✅ Slider cleared. Brexton Busch made some moves in his #TulsaShootout heat race Monday. 🫡",
-   "channel": "FloRacing",
-   "kind": "recent",
-   "date": "2026-12-29T17:14:08Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/U7bi71k3qdU/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "3nytrm6it5M",
-   "title": "Porsche and Ferrari COLLIDE in Championship Decider! | 8 Hours of Bahrain 2021 | FIA WEC",
-   "channel": "FIA World Endurance Championship",
-   "kind": "recent",
-   "date": "2026-12-29T17:00:39Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/3nytrm6it5M/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "Gq8MD-QUTbc",
-   "title": "🎥 Christopher Bell goes from fifth to second in a stacked winged outlaw heat race. #TulsaShootout",
-   "channel": "FloRacing",
-   "kind": "recent",
-   "date": "2026-12-29T15:23:39Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/Gq8MD-QUTbc/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "pzDQfewsGlo",
-   "title": "Explained: Manufacturing | F1 Car vs Road Car | Aramco",
-   "channel": "FORMULA 1",
-   "kind": "recent",
-   "date": "2026-12-29T15:00:13Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/pzDQfewsGlo/mqdefault.jpg",
-   "trusted": true,
-   "embed": false
-  },
-  {
-   "type": "video",
-   "id": "u6K0GnHHh7I",
-   "title": "High Limit International Night #2 at Perth Motorplex 12/29/26 | Highlights",
-   "channel": "FloRacing",
-   "kind": "recent",
-   "date": "2026-12-29T13:27:13Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/u6K0GnHHh7I/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "mU-B9I7pnGc",
-   "title": "Best of Team Radios 2026 | Formula 1",
-   "channel": "FORMULA 1",
-   "kind": "recent",
-   "date": "2026-12-27T15:00:21Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/mU-B9I7pnGc/mqdefault.jpg",
-   "trusted": true,
-   "embed": false
-  },
-  {
-   "type": "video",
-   "id": "yp9Xk4PSCaU",
-   "title": "Go ONBOARD for Ricky's Race 2 charge through the field 🔥",
-   "channel": "BTCC",
-   "kind": "recent",
-   "date": "2026-12-27T15:00:05Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/yp9Xk4PSCaU/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "17p7QCJafZE",
-   "title": "Can our drivers guess the race tracks?",
-   "channel": "Formula E",
-   "kind": "recent",
-   "date": "2026-12-27T13:30:04Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/17p7QCJafZE/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "tFRrz6lWHhY",
-   "title": "In-N-Out Burger NHRA Finals Full Broadcast",
-   "channel": "NHRA",
-   "kind": "recent",
-   "date": "2026-12-26T18:00:08Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/tFRrz6lWHhY/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "uv7_0siwAJM",
-   "title": "Every Race Finish of the 2026 Season | FIA WEC",
-   "channel": "FIA World Endurance Championship",
-   "kind": "recent",
-   "date": "2026-12-25T17:00:31Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/uv7_0siwAJM/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "VfMQWYpGosE",
-   "title": "Citroën’s first Formula E win in Mexico 🇲🇽",
-   "channel": "Formula E",
-   "kind": "recent",
-   "date": "2026-12-25T14:00:30Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/VfMQWYpGosE/mqdefault.jpg",
    "trusted": true,
    "embed": true
   }
