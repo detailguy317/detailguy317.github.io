@@ -1,6 +1,6 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-30T17:00+00:00",
+ "updated": "2026-12-30T17:30+00:00",
  "slots": [
   {
    "type": "video",
@@ -9,7 +9,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "live",
    "date": "2026-12-30T14:00:57Z",
-   "viewers": "3072",
+   "viewers": "3266",
    "thumb": "https://i.ytimg.com/vi/v4CB4sxXfqw/mqdefault.jpg?v=6b309126",
    "trusted": true,
    "embed": true
@@ -21,7 +21,7 @@ window.DG_RACING_AUTO = {
    "channel": "MotorWeek",
    "kind": "loop",
    "date": "2026-12-24T12:24:12Z",
-   "viewers": "224",
+   "viewers": "231",
    "thumb": "https://i.ytimg.com/vi/jok_qRorFSU/mqdefault.jpg?v=6b26ea73",
    "trusted": true,
    "embed": true
@@ -33,7 +33,7 @@ window.DG_RACING_AUTO = {
    "channel": "NTT INDYCAR SERIES",
    "kind": "loop",
    "date": "2026-12-30T16:00:18Z",
-   "viewers": "142",
+   "viewers": "186",
    "thumb": "https://i.ytimg.com/vi/dBAYSQ2xll8/mqdefault.jpg?v=6b35206b",
    "trusted": true,
    "embed": true
@@ -47,7 +47,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "live",
    "date": "2026-12-30T14:00:57Z",
-   "viewers": "3072",
+   "viewers": "3266",
    "thumb": "https://i.ytimg.com/vi/v4CB4sxXfqw/mqdefault.jpg?v=6b309126",
    "trusted": true,
    "embed": true
@@ -59,7 +59,7 @@ window.DG_RACING_AUTO = {
    "channel": "MotorManiaTV",
    "kind": "live",
    "date": "2026-12-30T14:59:59Z",
-   "viewers": "1191",
+   "viewers": "1341",
    "thumb": "https://i.ytimg.com/vi/1KHZOq-rjQg/mqdefault.jpg?v=6b314356",
    "trusted": false,
    "embed": true
@@ -71,7 +71,7 @@ window.DG_RACING_AUTO = {
    "channel": "MRP Lordco TV",
    "kind": "live",
    "date": "2026-12-17T00:59:08Z",
-   "viewers": "1",
+   "viewers": null,
    "thumb": "https://i.ytimg.com/vi/W-USUz96rQ8/mqdefault.jpg?v=6b233773",
    "trusted": false,
    "embed": true
@@ -97,7 +97,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "live",
    "date": "2026-12-30T14:00:57Z",
-   "viewers": "3072",
+   "viewers": "3266",
    "thumb": "https://i.ytimg.com/vi/v4CB4sxXfqw/mqdefault.jpg?v=6b309126",
    "trusted": true,
    "embed": true
@@ -109,7 +109,7 @@ window.DG_RACING_AUTO = {
    "channel": "MotorManiaTV",
    "kind": "live",
    "date": "2026-12-30T14:59:59Z",
-   "viewers": "1191",
+   "viewers": "1341",
    "thumb": "https://i.ytimg.com/vi/1KHZOq-rjQg/mqdefault.jpg?v=6b314356",
    "trusted": false,
    "embed": true
@@ -121,7 +121,7 @@ window.DG_RACING_AUTO = {
    "channel": "MRP Lordco TV",
    "kind": "live",
    "date": "2026-12-17T00:59:08Z",
-   "viewers": "1",
+   "viewers": null,
    "thumb": "https://i.ytimg.com/vi/W-USUz96rQ8/mqdefault.jpg?v=6b233773",
    "trusted": false,
    "embed": true
@@ -145,7 +145,7 @@ window.DG_RACING_AUTO = {
    "channel": "MotorWeek",
    "kind": "loop",
    "date": "2026-12-24T12:24:12Z",
-   "viewers": "224",
+   "viewers": "231",
    "thumb": "https://i.ytimg.com/vi/jok_qRorFSU/mqdefault.jpg?v=6b26ea73",
    "trusted": true,
    "embed": true
@@ -157,7 +157,7 @@ window.DG_RACING_AUTO = {
    "channel": "NTT INDYCAR SERIES",
    "kind": "loop",
    "date": "2026-12-30T16:00:18Z",
-   "viewers": "142",
+   "viewers": "186",
    "thumb": "https://i.ytimg.com/vi/dBAYSQ2xll8/mqdefault.jpg?v=6b35206b",
    "trusted": true,
    "embed": true
@@ -169,7 +169,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "92",
+   "viewers": "91",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
@@ -583,7 +583,7 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/lgO-lYHe2Oc/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 1736160
+   "views": 1737134
   },
   {
    "type": "video",
@@ -596,7 +596,7 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/AKPTv_wZepY/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 852464
+   "views": 853123
   },
   {
    "type": "video",
@@ -609,7 +609,20 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/31e7EOvEBU4/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 734754
+   "views": 735301
+  },
+  {
+   "type": "video",
+   "id": "ZPOh8z-Nflc",
+   "title": "Race Highlights | 6 Hours of Monza 2026 | FIA WEC",
+   "channel": "FIA World Endurance Championship",
+   "kind": "reel",
+   "date": "2026-11-09T12:20:56Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/ZPOh8z-Nflc/mqdefault.jpg",
+   "trusted": true,
+   "embed": true,
+   "views": 593499
   },
   {
    "type": "video",
@@ -622,7 +635,7 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/s3l5PoEnotA/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 557971
+   "views": 558456
   },
   {
    "type": "video",
@@ -635,20 +648,7 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/LjZesf_XlFg/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 555674
-  },
-  {
-   "type": "video",
-   "id": "NzwInFiJnM4",
-   "title": "Full Race | 6 Hours of COTA 2026 | FIA WEC",
-   "channel": "FIA World Endurance Championship",
-   "kind": "reel",
-   "date": "2026-10-04T16:00:09Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/NzwInFiJnM4/mqdefault.jpg",
-   "trusted": true,
-   "embed": true,
-   "views": 542251
+   "views": 555736
   },
   {
    "type": "video",
@@ -661,7 +661,7 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/uo7kW6MY7IU/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 382156
+   "views": 382186
   },
   {
    "type": "video",
@@ -674,7 +674,7 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/nwKQc9eLdII/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 358168
+   "views": 358279
   },
   {
    "type": "video",
@@ -687,7 +687,7 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/8vuhYERNz6s/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 295565
+   "views": 295668
   },
   {
    "type": "video",
@@ -700,7 +700,7 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/iSJu_6wSELU/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 134768
+   "views": 134823
   },
   {
    "type": "video",
@@ -713,7 +713,7 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/b0hPiakCUHI/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 100747
+   "views": 100903
   },
   {
    "type": "video",
@@ -726,7 +726,7 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/W7VE6CyayRc/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 70880
+   "views": 70887
   },
   {
    "type": "video",
@@ -739,7 +739,7 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/XQik0crDeSQ/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 65663
+   "views": 65704
   },
   {
    "type": "video",
@@ -752,7 +752,7 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/0LjMyEys340/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 37716
+   "views": 37786
   },
   {
    "type": "video",
@@ -765,7 +765,7 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/c07cPE-xUxk/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 804972
+   "views": 805038
   },
   {
    "type": "video",
@@ -778,7 +778,20 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/9UCklJGdvxc/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 690891
+   "views": 692079
+  },
+  {
+   "type": "video",
+   "id": "NzwInFiJnM4",
+   "title": "Full Race | 6 Hours of COTA 2026 | FIA WEC",
+   "channel": "FIA World Endurance Championship",
+   "kind": "reel",
+   "date": "2026-10-04T16:00:09Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/NzwInFiJnM4/mqdefault.jpg",
+   "trusted": true,
+   "embed": true,
+   "views": 542623
   },
   {
    "type": "video",
@@ -791,7 +804,7 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/RZx0wH9tTRc/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 521322
+   "views": 521658
   },
   {
    "type": "video",
@@ -804,20 +817,7 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/9Bw8W_LuGYc/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 453666
-  },
-  {
-   "type": "video",
-   "id": "7UQZagV0TVk",
-   "title": "Race Highlights | 6 Hours of Fuji 2026 | FIA WEC",
-   "channel": "FIA World Endurance Championship",
-   "kind": "reel",
-   "date": "2026-09-28T12:00:23Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/7UQZagV0TVk/mqdefault.jpg",
-   "trusted": true,
-   "embed": true,
-   "views": 538976
+   "views": 453988
   },
   {
    "type": "video",
@@ -830,7 +830,7 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/SgNlZa0mgX4/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 228227
+   "views": 228238
   },
   {
    "type": "video",
@@ -843,7 +843,7 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/WHQfdtyY8kQ/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 325976
+   "views": 326061
   },
   {
    "type": "video",
@@ -856,7 +856,7 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/eFf-MlHak6E/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 271497
+   "views": 271752
   },
   {
    "type": "video",
@@ -869,7 +869,7 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/nNZ0i8XBBGM/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 110168
+   "views": 110186
   },
   {
    "type": "video",
@@ -882,7 +882,7 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/pQUF9vbcZcQ/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 59402
+   "views": 59417
   },
   {
    "type": "video",
@@ -895,7 +895,7 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/-j6neuJiokg/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 34719
+   "views": 34728
   },
   {
    "type": "video",
@@ -908,7 +908,7 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/1iatULgMcRU/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 637933
+   "views": 638144
   },
   {
    "type": "video",
@@ -921,7 +921,20 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/_LxhNkPpR8o/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 620835
+   "views": 621668
+  },
+  {
+   "type": "video",
+   "id": "7UQZagV0TVk",
+   "title": "Race Highlights | 6 Hours of Fuji 2026 | FIA WEC",
+   "channel": "FIA World Endurance Championship",
+   "kind": "reel",
+   "date": "2026-09-28T12:00:23Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/7UQZagV0TVk/mqdefault.jpg",
+   "trusted": true,
+   "embed": true,
+   "views": 539126
   },
   {
    "type": "video",
@@ -934,20 +947,7 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/KZ5lTKdIUkw/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 446778
-  },
-  {
-   "type": "video",
-   "id": "WxZo8KzXyXs",
-   "title": "Race Highlights | 6 Hours of COTA 2026 | FIA WEC",
-   "channel": "FIA World Endurance Championship",
-   "kind": "reel",
-   "date": "2026-09-07T17:55:51Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/WxZo8KzXyXs/mqdefault.jpg",
-   "trusted": true,
-   "embed": true,
-   "views": 537255
+   "views": 447196
   },
   {
    "type": "video",
@@ -960,8 +960,8 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/OYTtzT3m6oM/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 186911
+   "views": 186916
   }
  ],
- "reel_at": "2026-12-29T21:30+00:00"
+ "reel_at": "2026-12-30T17:30+00:00"
 };
