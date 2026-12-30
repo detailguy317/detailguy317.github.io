@@ -1,6 +1,6 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-30T23:00+00:00",
+ "updated": "2026-12-30T23:30+00:00",
  "slots": [
   {
    "type": "video",
@@ -8,21 +8,9 @@ window.DG_RACING_AUTO = {
    "title": "LIVE PREVIEW: 2027 Tulsa Shootout - Wednesday Evening",
    "channel": "FloRacing",
    "kind": "upcoming",
-   "date": "2026-12-31T00:00:00Z",
+   "date": "2026-12-31T01:00:00Z",
    "viewers": null,
    "thumb": "https://i.ytimg.com/vi/1pAZr30wb8s/mqdefault.jpg?v=6b357eb0",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "dBAYSQ2xll8",
-   "title": "🔴 Watch Full INDYCAR Races Live | Classic Race Marathon",
-   "channel": "NTT INDYCAR SERIES",
-   "kind": "loop",
-   "date": "2026-12-30T16:00:18Z",
-   "viewers": "230",
-   "thumb": "https://i.ytimg.com/vi/dBAYSQ2xll8/mqdefault.jpg?v=6b35206b",
    "trusted": true,
    "embed": true
   },
@@ -33,8 +21,20 @@ window.DG_RACING_AUTO = {
    "channel": "MotorWeek",
    "kind": "loop",
    "date": "2026-12-24T12:24:12Z",
-   "viewers": "224",
+   "viewers": "232",
    "thumb": "https://i.ytimg.com/vi/jok_qRorFSU/mqdefault.jpg?v=6b26ea73",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "dBAYSQ2xll8",
+   "title": "🔴 Watch Full INDYCAR Races Live | Classic Race Marathon",
+   "channel": "NTT INDYCAR SERIES",
+   "kind": "loop",
+   "date": "2026-12-30T16:00:18Z",
+   "viewers": "177",
+   "thumb": "https://i.ytimg.com/vi/dBAYSQ2xll8/mqdefault.jpg?v=6b35206b",
    "trusted": true,
    "embed": true
   }
@@ -47,8 +47,20 @@ window.DG_RACING_AUTO = {
    "channel": "MotorManiaTV",
    "kind": "live",
    "date": "2026-12-30T14:59:59Z",
-   "viewers": "1846",
+   "viewers": "1569",
    "thumb": "https://i.ytimg.com/vi/1KHZOq-rjQg/mqdefault.jpg?v=6b314356",
+   "trusted": false,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "sKdmYzVnX7E",
+   "title": "Race Max Pro LIVE | Extreme Racing, Drag & Drift Challenges! 🏎️🔥\nDescriere",
+   "channel": "Gaming and Let's Play videos",
+   "kind": "live",
+   "date": "2026-12-30T23:24:04Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/sKdmYzVnX7E/mqdefault.jpg?v=6b35928c",
    "trusted": false,
    "embed": true
   },
@@ -85,8 +97,20 @@ window.DG_RACING_AUTO = {
    "channel": "MotorManiaTV",
    "kind": "live",
    "date": "2026-12-30T14:59:59Z",
-   "viewers": "1846",
+   "viewers": "1569",
    "thumb": "https://i.ytimg.com/vi/1KHZOq-rjQg/mqdefault.jpg?v=6b314356",
+   "trusted": false,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "sKdmYzVnX7E",
+   "title": "Race Max Pro LIVE | Extreme Racing, Drag & Drift Challenges! 🏎️🔥\nDescriere",
+   "channel": "Gaming and Let's Play videos",
+   "kind": "live",
+   "date": "2026-12-30T23:24:04Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/sKdmYzVnX7E/mqdefault.jpg?v=6b35928c",
    "trusted": false,
    "embed": true
   },
@@ -120,21 +144,9 @@ window.DG_RACING_AUTO = {
    "title": "LIVE PREVIEW: 2027 Tulsa Shootout - Wednesday Evening",
    "channel": "FloRacing",
    "kind": "upcoming",
-   "date": "2026-12-31T00:00:00Z",
+   "date": "2026-12-31T01:00:00Z",
    "viewers": null,
    "thumb": "https://i.ytimg.com/vi/1pAZr30wb8s/mqdefault.jpg?v=6b357eb0",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "dBAYSQ2xll8",
-   "title": "🔴 Watch Full INDYCAR Races Live | Classic Race Marathon",
-   "channel": "NTT INDYCAR SERIES",
-   "kind": "loop",
-   "date": "2026-12-30T16:00:18Z",
-   "viewers": "230",
-   "thumb": "https://i.ytimg.com/vi/dBAYSQ2xll8/mqdefault.jpg?v=6b35206b",
    "trusted": true,
    "embed": true
   },
@@ -145,8 +157,20 @@ window.DG_RACING_AUTO = {
    "channel": "MotorWeek",
    "kind": "loop",
    "date": "2026-12-24T12:24:12Z",
-   "viewers": "224",
+   "viewers": "232",
    "thumb": "https://i.ytimg.com/vi/jok_qRorFSU/mqdefault.jpg?v=6b26ea73",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "dBAYSQ2xll8",
+   "title": "🔴 Watch Full INDYCAR Races Live | Classic Race Marathon",
+   "channel": "NTT INDYCAR SERIES",
+   "kind": "loop",
+   "date": "2026-12-30T16:00:18Z",
+   "viewers": "177",
+   "thumb": "https://i.ytimg.com/vi/dBAYSQ2xll8/mqdefault.jpg?v=6b35206b",
    "trusted": true,
    "embed": true
   },
@@ -157,7 +181,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "98",
+   "viewers": "103",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
@@ -327,18 +351,6 @@ window.DG_RACING_AUTO = {
    "date": "2026-12-29T20:00:10Z",
    "viewers": null,
    "thumb": "https://i.ytimg.com/vi/z0qHx1cDUyQ/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "2buWhEz2Xr0",
-   "title": "😬 James McFadden explains what happened with he and Corey Day Tuesday at Perth. #HighLimitRacing 🇦🇺",
-   "channel": "FloRacing",
-   "kind": "recent",
-   "date": "2026-12-29T19:23:38Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/2buWhEz2Xr0/mqdefault.jpg",
    "trusted": true,
    "embed": true
   },
