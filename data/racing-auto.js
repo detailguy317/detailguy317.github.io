@@ -1,7 +1,19 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-30T14:00+00:00",
+ "updated": "2026-12-30T14:30+00:00",
  "slots": [
+  {
+   "type": "video",
+   "id": "v4CB4sxXfqw",
+   "title": "LIVE PREVIEW: 2027 Tulsa Shootout - Wednesday",
+   "channel": "FloRacing",
+   "kind": "live",
+   "date": "2026-12-30T14:00:57Z",
+   "viewers": "1076",
+   "thumb": "https://i.ytimg.com/vi/v4CB4sxXfqw/mqdefault.jpg?v=6b309126",
+   "trusted": true,
+   "embed": true
+  },
   {
    "type": "video",
    "id": "jok_qRorFSU",
@@ -9,7 +21,7 @@ window.DG_RACING_AUTO = {
    "channel": "MotorWeek",
    "kind": "loop",
    "date": "2026-12-24T12:24:12Z",
-   "viewers": "254",
+   "viewers": "245",
    "thumb": "https://i.ytimg.com/vi/jok_qRorFSU/mqdefault.jpg?v=6b26ea73",
    "trusted": true,
    "embed": true
@@ -21,20 +33,8 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "69",
+   "viewers": "84",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "OphVFIuXzWk",
-   "title": "Enjoy 90 seconds of what goes on when the BTCC drivers aren't racing 😂 #BTCC",
-   "channel": "BTCC",
-   "kind": "recent",
-   "date": "2026-12-30T13:00:22Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/OphVFIuXzWk/mqdefault.jpg",
    "trusted": true,
    "embed": true
   }
@@ -42,12 +42,24 @@ window.DG_RACING_AUTO = {
  "live": [
   {
    "type": "video",
+   "id": "v4CB4sxXfqw",
+   "title": "LIVE PREVIEW: 2027 Tulsa Shootout - Wednesday",
+   "channel": "FloRacing",
+   "kind": "live",
+   "date": "2026-12-30T14:00:57Z",
+   "viewers": "1076",
+   "thumb": "https://i.ytimg.com/vi/v4CB4sxXfqw/mqdefault.jpg?v=6b309126",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
    "id": "W-USUz96rQ8",
    "title": "Mission Raceway Drag Racer Christmas \"Fireplace\" Channel",
    "channel": "MRP Lordco TV",
    "kind": "live",
    "date": "2026-12-17T00:59:08Z",
-   "viewers": "7",
+   "viewers": "5",
    "thumb": "https://i.ytimg.com/vi/W-USUz96rQ8/mqdefault.jpg?v=6b233773",
    "trusted": false,
    "embed": true
@@ -68,12 +80,24 @@ window.DG_RACING_AUTO = {
  "found": [
   {
    "type": "video",
+   "id": "v4CB4sxXfqw",
+   "title": "LIVE PREVIEW: 2027 Tulsa Shootout - Wednesday",
+   "channel": "FloRacing",
+   "kind": "live",
+   "date": "2026-12-30T14:00:57Z",
+   "viewers": "1076",
+   "thumb": "https://i.ytimg.com/vi/v4CB4sxXfqw/mqdefault.jpg?v=6b309126",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
    "id": "W-USUz96rQ8",
    "title": "Mission Raceway Drag Racer Christmas \"Fireplace\" Channel",
    "channel": "MRP Lordco TV",
    "kind": "live",
    "date": "2026-12-17T00:59:08Z",
-   "viewers": "7",
+   "viewers": "5",
    "thumb": "https://i.ytimg.com/vi/W-USUz96rQ8/mqdefault.jpg?v=6b233773",
    "trusted": false,
    "embed": true
@@ -97,7 +121,7 @@ window.DG_RACING_AUTO = {
    "channel": "MotorWeek",
    "kind": "loop",
    "date": "2026-12-24T12:24:12Z",
-   "viewers": "254",
+   "viewers": "245",
    "thumb": "https://i.ytimg.com/vi/jok_qRorFSU/mqdefault.jpg?v=6b26ea73",
    "trusted": true,
    "embed": true
@@ -109,8 +133,32 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "69",
+   "viewers": "84",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "vm0RCYok7Os",
+   "title": "$120,000-to-Win Finale | High Limit International at Perth Motorplex 12/30/26 | Highlights",
+   "channel": "FloRacing",
+   "kind": "recent",
+   "date": "2026-12-30T14:26:28Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/vm0RCYok7Os/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "Fxjkrp3o_PI",
+   "title": "🏁 We are back with 109 races today at the #TulsaShootout starting with outlaw non-wing this morning.",
+   "channel": "FloRacing",
+   "kind": "recent",
+   "date": "2026-12-30T14:12:57Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/Fxjkrp3o_PI/mqdefault.jpg",
    "trusted": true,
    "embed": true
   },
@@ -231,18 +279,6 @@ window.DG_RACING_AUTO = {
    "date": "2026-12-29T17:00:13Z",
    "viewers": null,
    "thumb": "https://i.ytimg.com/vi/JFI5q2_9puM/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "Gq8MD-QUTbc",
-   "title": "🎥 Christopher Bell goes from fifth to second in a stacked winged outlaw heat race. #TulsaShootout",
-   "channel": "FloRacing",
-   "kind": "recent",
-   "date": "2026-12-29T15:23:39Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/Gq8MD-QUTbc/mqdefault.jpg",
    "trusted": true,
    "embed": true
   },
