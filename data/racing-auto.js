@@ -1,6 +1,6 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-30T01:00+00:00",
+ "updated": "2026-12-30T01:30+00:00",
  "slots": [
   {
    "type": "video",
@@ -9,7 +9,7 @@ window.DG_RACING_AUTO = {
    "channel": "MotorWeek",
    "kind": "loop",
    "date": "2026-12-24T12:24:12Z",
-   "viewers": "200",
+   "viewers": "205",
    "thumb": "https://i.ytimg.com/vi/jok_qRorFSU/mqdefault.jpg?v=6b26ea73",
    "trusted": true,
    "embed": true
@@ -21,7 +21,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "75",
+   "viewers": "85",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
@@ -47,7 +47,7 @@ window.DG_RACING_AUTO = {
    "channel": "MRP Lordco TV",
    "kind": "live",
    "date": "2026-12-17T00:59:08Z",
-   "viewers": "1",
+   "viewers": "3",
    "thumb": "https://i.ytimg.com/vi/W-USUz96rQ8/mqdefault.jpg?v=6b233773",
    "trusted": false,
    "embed": true
@@ -73,7 +73,7 @@ window.DG_RACING_AUTO = {
    "channel": "MRP Lordco TV",
    "kind": "live",
    "date": "2026-12-17T00:59:08Z",
-   "viewers": "1",
+   "viewers": "3",
    "thumb": "https://i.ytimg.com/vi/W-USUz96rQ8/mqdefault.jpg?v=6b233773",
    "trusted": false,
    "embed": true
@@ -97,7 +97,7 @@ window.DG_RACING_AUTO = {
    "channel": "MotorWeek",
    "kind": "loop",
    "date": "2026-12-24T12:24:12Z",
-   "viewers": "200",
+   "viewers": "205",
    "thumb": "https://i.ytimg.com/vi/jok_qRorFSU/mqdefault.jpg?v=6b26ea73",
    "trusted": true,
    "embed": true
@@ -109,7 +109,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "75",
+   "viewers": "85",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
@@ -267,30 +267,6 @@ window.DG_RACING_AUTO = {
    "date": "2026-12-29T03:00:12Z",
    "viewers": null,
    "thumb": "https://i.ytimg.com/vi/FGm4Gq-xVmk/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "wdHvVkYcoYU",
-   "title": "🫡 Owen Larson calls his shot on wanting to race dad Kyle Larson in qualifiers. 🏁 #TulsaShootout",
-   "channel": "FloRacing",
-   "kind": "recent",
-   "date": "2026-12-29T02:23:14Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/wdHvVkYcoYU/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "-ZlUlMb8HWg",
-   "title": "🇦🇺 Buddy Kofoid enjoys racing with #HighLimitRacing at Perth to stay fresh behind the wheel. 🏁",
-   "channel": "FloRacing",
-   "kind": "recent",
-   "date": "2026-12-29T00:49:17Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/-ZlUlMb8HWg/mqdefault.jpg",
    "trusted": true,
    "embed": true
   },
