@@ -1,6 +1,6 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-30T19:30+00:00",
+ "updated": "2026-12-30T20:00+00:00",
  "slots": [
   {
    "type": "video",
@@ -9,7 +9,7 @@ window.DG_RACING_AUTO = {
    "channel": "MotorWeek",
    "kind": "loop",
    "date": "2026-12-24T12:24:12Z",
-   "viewers": "223",
+   "viewers": "220",
    "thumb": "https://i.ytimg.com/vi/jok_qRorFSU/mqdefault.jpg?v=6b26ea73",
    "trusted": true,
    "embed": true
@@ -21,7 +21,7 @@ window.DG_RACING_AUTO = {
    "channel": "NTT INDYCAR SERIES",
    "kind": "loop",
    "date": "2026-12-30T16:00:18Z",
-   "viewers": "132",
+   "viewers": "126",
    "thumb": "https://i.ytimg.com/vi/dBAYSQ2xll8/mqdefault.jpg?v=6b35206b",
    "trusted": true,
    "embed": true
@@ -33,7 +33,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "75",
+   "viewers": "74",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
@@ -47,32 +47,8 @@ window.DG_RACING_AUTO = {
    "channel": "MotorManiaTV",
    "kind": "live",
    "date": "2026-12-30T14:59:59Z",
-   "viewers": "1666",
+   "viewers": "1535",
    "thumb": "https://i.ytimg.com/vi/1KHZOq-rjQg/mqdefault.jpg?v=6b314356",
-   "trusted": false,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "3Z01qzHa2bs",
-   "title": "НОВИЯ ЕВЕНТ В DRAG RACING STREETS 🤯",
-   "channel": "H2 Team",
-   "kind": "live",
-   "date": "2026-12-30T17:31:05Z",
-   "viewers": "4",
-   "thumb": "https://i.ytimg.com/vi/3Z01qzHa2bs/mqdefault.jpg?v=6b353dac",
-   "trusted": false,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "uKa7ER6kcUw",
-   "title": "Drag Car Racing 🏎️🐎",
-   "channel": "Khel Khel Me ",
-   "kind": "live",
-   "date": "2026-12-30T19:21:03Z",
-   "viewers": "2",
-   "thumb": "https://i.ytimg.com/vi/uKa7ER6kcUw/mqdefault.jpg?v=2",
    "trusted": false,
    "embed": true
   },
@@ -109,32 +85,8 @@ window.DG_RACING_AUTO = {
    "channel": "MotorManiaTV",
    "kind": "live",
    "date": "2026-12-30T14:59:59Z",
-   "viewers": "1666",
+   "viewers": "1535",
    "thumb": "https://i.ytimg.com/vi/1KHZOq-rjQg/mqdefault.jpg?v=6b314356",
-   "trusted": false,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "3Z01qzHa2bs",
-   "title": "НОВИЯ ЕВЕНТ В DRAG RACING STREETS 🤯",
-   "channel": "H2 Team",
-   "kind": "live",
-   "date": "2026-12-30T17:31:05Z",
-   "viewers": "4",
-   "thumb": "https://i.ytimg.com/vi/3Z01qzHa2bs/mqdefault.jpg?v=6b353dac",
-   "trusted": false,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "uKa7ER6kcUw",
-   "title": "Drag Car Racing 🏎️🐎",
-   "channel": "Khel Khel Me ",
-   "kind": "live",
-   "date": "2026-12-30T19:21:03Z",
-   "viewers": "2",
-   "thumb": "https://i.ytimg.com/vi/uKa7ER6kcUw/mqdefault.jpg?v=2",
    "trusted": false,
    "embed": true
   },
@@ -169,7 +121,7 @@ window.DG_RACING_AUTO = {
    "channel": "MotorWeek",
    "kind": "loop",
    "date": "2026-12-24T12:24:12Z",
-   "viewers": "223",
+   "viewers": "220",
    "thumb": "https://i.ytimg.com/vi/jok_qRorFSU/mqdefault.jpg?v=6b26ea73",
    "trusted": true,
    "embed": true
@@ -181,7 +133,7 @@ window.DG_RACING_AUTO = {
    "channel": "NTT INDYCAR SERIES",
    "kind": "loop",
    "date": "2026-12-30T16:00:18Z",
-   "viewers": "132",
+   "viewers": "126",
    "thumb": "https://i.ytimg.com/vi/dBAYSQ2xll8/mqdefault.jpg?v=6b35206b",
    "trusted": true,
    "embed": true
@@ -193,7 +145,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "75",
+   "viewers": "74",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
@@ -579,6 +531,30 @@ window.DG_RACING_AUTO = {
    "date": "2026-12-26T15:00:37Z",
    "viewers": null,
    "thumb": "https://i.ytimg.com/vi/JrtROBxg62w/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "9KEbSQU8Idg",
+   "title": "Rast Back in the Title Fight? | Highlights DTM Race 1 – Red Bull Ring 2022",
+   "channel": "DTM",
+   "kind": "recent",
+   "date": "2026-12-26T13:00:31Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/9KEbSQU8Idg/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "wYzXigFNLZQ",
+   "title": "2027 Slate Truck Prototype | Quick Spin",
+   "channel": "MotorWeek",
+   "kind": "recent",
+   "date": "2026-12-26T11:00:09Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/wYzXigFNLZQ/mqdefault.jpg",
    "trusted": true,
    "embed": true
   }
