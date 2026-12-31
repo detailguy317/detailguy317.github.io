@@ -1,11 +1,11 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-30T23:30+00:00",
+ "updated": "2026-12-31T00:00+00:00",
  "slots": [
   {
    "type": "video",
    "id": "1pAZr30wb8s",
-   "title": "LIVE PREVIEW: 2027 Tulsa Shootout - Wednesday Evening",
+   "title": "LIVE PREVIEW: 2027 Tulsa Shootout - Wednesday Night",
    "channel": "FloRacing",
    "kind": "upcoming",
    "date": "2026-12-31T01:00:00Z",
@@ -21,7 +21,7 @@ window.DG_RACING_AUTO = {
    "channel": "MotorWeek",
    "kind": "loop",
    "date": "2026-12-24T12:24:12Z",
-   "viewers": "232",
+   "viewers": "241",
    "thumb": "https://i.ytimg.com/vi/jok_qRorFSU/mqdefault.jpg?v=6b26ea73",
    "trusted": true,
    "embed": true
@@ -33,7 +33,7 @@ window.DG_RACING_AUTO = {
    "channel": "NTT INDYCAR SERIES",
    "kind": "loop",
    "date": "2026-12-30T16:00:18Z",
-   "viewers": "177",
+   "viewers": "174",
    "thumb": "https://i.ytimg.com/vi/dBAYSQ2xll8/mqdefault.jpg?v=6b35206b",
    "trusted": true,
    "embed": true
@@ -47,20 +47,8 @@ window.DG_RACING_AUTO = {
    "channel": "MotorManiaTV",
    "kind": "live",
    "date": "2026-12-30T14:59:59Z",
-   "viewers": "1569",
+   "viewers": "1925",
    "thumb": "https://i.ytimg.com/vi/1KHZOq-rjQg/mqdefault.jpg?v=6b314356",
-   "trusted": false,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "sKdmYzVnX7E",
-   "title": "Race Max Pro LIVE | Extreme Racing, Drag & Drift Challenges! 🏎️🔥\nDescriere",
-   "channel": "Gaming and Let's Play videos",
-   "kind": "live",
-   "date": "2026-12-30T23:24:04Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/sKdmYzVnX7E/mqdefault.jpg?v=6b35928c",
    "trusted": false,
    "embed": true
   },
@@ -71,7 +59,7 @@ window.DG_RACING_AUTO = {
    "channel": "MRP Lordco TV",
    "kind": "live",
    "date": "2026-12-17T00:59:08Z",
-   "viewers": null,
+   "viewers": "1",
    "thumb": "https://i.ytimg.com/vi/W-USUz96rQ8/mqdefault.jpg?v=6b233773",
    "trusted": false,
    "embed": true
@@ -97,20 +85,8 @@ window.DG_RACING_AUTO = {
    "channel": "MotorManiaTV",
    "kind": "live",
    "date": "2026-12-30T14:59:59Z",
-   "viewers": "1569",
+   "viewers": "1925",
    "thumb": "https://i.ytimg.com/vi/1KHZOq-rjQg/mqdefault.jpg?v=6b314356",
-   "trusted": false,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "sKdmYzVnX7E",
-   "title": "Race Max Pro LIVE | Extreme Racing, Drag & Drift Challenges! 🏎️🔥\nDescriere",
-   "channel": "Gaming and Let's Play videos",
-   "kind": "live",
-   "date": "2026-12-30T23:24:04Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/sKdmYzVnX7E/mqdefault.jpg?v=6b35928c",
    "trusted": false,
    "embed": true
   },
@@ -121,7 +97,7 @@ window.DG_RACING_AUTO = {
    "channel": "MRP Lordco TV",
    "kind": "live",
    "date": "2026-12-17T00:59:08Z",
-   "viewers": null,
+   "viewers": "1",
    "thumb": "https://i.ytimg.com/vi/W-USUz96rQ8/mqdefault.jpg?v=6b233773",
    "trusted": false,
    "embed": true
@@ -141,7 +117,7 @@ window.DG_RACING_AUTO = {
   {
    "type": "video",
    "id": "1pAZr30wb8s",
-   "title": "LIVE PREVIEW: 2027 Tulsa Shootout - Wednesday Evening",
+   "title": "LIVE PREVIEW: 2027 Tulsa Shootout - Wednesday Night",
    "channel": "FloRacing",
    "kind": "upcoming",
    "date": "2026-12-31T01:00:00Z",
@@ -157,7 +133,7 @@ window.DG_RACING_AUTO = {
    "channel": "MotorWeek",
    "kind": "loop",
    "date": "2026-12-24T12:24:12Z",
-   "viewers": "232",
+   "viewers": "241",
    "thumb": "https://i.ytimg.com/vi/jok_qRorFSU/mqdefault.jpg?v=6b26ea73",
    "trusted": true,
    "embed": true
@@ -169,7 +145,7 @@ window.DG_RACING_AUTO = {
    "channel": "NTT INDYCAR SERIES",
    "kind": "loop",
    "date": "2026-12-30T16:00:18Z",
-   "viewers": "177",
+   "viewers": "174",
    "thumb": "https://i.ytimg.com/vi/dBAYSQ2xll8/mqdefault.jpg?v=6b35206b",
    "trusted": true,
    "embed": true
@@ -181,7 +157,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "103",
+   "viewers": "117",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
@@ -567,6 +543,18 @@ window.DG_RACING_AUTO = {
    "date": "2026-12-26T15:00:37Z",
    "viewers": null,
    "thumb": "https://i.ytimg.com/vi/JrtROBxg62w/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "9KEbSQU8Idg",
+   "title": "Rast Back in the Title Fight? | Highlights DTM Race 1 – Red Bull Ring 2022",
+   "channel": "DTM",
+   "kind": "recent",
+   "date": "2026-12-26T13:00:31Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/9KEbSQU8Idg/mqdefault.jpg",
    "trusted": true,
    "embed": true
   }
