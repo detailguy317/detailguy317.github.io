@@ -1,6 +1,6 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-31T16:01+00:00",
+ "updated": "2026-12-31T16:29+00:00",
  "slots": [
   {
    "type": "video",
@@ -9,7 +9,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "live",
    "date": "2026-12-31T14:59:06Z",
-   "viewers": "2578",
+   "viewers": "3126",
    "thumb": "https://i.ytimg.com/vi/SL6ugiZZSsk/mqdefault.jpg?v=6b309180",
    "trusted": true,
    "embed": true
@@ -21,7 +21,7 @@ window.DG_RACING_AUTO = {
    "channel": "MotorWeek",
    "kind": "loop",
    "date": "2026-12-24T12:24:12Z",
-   "viewers": "272",
+   "viewers": "261",
    "thumb": "https://i.ytimg.com/vi/jok_qRorFSU/mqdefault.jpg?v=6b26ea73",
    "trusted": true,
    "embed": true
@@ -33,7 +33,7 @@ window.DG_RACING_AUTO = {
    "channel": "NTT INDYCAR SERIES",
    "kind": "loop",
    "date": "2026-12-30T16:00:18Z",
-   "viewers": "200",
+   "viewers": "196",
    "thumb": "https://i.ytimg.com/vi/dBAYSQ2xll8/mqdefault.jpg?v=6b35206b",
    "trusted": true,
    "embed": true
@@ -47,7 +47,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "live",
    "date": "2026-12-31T14:59:06Z",
-   "viewers": "2578",
+   "viewers": "3126",
    "thumb": "https://i.ytimg.com/vi/SL6ugiZZSsk/mqdefault.jpg?v=6b309180",
    "trusted": true,
    "embed": true
@@ -85,7 +85,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "live",
    "date": "2026-12-31T14:59:06Z",
-   "viewers": "2578",
+   "viewers": "3126",
    "thumb": "https://i.ytimg.com/vi/SL6ugiZZSsk/mqdefault.jpg?v=6b309180",
    "trusted": true,
    "embed": true
@@ -121,7 +121,7 @@ window.DG_RACING_AUTO = {
    "channel": "MotorWeek",
    "kind": "loop",
    "date": "2026-12-24T12:24:12Z",
-   "viewers": "272",
+   "viewers": "261",
    "thumb": "https://i.ytimg.com/vi/jok_qRorFSU/mqdefault.jpg?v=6b26ea73",
    "trusted": true,
    "embed": true
@@ -133,7 +133,7 @@ window.DG_RACING_AUTO = {
    "channel": "NTT INDYCAR SERIES",
    "kind": "loop",
    "date": "2026-12-30T16:00:18Z",
-   "viewers": "200",
+   "viewers": "196",
    "thumb": "https://i.ytimg.com/vi/dBAYSQ2xll8/mqdefault.jpg?v=6b35206b",
    "trusted": true,
    "embed": true
@@ -145,8 +145,20 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "93",
+   "viewers": "92",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "-fAFWgmSPkw",
+   "title": "Who would the MotoGP riders sit with? 🤔🎆",
+   "channel": "MotoGP",
+   "kind": "recent",
+   "date": "2026-12-31T16:00:26Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/-fAFWgmSPkw/mqdefault.jpg",
    "trusted": true,
    "embed": true
   },
