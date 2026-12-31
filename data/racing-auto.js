@@ -1,19 +1,7 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-31T03:00+00:00",
+ "updated": "2026-12-31T03:30+00:00",
  "slots": [
-  {
-   "type": "video",
-   "id": "jok_qRorFSU",
-   "title": "MotorWeek 90's Christmas Retro Marathon | Seasons 9-19 (1990-2000)",
-   "channel": "MotorWeek",
-   "kind": "loop",
-   "date": "2026-12-24T12:24:12Z",
-   "viewers": "335",
-   "thumb": "https://i.ytimg.com/vi/jok_qRorFSU/mqdefault.jpg?v=6b26ea73",
-   "trusted": true,
-   "embed": true
-  },
   {
    "type": "video",
    "id": "dBAYSQ2xll8",
@@ -21,7 +9,7 @@ window.DG_RACING_AUTO = {
    "channel": "NTT INDYCAR SERIES",
    "kind": "loop",
    "date": "2026-12-30T16:00:18Z",
-   "viewers": "155",
+   "viewers": "140",
    "thumb": "https://i.ytimg.com/vi/dBAYSQ2xll8/mqdefault.jpg?v=6b35206b",
    "trusted": true,
    "embed": true
@@ -33,8 +21,20 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "55",
+   "viewers": "39",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "B1_L095dqYs",
+   "title": "【R.R.D.】Rd.8 Final03",
+   "channel": "SUPER GT Official Channel",
+   "kind": "recent",
+   "date": "2026-12-31T03:00:25Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/B1_L095dqYs/mqdefault.jpg",
    "trusted": true,
    "embed": true
   }
@@ -47,7 +47,7 @@ window.DG_RACING_AUTO = {
    "channel": "MotorManiaTV",
    "kind": "live",
    "date": "2026-12-30T14:59:59Z",
-   "viewers": "1688",
+   "viewers": "1513",
    "thumb": "https://i.ytimg.com/vi/1KHZOq-rjQg/mqdefault.jpg?v=6b314356",
    "trusted": false,
    "embed": true
@@ -59,8 +59,20 @@ window.DG_RACING_AUTO = {
    "channel": "ArdhiFM",
    "kind": "live",
    "date": "2026-12-31T02:33:12Z",
-   "viewers": "586",
+   "viewers": "390",
    "thumb": "https://i.ytimg.com/vi/ygEDNFPrwYY/mqdefault.jpg?v=6b35bbcb",
+   "trusted": false,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "W-USUz96rQ8",
+   "title": "Mission Raceway Drag Racer Christmas \"Fireplace\" Channel",
+   "channel": "MRP Lordco TV",
+   "kind": "live",
+   "date": "2026-12-17T00:59:08Z",
+   "viewers": "2",
+   "thumb": "https://i.ytimg.com/vi/W-USUz96rQ8/mqdefault.jpg?v=6b233773",
    "trusted": false,
    "embed": true
   },
@@ -78,24 +90,12 @@ window.DG_RACING_AUTO = {
   },
   {
    "type": "video",
-   "id": "W-USUz96rQ8",
-   "title": "Mission Raceway Drag Racer Christmas \"Fireplace\" Channel",
-   "channel": "MRP Lordco TV",
-   "kind": "live",
-   "date": "2026-12-17T00:59:08Z",
-   "viewers": "1",
-   "thumb": "https://i.ytimg.com/vi/W-USUz96rQ8/mqdefault.jpg?v=6b233773",
-   "trusted": false,
-   "embed": true
-  },
-  {
-   "type": "video",
    "id": "eesYd1DlpvE",
    "title": "Drag Racing — Muscle Cars, Imports & Exotics | Drag Strips",
    "channel": "Mopar Bro",
    "kind": "live",
    "date": "2026-11-15T23:36:50Z",
-   "viewers": "1",
+   "viewers": null,
    "thumb": "https://i.ytimg.com/vi/eesYd1DlpvE/mqdefault.jpg?v=6afa41bc",
    "trusted": false,
    "embed": true
@@ -109,7 +109,7 @@ window.DG_RACING_AUTO = {
    "channel": "MotorManiaTV",
    "kind": "live",
    "date": "2026-12-30T14:59:59Z",
-   "viewers": "1688",
+   "viewers": "1513",
    "thumb": "https://i.ytimg.com/vi/1KHZOq-rjQg/mqdefault.jpg?v=6b314356",
    "trusted": false,
    "embed": true
@@ -121,8 +121,20 @@ window.DG_RACING_AUTO = {
    "channel": "ArdhiFM",
    "kind": "live",
    "date": "2026-12-31T02:33:12Z",
-   "viewers": "586",
+   "viewers": "390",
    "thumb": "https://i.ytimg.com/vi/ygEDNFPrwYY/mqdefault.jpg?v=6b35bbcb",
+   "trusted": false,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "W-USUz96rQ8",
+   "title": "Mission Raceway Drag Racer Christmas \"Fireplace\" Channel",
+   "channel": "MRP Lordco TV",
+   "kind": "live",
+   "date": "2026-12-17T00:59:08Z",
+   "viewers": "2",
+   "thumb": "https://i.ytimg.com/vi/W-USUz96rQ8/mqdefault.jpg?v=6b233773",
    "trusted": false,
    "embed": true
   },
@@ -140,38 +152,14 @@ window.DG_RACING_AUTO = {
   },
   {
    "type": "video",
-   "id": "W-USUz96rQ8",
-   "title": "Mission Raceway Drag Racer Christmas \"Fireplace\" Channel",
-   "channel": "MRP Lordco TV",
-   "kind": "live",
-   "date": "2026-12-17T00:59:08Z",
-   "viewers": "1",
-   "thumb": "https://i.ytimg.com/vi/W-USUz96rQ8/mqdefault.jpg?v=6b233773",
-   "trusted": false,
-   "embed": true
-  },
-  {
-   "type": "video",
    "id": "eesYd1DlpvE",
    "title": "Drag Racing — Muscle Cars, Imports & Exotics | Drag Strips",
    "channel": "Mopar Bro",
    "kind": "live",
    "date": "2026-11-15T23:36:50Z",
-   "viewers": "1",
+   "viewers": null,
    "thumb": "https://i.ytimg.com/vi/eesYd1DlpvE/mqdefault.jpg?v=6afa41bc",
    "trusted": false,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "jok_qRorFSU",
-   "title": "MotorWeek 90's Christmas Retro Marathon | Seasons 9-19 (1990-2000)",
-   "channel": "MotorWeek",
-   "kind": "loop",
-   "date": "2026-12-24T12:24:12Z",
-   "viewers": "335",
-   "thumb": "https://i.ytimg.com/vi/jok_qRorFSU/mqdefault.jpg?v=6b26ea73",
-   "trusted": true,
    "embed": true
   },
   {
@@ -181,7 +169,7 @@ window.DG_RACING_AUTO = {
    "channel": "NTT INDYCAR SERIES",
    "kind": "loop",
    "date": "2026-12-30T16:00:18Z",
-   "viewers": "155",
+   "viewers": "140",
    "thumb": "https://i.ytimg.com/vi/dBAYSQ2xll8/mqdefault.jpg?v=6b35206b",
    "trusted": true,
    "embed": true
@@ -193,8 +181,20 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "55",
+   "viewers": "39",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "B1_L095dqYs",
+   "title": "【R.R.D.】Rd.8 Final03",
+   "channel": "SUPER GT Official Channel",
+   "kind": "recent",
+   "date": "2026-12-31T03:00:25Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/B1_L095dqYs/mqdefault.jpg",
    "trusted": true,
    "embed": true
   },
@@ -236,15 +236,15 @@ window.DG_RACING_AUTO = {
   },
   {
    "type": "video",
-   "id": "GezVhhDOAfI",
-   "title": "ALL Race Highlights From The 2026 F2 Season!",
-   "channel": "FORMULA 1",
+   "id": "hud6FBbku2A",
+   "title": "The Wildest Moments From Mexico City | Formula E",
+   "channel": "Formula E",
    "kind": "recent",
-   "date": "2026-12-30T15:00:07Z",
+   "date": "2026-12-30T15:00:04Z",
    "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/GezVhhDOAfI/mqdefault.jpg",
+   "thumb": "https://i.ytimg.com/vi/hud6FBbku2A/mqdefault.jpg",
    "trusted": true,
-   "embed": false
+   "embed": true
   },
   {
    "type": "video",
@@ -267,18 +267,6 @@ window.DG_RACING_AUTO = {
    "date": "2026-12-30T14:12:57Z",
    "viewers": null,
    "thumb": "https://i.ytimg.com/vi/Fxjkrp3o_PI/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "OphVFIuXzWk",
-   "title": "Enjoy 90 seconds of what goes on when the BTCC drivers aren't racing 😂 #BTCC",
-   "channel": "BTCC",
-   "kind": "recent",
-   "date": "2026-12-30T13:00:22Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/OphVFIuXzWk/mqdefault.jpg",
    "trusted": true,
    "embed": true
   },
@@ -320,6 +308,18 @@ window.DG_RACING_AUTO = {
   },
   {
    "type": "video",
+   "id": "3nytrm6it5M",
+   "title": "Porsche and Ferrari COLLIDE in Championship Decider! | 8 Hours of Bahrain 2021 | FIA WEC",
+   "channel": "FIA World Endurance Championship",
+   "kind": "recent",
+   "date": "2026-12-29T17:00:39Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/3nytrm6it5M/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
    "id": "SFuABvypggw",
    "title": "The MotoGP riders' Dream Instagram Collab 📲😎",
    "channel": "MotoGP",
@@ -329,18 +329,6 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/SFuABvypggw/mqdefault.jpg",
    "trusted": true,
    "embed": true
-  },
-  {
-   "type": "video",
-   "id": "pzDQfewsGlo",
-   "title": "Explained: Manufacturing | F1 Car vs Road Car | Aramco",
-   "channel": "FORMULA 1",
-   "kind": "recent",
-   "date": "2026-12-29T15:00:13Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/pzDQfewsGlo/mqdefault.jpg",
-   "trusted": true,
-   "embed": false
   },
   {
    "type": "video",
@@ -363,18 +351,6 @@ window.DG_RACING_AUTO = {
    "date": "2026-12-29T03:00:13Z",
    "viewers": null,
    "thumb": "https://i.ytimg.com/vi/5Chr8wInhIo/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "FGm4Gq-xVmk",
-   "title": "FULL RACE: RACE 28 | 2018 Auckland | Supercars Throwback",
-   "channel": "Supercars",
-   "kind": "recent",
-   "date": "2026-12-29T03:00:12Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/FGm4Gq-xVmk/mqdefault.jpg",
    "trusted": true,
    "embed": true
   },
@@ -428,37 +404,13 @@ window.DG_RACING_AUTO = {
   },
   {
    "type": "video",
-   "id": "mU-B9I7pnGc",
-   "title": "Best of Team Radios 2026 | Formula 1",
-   "channel": "FORMULA 1",
+   "id": "17p7QCJafZE",
+   "title": "Can our drivers guess the race tracks?",
+   "channel": "Formula E",
    "kind": "recent",
-   "date": "2026-12-27T15:00:21Z",
+   "date": "2026-12-27T13:30:04Z",
    "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/mU-B9I7pnGc/mqdefault.jpg",
-   "trusted": true,
-   "embed": false
-  },
-  {
-   "type": "video",
-   "id": "yp9Xk4PSCaU",
-   "title": "Go ONBOARD for Ricky's Race 2 charge through the field 🔥",
-   "channel": "BTCC",
-   "kind": "recent",
-   "date": "2026-12-27T15:00:05Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/yp9Xk4PSCaU/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "hc5mxYCSB-I",
-   "title": "WRC More Than Machine S3 E4: Sink or Swim | Croatia Rally & EKO Acropolis Rally Greece",
-   "channel": "FIA World Rally Championship",
-   "kind": "recent",
-   "date": "2026-12-27T10:00:06Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/hc5mxYCSB-I/mqdefault.jpg",
+   "thumb": "https://i.ytimg.com/vi/17p7QCJafZE/mqdefault.jpg",
    "trusted": true,
    "embed": true
   },
@@ -471,18 +423,6 @@ window.DG_RACING_AUTO = {
    "date": "2026-12-26T15:00:37Z",
    "viewers": null,
    "thumb": "https://i.ytimg.com/vi/JrtROBxg62w/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "wYzXigFNLZQ",
-   "title": "2027 Slate Truck Prototype | Quick Spin",
-   "channel": "MotorWeek",
-   "kind": "recent",
-   "date": "2026-12-26T11:00:09Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/wYzXigFNLZQ/mqdefault.jpg",
    "trusted": true,
    "embed": true
   }
