@@ -1,6 +1,6 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-31T02:00+00:00",
+ "updated": "2026-12-31T02:30+00:00",
  "slots": [
   {
    "type": "video",
@@ -9,7 +9,7 @@ window.DG_RACING_AUTO = {
    "channel": "MotorWeek",
    "kind": "loop",
    "date": "2026-12-24T12:24:12Z",
-   "viewers": "281",
+   "viewers": "302",
    "thumb": "https://i.ytimg.com/vi/jok_qRorFSU/mqdefault.jpg?v=6b26ea73",
    "trusted": true,
    "embed": true
@@ -21,7 +21,7 @@ window.DG_RACING_AUTO = {
    "channel": "NTT INDYCAR SERIES",
    "kind": "loop",
    "date": "2026-12-30T16:00:18Z",
-   "viewers": "146",
+   "viewers": "169",
    "thumb": "https://i.ytimg.com/vi/dBAYSQ2xll8/mqdefault.jpg?v=6b35206b",
    "trusted": true,
    "embed": true
@@ -33,7 +33,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "54",
+   "viewers": "53",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
@@ -47,8 +47,20 @@ window.DG_RACING_AUTO = {
    "channel": "MotorManiaTV",
    "kind": "live",
    "date": "2026-12-30T14:59:59Z",
-   "viewers": "1899",
+   "viewers": "1965",
    "thumb": "https://i.ytimg.com/vi/1KHZOq-rjQg/mqdefault.jpg?v=6b314356",
+   "trusted": false,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "9dpg2EhdGjU",
+   "title": "Drag Racing Pro Mod V Pro Stock🏁 Heartland 🏁 giggles 💜 #SecondLife",
+   "channel": "Layla Anis",
+   "kind": "live",
+   "date": "2026-12-31T02:26:47Z",
+   "viewers": "2",
+   "thumb": "https://i.ytimg.com/vi/9dpg2EhdGjU/mqdefault.jpg?v=6b35bd59",
    "trusted": false,
    "embed": true
   },
@@ -85,8 +97,20 @@ window.DG_RACING_AUTO = {
    "channel": "MotorManiaTV",
    "kind": "live",
    "date": "2026-12-30T14:59:59Z",
-   "viewers": "1899",
+   "viewers": "1965",
    "thumb": "https://i.ytimg.com/vi/1KHZOq-rjQg/mqdefault.jpg?v=6b314356",
+   "trusted": false,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "9dpg2EhdGjU",
+   "title": "Drag Racing Pro Mod V Pro Stock🏁 Heartland 🏁 giggles 💜 #SecondLife",
+   "channel": "Layla Anis",
+   "kind": "live",
+   "date": "2026-12-31T02:26:47Z",
+   "viewers": "2",
+   "thumb": "https://i.ytimg.com/vi/9dpg2EhdGjU/mqdefault.jpg?v=6b35bd59",
    "trusted": false,
    "embed": true
   },
@@ -121,7 +145,7 @@ window.DG_RACING_AUTO = {
    "channel": "MotorWeek",
    "kind": "loop",
    "date": "2026-12-24T12:24:12Z",
-   "viewers": "281",
+   "viewers": "302",
    "thumb": "https://i.ytimg.com/vi/jok_qRorFSU/mqdefault.jpg?v=6b26ea73",
    "trusted": true,
    "embed": true
@@ -133,7 +157,7 @@ window.DG_RACING_AUTO = {
    "channel": "NTT INDYCAR SERIES",
    "kind": "loop",
    "date": "2026-12-30T16:00:18Z",
-   "viewers": "146",
+   "viewers": "169",
    "thumb": "https://i.ytimg.com/vi/dBAYSQ2xll8/mqdefault.jpg?v=6b35206b",
    "trusted": true,
    "embed": true
@@ -145,7 +169,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "54",
+   "viewers": "53",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
@@ -543,18 +567,6 @@ window.DG_RACING_AUTO = {
    "date": "2026-12-26T13:00:31Z",
    "viewers": null,
    "thumb": "https://i.ytimg.com/vi/9KEbSQU8Idg/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "wYzXigFNLZQ",
-   "title": "2027 Slate Truck Prototype | Quick Spin",
-   "channel": "MotorWeek",
-   "kind": "recent",
-   "date": "2026-12-26T11:00:09Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/wYzXigFNLZQ/mqdefault.jpg",
    "trusted": true,
    "embed": true
   }
