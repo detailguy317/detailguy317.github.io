@@ -1,6 +1,6 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-31T04:00+00:00",
+ "updated": "2026-12-31T04:30+00:00",
  "slots": [
   {
    "type": "video",
@@ -18,24 +18,12 @@ window.DG_RACING_AUTO = {
  "live": [
   {
    "type": "video",
-   "id": "1KHZOq-rjQg",
-   "title": "🎆 The 2027 New Year Resolution Race LIVE from Bradenton Motorsports Park!  - Wednesday🎆",
-   "channel": "MotorManiaTV",
-   "kind": "live",
-   "date": "2026-12-30T14:59:59Z",
-   "viewers": "1221",
-   "thumb": "https://i.ytimg.com/vi/1KHZOq-rjQg/mqdefault.jpg?v=6b314356",
-   "trusted": false,
-   "embed": true
-  },
-  {
-   "type": "video",
    "id": "W-USUz96rQ8",
    "title": "Mission Raceway Drag Racer Christmas \"Fireplace\" Channel",
    "channel": "MRP Lordco TV",
    "kind": "live",
    "date": "2026-12-17T00:59:08Z",
-   "viewers": "3",
+   "viewers": "4",
    "thumb": "https://i.ytimg.com/vi/W-USUz96rQ8/mqdefault.jpg?v=6b233773",
    "trusted": false,
    "embed": true
@@ -56,24 +44,12 @@ window.DG_RACING_AUTO = {
  "found": [
   {
    "type": "video",
-   "id": "1KHZOq-rjQg",
-   "title": "🎆 The 2027 New Year Resolution Race LIVE from Bradenton Motorsports Park!  - Wednesday🎆",
-   "channel": "MotorManiaTV",
-   "kind": "live",
-   "date": "2026-12-30T14:59:59Z",
-   "viewers": "1221",
-   "thumb": "https://i.ytimg.com/vi/1KHZOq-rjQg/mqdefault.jpg?v=6b314356",
-   "trusted": false,
-   "embed": true
-  },
-  {
-   "type": "video",
    "id": "W-USUz96rQ8",
    "title": "Mission Raceway Drag Racer Christmas \"Fireplace\" Channel",
    "channel": "MRP Lordco TV",
    "kind": "live",
    "date": "2026-12-17T00:59:08Z",
-   "viewers": "3",
+   "viewers": "4",
    "thumb": "https://i.ytimg.com/vi/W-USUz96rQ8/mqdefault.jpg?v=6b233773",
    "trusted": false,
    "embed": true
@@ -101,42 +77,6 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
-  },
-  {
-   "type": "video",
-   "id": "GezVhhDOAfI",
-   "title": "ALL Race Highlights From The 2026 F2 Season!",
-   "channel": "FORMULA 1",
-   "kind": "recent",
-   "date": "2026-12-30T15:00:07Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/GezVhhDOAfI/mqdefault.jpg",
-   "trusted": true,
-   "embed": false
-  },
-  {
-   "type": "video",
-   "id": "pzDQfewsGlo",
-   "title": "Explained: Manufacturing | F1 Car vs Road Car | Aramco",
-   "channel": "FORMULA 1",
-   "kind": "recent",
-   "date": "2026-12-29T15:00:13Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/pzDQfewsGlo/mqdefault.jpg",
-   "trusted": true,
-   "embed": false
-  },
-  {
-   "type": "video",
-   "id": "mU-B9I7pnGc",
-   "title": "Best of Team Radios 2026 | Formula 1",
-   "channel": "FORMULA 1",
-   "kind": "recent",
-   "date": "2026-12-27T15:00:21Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/mU-B9I7pnGc/mqdefault.jpg",
-   "trusted": true,
-   "embed": false
   }
  ],
  "reel": [
