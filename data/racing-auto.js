@@ -1,15 +1,15 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-31T23:00+00:00",
+ "updated": "2026-12-31T23:30+00:00",
  "slots": [
   {
    "type": "video",
    "id": "C6nSE5jlCuU",
    "title": "LIVE PREVIEW: 2027 Tulsa Shootout - Thursday Evening",
    "channel": "FloRacing",
-   "kind": "upcoming",
-   "date": "2026-12-31T23:00:00Z",
-   "viewers": null,
+   "kind": "live",
+   "date": "2026-12-31T23:10:06Z",
+   "viewers": "1994",
    "thumb": "https://i.ytimg.com/vi/C6nSE5jlCuU/mqdefault.jpg?v=6b36d3f2",
    "trusted": true,
    "embed": true
@@ -21,7 +21,7 @@ window.DG_RACING_AUTO = {
    "channel": "MotorWeek",
    "kind": "loop",
    "date": "2026-12-24T12:24:12Z",
-   "viewers": "246",
+   "viewers": "256",
    "thumb": "https://i.ytimg.com/vi/jok_qRorFSU/mqdefault.jpg?v=6b26ea73",
    "trusted": true,
    "embed": true
@@ -33,7 +33,7 @@ window.DG_RACING_AUTO = {
    "channel": "NTT INDYCAR SERIES",
    "kind": "loop",
    "date": "2026-12-30T16:00:18Z",
-   "viewers": "239",
+   "viewers": "190",
    "thumb": "https://i.ytimg.com/vi/dBAYSQ2xll8/mqdefault.jpg?v=6b35206b",
    "trusted": true,
    "embed": true
@@ -42,14 +42,14 @@ window.DG_RACING_AUTO = {
  "live": [
   {
    "type": "video",
-   "id": "ZAMuPgTJHN4",
-   "title": "🔴 LIVE: 11th Annual Hangover Nationals – New Year's Eve Sneak Peek | Tucson Dragway",
-   "channel": "Tucson Dragway",
+   "id": "C6nSE5jlCuU",
+   "title": "LIVE PREVIEW: 2027 Tulsa Shootout - Thursday Evening",
+   "channel": "FloRacing",
    "kind": "live",
-   "date": "2026-12-31T16:43:22Z",
-   "viewers": "63",
-   "thumb": "https://i.ytimg.com/vi/ZAMuPgTJHN4/mqdefault.jpg?v=6b368b47",
-   "trusted": false,
+   "date": "2026-12-31T23:10:06Z",
+   "viewers": "1994",
+   "thumb": "https://i.ytimg.com/vi/C6nSE5jlCuU/mqdefault.jpg?v=6b36d3f2",
+   "trusted": true,
    "embed": true
   },
   {
@@ -80,14 +80,14 @@ window.DG_RACING_AUTO = {
  "found": [
   {
    "type": "video",
-   "id": "ZAMuPgTJHN4",
-   "title": "🔴 LIVE: 11th Annual Hangover Nationals – New Year's Eve Sneak Peek | Tucson Dragway",
-   "channel": "Tucson Dragway",
+   "id": "C6nSE5jlCuU",
+   "title": "LIVE PREVIEW: 2027 Tulsa Shootout - Thursday Evening",
+   "channel": "FloRacing",
    "kind": "live",
-   "date": "2026-12-31T16:43:22Z",
-   "viewers": "63",
-   "thumb": "https://i.ytimg.com/vi/ZAMuPgTJHN4/mqdefault.jpg?v=6b368b47",
-   "trusted": false,
+   "date": "2026-12-31T23:10:06Z",
+   "viewers": "1994",
+   "thumb": "https://i.ytimg.com/vi/C6nSE5jlCuU/mqdefault.jpg?v=6b36d3f2",
+   "trusted": true,
    "embed": true
   },
   {
@@ -116,24 +116,12 @@ window.DG_RACING_AUTO = {
   },
   {
    "type": "video",
-   "id": "C6nSE5jlCuU",
-   "title": "LIVE PREVIEW: 2027 Tulsa Shootout - Thursday Evening",
-   "channel": "FloRacing",
-   "kind": "upcoming",
-   "date": "2026-12-31T23:00:00Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/C6nSE5jlCuU/mqdefault.jpg?v=6b36d3f2",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
    "id": "jok_qRorFSU",
    "title": "MotorWeek 90's Christmas Retro Marathon | Seasons 9-19 (1990-2000)",
    "channel": "MotorWeek",
    "kind": "loop",
    "date": "2026-12-24T12:24:12Z",
-   "viewers": "246",
+   "viewers": "256",
    "thumb": "https://i.ytimg.com/vi/jok_qRorFSU/mqdefault.jpg?v=6b26ea73",
    "trusted": true,
    "embed": true
@@ -145,7 +133,7 @@ window.DG_RACING_AUTO = {
    "channel": "NTT INDYCAR SERIES",
    "kind": "loop",
    "date": "2026-12-30T16:00:18Z",
-   "viewers": "239",
+   "viewers": "190",
    "thumb": "https://i.ytimg.com/vi/dBAYSQ2xll8/mqdefault.jpg?v=6b35206b",
    "trusted": true,
    "embed": true
@@ -157,7 +145,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "63",
+   "viewers": "56",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
