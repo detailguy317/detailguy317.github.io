@@ -1,6 +1,6 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-31T00:00+00:00",
+ "updated": "2026-12-31T00:30+00:00",
  "slots": [
   {
    "type": "video",
@@ -21,7 +21,7 @@ window.DG_RACING_AUTO = {
    "channel": "MotorWeek",
    "kind": "loop",
    "date": "2026-12-24T12:24:12Z",
-   "viewers": "241",
+   "viewers": "252",
    "thumb": "https://i.ytimg.com/vi/jok_qRorFSU/mqdefault.jpg?v=6b26ea73",
    "trusted": true,
    "embed": true
@@ -33,7 +33,7 @@ window.DG_RACING_AUTO = {
    "channel": "NTT INDYCAR SERIES",
    "kind": "loop",
    "date": "2026-12-30T16:00:18Z",
-   "viewers": "174",
+   "viewers": "142",
    "thumb": "https://i.ytimg.com/vi/dBAYSQ2xll8/mqdefault.jpg?v=6b35206b",
    "trusted": true,
    "embed": true
@@ -47,7 +47,7 @@ window.DG_RACING_AUTO = {
    "channel": "MotorManiaTV",
    "kind": "live",
    "date": "2026-12-30T14:59:59Z",
-   "viewers": "1925",
+   "viewers": "1915",
    "thumb": "https://i.ytimg.com/vi/1KHZOq-rjQg/mqdefault.jpg?v=6b314356",
    "trusted": false,
    "embed": true
@@ -59,8 +59,20 @@ window.DG_RACING_AUTO = {
    "channel": "MRP Lordco TV",
    "kind": "live",
    "date": "2026-12-17T00:59:08Z",
-   "viewers": "1",
+   "viewers": "2",
    "thumb": "https://i.ytimg.com/vi/W-USUz96rQ8/mqdefault.jpg?v=6b233773",
+   "trusted": false,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "KqeJ_MN0RLY",
+   "title": "The Racing Angle - Episode 56 - The Final Lap of 2026 ft. Darin Williams Jr.",
+   "channel": "The Racing Angle",
+   "kind": "live",
+   "date": "2026-12-31T00:03:38Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/KqeJ_MN0RLY/mqdefault.jpg?v=6b32ed20",
    "trusted": false,
    "embed": true
   },
@@ -85,7 +97,7 @@ window.DG_RACING_AUTO = {
    "channel": "MotorManiaTV",
    "kind": "live",
    "date": "2026-12-30T14:59:59Z",
-   "viewers": "1925",
+   "viewers": "1915",
    "thumb": "https://i.ytimg.com/vi/1KHZOq-rjQg/mqdefault.jpg?v=6b314356",
    "trusted": false,
    "embed": true
@@ -97,8 +109,20 @@ window.DG_RACING_AUTO = {
    "channel": "MRP Lordco TV",
    "kind": "live",
    "date": "2026-12-17T00:59:08Z",
-   "viewers": "1",
+   "viewers": "2",
    "thumb": "https://i.ytimg.com/vi/W-USUz96rQ8/mqdefault.jpg?v=6b233773",
+   "trusted": false,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "KqeJ_MN0RLY",
+   "title": "The Racing Angle - Episode 56 - The Final Lap of 2026 ft. Darin Williams Jr.",
+   "channel": "The Racing Angle",
+   "kind": "live",
+   "date": "2026-12-31T00:03:38Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/KqeJ_MN0RLY/mqdefault.jpg?v=6b32ed20",
    "trusted": false,
    "embed": true
   },
@@ -133,7 +157,7 @@ window.DG_RACING_AUTO = {
    "channel": "MotorWeek",
    "kind": "loop",
    "date": "2026-12-24T12:24:12Z",
-   "viewers": "241",
+   "viewers": "252",
    "thumb": "https://i.ytimg.com/vi/jok_qRorFSU/mqdefault.jpg?v=6b26ea73",
    "trusted": true,
    "embed": true
@@ -145,7 +169,7 @@ window.DG_RACING_AUTO = {
    "channel": "NTT INDYCAR SERIES",
    "kind": "loop",
    "date": "2026-12-30T16:00:18Z",
-   "viewers": "174",
+   "viewers": "142",
    "thumb": "https://i.ytimg.com/vi/dBAYSQ2xll8/mqdefault.jpg?v=6b35206b",
    "trusted": true,
    "embed": true
@@ -157,7 +181,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "117",
+   "viewers": "106",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
@@ -543,18 +567,6 @@ window.DG_RACING_AUTO = {
    "date": "2026-12-26T15:00:37Z",
    "viewers": null,
    "thumb": "https://i.ytimg.com/vi/JrtROBxg62w/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "9KEbSQU8Idg",
-   "title": "Rast Back in the Title Fight? | Highlights DTM Race 1 – Red Bull Ring 2022",
-   "channel": "DTM",
-   "kind": "recent",
-   "date": "2026-12-26T13:00:31Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/9KEbSQU8Idg/mqdefault.jpg",
    "trusted": true,
    "embed": true
   }
