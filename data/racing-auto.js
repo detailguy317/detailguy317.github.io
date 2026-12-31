@@ -1,6 +1,6 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-31T02:30+00:00",
+ "updated": "2026-12-31T03:00+00:00",
  "slots": [
   {
    "type": "video",
@@ -9,7 +9,7 @@ window.DG_RACING_AUTO = {
    "channel": "MotorWeek",
    "kind": "loop",
    "date": "2026-12-24T12:24:12Z",
-   "viewers": "302",
+   "viewers": "335",
    "thumb": "https://i.ytimg.com/vi/jok_qRorFSU/mqdefault.jpg?v=6b26ea73",
    "trusted": true,
    "embed": true
@@ -21,7 +21,7 @@ window.DG_RACING_AUTO = {
    "channel": "NTT INDYCAR SERIES",
    "kind": "loop",
    "date": "2026-12-30T16:00:18Z",
-   "viewers": "169",
+   "viewers": "155",
    "thumb": "https://i.ytimg.com/vi/dBAYSQ2xll8/mqdefault.jpg?v=6b35206b",
    "trusted": true,
    "embed": true
@@ -33,7 +33,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "53",
+   "viewers": "55",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
@@ -47,8 +47,20 @@ window.DG_RACING_AUTO = {
    "channel": "MotorManiaTV",
    "kind": "live",
    "date": "2026-12-30T14:59:59Z",
-   "viewers": "1965",
+   "viewers": "1688",
    "thumb": "https://i.ytimg.com/vi/1KHZOq-rjQg/mqdefault.jpg?v=6b314356",
+   "trusted": false,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "ygEDNFPrwYY",
+   "title": "🔴 LIVE! MODIF ONTHEL RACING & BALAP DRAG! | Onthel Life: Street Bike #bocilfm",
+   "channel": "ArdhiFM",
+   "kind": "live",
+   "date": "2026-12-31T02:33:12Z",
+   "viewers": "586",
+   "thumb": "https://i.ytimg.com/vi/ygEDNFPrwYY/mqdefault.jpg?v=6b35bbcb",
    "trusted": false,
    "embed": true
   },
@@ -59,7 +71,7 @@ window.DG_RACING_AUTO = {
    "channel": "Layla Anis",
    "kind": "live",
    "date": "2026-12-31T02:26:47Z",
-   "viewers": "2",
+   "viewers": "1",
    "thumb": "https://i.ytimg.com/vi/9dpg2EhdGjU/mqdefault.jpg?v=6b35bd59",
    "trusted": false,
    "embed": true
@@ -71,7 +83,7 @@ window.DG_RACING_AUTO = {
    "channel": "MRP Lordco TV",
    "kind": "live",
    "date": "2026-12-17T00:59:08Z",
-   "viewers": null,
+   "viewers": "1",
    "thumb": "https://i.ytimg.com/vi/W-USUz96rQ8/mqdefault.jpg?v=6b233773",
    "trusted": false,
    "embed": true
@@ -83,7 +95,7 @@ window.DG_RACING_AUTO = {
    "channel": "Mopar Bro",
    "kind": "live",
    "date": "2026-11-15T23:36:50Z",
-   "viewers": null,
+   "viewers": "1",
    "thumb": "https://i.ytimg.com/vi/eesYd1DlpvE/mqdefault.jpg?v=6afa41bc",
    "trusted": false,
    "embed": true
@@ -97,8 +109,20 @@ window.DG_RACING_AUTO = {
    "channel": "MotorManiaTV",
    "kind": "live",
    "date": "2026-12-30T14:59:59Z",
-   "viewers": "1965",
+   "viewers": "1688",
    "thumb": "https://i.ytimg.com/vi/1KHZOq-rjQg/mqdefault.jpg?v=6b314356",
+   "trusted": false,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "ygEDNFPrwYY",
+   "title": "🔴 LIVE! MODIF ONTHEL RACING & BALAP DRAG! | Onthel Life: Street Bike #bocilfm",
+   "channel": "ArdhiFM",
+   "kind": "live",
+   "date": "2026-12-31T02:33:12Z",
+   "viewers": "586",
+   "thumb": "https://i.ytimg.com/vi/ygEDNFPrwYY/mqdefault.jpg?v=6b35bbcb",
    "trusted": false,
    "embed": true
   },
@@ -109,7 +133,7 @@ window.DG_RACING_AUTO = {
    "channel": "Layla Anis",
    "kind": "live",
    "date": "2026-12-31T02:26:47Z",
-   "viewers": "2",
+   "viewers": "1",
    "thumb": "https://i.ytimg.com/vi/9dpg2EhdGjU/mqdefault.jpg?v=6b35bd59",
    "trusted": false,
    "embed": true
@@ -121,7 +145,7 @@ window.DG_RACING_AUTO = {
    "channel": "MRP Lordco TV",
    "kind": "live",
    "date": "2026-12-17T00:59:08Z",
-   "viewers": null,
+   "viewers": "1",
    "thumb": "https://i.ytimg.com/vi/W-USUz96rQ8/mqdefault.jpg?v=6b233773",
    "trusted": false,
    "embed": true
@@ -133,7 +157,7 @@ window.DG_RACING_AUTO = {
    "channel": "Mopar Bro",
    "kind": "live",
    "date": "2026-11-15T23:36:50Z",
-   "viewers": null,
+   "viewers": "1",
    "thumb": "https://i.ytimg.com/vi/eesYd1DlpvE/mqdefault.jpg?v=6afa41bc",
    "trusted": false,
    "embed": true
@@ -145,7 +169,7 @@ window.DG_RACING_AUTO = {
    "channel": "MotorWeek",
    "kind": "loop",
    "date": "2026-12-24T12:24:12Z",
-   "viewers": "302",
+   "viewers": "335",
    "thumb": "https://i.ytimg.com/vi/jok_qRorFSU/mqdefault.jpg?v=6b26ea73",
    "trusted": true,
    "embed": true
@@ -157,7 +181,7 @@ window.DG_RACING_AUTO = {
    "channel": "NTT INDYCAR SERIES",
    "kind": "loop",
    "date": "2026-12-30T16:00:18Z",
-   "viewers": "169",
+   "viewers": "155",
    "thumb": "https://i.ytimg.com/vi/dBAYSQ2xll8/mqdefault.jpg?v=6b35206b",
    "trusted": true,
    "embed": true
@@ -169,20 +193,8 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "53",
+   "viewers": "55",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "EWu6PaB65No",
-   "title": "The Most Insane Final Laps in NASCAR",
-   "channel": "NASCAR",
-   "kind": "recent",
-   "date": "2026-12-30T21:30:18Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/EWu6PaB65No/mqdefault.jpg",
    "trusted": true,
    "embed": true
   },
@@ -212,18 +224,6 @@ window.DG_RACING_AUTO = {
   },
   {
    "type": "video",
-   "id": "g_1MGnU2NbM",
-   "title": "Biggest moments from the 2026 NHRA Season",
-   "channel": "NHRA",
-   "kind": "recent",
-   "date": "2026-12-30T16:00:27Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/g_1MGnU2NbM/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
    "id": "xeK4ztMl8HU",
    "title": "MotoGP Tissot Sprint HIGHLIGHTS ⚔️ 2026 Australian GP",
    "channel": "MotoGP",
@@ -245,18 +245,6 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/GezVhhDOAfI/mqdefault.jpg",
    "trusted": true,
    "embed": false
-  },
-  {
-   "type": "video",
-   "id": "hud6FBbku2A",
-   "title": "The Wildest Moments From Mexico City | Formula E",
-   "channel": "Formula E",
-   "kind": "recent",
-   "date": "2026-12-30T15:00:04Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/hud6FBbku2A/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
   },
   {
    "type": "video",
@@ -320,18 +308,6 @@ window.DG_RACING_AUTO = {
   },
   {
    "type": "video",
-   "id": "wASedqiE3fA",
-   "title": "What’s your favorite race day tradition?",
-   "channel": "NHRA",
-   "kind": "recent",
-   "date": "2026-12-29T20:00:35Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/wASedqiE3fA/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
    "id": "z0qHx1cDUyQ",
    "title": "Nothing Can Prepare an INDYCAR Driver for These Questions",
    "channel": "NTT INDYCAR SERIES",
@@ -344,18 +320,6 @@ window.DG_RACING_AUTO = {
   },
   {
    "type": "video",
-   "id": "3nytrm6it5M",
-   "title": "Porsche and Ferrari COLLIDE in Championship Decider! | 8 Hours of Bahrain 2021 | FIA WEC",
-   "channel": "FIA World Endurance Championship",
-   "kind": "recent",
-   "date": "2026-12-29T17:00:39Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/3nytrm6it5M/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
    "id": "SFuABvypggw",
    "title": "The MotoGP riders' Dream Instagram Collab 📲😎",
    "channel": "MotoGP",
@@ -363,18 +327,6 @@ window.DG_RACING_AUTO = {
    "date": "2026-12-29T17:00:21Z",
    "viewers": null,
    "thumb": "https://i.ytimg.com/vi/SFuABvypggw/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "JFI5q2_9puM",
-   "title": "Championship Chaos in Austria! | DTM 2022 Red Bull Ring Race Highlight",
-   "channel": "DTM",
-   "kind": "recent",
-   "date": "2026-12-29T17:00:13Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/JFI5q2_9puM/mqdefault.jpg",
    "trusted": true,
    "embed": true
   },
@@ -500,30 +452,6 @@ window.DG_RACING_AUTO = {
   },
   {
    "type": "video",
-   "id": "17p7QCJafZE",
-   "title": "Can our drivers guess the race tracks?",
-   "channel": "Formula E",
-   "kind": "recent",
-   "date": "2026-12-27T13:30:04Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/17p7QCJafZE/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "1AxXjbXkxmo",
-   "title": "Home Glory & Title Shock in Spielberg! | Highlights DTM Race 2 – Red Bull Ring 2022",
-   "channel": "DTM",
-   "kind": "recent",
-   "date": "2026-12-27T13:00:13Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/1AxXjbXkxmo/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
    "id": "hc5mxYCSB-I",
    "title": "WRC More Than Machine S3 E4: Sink or Swim | Croatia Rally & EKO Acropolis Rally Greece",
    "channel": "FIA World Rally Championship",
@@ -531,18 +459,6 @@ window.DG_RACING_AUTO = {
    "date": "2026-12-27T10:00:06Z",
    "viewers": null,
    "thumb": "https://i.ytimg.com/vi/hc5mxYCSB-I/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "tFRrz6lWHhY",
-   "title": "In-N-Out Burger NHRA Finals Full Broadcast",
-   "channel": "NHRA",
-   "kind": "recent",
-   "date": "2026-12-26T18:00:08Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/tFRrz6lWHhY/mqdefault.jpg",
    "trusted": true,
    "embed": true
   },
@@ -560,13 +476,13 @@ window.DG_RACING_AUTO = {
   },
   {
    "type": "video",
-   "id": "9KEbSQU8Idg",
-   "title": "Rast Back in the Title Fight? | Highlights DTM Race 1 – Red Bull Ring 2022",
-   "channel": "DTM",
+   "id": "wYzXigFNLZQ",
+   "title": "2027 Slate Truck Prototype | Quick Spin",
+   "channel": "MotorWeek",
    "kind": "recent",
-   "date": "2026-12-26T13:00:31Z",
+   "date": "2026-12-26T11:00:09Z",
    "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/9KEbSQU8Idg/mqdefault.jpg",
+   "thumb": "https://i.ytimg.com/vi/wYzXigFNLZQ/mqdefault.jpg",
    "trusted": true,
    "embed": true
   }
