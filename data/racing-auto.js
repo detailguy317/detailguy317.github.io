@@ -1,6 +1,6 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-31T04:30+00:00",
+ "updated": "2026-12-31T05:00+00:00",
  "slots": [
   {
    "type": "video",
@@ -9,8 +9,32 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "51",
+   "viewers": "49",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "xeK4ztMl8HU",
+   "title": "MotoGP Tissot Sprint HIGHLIGHTS ⚔️ 2026 Australian GP",
+   "channel": "MotoGP",
+   "kind": "recent",
+   "date": "2026-12-30T16:00:13Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/xeK4ztMl8HU/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "SFuABvypggw",
+   "title": "The MotoGP riders' Dream Instagram Collab 📲😎",
+   "channel": "MotoGP",
+   "kind": "recent",
+   "date": "2026-12-29T17:00:21Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/SFuABvypggw/mqdefault.jpg",
    "trusted": true,
    "embed": true
   }
@@ -23,7 +47,7 @@ window.DG_RACING_AUTO = {
    "channel": "MRP Lordco TV",
    "kind": "live",
    "date": "2026-12-17T00:59:08Z",
-   "viewers": "4",
+   "viewers": "3",
    "thumb": "https://i.ytimg.com/vi/W-USUz96rQ8/mqdefault.jpg?v=6b233773",
    "trusted": false,
    "embed": true
@@ -49,7 +73,7 @@ window.DG_RACING_AUTO = {
    "channel": "MRP Lordco TV",
    "kind": "live",
    "date": "2026-12-17T00:59:08Z",
-   "viewers": "4",
+   "viewers": "3",
    "thumb": "https://i.ytimg.com/vi/W-USUz96rQ8/mqdefault.jpg?v=6b233773",
    "trusted": false,
    "embed": true
@@ -73,8 +97,68 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "51",
+   "viewers": "49",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "xeK4ztMl8HU",
+   "title": "MotoGP Tissot Sprint HIGHLIGHTS ⚔️ 2026 Australian GP",
+   "channel": "MotoGP",
+   "kind": "recent",
+   "date": "2026-12-30T16:00:13Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/xeK4ztMl8HU/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "SFuABvypggw",
+   "title": "The MotoGP riders' Dream Instagram Collab 📲😎",
+   "channel": "MotoGP",
+   "kind": "recent",
+   "date": "2026-12-29T17:00:21Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/SFuABvypggw/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "LATll7CZhb8",
+   "title": "2013 Qatar GP | MotoGP™ Full Race",
+   "channel": "MotoGP",
+   "kind": "recent",
+   "date": "2026-12-28T19:00:13Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/LATll7CZhb8/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "NIauyjAkXUk",
+   "title": "MotoGP HIGHLIGHTS 💪 2026 Indonesian GP",
+   "channel": "MotoGP",
+   "kind": "recent",
+   "date": "2026-12-28T17:00:13Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/NIauyjAkXUk/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "JrtROBxg62w",
+   "title": "MotoGP HIGHLIGHTS 🏯 2026 Japanese GP",
+   "channel": "MotoGP",
+   "kind": "recent",
+   "date": "2026-12-26T15:00:37Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/JrtROBxg62w/mqdefault.jpg",
    "trusted": true,
    "embed": true
   }
