@@ -1,7 +1,19 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2026-12-31T15:00+00:00",
+ "updated": "2026-12-31T15:30+00:00",
  "slots": [
+  {
+   "type": "video",
+   "id": "SL6ugiZZSsk",
+   "title": "LIVE PREVIEW: 2027 Tulsa Shootout - Thursday",
+   "channel": "FloRacing",
+   "kind": "live",
+   "date": "2026-12-31T14:59:06Z",
+   "viewers": "1570",
+   "thumb": "https://i.ytimg.com/vi/SL6ugiZZSsk/mqdefault.jpg?v=6b309180",
+   "trusted": true,
+   "embed": true
+  },
   {
    "type": "video",
    "id": "jok_qRorFSU",
@@ -21,25 +33,25 @@ window.DG_RACING_AUTO = {
    "channel": "NTT INDYCAR SERIES",
    "kind": "loop",
    "date": "2026-12-30T16:00:18Z",
-   "viewers": "197",
+   "viewers": "231",
    "thumb": "https://i.ytimg.com/vi/dBAYSQ2xll8/mqdefault.jpg?v=6b35206b",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "YA1ruaeoZZY",
-   "title": "LIVE NOW: FloRacing 24/7",
-   "channel": "FloRacing",
-   "kind": "loop",
-   "date": "2025-10-14T14:49:37Z",
-   "viewers": "65",
-   "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
   }
  ],
  "live": [
+  {
+   "type": "video",
+   "id": "SL6ugiZZSsk",
+   "title": "LIVE PREVIEW: 2027 Tulsa Shootout - Thursday",
+   "channel": "FloRacing",
+   "kind": "live",
+   "date": "2026-12-31T14:59:06Z",
+   "viewers": "1570",
+   "thumb": "https://i.ytimg.com/vi/SL6ugiZZSsk/mqdefault.jpg?v=6b309180",
+   "trusted": true,
+   "embed": true
+  },
   {
    "type": "video",
    "id": "W-USUz96rQ8",
@@ -68,6 +80,18 @@ window.DG_RACING_AUTO = {
  "found": [
   {
    "type": "video",
+   "id": "SL6ugiZZSsk",
+   "title": "LIVE PREVIEW: 2027 Tulsa Shootout - Thursday",
+   "channel": "FloRacing",
+   "kind": "live",
+   "date": "2026-12-31T14:59:06Z",
+   "viewers": "1570",
+   "thumb": "https://i.ytimg.com/vi/SL6ugiZZSsk/mqdefault.jpg?v=6b309180",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
    "id": "W-USUz96rQ8",
    "title": "Mission Raceway Drag Racer Christmas \"Fireplace\" Channel",
    "channel": "MRP Lordco TV",
@@ -109,7 +133,7 @@ window.DG_RACING_AUTO = {
    "channel": "NTT INDYCAR SERIES",
    "kind": "loop",
    "date": "2026-12-30T16:00:18Z",
-   "viewers": "197",
+   "viewers": "231",
    "thumb": "https://i.ytimg.com/vi/dBAYSQ2xll8/mqdefault.jpg?v=6b35206b",
    "trusted": true,
    "embed": true
@@ -121,8 +145,20 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "65",
+   "viewers": "86",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "LJ5kuJjdf2A",
+   "title": "DTM 2009 Finale: Hockenheimring | Title Decider & Official Highlights",
+   "channel": "DTM",
+   "kind": "recent",
+   "date": "2026-12-31T15:00:00Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/LJ5kuJjdf2A/mqdefault.jpg",
    "trusted": true,
    "embed": true
   },
