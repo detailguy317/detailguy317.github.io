@@ -1,6 +1,6 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2027-01-01T05:00+00:00",
+ "updated": "2027-01-01T05:30+00:00",
  "slots": [
   {
    "type": "video",
@@ -9,32 +9,8 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "44",
+   "viewers": "41",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "g_1MGnU2NbM",
-   "title": "Biggest moments from the 2026 NHRA Season",
-   "channel": "NHRA",
-   "kind": "recent",
-   "date": "2026-12-30T16:00:27Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/g_1MGnU2NbM/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "wASedqiE3fA",
-   "title": "What’s your favorite race day tradition?",
-   "channel": "NHRA",
-   "kind": "recent",
-   "date": "2026-12-29T20:00:35Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/wASedqiE3fA/mqdefault.jpg",
    "trusted": true,
    "embed": true
   }
@@ -47,7 +23,7 @@ window.DG_RACING_AUTO = {
    "channel": "MRP Lordco TV",
    "kind": "live",
    "date": "2026-12-17T00:59:08Z",
-   "viewers": null,
+   "viewers": "1",
    "thumb": "https://i.ytimg.com/vi/W-USUz96rQ8/mqdefault.jpg?v=6b233773",
    "trusted": false,
    "embed": true
@@ -73,7 +49,7 @@ window.DG_RACING_AUTO = {
    "channel": "MRP Lordco TV",
    "kind": "live",
    "date": "2026-12-17T00:59:08Z",
-   "viewers": null,
+   "viewers": "1",
    "thumb": "https://i.ytimg.com/vi/W-USUz96rQ8/mqdefault.jpg?v=6b233773",
    "trusted": false,
    "embed": true
@@ -97,32 +73,8 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "44",
+   "viewers": "41",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "g_1MGnU2NbM",
-   "title": "Biggest moments from the 2026 NHRA Season",
-   "channel": "NHRA",
-   "kind": "recent",
-   "date": "2026-12-30T16:00:27Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/g_1MGnU2NbM/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "wASedqiE3fA",
-   "title": "What’s your favorite race day tradition?",
-   "channel": "NHRA",
-   "kind": "recent",
-   "date": "2026-12-29T20:00:35Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/wASedqiE3fA/mqdefault.jpg",
    "trusted": true,
    "embed": true
   }
