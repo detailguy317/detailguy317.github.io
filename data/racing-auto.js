@@ -1,6 +1,6 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2027-01-01T22:00+00:00",
+ "updated": "2027-01-01T22:18+00:00",
  "slots": [
   {
    "type": "video",
@@ -33,7 +33,7 @@ window.DG_RACING_AUTO = {
    "channel": "MotorWeek",
    "kind": "loop",
    "date": "2026-12-24T12:24:12Z",
-   "viewers": "250",
+   "viewers": "253",
    "thumb": "https://i.ytimg.com/vi/jok_qRorFSU/mqdefault.jpg?v=6b26ea73",
    "trusted": true,
    "embed": true
@@ -47,8 +47,32 @@ window.DG_RACING_AUTO = {
    "channel": "Tucson Dragway",
    "kind": "live",
    "date": "2027-01-01T15:51:06Z",
-   "viewers": "251",
+   "viewers": "234",
    "thumb": "https://i.ytimg.com/vi/7q7RJJlcIiU/mqdefault.jpg?v=6b37c260",
+   "trusted": false,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "VtexYC8YtMc",
+   "title": "Drag Racing GTA5 Style",
+   "channel": "Soopaburnemup ",
+   "kind": "live",
+   "date": "2027-01-01T22:15:52Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/VtexYC8YtMc/mqdefault.jpg",
+   "trusted": false,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "W-USUz96rQ8",
+   "title": "Mission Raceway Drag Racer Christmas \"Fireplace\" Channel",
+   "channel": "MRP Lordco TV",
+   "kind": "live",
+   "date": "2026-12-17T00:59:08Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/W-USUz96rQ8/mqdefault.jpg?v=6b233773",
    "trusted": false,
    "embed": true
   },
@@ -73,8 +97,32 @@ window.DG_RACING_AUTO = {
    "channel": "Tucson Dragway",
    "kind": "live",
    "date": "2027-01-01T15:51:06Z",
-   "viewers": "251",
+   "viewers": "234",
    "thumb": "https://i.ytimg.com/vi/7q7RJJlcIiU/mqdefault.jpg?v=6b37c260",
+   "trusted": false,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "VtexYC8YtMc",
+   "title": "Drag Racing GTA5 Style",
+   "channel": "Soopaburnemup ",
+   "kind": "live",
+   "date": "2027-01-01T22:15:52Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/VtexYC8YtMc/mqdefault.jpg",
+   "trusted": false,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "W-USUz96rQ8",
+   "title": "Mission Raceway Drag Racer Christmas \"Fireplace\" Channel",
+   "channel": "MRP Lordco TV",
+   "kind": "live",
+   "date": "2026-12-17T00:59:08Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/W-USUz96rQ8/mqdefault.jpg?v=6b233773",
    "trusted": false,
    "embed": true
   },
@@ -121,7 +169,7 @@ window.DG_RACING_AUTO = {
    "channel": "MotorWeek",
    "kind": "loop",
    "date": "2026-12-24T12:24:12Z",
-   "viewers": "250",
+   "viewers": "253",
    "thumb": "https://i.ytimg.com/vi/jok_qRorFSU/mqdefault.jpg?v=6b26ea73",
    "trusted": true,
    "embed": true
@@ -133,7 +181,7 @@ window.DG_RACING_AUTO = {
    "channel": "NTT INDYCAR SERIES",
    "kind": "loop",
    "date": "2026-12-30T16:00:18Z",
-   "viewers": "173",
+   "viewers": "194",
    "thumb": "https://i.ytimg.com/vi/dBAYSQ2xll8/mqdefault.jpg?v=6b35206b",
    "trusted": true,
    "embed": true
@@ -145,7 +193,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "156",
+   "viewers": "138",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
@@ -231,18 +279,6 @@ window.DG_RACING_AUTO = {
    "date": "2026-12-31T23:30:31Z",
    "viewers": null,
    "thumb": "https://i.ytimg.com/vi/CNuacT-ZbtU/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "L94KRrlertw",
-   "title": "Audrey Larson says she only takes racing advice from one person, her dad Kyle. 😂 #TulsaShootout",
-   "channel": "FloRacing",
-   "kind": "recent",
-   "date": "2026-12-31T22:15:12Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/L94KRrlertw/mqdefault.jpg",
    "trusted": true,
    "embed": true
   },
@@ -531,18 +567,6 @@ window.DG_RACING_AUTO = {
    "date": "2026-12-28T17:00:13Z",
    "viewers": null,
    "thumb": "https://i.ytimg.com/vi/NIauyjAkXUk/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "VEkzjDlKZuc",
-   "title": "【R.R.D.】Rd.3 #17 Qualifying",
-   "channel": "SUPER GT Official Channel",
-   "kind": "recent",
-   "date": "2026-12-28T03:00:14Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/VEkzjDlKZuc/mqdefault.jpg",
    "trusted": true,
    "embed": true
   }
