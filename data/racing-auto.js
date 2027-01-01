@@ -1,7 +1,19 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2027-01-01T21:30+00:00",
+ "updated": "2027-01-01T22:00+00:00",
  "slots": [
+  {
+   "type": "video",
+   "id": "tvwIY8ra0F8",
+   "title": "WRC More Than Machine S3 E5: Every Corner Counts | Rally Estonia, Finland & Italia Sardegna",
+   "channel": "FIA World Rally Championship",
+   "kind": "upcoming",
+   "date": "2027-01-03T10:00:00Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/tvwIY8ra0F8/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
+  },
   {
    "type": "video",
    "id": "sIzXGmF_9Rg",
@@ -21,20 +33,8 @@ window.DG_RACING_AUTO = {
    "channel": "MotorWeek",
    "kind": "loop",
    "date": "2026-12-24T12:24:12Z",
-   "viewers": "241",
+   "viewers": "250",
    "thumb": "https://i.ytimg.com/vi/jok_qRorFSU/mqdefault.jpg?v=6b26ea73",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "YA1ruaeoZZY",
-   "title": "LIVE NOW: FloRacing 24/7",
-   "channel": "FloRacing",
-   "kind": "loop",
-   "date": "2025-10-14T14:49:37Z",
-   "viewers": "196",
-   "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
   }
@@ -47,20 +47,8 @@ window.DG_RACING_AUTO = {
    "channel": "Tucson Dragway",
    "kind": "live",
    "date": "2027-01-01T15:51:06Z",
-   "viewers": "288",
+   "viewers": "251",
    "thumb": "https://i.ytimg.com/vi/7q7RJJlcIiU/mqdefault.jpg?v=6b37c260",
-   "trusted": false,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "W-USUz96rQ8",
-   "title": "Mission Raceway Drag Racer Christmas \"Fireplace\" Channel",
-   "channel": "MRP Lordco TV",
-   "kind": "live",
-   "date": "2026-12-17T00:59:08Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/W-USUz96rQ8/mqdefault.jpg?v=6b233773",
    "trusted": false,
    "embed": true
   },
@@ -85,20 +73,8 @@ window.DG_RACING_AUTO = {
    "channel": "Tucson Dragway",
    "kind": "live",
    "date": "2027-01-01T15:51:06Z",
-   "viewers": "288",
+   "viewers": "251",
    "thumb": "https://i.ytimg.com/vi/7q7RJJlcIiU/mqdefault.jpg?v=6b37c260",
-   "trusted": false,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "W-USUz96rQ8",
-   "title": "Mission Raceway Drag Racer Christmas \"Fireplace\" Channel",
-   "channel": "MRP Lordco TV",
-   "kind": "live",
-   "date": "2026-12-17T00:59:08Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/W-USUz96rQ8/mqdefault.jpg?v=6b233773",
    "trusted": false,
    "embed": true
   },
@@ -112,6 +88,18 @@ window.DG_RACING_AUTO = {
    "viewers": null,
    "thumb": "https://i.ytimg.com/vi/eesYd1DlpvE/mqdefault.jpg?v=6afa41bc",
    "trusted": false,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "tvwIY8ra0F8",
+   "title": "WRC More Than Machine S3 E5: Every Corner Counts | Rally Estonia, Finland & Italia Sardegna",
+   "channel": "FIA World Rally Championship",
+   "kind": "upcoming",
+   "date": "2027-01-03T10:00:00Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/tvwIY8ra0F8/mqdefault.jpg",
+   "trusted": true,
    "embed": true
   },
   {
@@ -133,20 +121,8 @@ window.DG_RACING_AUTO = {
    "channel": "MotorWeek",
    "kind": "loop",
    "date": "2026-12-24T12:24:12Z",
-   "viewers": "241",
+   "viewers": "250",
    "thumb": "https://i.ytimg.com/vi/jok_qRorFSU/mqdefault.jpg?v=6b26ea73",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "YA1ruaeoZZY",
-   "title": "LIVE NOW: FloRacing 24/7",
-   "channel": "FloRacing",
-   "kind": "loop",
-   "date": "2025-10-14T14:49:37Z",
-   "viewers": "196",
-   "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
   },
@@ -157,8 +133,20 @@ window.DG_RACING_AUTO = {
    "channel": "NTT INDYCAR SERIES",
    "kind": "loop",
    "date": "2026-12-30T16:00:18Z",
-   "viewers": "170",
+   "viewers": "173",
    "thumb": "https://i.ytimg.com/vi/dBAYSQ2xll8/mqdefault.jpg?v=6b35206b",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "YA1ruaeoZZY",
+   "title": "LIVE NOW: FloRacing 24/7",
+   "channel": "FloRacing",
+   "kind": "loop",
+   "date": "2025-10-14T14:49:37Z",
+   "viewers": "156",
+   "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
   },
