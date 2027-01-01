@@ -1,7 +1,19 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2027-01-01T06:00+00:00",
+ "updated": "2027-01-01T06:30+00:00",
  "slots": [
+  {
+   "type": "video",
+   "id": "dBAYSQ2xll8",
+   "title": "🔴 Watch Full INDYCAR Races Live | Classic Race Marathon",
+   "channel": "NTT INDYCAR SERIES",
+   "kind": "loop",
+   "date": "2026-12-30T16:00:18Z",
+   "viewers": "160",
+   "thumb": "https://i.ytimg.com/vi/dBAYSQ2xll8/mqdefault.jpg?v=6b35206b",
+   "trusted": true,
+   "embed": true
+  },
   {
    "type": "video",
    "id": "YA1ruaeoZZY",
@@ -9,8 +21,20 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "49",
+   "viewers": "42",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "IMUgDTgZRT0",
+   "title": "FULL RACE: RACE 27 | 2025 Bathurst 1000 | Supercars Throwback",
+   "channel": "Supercars",
+   "kind": "recent",
+   "date": "2027-01-01T00:00:25Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/IMUgDTgZRT0/mqdefault.jpg",
    "trusted": true,
    "embed": true
   }
@@ -68,13 +92,157 @@ window.DG_RACING_AUTO = {
   },
   {
    "type": "video",
+   "id": "dBAYSQ2xll8",
+   "title": "🔴 Watch Full INDYCAR Races Live | Classic Race Marathon",
+   "channel": "NTT INDYCAR SERIES",
+   "kind": "loop",
+   "date": "2026-12-30T16:00:18Z",
+   "viewers": "160",
+   "thumb": "https://i.ytimg.com/vi/dBAYSQ2xll8/mqdefault.jpg?v=6b35206b",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
    "id": "YA1ruaeoZZY",
    "title": "LIVE NOW: FloRacing 24/7",
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "49",
+   "viewers": "42",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "IMUgDTgZRT0",
+   "title": "FULL RACE: RACE 27 | 2025 Bathurst 1000 | Supercars Throwback",
+   "channel": "Supercars",
+   "kind": "recent",
+   "date": "2027-01-01T00:00:25Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/IMUgDTgZRT0/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "B1_L095dqYs",
+   "title": "【R.R.D.】Rd.8 Final03",
+   "channel": "SUPER GT Official Channel",
+   "kind": "recent",
+   "date": "2026-12-31T03:00:25Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/B1_L095dqYs/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "Dd-I_R9C5u8",
+   "title": "Settling an age-old internet debate 🤣 #indycar #racing",
+   "channel": "NTT INDYCAR SERIES",
+   "kind": "recent",
+   "date": "2026-12-30T19:12:30Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/Dd-I_R9C5u8/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "PcakXSyEw-k",
+   "title": "【R.R.D.】Rd.8 Final02",
+   "channel": "SUPER GT Official Channel",
+   "kind": "recent",
+   "date": "2026-12-30T09:00:07Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/PcakXSyEw-k/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "K5ifrdXARRo",
+   "title": "【R.R.D.】Rd.8 #100 Final",
+   "channel": "SUPER GT Official Channel",
+   "kind": "recent",
+   "date": "2026-12-30T03:00:10Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/K5ifrdXARRo/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "z0qHx1cDUyQ",
+   "title": "Nothing Can Prepare an INDYCAR Driver for These Questions",
+   "channel": "NTT INDYCAR SERIES",
+   "kind": "recent",
+   "date": "2026-12-29T20:00:10Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/z0qHx1cDUyQ/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "8E9MY_Fo6Xc",
+   "title": "【R.R.D.】Rd.8 Final",
+   "channel": "SUPER GT Official Channel",
+   "kind": "recent",
+   "date": "2026-12-29T09:00:00Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/8E9MY_Fo6Xc/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "5Chr8wInhIo",
+   "title": "【R.R.D.】Rd.3 #36 Qualifying",
+   "channel": "SUPER GT Official Channel",
+   "kind": "recent",
+   "date": "2026-12-29T03:00:13Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/5Chr8wInhIo/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "FGm4Gq-xVmk",
+   "title": "FULL RACE: RACE 28 | 2018 Auckland | Supercars Throwback",
+   "channel": "Supercars",
+   "kind": "recent",
+   "date": "2026-12-29T03:00:12Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/FGm4Gq-xVmk/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "IiW9ze2jLRw",
+   "title": "Issac Newton never met Dennis Hauger 😏  #indycar #racing #crazy #highlights",
+   "channel": "NTT INDYCAR SERIES",
+   "kind": "recent",
+   "date": "2026-12-28T18:00:06Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/IiW9ze2jLRw/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "VEkzjDlKZuc",
+   "title": "【R.R.D.】Rd.3 #17 Qualifying",
+   "channel": "SUPER GT Official Channel",
+   "kind": "recent",
+   "date": "2026-12-28T03:00:14Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/VEkzjDlKZuc/mqdefault.jpg",
    "trusted": true,
    "embed": true
   }
