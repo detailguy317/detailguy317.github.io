@@ -1,6 +1,6 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2027-01-01T01:26+00:00",
+ "updated": "2027-01-01T01:30+00:00",
  "slots": [
   {
    "type": "video",
@@ -9,7 +9,7 @@ window.DG_RACING_AUTO = {
    "channel": "MotorWeek",
    "kind": "loop",
    "date": "2026-12-24T12:24:12Z",
-   "viewers": "252",
+   "viewers": "256",
    "thumb": "https://i.ytimg.com/vi/jok_qRorFSU/mqdefault.jpg?v=6b26ea73",
    "trusted": true,
    "embed": true
@@ -21,7 +21,7 @@ window.DG_RACING_AUTO = {
    "channel": "NTT INDYCAR SERIES",
    "kind": "loop",
    "date": "2026-12-30T16:00:18Z",
-   "viewers": "158",
+   "viewers": "138",
    "thumb": "https://i.ytimg.com/vi/dBAYSQ2xll8/mqdefault.jpg?v=6b35206b",
    "trusted": true,
    "embed": true
@@ -33,13 +33,25 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "89",
+   "viewers": "98",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
   }
  ],
  "live": [
+  {
+   "type": "video",
+   "id": "FzLPcWkk1Aw",
+   "title": "Pro Mod in Season 7 Part 1 |NHRA Championship Drag Racing Speed For All",
+   "channel": "GrandWolfpack517 ",
+   "kind": "live",
+   "date": "2027-01-01T01:30:35Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/FzLPcWkk1Aw/mqdefault.jpg",
+   "trusted": false,
+   "embed": true
+  },
   {
    "type": "video",
    "id": "W-USUz96rQ8",
@@ -68,6 +80,18 @@ window.DG_RACING_AUTO = {
  "found": [
   {
    "type": "video",
+   "id": "FzLPcWkk1Aw",
+   "title": "Pro Mod in Season 7 Part 1 |NHRA Championship Drag Racing Speed For All",
+   "channel": "GrandWolfpack517 ",
+   "kind": "live",
+   "date": "2027-01-01T01:30:35Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/FzLPcWkk1Aw/mqdefault.jpg",
+   "trusted": false,
+   "embed": true
+  },
+  {
+   "type": "video",
    "id": "W-USUz96rQ8",
    "title": "Mission Raceway Drag Racer Christmas \"Fireplace\" Channel",
    "channel": "MRP Lordco TV",
@@ -97,7 +121,7 @@ window.DG_RACING_AUTO = {
    "channel": "MotorWeek",
    "kind": "loop",
    "date": "2026-12-24T12:24:12Z",
-   "viewers": "252",
+   "viewers": "256",
    "thumb": "https://i.ytimg.com/vi/jok_qRorFSU/mqdefault.jpg?v=6b26ea73",
    "trusted": true,
    "embed": true
@@ -109,7 +133,7 @@ window.DG_RACING_AUTO = {
    "channel": "NTT INDYCAR SERIES",
    "kind": "loop",
    "date": "2026-12-30T16:00:18Z",
-   "viewers": "158",
+   "viewers": "138",
    "thumb": "https://i.ytimg.com/vi/dBAYSQ2xll8/mqdefault.jpg?v=6b35206b",
    "trusted": true,
    "embed": true
@@ -121,7 +145,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "89",
+   "viewers": "98",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
