@@ -1,6 +1,6 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2027-01-01T22:30+00:00",
+ "updated": "2027-01-01T23:00+00:00",
  "slots": [
   {
    "type": "video",
@@ -33,7 +33,7 @@ window.DG_RACING_AUTO = {
    "channel": "MotorWeek",
    "kind": "loop",
    "date": "2026-12-24T12:24:12Z",
-   "viewers": "248",
+   "viewers": "256",
    "thumb": "https://i.ytimg.com/vi/jok_qRorFSU/mqdefault.jpg?v=6b26ea73",
    "trusted": true,
    "embed": true
@@ -47,7 +47,7 @@ window.DG_RACING_AUTO = {
    "channel": "Tucson Dragway",
    "kind": "live",
    "date": "2027-01-01T15:51:06Z",
-   "viewers": "227",
+   "viewers": "239",
    "thumb": "https://i.ytimg.com/vi/7q7RJJlcIiU/mqdefault.jpg?v=6b37c260",
    "trusted": false,
    "embed": true
@@ -60,7 +60,7 @@ window.DG_RACING_AUTO = {
    "kind": "live",
    "date": "2027-01-01T22:15:52Z",
    "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/VtexYC8YtMc/mqdefault.jpg?v=2",
+   "thumb": "https://i.ytimg.com/vi/VtexYC8YtMc/mqdefault.jpg?v=8",
    "trusted": false,
    "embed": true
   },
@@ -85,7 +85,7 @@ window.DG_RACING_AUTO = {
    "channel": "Tucson Dragway",
    "kind": "live",
    "date": "2027-01-01T15:51:06Z",
-   "viewers": "227",
+   "viewers": "239",
    "thumb": "https://i.ytimg.com/vi/7q7RJJlcIiU/mqdefault.jpg?v=6b37c260",
    "trusted": false,
    "embed": true
@@ -98,7 +98,7 @@ window.DG_RACING_AUTO = {
    "kind": "live",
    "date": "2027-01-01T22:15:52Z",
    "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/VtexYC8YtMc/mqdefault.jpg?v=2",
+   "thumb": "https://i.ytimg.com/vi/VtexYC8YtMc/mqdefault.jpg?v=8",
    "trusted": false,
    "embed": true
   },
@@ -145,7 +145,7 @@ window.DG_RACING_AUTO = {
    "channel": "MotorWeek",
    "kind": "loop",
    "date": "2026-12-24T12:24:12Z",
-   "viewers": "248",
+   "viewers": "256",
    "thumb": "https://i.ytimg.com/vi/jok_qRorFSU/mqdefault.jpg?v=6b26ea73",
    "trusted": true,
    "embed": true
@@ -157,7 +157,7 @@ window.DG_RACING_AUTO = {
    "channel": "NTT INDYCAR SERIES",
    "kind": "loop",
    "date": "2026-12-30T16:00:18Z",
-   "viewers": "209",
+   "viewers": "198",
    "thumb": "https://i.ytimg.com/vi/dBAYSQ2xll8/mqdefault.jpg?v=6b35206b",
    "trusted": true,
    "embed": true
@@ -169,7 +169,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "151",
+   "viewers": "155",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
