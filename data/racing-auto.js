@@ -1,7 +1,19 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2027-01-01T18:00+00:00",
+ "updated": "2027-01-01T18:30+00:00",
  "slots": [
+  {
+   "type": "video",
+   "id": "sIzXGmF_9Rg",
+   "title": "LIVE PREVIEW: 2027 Tulsa Shootout - Friday Evening",
+   "channel": "FloRacing",
+   "kind": "upcoming",
+   "date": "2027-01-01T23:00:00Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/sIzXGmF_9Rg/mqdefault.jpg?v=6b37ec3a",
+   "trusted": true,
+   "embed": true
+  },
   {
    "type": "video",
    "id": "YA1ruaeoZZY",
@@ -9,7 +21,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "717",
+   "viewers": "497",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
@@ -21,20 +33,8 @@ window.DG_RACING_AUTO = {
    "channel": "MotorWeek",
    "kind": "loop",
    "date": "2026-12-24T12:24:12Z",
-   "viewers": "285",
+   "viewers": "282",
    "thumb": "https://i.ytimg.com/vi/jok_qRorFSU/mqdefault.jpg?v=6b26ea73",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "dBAYSQ2xll8",
-   "title": "🔴 Watch Full INDYCAR Races Live | Classic Race Marathon",
-   "channel": "NTT INDYCAR SERIES",
-   "kind": "loop",
-   "date": "2026-12-30T16:00:18Z",
-   "viewers": "193",
-   "thumb": "https://i.ytimg.com/vi/dBAYSQ2xll8/mqdefault.jpg?v=6b35206b",
    "trusted": true,
    "embed": true
   }
@@ -47,7 +47,7 @@ window.DG_RACING_AUTO = {
    "channel": "Tucson Dragway",
    "kind": "live",
    "date": "2027-01-01T15:51:06Z",
-   "viewers": "152",
+   "viewers": "181",
    "thumb": "https://i.ytimg.com/vi/7q7RJJlcIiU/mqdefault.jpg?v=6b37c260",
    "trusted": false,
    "embed": true
@@ -59,7 +59,7 @@ window.DG_RACING_AUTO = {
    "channel": "MRP Lordco TV",
    "kind": "live",
    "date": "2026-12-17T00:59:08Z",
-   "viewers": "1",
+   "viewers": "4",
    "thumb": "https://i.ytimg.com/vi/W-USUz96rQ8/mqdefault.jpg?v=6b233773",
    "trusted": false,
    "embed": true
@@ -85,7 +85,7 @@ window.DG_RACING_AUTO = {
    "channel": "Tucson Dragway",
    "kind": "live",
    "date": "2027-01-01T15:51:06Z",
-   "viewers": "152",
+   "viewers": "181",
    "thumb": "https://i.ytimg.com/vi/7q7RJJlcIiU/mqdefault.jpg?v=6b37c260",
    "trusted": false,
    "embed": true
@@ -97,7 +97,7 @@ window.DG_RACING_AUTO = {
    "channel": "MRP Lordco TV",
    "kind": "live",
    "date": "2026-12-17T00:59:08Z",
-   "viewers": "1",
+   "viewers": "4",
    "thumb": "https://i.ytimg.com/vi/W-USUz96rQ8/mqdefault.jpg?v=6b233773",
    "trusted": false,
    "embed": true
@@ -116,12 +116,24 @@ window.DG_RACING_AUTO = {
   },
   {
    "type": "video",
+   "id": "sIzXGmF_9Rg",
+   "title": "LIVE PREVIEW: 2027 Tulsa Shootout - Friday Evening",
+   "channel": "FloRacing",
+   "kind": "upcoming",
+   "date": "2027-01-01T23:00:00Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/sIzXGmF_9Rg/mqdefault.jpg?v=6b37ec3a",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
    "id": "YA1ruaeoZZY",
    "title": "LIVE NOW: FloRacing 24/7",
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "717",
+   "viewers": "497",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
@@ -133,7 +145,7 @@ window.DG_RACING_AUTO = {
    "channel": "MotorWeek",
    "kind": "loop",
    "date": "2026-12-24T12:24:12Z",
-   "viewers": "285",
+   "viewers": "282",
    "thumb": "https://i.ytimg.com/vi/jok_qRorFSU/mqdefault.jpg?v=6b26ea73",
    "trusted": true,
    "embed": true
@@ -145,7 +157,7 @@ window.DG_RACING_AUTO = {
    "channel": "NTT INDYCAR SERIES",
    "kind": "loop",
    "date": "2026-12-30T16:00:18Z",
-   "viewers": "193",
+   "viewers": "212",
    "thumb": "https://i.ytimg.com/vi/dBAYSQ2xll8/mqdefault.jpg?v=6b35206b",
    "trusted": true,
    "embed": true
@@ -243,18 +255,6 @@ window.DG_RACING_AUTO = {
    "date": "2026-12-31T22:15:12Z",
    "viewers": null,
    "thumb": "https://i.ytimg.com/vi/L94KRrlertw/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "xoPjRpdpAQ4",
-   "title": "🔥 Steven Snyder Jr. was on the move driving from ninth to second in his heat race. #TulsaShootout",
-   "channel": "FloRacing",
-   "kind": "recent",
-   "date": "2026-12-31T19:47:50Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/xoPjRpdpAQ4/mqdefault.jpg",
    "trusted": true,
    "embed": true
   },
