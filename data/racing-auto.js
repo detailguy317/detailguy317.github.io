@@ -1,16 +1,16 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2027-01-01T00:00+00:00",
+ "updated": "2027-01-01T00:30+00:00",
  "slots": [
   {
    "type": "video",
-   "id": "C6nSE5jlCuU",
-   "title": "LIVE PREVIEW: 2027 Tulsa Shootout - Thursday Evening",
-   "channel": "FloRacing",
-   "kind": "live",
-   "date": "2026-12-31T23:10:06Z",
-   "viewers": "3549",
-   "thumb": "https://i.ytimg.com/vi/C6nSE5jlCuU/mqdefault.jpg?v=6b36d3f2",
+   "id": "dBAYSQ2xll8",
+   "title": "🔴 Watch Full INDYCAR Races Live | Classic Race Marathon",
+   "channel": "NTT INDYCAR SERIES",
+   "kind": "loop",
+   "date": "2026-12-30T16:00:18Z",
+   "viewers": "283",
+   "thumb": "https://i.ytimg.com/vi/dBAYSQ2xll8/mqdefault.jpg?v=6b35206b",
    "trusted": true,
    "embed": true
   },
@@ -21,37 +21,25 @@ window.DG_RACING_AUTO = {
    "channel": "MotorWeek",
    "kind": "loop",
    "date": "2026-12-24T12:24:12Z",
-   "viewers": "240",
+   "viewers": "256",
    "thumb": "https://i.ytimg.com/vi/jok_qRorFSU/mqdefault.jpg?v=6b26ea73",
    "trusted": true,
    "embed": true
   },
   {
    "type": "video",
-   "id": "dBAYSQ2xll8",
-   "title": "🔴 Watch Full INDYCAR Races Live | Classic Race Marathon",
-   "channel": "NTT INDYCAR SERIES",
+   "id": "YA1ruaeoZZY",
+   "title": "LIVE NOW: FloRacing 24/7",
+   "channel": "FloRacing",
    "kind": "loop",
-   "date": "2026-12-30T16:00:18Z",
-   "viewers": "220",
-   "thumb": "https://i.ytimg.com/vi/dBAYSQ2xll8/mqdefault.jpg?v=6b35206b",
+   "date": "2025-10-14T14:49:37Z",
+   "viewers": "77",
+   "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
   }
  ],
  "live": [
-  {
-   "type": "video",
-   "id": "C6nSE5jlCuU",
-   "title": "LIVE PREVIEW: 2027 Tulsa Shootout - Thursday Evening",
-   "channel": "FloRacing",
-   "kind": "live",
-   "date": "2026-12-31T23:10:06Z",
-   "viewers": "3549",
-   "thumb": "https://i.ytimg.com/vi/C6nSE5jlCuU/mqdefault.jpg?v=6b36d3f2",
-   "trusted": true,
-   "embed": true
-  },
   {
    "type": "video",
    "id": "ZAMuPgTJHN4",
@@ -92,18 +80,6 @@ window.DG_RACING_AUTO = {
  "found": [
   {
    "type": "video",
-   "id": "C6nSE5jlCuU",
-   "title": "LIVE PREVIEW: 2027 Tulsa Shootout - Thursday Evening",
-   "channel": "FloRacing",
-   "kind": "live",
-   "date": "2026-12-31T23:10:06Z",
-   "viewers": "3549",
-   "thumb": "https://i.ytimg.com/vi/C6nSE5jlCuU/mqdefault.jpg?v=6b36d3f2",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
    "id": "ZAMuPgTJHN4",
    "title": "🔴 LIVE: 11th Annual Hangover Nationals – New Year's Eve Sneak Peek | Tucson Dragway",
    "channel": "Tucson Dragway",
@@ -140,25 +116,25 @@ window.DG_RACING_AUTO = {
   },
   {
    "type": "video",
-   "id": "jok_qRorFSU",
-   "title": "MotorWeek 90's Christmas Retro Marathon | Seasons 9-19 (1990-2000)",
-   "channel": "MotorWeek",
-   "kind": "loop",
-   "date": "2026-12-24T12:24:12Z",
-   "viewers": "240",
-   "thumb": "https://i.ytimg.com/vi/jok_qRorFSU/mqdefault.jpg?v=6b26ea73",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
    "id": "dBAYSQ2xll8",
    "title": "🔴 Watch Full INDYCAR Races Live | Classic Race Marathon",
    "channel": "NTT INDYCAR SERIES",
    "kind": "loop",
    "date": "2026-12-30T16:00:18Z",
-   "viewers": "220",
+   "viewers": "283",
    "thumb": "https://i.ytimg.com/vi/dBAYSQ2xll8/mqdefault.jpg?v=6b35206b",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "jok_qRorFSU",
+   "title": "MotorWeek 90's Christmas Retro Marathon | Seasons 9-19 (1990-2000)",
+   "channel": "MotorWeek",
+   "kind": "loop",
+   "date": "2026-12-24T12:24:12Z",
+   "viewers": "256",
+   "thumb": "https://i.ytimg.com/vi/jok_qRorFSU/mqdefault.jpg?v=6b26ea73",
    "trusted": true,
    "embed": true
   },
@@ -169,8 +145,20 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "54",
+   "viewers": "77",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "IMUgDTgZRT0",
+   "title": "FULL RACE: RACE 27 Bathurst 1000 | Supercars Throwback",
+   "channel": "Supercars",
+   "kind": "recent",
+   "date": "2027-01-01T00:00:25Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/IMUgDTgZRT0/mqdefault.jpg",
    "trusted": true,
    "embed": true
   },
