@@ -1,6 +1,6 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2027-01-02T16:30+00:00",
+ "updated": "2027-01-02T17:00+00:00",
  "slots": [
   {
    "type": "video",
@@ -9,7 +9,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "live",
    "date": "2027-01-02T16:10:10Z",
-   "viewers": "1993",
+   "viewers": "3880",
    "thumb": "https://i.ytimg.com/vi/ePyPuTVWBZQ/mqdefault.jpg?v=6b309228",
    "trusted": true,
    "embed": true
@@ -47,22 +47,10 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "live",
    "date": "2027-01-02T16:10:10Z",
-   "viewers": "1993",
+   "viewers": "3880",
    "thumb": "https://i.ytimg.com/vi/ePyPuTVWBZQ/mqdefault.jpg?v=6b309228",
    "trusted": true,
    "embed": true
-  },
-  {
-   "type": "video",
-   "id": "EeT2Je0ZinE",
-   "title": "🚗 FH6 LIVE 🔥 PLAYING WITH VIEWERS! | Racing, Drag Races & CHAOS 😂 | JOIN UP!",
-   "channel": "Kinroah",
-   "kind": "live",
-   "date": "2027-01-02T15:08:18Z",
-   "viewers": "1",
-   "thumb": "https://i.ytimg.com/vi/EeT2Je0ZinE/mqdefault.jpg?v=10",
-   "trusted": false,
-   "embed": false
   },
   {
    "type": "video",
@@ -71,8 +59,8 @@ window.DG_RACING_AUTO = {
    "channel": "KnightmareKiwi",
    "kind": "live",
    "date": "2027-01-02T15:50:13Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/JxgLOPjIh30/mqdefault.jpg?v=8",
+   "viewers": "1",
+   "thumb": "https://i.ytimg.com/vi/JxgLOPjIh30/mqdefault.jpg?v=e",
    "trusted": false,
    "embed": true
   },
@@ -97,22 +85,10 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "live",
    "date": "2027-01-02T16:10:10Z",
-   "viewers": "1993",
+   "viewers": "3880",
    "thumb": "https://i.ytimg.com/vi/ePyPuTVWBZQ/mqdefault.jpg?v=6b309228",
    "trusted": true,
    "embed": true
-  },
-  {
-   "type": "video",
-   "id": "EeT2Je0ZinE",
-   "title": "🚗 FH6 LIVE 🔥 PLAYING WITH VIEWERS! | Racing, Drag Races & CHAOS 😂 | JOIN UP!",
-   "channel": "Kinroah",
-   "kind": "live",
-   "date": "2027-01-02T15:08:18Z",
-   "viewers": "1",
-   "thumb": "https://i.ytimg.com/vi/EeT2Je0ZinE/mqdefault.jpg?v=10",
-   "trusted": false,
-   "embed": false
   },
   {
    "type": "video",
@@ -121,8 +97,8 @@ window.DG_RACING_AUTO = {
    "channel": "KnightmareKiwi",
    "kind": "live",
    "date": "2027-01-02T15:50:13Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/JxgLOPjIh30/mqdefault.jpg?v=8",
+   "viewers": "1",
+   "thumb": "https://i.ytimg.com/vi/JxgLOPjIh30/mqdefault.jpg?v=e",
    "trusted": false,
    "embed": true
   },
@@ -169,7 +145,7 @@ window.DG_RACING_AUTO = {
    "channel": "NTT INDYCAR SERIES",
    "kind": "loop",
    "date": "2026-12-30T16:00:18Z",
-   "viewers": "200",
+   "viewers": "189",
    "thumb": "https://i.ytimg.com/vi/dBAYSQ2xll8/mqdefault.jpg?v=6b35206b",
    "trusted": true,
    "embed": true
@@ -181,7 +157,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "100",
+   "viewers": "63",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
@@ -567,6 +543,18 @@ window.DG_RACING_AUTO = {
    "date": "2026-12-29T03:00:12Z",
    "viewers": null,
    "thumb": "https://i.ytimg.com/vi/FGm4Gq-xVmk/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "LATll7CZhb8",
+   "title": "2013 Qatar GP | MotoGP™ Full Race",
+   "channel": "MotoGP",
+   "kind": "recent",
+   "date": "2026-12-28T19:00:13Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/LATll7CZhb8/mqdefault.jpg",
    "trusted": true,
    "embed": true
   }
