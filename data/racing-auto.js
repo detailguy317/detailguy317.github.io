@@ -1,6 +1,6 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2027-01-02T17:30+00:00",
+ "updated": "2027-01-02T18:00+00:00",
  "slots": [
   {
    "type": "video",
@@ -21,7 +21,7 @@ window.DG_RACING_AUTO = {
    "channel": "MotorWeek",
    "kind": "loop",
    "date": "2026-12-24T12:24:12Z",
-   "viewers": "247",
+   "viewers": "246",
    "thumb": "https://i.ytimg.com/vi/jok_qRorFSU/mqdefault.jpg?v=6b26ea73",
    "trusted": true,
    "embed": true
@@ -33,7 +33,7 @@ window.DG_RACING_AUTO = {
    "channel": "NTT INDYCAR SERIES",
    "kind": "loop",
    "date": "2026-12-30T16:00:18Z",
-   "viewers": "184",
+   "viewers": "231",
    "thumb": "https://i.ytimg.com/vi/dBAYSQ2xll8/mqdefault.jpg?v=6b35206b",
    "trusted": true,
    "embed": true
@@ -42,13 +42,25 @@ window.DG_RACING_AUTO = {
  "live": [
   {
    "type": "video",
+   "id": "zUEWkCfpGQU",
+   "title": "ЩЕ МИНА ЛИ ЕВЕНТА В DRAG RACING STREETS 🤯",
+   "channel": "H2 Team",
+   "kind": "live",
+   "date": "2027-01-02T17:49:48Z",
+   "viewers": "22",
+   "thumb": "https://i.ytimg.com/vi/zUEWkCfpGQU/mqdefault.jpg?v=6b391e92",
+   "trusted": false,
+   "embed": true
+  },
+  {
+   "type": "video",
    "id": "JxgLOPjIh30",
    "title": "BeamNG.drive | Emergency Jobs & Drag Racing Lessons | RLS Career Overhaul Ep. 3",
    "channel": "KnightmareKiwi",
    "kind": "live",
    "date": "2027-01-02T15:50:13Z",
    "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/JxgLOPjIh30/mqdefault.jpg?v=14",
+   "thumb": "https://i.ytimg.com/vi/JxgLOPjIh30/mqdefault.jpg?v=1a",
    "trusted": false,
    "embed": true
   },
@@ -68,13 +80,25 @@ window.DG_RACING_AUTO = {
  "found": [
   {
    "type": "video",
+   "id": "zUEWkCfpGQU",
+   "title": "ЩЕ МИНА ЛИ ЕВЕНТА В DRAG RACING STREETS 🤯",
+   "channel": "H2 Team",
+   "kind": "live",
+   "date": "2027-01-02T17:49:48Z",
+   "viewers": "22",
+   "thumb": "https://i.ytimg.com/vi/zUEWkCfpGQU/mqdefault.jpg?v=6b391e92",
+   "trusted": false,
+   "embed": true
+  },
+  {
+   "type": "video",
    "id": "JxgLOPjIh30",
    "title": "BeamNG.drive | Emergency Jobs & Drag Racing Lessons | RLS Career Overhaul Ep. 3",
    "channel": "KnightmareKiwi",
    "kind": "live",
    "date": "2027-01-02T15:50:13Z",
    "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/JxgLOPjIh30/mqdefault.jpg?v=14",
+   "thumb": "https://i.ytimg.com/vi/JxgLOPjIh30/mqdefault.jpg?v=1a",
    "trusted": false,
    "embed": true
   },
@@ -109,7 +133,7 @@ window.DG_RACING_AUTO = {
    "channel": "MotorWeek",
    "kind": "loop",
    "date": "2026-12-24T12:24:12Z",
-   "viewers": "247",
+   "viewers": "246",
    "thumb": "https://i.ytimg.com/vi/jok_qRorFSU/mqdefault.jpg?v=6b26ea73",
    "trusted": true,
    "embed": true
@@ -121,7 +145,7 @@ window.DG_RACING_AUTO = {
    "channel": "NTT INDYCAR SERIES",
    "kind": "loop",
    "date": "2026-12-30T16:00:18Z",
-   "viewers": "184",
+   "viewers": "231",
    "thumb": "https://i.ytimg.com/vi/dBAYSQ2xll8/mqdefault.jpg?v=6b35206b",
    "trusted": true,
    "embed": true
@@ -133,7 +157,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "86",
+   "viewers": "85",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
@@ -531,18 +555,6 @@ window.DG_RACING_AUTO = {
    "date": "2026-12-29T03:00:12Z",
    "viewers": null,
    "thumb": "https://i.ytimg.com/vi/FGm4Gq-xVmk/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "LATll7CZhb8",
-   "title": "2013 Qatar GP | MotoGP™ Full Race",
-   "channel": "MotoGP",
-   "kind": "recent",
-   "date": "2026-12-28T19:00:13Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/LATll7CZhb8/mqdefault.jpg",
    "trusted": true,
    "embed": true
   }
