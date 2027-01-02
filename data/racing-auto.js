@@ -1,6 +1,6 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2027-01-02T15:30+00:00",
+ "updated": "2027-01-02T16:00+00:00",
  "slots": [
   {
    "type": "video",
@@ -21,7 +21,7 @@ window.DG_RACING_AUTO = {
    "channel": "MotorWeek",
    "kind": "loop",
    "date": "2026-12-24T12:24:12Z",
-   "viewers": "297",
+   "viewers": "282",
    "thumb": "https://i.ytimg.com/vi/jok_qRorFSU/mqdefault.jpg?v=6b26ea73",
    "trusted": true,
    "embed": true
@@ -33,7 +33,7 @@ window.DG_RACING_AUTO = {
    "channel": "NTT INDYCAR SERIES",
    "kind": "loop",
    "date": "2026-12-30T16:00:18Z",
-   "viewers": "243",
+   "viewers": "193",
    "thumb": "https://i.ytimg.com/vi/dBAYSQ2xll8/mqdefault.jpg?v=6b35206b",
    "trusted": true,
    "embed": true
@@ -42,13 +42,25 @@ window.DG_RACING_AUTO = {
  "live": [
   {
    "type": "video",
+   "id": "JxgLOPjIh30",
+   "title": "BeamNG.drive | Emergency Jobs & Drag Racing Lessons | RLS Career Overhaul Ep. 3",
+   "channel": "KnightmareKiwi",
+   "kind": "live",
+   "date": "2027-01-02T15:50:13Z",
+   "viewers": "1",
+   "thumb": "https://i.ytimg.com/vi/JxgLOPjIh30/mqdefault.jpg?v=2",
+   "trusted": false,
+   "embed": true
+  },
+  {
+   "type": "video",
    "id": "EeT2Je0ZinE",
    "title": "🚗 FH6 LIVE 🔥 PLAYING WITH VIEWERS! | Racing, Drag Races & CHAOS 😂 | JOIN UP!",
    "channel": "Kinroah",
    "kind": "live",
    "date": "2027-01-02T15:08:18Z",
-   "viewers": "1",
-   "thumb": "https://i.ytimg.com/vi/EeT2Je0ZinE/mqdefault.jpg?v=4",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/EeT2Je0ZinE/mqdefault.jpg?v=a",
    "trusted": false,
    "embed": false
   },
@@ -68,13 +80,25 @@ window.DG_RACING_AUTO = {
  "found": [
   {
    "type": "video",
+   "id": "JxgLOPjIh30",
+   "title": "BeamNG.drive | Emergency Jobs & Drag Racing Lessons | RLS Career Overhaul Ep. 3",
+   "channel": "KnightmareKiwi",
+   "kind": "live",
+   "date": "2027-01-02T15:50:13Z",
+   "viewers": "1",
+   "thumb": "https://i.ytimg.com/vi/JxgLOPjIh30/mqdefault.jpg?v=2",
+   "trusted": false,
+   "embed": true
+  },
+  {
+   "type": "video",
    "id": "EeT2Je0ZinE",
    "title": "🚗 FH6 LIVE 🔥 PLAYING WITH VIEWERS! | Racing, Drag Races & CHAOS 😂 | JOIN UP!",
    "channel": "Kinroah",
    "kind": "live",
    "date": "2027-01-02T15:08:18Z",
-   "viewers": "1",
-   "thumb": "https://i.ytimg.com/vi/EeT2Je0ZinE/mqdefault.jpg?v=4",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/EeT2Je0ZinE/mqdefault.jpg?v=a",
    "trusted": false,
    "embed": false
   },
@@ -109,7 +133,7 @@ window.DG_RACING_AUTO = {
    "channel": "MotorWeek",
    "kind": "loop",
    "date": "2026-12-24T12:24:12Z",
-   "viewers": "297",
+   "viewers": "282",
    "thumb": "https://i.ytimg.com/vi/jok_qRorFSU/mqdefault.jpg?v=6b26ea73",
    "trusted": true,
    "embed": true
@@ -121,7 +145,7 @@ window.DG_RACING_AUTO = {
    "channel": "NTT INDYCAR SERIES",
    "kind": "loop",
    "date": "2026-12-30T16:00:18Z",
-   "viewers": "243",
+   "viewers": "193",
    "thumb": "https://i.ytimg.com/vi/dBAYSQ2xll8/mqdefault.jpg?v=6b35206b",
    "trusted": true,
    "embed": true
@@ -133,7 +157,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "114",
+   "viewers": "124",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
@@ -531,18 +555,6 @@ window.DG_RACING_AUTO = {
    "date": "2026-12-28T18:00:06Z",
    "viewers": null,
    "thumb": "https://i.ytimg.com/vi/IiW9ze2jLRw/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "NIauyjAkXUk",
-   "title": "MotoGP HIGHLIGHTS 💪 2026 Indonesian GP",
-   "channel": "MotoGP",
-   "kind": "recent",
-   "date": "2026-12-28T17:00:13Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/NIauyjAkXUk/mqdefault.jpg",
    "trusted": true,
    "embed": true
   }
