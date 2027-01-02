@@ -1,19 +1,7 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2027-01-02T17:00+00:00",
+ "updated": "2027-01-02T17:30+00:00",
  "slots": [
-  {
-   "type": "video",
-   "id": "ePyPuTVWBZQ",
-   "title": "LIVE PREVIEW: 2027 Tulsa Shootout - Saturday",
-   "channel": "FloRacing",
-   "kind": "live",
-   "date": "2027-01-02T16:10:10Z",
-   "viewers": "3880",
-   "thumb": "https://i.ytimg.com/vi/ePyPuTVWBZQ/mqdefault.jpg?v=6b309228",
-   "trusted": true,
-   "embed": true
-  },
   {
    "type": "video",
    "id": "tvwIY8ra0F8",
@@ -33,8 +21,20 @@ window.DG_RACING_AUTO = {
    "channel": "MotorWeek",
    "kind": "loop",
    "date": "2026-12-24T12:24:12Z",
-   "viewers": "296",
+   "viewers": "247",
    "thumb": "https://i.ytimg.com/vi/jok_qRorFSU/mqdefault.jpg?v=6b26ea73",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "dBAYSQ2xll8",
+   "title": "🔴 Watch Full INDYCAR Races Live | Classic Race Marathon",
+   "channel": "NTT INDYCAR SERIES",
+   "kind": "loop",
+   "date": "2026-12-30T16:00:18Z",
+   "viewers": "184",
+   "thumb": "https://i.ytimg.com/vi/dBAYSQ2xll8/mqdefault.jpg?v=6b35206b",
    "trusted": true,
    "embed": true
   }
@@ -42,25 +42,13 @@ window.DG_RACING_AUTO = {
  "live": [
   {
    "type": "video",
-   "id": "ePyPuTVWBZQ",
-   "title": "LIVE PREVIEW: 2027 Tulsa Shootout - Saturday",
-   "channel": "FloRacing",
-   "kind": "live",
-   "date": "2027-01-02T16:10:10Z",
-   "viewers": "3880",
-   "thumb": "https://i.ytimg.com/vi/ePyPuTVWBZQ/mqdefault.jpg?v=6b309228",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
    "id": "JxgLOPjIh30",
    "title": "BeamNG.drive | Emergency Jobs & Drag Racing Lessons | RLS Career Overhaul Ep. 3",
    "channel": "KnightmareKiwi",
    "kind": "live",
    "date": "2027-01-02T15:50:13Z",
-   "viewers": "1",
-   "thumb": "https://i.ytimg.com/vi/JxgLOPjIh30/mqdefault.jpg?v=e",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/JxgLOPjIh30/mqdefault.jpg?v=14",
    "trusted": false,
    "embed": true
   },
@@ -80,25 +68,13 @@ window.DG_RACING_AUTO = {
  "found": [
   {
    "type": "video",
-   "id": "ePyPuTVWBZQ",
-   "title": "LIVE PREVIEW: 2027 Tulsa Shootout - Saturday",
-   "channel": "FloRacing",
-   "kind": "live",
-   "date": "2027-01-02T16:10:10Z",
-   "viewers": "3880",
-   "thumb": "https://i.ytimg.com/vi/ePyPuTVWBZQ/mqdefault.jpg?v=6b309228",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
    "id": "JxgLOPjIh30",
    "title": "BeamNG.drive | Emergency Jobs & Drag Racing Lessons | RLS Career Overhaul Ep. 3",
    "channel": "KnightmareKiwi",
    "kind": "live",
    "date": "2027-01-02T15:50:13Z",
-   "viewers": "1",
-   "thumb": "https://i.ytimg.com/vi/JxgLOPjIh30/mqdefault.jpg?v=e",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/JxgLOPjIh30/mqdefault.jpg?v=14",
    "trusted": false,
    "embed": true
   },
@@ -133,7 +109,7 @@ window.DG_RACING_AUTO = {
    "channel": "MotorWeek",
    "kind": "loop",
    "date": "2026-12-24T12:24:12Z",
-   "viewers": "296",
+   "viewers": "247",
    "thumb": "https://i.ytimg.com/vi/jok_qRorFSU/mqdefault.jpg?v=6b26ea73",
    "trusted": true,
    "embed": true
@@ -145,7 +121,7 @@ window.DG_RACING_AUTO = {
    "channel": "NTT INDYCAR SERIES",
    "kind": "loop",
    "date": "2026-12-30T16:00:18Z",
-   "viewers": "189",
+   "viewers": "184",
    "thumb": "https://i.ytimg.com/vi/dBAYSQ2xll8/mqdefault.jpg?v=6b35206b",
    "trusted": true,
    "embed": true
@@ -157,8 +133,20 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "63",
+   "viewers": "86",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "kP3yEwEjsT4",
+   "title": "Full Race | 6 Hours of Silverstone 2014 | FIA WEC",
+   "channel": "FIA World Endurance Championship",
+   "kind": "recent",
+   "date": "2027-01-02T17:00:11Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/kP3yEwEjsT4/mqdefault.jpg",
    "trusted": true,
    "embed": true
   },
