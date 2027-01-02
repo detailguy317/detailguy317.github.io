@@ -1,40 +1,16 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2027-01-02T05:30+00:00",
+ "updated": "2027-01-02T06:00+00:00",
  "slots": [
   {
    "type": "video",
-   "id": "tvwIY8ra0F8",
-   "title": "WRC More Than Machine S3 E5: Every Corner Counts | Rally Estonia, Finland & Italia Sardegna",
-   "channel": "FIA World Rally Championship",
-   "kind": "upcoming",
-   "date": "2027-01-03T10:00:00Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/tvwIY8ra0F8/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "jok_qRorFSU",
-   "title": "MotorWeek 90's Christmas Retro Marathon | Seasons 9-19 (1990-2000)",
-   "channel": "MotorWeek",
+   "id": "YA1ruaeoZZY",
+   "title": "LIVE NOW: FloRacing 24/7",
+   "channel": "FloRacing",
    "kind": "loop",
-   "date": "2026-12-24T12:24:12Z",
-   "viewers": "354",
-   "thumb": "https://i.ytimg.com/vi/jok_qRorFSU/mqdefault.jpg?v=6b26ea73",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "dBAYSQ2xll8",
-   "title": "🔴 Watch Full INDYCAR Races Live | Classic Race Marathon",
-   "channel": "NTT INDYCAR SERIES",
-   "kind": "loop",
-   "date": "2026-12-30T16:00:18Z",
-   "viewers": "204",
-   "thumb": "https://i.ytimg.com/vi/dBAYSQ2xll8/mqdefault.jpg?v=6b35206b",
+   "date": "2025-10-14T14:49:37Z",
+   "viewers": "39",
+   "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
   }
@@ -47,7 +23,7 @@ window.DG_RACING_AUTO = {
    "channel": "Tucson Dragway",
    "kind": "live",
    "date": "2027-01-01T15:51:06Z",
-   "viewers": "123",
+   "viewers": "71",
    "thumb": "https://i.ytimg.com/vi/7q7RJJlcIiU/mqdefault.jpg?v=6b37c260",
    "trusted": false,
    "embed": true
@@ -73,7 +49,7 @@ window.DG_RACING_AUTO = {
    "channel": "Tucson Dragway",
    "kind": "live",
    "date": "2027-01-01T15:51:06Z",
-   "viewers": "123",
+   "viewers": "71",
    "thumb": "https://i.ytimg.com/vi/7q7RJJlcIiU/mqdefault.jpg?v=6b37c260",
    "trusted": false,
    "embed": true
@@ -92,433 +68,13 @@ window.DG_RACING_AUTO = {
   },
   {
    "type": "video",
-   "id": "tvwIY8ra0F8",
-   "title": "WRC More Than Machine S3 E5: Every Corner Counts | Rally Estonia, Finland & Italia Sardegna",
-   "channel": "FIA World Rally Championship",
-   "kind": "upcoming",
-   "date": "2027-01-03T10:00:00Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/tvwIY8ra0F8/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "jok_qRorFSU",
-   "title": "MotorWeek 90's Christmas Retro Marathon | Seasons 9-19 (1990-2000)",
-   "channel": "MotorWeek",
-   "kind": "loop",
-   "date": "2026-12-24T12:24:12Z",
-   "viewers": "354",
-   "thumb": "https://i.ytimg.com/vi/jok_qRorFSU/mqdefault.jpg?v=6b26ea73",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "dBAYSQ2xll8",
-   "title": "🔴 Watch Full INDYCAR Races Live | Classic Race Marathon",
-   "channel": "NTT INDYCAR SERIES",
-   "kind": "loop",
-   "date": "2026-12-30T16:00:18Z",
-   "viewers": "204",
-   "thumb": "https://i.ytimg.com/vi/dBAYSQ2xll8/mqdefault.jpg?v=6b35206b",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
    "id": "YA1ruaeoZZY",
    "title": "LIVE NOW: FloRacing 24/7",
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "43",
+   "viewers": "39",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "YTkfVUR24QU",
-   "title": "Was this the most significant crash of the season? 🤔 #RepcoSC #Supercars",
-   "channel": "Supercars",
-   "kind": "recent",
-   "date": "2027-01-02T01:00:23Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/YTkfVUR24QU/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "XRNVKahmeoY",
-   "title": "Valentino Rossi's BEST GT Racing Moments of All Time | GT World",
-   "channel": "GTWorld",
-   "kind": "recent",
-   "date": "2027-01-01T17:00:38Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/XRNVKahmeoY/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "HKmcIa9nzrI",
-   "title": "The Best of Alpine - A Farewell to WEC | FIA WEC",
-   "channel": "FIA World Endurance Championship",
-   "kind": "recent",
-   "date": "2027-01-01T17:00:26Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/HKmcIa9nzrI/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "KcdS4xwyOM8",
-   "title": "🥣 New Year’s day is filled with Alphabet soup races at #TulsaShootout. Walkapedia with the latest.",
-   "channel": "FloRacing",
-   "kind": "recent",
-   "date": "2027-01-01T15:29:22Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/KcdS4xwyOM8/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "0NArA8SBCnE",
-   "title": "The MotoGP Season Launch is coming up! 🇧🇷",
-   "channel": "MotoGP",
-   "kind": "recent",
-   "date": "2027-01-01T15:06:52Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/0NArA8SBCnE/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "imVf6gq3cY8",
-   "title": "👑 Did we just witness the greatest micro race ever? Kyle Larson won a thriller. #TulsaShootout",
-   "channel": "FloRacing",
-   "kind": "recent",
-   "date": "2027-01-01T03:25:23Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/imVf6gq3cY8/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "IMUgDTgZRT0",
-   "title": "FULL RACE: RACE 27 | 2025 Bathurst 1000 | Supercars Throwback",
-   "channel": "Supercars",
-   "kind": "recent",
-   "date": "2027-01-01T00:00:25Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/IMUgDTgZRT0/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "CNuacT-ZbtU",
-   "title": "For one final time this year...2026 was the year of the goat 🐐#BTCC",
-   "channel": "BTCC",
-   "kind": "recent",
-   "date": "2026-12-31T23:30:31Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/CNuacT-ZbtU/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "-fAFWgmSPkw",
-   "title": "NYE: who would the MotoGP riders sit with? 🤔🎆",
-   "channel": "MotoGP",
-   "kind": "recent",
-   "date": "2026-12-31T16:00:26Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/-fAFWgmSPkw/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "LJ5kuJjdf2A",
-   "title": "DTM 2009 Finale: Hockenheimring | Title Decider & Official Highlights",
-   "channel": "DTM",
-   "kind": "recent",
-   "date": "2026-12-31T15:00:00Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/LJ5kuJjdf2A/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "B1_L095dqYs",
-   "title": "【R.R.D.】Rd.8 Final03",
-   "channel": "SUPER GT Official Channel",
-   "kind": "recent",
-   "date": "2026-12-31T03:00:25Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/B1_L095dqYs/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "EWu6PaB65No",
-   "title": "The Most Insane Final Laps in NASCAR",
-   "channel": "NASCAR",
-   "kind": "recent",
-   "date": "2026-12-30T21:30:18Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/EWu6PaB65No/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "Dd-I_R9C5u8",
-   "title": "Settling an age-old internet debate 🤣 #indycar #racing",
-   "channel": "NTT INDYCAR SERIES",
-   "kind": "recent",
-   "date": "2026-12-30T19:12:30Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/Dd-I_R9C5u8/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "g_1MGnU2NbM",
-   "title": "Biggest moments from the 2026 NHRA Season",
-   "channel": "NHRA",
-   "kind": "recent",
-   "date": "2026-12-30T16:00:27Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/g_1MGnU2NbM/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "xeK4ztMl8HU",
-   "title": "MotoGP Tissot Sprint HIGHLIGHTS ⚔️ 2026 Australian GP",
-   "channel": "MotoGP",
-   "kind": "recent",
-   "date": "2026-12-30T16:00:13Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/xeK4ztMl8HU/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "GezVhhDOAfI",
-   "title": "ALL Race Highlights From The 2026 F2 Season!",
-   "channel": "FORMULA 1",
-   "kind": "recent",
-   "date": "2026-12-30T15:00:07Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/GezVhhDOAfI/mqdefault.jpg",
-   "trusted": true,
-   "embed": false
-  },
-  {
-   "type": "video",
-   "id": "hud6FBbku2A",
-   "title": "The Wildest Moments From Mexico City | Formula E",
-   "channel": "Formula E",
-   "kind": "recent",
-   "date": "2026-12-30T15:00:04Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/hud6FBbku2A/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "OphVFIuXzWk",
-   "title": "Enjoy 90 seconds of what goes on when the BTCC drivers aren't racing 😂 #BTCC",
-   "channel": "BTCC",
-   "kind": "recent",
-   "date": "2026-12-30T13:00:22Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/OphVFIuXzWk/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "PcakXSyEw-k",
-   "title": "【R.R.D.】Rd.8 Final02",
-   "channel": "SUPER GT Official Channel",
-   "kind": "recent",
-   "date": "2026-12-30T09:00:07Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/PcakXSyEw-k/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "K5ifrdXARRo",
-   "title": "【R.R.D.】Rd.8 #100 Final",
-   "channel": "SUPER GT Official Channel",
-   "kind": "recent",
-   "date": "2026-12-30T03:00:10Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/K5ifrdXARRo/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "wASedqiE3fA",
-   "title": "What’s your favorite race day tradition?",
-   "channel": "NHRA",
-   "kind": "recent",
-   "date": "2026-12-29T20:00:35Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/wASedqiE3fA/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "z0qHx1cDUyQ",
-   "title": "Nothing Can Prepare an INDYCAR Driver for These Questions",
-   "channel": "NTT INDYCAR SERIES",
-   "kind": "recent",
-   "date": "2026-12-29T20:00:10Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/z0qHx1cDUyQ/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "3nytrm6it5M",
-   "title": "Porsche and Ferrari COLLIDE in Championship Decider! | 8 Hours of Bahrain 2021 | FIA WEC",
-   "channel": "FIA World Endurance Championship",
-   "kind": "recent",
-   "date": "2026-12-29T17:00:39Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/3nytrm6it5M/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "SFuABvypggw",
-   "title": "The MotoGP riders' Dream Instagram Collab 📲😎",
-   "channel": "MotoGP",
-   "kind": "recent",
-   "date": "2026-12-29T17:00:21Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/SFuABvypggw/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "JFI5q2_9puM",
-   "title": "Championship Chaos in Austria! | DTM 2022 Red Bull Ring Race Highlight",
-   "channel": "DTM",
-   "kind": "recent",
-   "date": "2026-12-29T17:00:13Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/JFI5q2_9puM/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "pzDQfewsGlo",
-   "title": "Explained: Manufacturing | F1 Car vs Road Car | Aramco",
-   "channel": "FORMULA 1",
-   "kind": "recent",
-   "date": "2026-12-29T15:00:13Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/pzDQfewsGlo/mqdefault.jpg",
-   "trusted": true,
-   "embed": false
-  },
-  {
-   "type": "video",
-   "id": "8E9MY_Fo6Xc",
-   "title": "【R.R.D.】Rd.8 Final",
-   "channel": "SUPER GT Official Channel",
-   "kind": "recent",
-   "date": "2026-12-29T09:00:00Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/8E9MY_Fo6Xc/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "5Chr8wInhIo",
-   "title": "【R.R.D.】Rd.3 #36 Qualifying",
-   "channel": "SUPER GT Official Channel",
-   "kind": "recent",
-   "date": "2026-12-29T03:00:13Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/5Chr8wInhIo/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "FGm4Gq-xVmk",
-   "title": "FULL RACE: RACE 28 | 2018 Auckland | Supercars Throwback",
-   "channel": "Supercars",
-   "kind": "recent",
-   "date": "2026-12-29T03:00:12Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/FGm4Gq-xVmk/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "LATll7CZhb8",
-   "title": "2013 Qatar GP | MotoGP™ Full Race",
-   "channel": "MotoGP",
-   "kind": "recent",
-   "date": "2026-12-28T19:00:13Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/LATll7CZhb8/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "IiW9ze2jLRw",
-   "title": "Issac Newton never met Dennis Hauger 😏  #indycar #racing #crazy #highlights",
-   "channel": "NTT INDYCAR SERIES",
-   "kind": "recent",
-   "date": "2026-12-28T18:00:06Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/IiW9ze2jLRw/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "NIauyjAkXUk",
-   "title": "MotoGP HIGHLIGHTS 💪 2026 Indonesian GP",
-   "channel": "MotoGP",
-   "kind": "recent",
-   "date": "2026-12-28T17:00:13Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/NIauyjAkXUk/mqdefault.jpg",
    "trusted": true,
    "embed": true
   }
@@ -535,7 +91,7 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/lgO-lYHe2Oc/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 1739356
+   "views": 1740454
   },
   {
    "type": "video",
@@ -548,7 +104,7 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/AKPTv_wZepY/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 854418
+   "views": 855199
   },
   {
    "type": "video",
@@ -561,7 +117,7 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/31e7EOvEBU4/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 736200
+   "views": 736747
   },
   {
    "type": "video",
@@ -574,7 +130,7 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/ZPOh8z-Nflc/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 594262
+   "views": 594692
   },
   {
    "type": "video",
@@ -587,7 +143,7 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/s3l5PoEnotA/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 559209
+   "views": 559534
   },
   {
    "type": "video",
@@ -600,7 +156,7 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/LjZesf_XlFg/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 555851
+   "views": 555922
   },
   {
    "type": "video",
@@ -613,7 +169,7 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/uo7kW6MY7IU/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 382223
+   "views": 382260
   },
   {
    "type": "video",
@@ -626,7 +182,7 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/nwKQc9eLdII/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 358531
+   "views": 358636
   },
   {
    "type": "video",
@@ -639,7 +195,7 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/8vuhYERNz6s/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 295907
+   "views": 295971
   },
   {
    "type": "video",
@@ -652,7 +208,7 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/iSJu_6wSELU/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 134972
+   "views": 135043
   },
   {
    "type": "video",
@@ -665,7 +221,7 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/b0hPiakCUHI/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 101263
+   "views": 101418
   },
   {
    "type": "video",
@@ -691,7 +247,7 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/XQik0crDeSQ/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 65826
+   "views": 65886
   },
   {
    "type": "video",
@@ -704,7 +260,7 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/0LjMyEys340/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 37920
+   "views": 38040
   },
   {
    "type": "video",
@@ -717,7 +273,7 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/c07cPE-xUxk/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 805233
+   "views": 805334
   },
   {
    "type": "video",
@@ -730,7 +286,7 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/9UCklJGdvxc/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 694391
+   "views": 695543
   },
   {
    "type": "video",
@@ -743,7 +299,7 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/NzwInFiJnM4/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 543363
+   "views": 543709
   },
   {
    "type": "video",
@@ -756,7 +312,7 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/RZx0wH9tTRc/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 522385
+   "views": 522634
   },
   {
    "type": "video",
@@ -769,7 +325,7 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/9Bw8W_LuGYc/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 454624
+   "views": 455024
   },
   {
    "type": "video",
@@ -782,7 +338,7 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/SgNlZa0mgX4/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 228265
+   "views": 228282
   },
   {
    "type": "video",
@@ -795,7 +351,7 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/WHQfdtyY8kQ/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 326279
+   "views": 326341
   },
   {
    "type": "video",
@@ -808,7 +364,7 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/eFf-MlHak6E/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 272328
+   "views": 272600
   },
   {
    "type": "video",
@@ -821,7 +377,7 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/nNZ0i8XBBGM/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 110246
+   "views": 110286
   },
   {
    "type": "video",
@@ -834,7 +390,7 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/pQUF9vbcZcQ/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 59471
+   "views": 59496
   },
   {
    "type": "video",
@@ -847,7 +403,7 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/-cW-yysjbss/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 12572
+   "views": 12596
   },
   {
    "type": "video",
@@ -860,7 +416,7 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/1iatULgMcRU/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 638574
+   "views": 638784
   },
   {
    "type": "video",
@@ -873,7 +429,7 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/_LxhNkPpR8o/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 623929
+   "views": 624969
   },
   {
    "type": "video",
@@ -886,7 +442,7 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/7UQZagV0TVk/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 539466
+   "views": 539682
   },
   {
    "type": "video",
@@ -899,7 +455,7 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/KZ5lTKdIUkw/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 448035
+   "views": 448558
   },
   {
    "type": "video",
@@ -912,8 +468,8 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/OYTtzT3m6oM/mqdefault.jpg",
    "trusted": true,
    "embed": true,
-   "views": 186929
+   "views": 186942
   }
  ],
- "reel_at": "2027-01-01T10:00+00:00"
+ "reel_at": "2027-01-02T06:00+00:00"
 };
