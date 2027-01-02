@@ -1,6 +1,6 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2027-01-02T06:00+00:00",
+ "updated": "2027-01-02T06:30+00:00",
  "slots": [
   {
    "type": "video",
@@ -9,8 +9,32 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "39",
+   "viewers": "37",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "KcdS4xwyOM8",
+   "title": "🥣 New Year’s day is filled with Alphabet soup races at #TulsaShootout. Walkapedia with the latest.",
+   "channel": "FloRacing",
+   "kind": "recent",
+   "date": "2027-01-01T15:29:22Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/KcdS4xwyOM8/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "imVf6gq3cY8",
+   "title": "👑 Did we just witness the greatest micro race ever? Kyle Larson won a thriller. #TulsaShootout",
+   "channel": "FloRacing",
+   "kind": "recent",
+   "date": "2027-01-01T03:25:23Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/imVf6gq3cY8/mqdefault.jpg",
    "trusted": true,
    "embed": true
   }
@@ -23,7 +47,7 @@ window.DG_RACING_AUTO = {
    "channel": "Tucson Dragway",
    "kind": "live",
    "date": "2027-01-01T15:51:06Z",
-   "viewers": "71",
+   "viewers": "77",
    "thumb": "https://i.ytimg.com/vi/7q7RJJlcIiU/mqdefault.jpg?v=6b37c260",
    "trusted": false,
    "embed": true
@@ -49,7 +73,7 @@ window.DG_RACING_AUTO = {
    "channel": "Tucson Dragway",
    "kind": "live",
    "date": "2027-01-01T15:51:06Z",
-   "viewers": "71",
+   "viewers": "77",
    "thumb": "https://i.ytimg.com/vi/7q7RJJlcIiU/mqdefault.jpg?v=6b37c260",
    "trusted": false,
    "embed": true
@@ -73,8 +97,32 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "39",
+   "viewers": "37",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "KcdS4xwyOM8",
+   "title": "🥣 New Year’s day is filled with Alphabet soup races at #TulsaShootout. Walkapedia with the latest.",
+   "channel": "FloRacing",
+   "kind": "recent",
+   "date": "2027-01-01T15:29:22Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/KcdS4xwyOM8/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "imVf6gq3cY8",
+   "title": "👑 Did we just witness the greatest micro race ever? Kyle Larson won a thriller. #TulsaShootout",
+   "channel": "FloRacing",
+   "kind": "recent",
+   "date": "2027-01-01T03:25:23Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/imVf6gq3cY8/mqdefault.jpg",
    "trusted": true,
    "embed": true
   }
