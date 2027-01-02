@@ -1,56 +1,31 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2027-01-02T06:38+00:00",
+ "updated": "2027-01-02T07:00+00:00",
  "slots": [
   {
    "type": "video",
-   "id": "YA1ruaeoZZY",
-   "title": "LIVE NOW: FloRacing 24/7",
-   "channel": "FloRacing",
-   "kind": "loop",
-   "date": "2025-10-14T14:49:37Z",
-   "viewers": "33",
-   "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
+   "id": "tvwIY8ra0F8",
+   "title": "WRC More Than Machine S3 E5: Every Corner Counts | Rally Estonia, Finland & Italia Sardegna",
+   "channel": "FIA World Rally Championship",
+   "kind": "upcoming",
+   "date": "2027-01-03T10:00:00Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/tvwIY8ra0F8/mqdefault.jpg",
    "trusted": true,
    "embed": true
   }
  ],
- "live": [
-  {
-   "type": "video",
-   "id": "eesYd1DlpvE",
-   "title": "Drag Racing — Muscle Cars, Imports & Exotics | Drag Strips",
-   "channel": "Mopar Bro",
-   "kind": "live",
-   "date": "2026-11-15T23:36:50Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/eesYd1DlpvE/mqdefault.jpg?v=6afa41bc",
-   "trusted": false,
-   "embed": true
-  }
- ],
+ "live": [],
  "found": [
   {
    "type": "video",
-   "id": "eesYd1DlpvE",
-   "title": "Drag Racing — Muscle Cars, Imports & Exotics | Drag Strips",
-   "channel": "Mopar Bro",
-   "kind": "live",
-   "date": "2026-11-15T23:36:50Z",
+   "id": "tvwIY8ra0F8",
+   "title": "WRC More Than Machine S3 E5: Every Corner Counts | Rally Estonia, Finland & Italia Sardegna",
+   "channel": "FIA World Rally Championship",
+   "kind": "upcoming",
+   "date": "2027-01-03T10:00:00Z",
    "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/eesYd1DlpvE/mqdefault.jpg?v=6afa41bc",
-   "trusted": false,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "YA1ruaeoZZY",
-   "title": "LIVE NOW: FloRacing 24/7",
-   "channel": "FloRacing",
-   "kind": "loop",
-   "date": "2025-10-14T14:49:37Z",
-   "viewers": "33",
-   "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
+   "thumb": "https://i.ytimg.com/vi/tvwIY8ra0F8/mqdefault.jpg",
    "trusted": true,
    "embed": true
   }
