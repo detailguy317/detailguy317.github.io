@@ -1,6 +1,6 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2027-01-02T02:00+00:00",
+ "updated": "2027-01-02T02:30+00:00",
  "slots": [
   {
    "type": "video",
@@ -21,7 +21,7 @@ window.DG_RACING_AUTO = {
    "channel": "MotorWeek",
    "kind": "loop",
    "date": "2026-12-24T12:24:12Z",
-   "viewers": "254",
+   "viewers": "261",
    "thumb": "https://i.ytimg.com/vi/jok_qRorFSU/mqdefault.jpg?v=6b26ea73",
    "trusted": true,
    "embed": true
@@ -33,7 +33,7 @@ window.DG_RACING_AUTO = {
    "channel": "NTT INDYCAR SERIES",
    "kind": "loop",
    "date": "2026-12-30T16:00:18Z",
-   "viewers": "181",
+   "viewers": "158",
    "thumb": "https://i.ytimg.com/vi/dBAYSQ2xll8/mqdefault.jpg?v=6b35206b",
    "trusted": true,
    "embed": true
@@ -47,7 +47,7 @@ window.DG_RACING_AUTO = {
    "channel": "Tucson Dragway",
    "kind": "live",
    "date": "2027-01-01T15:51:06Z",
-   "viewers": "248",
+   "viewers": "249",
    "thumb": "https://i.ytimg.com/vi/7q7RJJlcIiU/mqdefault.jpg?v=6b37c260",
    "trusted": false,
    "embed": true
@@ -73,7 +73,7 @@ window.DG_RACING_AUTO = {
    "channel": "Tucson Dragway",
    "kind": "live",
    "date": "2027-01-01T15:51:06Z",
-   "viewers": "248",
+   "viewers": "249",
    "thumb": "https://i.ytimg.com/vi/7q7RJJlcIiU/mqdefault.jpg?v=6b37c260",
    "trusted": false,
    "embed": true
@@ -109,7 +109,7 @@ window.DG_RACING_AUTO = {
    "channel": "MotorWeek",
    "kind": "loop",
    "date": "2026-12-24T12:24:12Z",
-   "viewers": "254",
+   "viewers": "261",
    "thumb": "https://i.ytimg.com/vi/jok_qRorFSU/mqdefault.jpg?v=6b26ea73",
    "trusted": true,
    "embed": true
@@ -121,7 +121,7 @@ window.DG_RACING_AUTO = {
    "channel": "NTT INDYCAR SERIES",
    "kind": "loop",
    "date": "2026-12-30T16:00:18Z",
-   "viewers": "181",
+   "viewers": "158",
    "thumb": "https://i.ytimg.com/vi/dBAYSQ2xll8/mqdefault.jpg?v=6b35206b",
    "trusted": true,
    "embed": true
@@ -133,20 +133,8 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "63",
+   "viewers": "57",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "YTkfVUR24QU",
-   "title": "Was this the most significant crash of the season? 🤔 #RepcoSC #Supercars",
-   "channel": "Supercars",
-   "kind": "recent",
-   "date": "2027-01-02T01:00:23Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/YTkfVUR24QU/mqdefault.jpg",
    "trusted": true,
    "embed": true
   },
@@ -212,18 +200,6 @@ window.DG_RACING_AUTO = {
   },
   {
    "type": "video",
-   "id": "IMUgDTgZRT0",
-   "title": "FULL RACE: RACE 27 | 2025 Bathurst 1000 | Supercars Throwback",
-   "channel": "Supercars",
-   "kind": "recent",
-   "date": "2027-01-01T00:00:25Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/IMUgDTgZRT0/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
    "id": "CNuacT-ZbtU",
    "title": "For one final time this year...2026 was the year of the goat 🐐#BTCC",
    "channel": "BTCC",
@@ -243,30 +219,6 @@ window.DG_RACING_AUTO = {
    "date": "2026-12-31T16:00:26Z",
    "viewers": null,
    "thumb": "https://i.ytimg.com/vi/-fAFWgmSPkw/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "LJ5kuJjdf2A",
-   "title": "DTM 2009 Finale: Hockenheimring | Title Decider & Official Highlights",
-   "channel": "DTM",
-   "kind": "recent",
-   "date": "2026-12-31T15:00:00Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/LJ5kuJjdf2A/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "B1_L095dqYs",
-   "title": "【R.R.D.】Rd.8 Final03",
-   "channel": "SUPER GT Official Channel",
-   "kind": "recent",
-   "date": "2026-12-31T03:00:25Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/B1_L095dqYs/mqdefault.jpg",
    "trusted": true,
    "embed": true
   },
@@ -296,18 +248,6 @@ window.DG_RACING_AUTO = {
   },
   {
    "type": "video",
-   "id": "g_1MGnU2NbM",
-   "title": "Biggest moments from the 2026 NHRA Season",
-   "channel": "NHRA",
-   "kind": "recent",
-   "date": "2026-12-30T16:00:27Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/g_1MGnU2NbM/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
    "id": "xeK4ztMl8HU",
    "title": "MotoGP Tissot Sprint HIGHLIGHTS ⚔️ 2026 Australian GP",
    "channel": "MotoGP",
@@ -332,18 +272,6 @@ window.DG_RACING_AUTO = {
   },
   {
    "type": "video",
-   "id": "hud6FBbku2A",
-   "title": "The Wildest Moments From Mexico City | Formula E",
-   "channel": "Formula E",
-   "kind": "recent",
-   "date": "2026-12-30T15:00:04Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/hud6FBbku2A/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
    "id": "OphVFIuXzWk",
    "title": "Enjoy 90 seconds of what goes on when the BTCC drivers aren't racing 😂 #BTCC",
    "channel": "BTCC",
@@ -351,42 +279,6 @@ window.DG_RACING_AUTO = {
    "date": "2026-12-30T13:00:22Z",
    "viewers": null,
    "thumb": "https://i.ytimg.com/vi/OphVFIuXzWk/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "PcakXSyEw-k",
-   "title": "【R.R.D.】Rd.8 Final02",
-   "channel": "SUPER GT Official Channel",
-   "kind": "recent",
-   "date": "2026-12-30T09:00:07Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/PcakXSyEw-k/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "K5ifrdXARRo",
-   "title": "【R.R.D.】Rd.8 #100 Final",
-   "channel": "SUPER GT Official Channel",
-   "kind": "recent",
-   "date": "2026-12-30T03:00:10Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/K5ifrdXARRo/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "wASedqiE3fA",
-   "title": "What’s your favorite race day tradition?",
-   "channel": "NHRA",
-   "kind": "recent",
-   "date": "2026-12-29T20:00:35Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/wASedqiE3fA/mqdefault.jpg",
    "trusted": true,
    "embed": true
   },
@@ -428,18 +320,6 @@ window.DG_RACING_AUTO = {
   },
   {
    "type": "video",
-   "id": "JFI5q2_9puM",
-   "title": "Championship Chaos in Austria! | DTM 2022 Red Bull Ring Race Highlight",
-   "channel": "DTM",
-   "kind": "recent",
-   "date": "2026-12-29T17:00:13Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/JFI5q2_9puM/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
    "id": "pzDQfewsGlo",
    "title": "Explained: Manufacturing | F1 Car vs Road Car | Aramco",
    "channel": "FORMULA 1",
@@ -449,42 +329,6 @@ window.DG_RACING_AUTO = {
    "thumb": "https://i.ytimg.com/vi/pzDQfewsGlo/mqdefault.jpg",
    "trusted": true,
    "embed": false
-  },
-  {
-   "type": "video",
-   "id": "8E9MY_Fo6Xc",
-   "title": "【R.R.D.】Rd.8 Final",
-   "channel": "SUPER GT Official Channel",
-   "kind": "recent",
-   "date": "2026-12-29T09:00:00Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/8E9MY_Fo6Xc/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "5Chr8wInhIo",
-   "title": "【R.R.D.】Rd.3 #36 Qualifying",
-   "channel": "SUPER GT Official Channel",
-   "kind": "recent",
-   "date": "2026-12-29T03:00:13Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/5Chr8wInhIo/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "FGm4Gq-xVmk",
-   "title": "FULL RACE: RACE 28 | 2018 Auckland | Supercars Throwback",
-   "channel": "Supercars",
-   "kind": "recent",
-   "date": "2026-12-29T03:00:12Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/FGm4Gq-xVmk/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
   },
   {
    "type": "video",
@@ -519,18 +363,6 @@ window.DG_RACING_AUTO = {
    "date": "2026-12-28T17:00:13Z",
    "viewers": null,
    "thumb": "https://i.ytimg.com/vi/NIauyjAkXUk/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "VEkzjDlKZuc",
-   "title": "【R.R.D.】Rd.3 #17 Qualifying",
-   "channel": "SUPER GT Official Channel",
-   "kind": "recent",
-   "date": "2026-12-28T03:00:14Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/VEkzjDlKZuc/mqdefault.jpg",
    "trusted": true,
    "embed": true
   }
