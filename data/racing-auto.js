@@ -1,6 +1,6 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2027-01-02T19:00+00:00",
+ "updated": "2027-01-02T19:30+00:00",
  "slots": [
   {
    "type": "video",
@@ -21,7 +21,7 @@ window.DG_RACING_AUTO = {
    "channel": "MotorWeek",
    "kind": "loop",
    "date": "2026-12-24T12:24:12Z",
-   "viewers": "267",
+   "viewers": "276",
    "thumb": "https://i.ytimg.com/vi/jok_qRorFSU/mqdefault.jpg?v=6b26ea73",
    "trusted": true,
    "embed": true
@@ -33,7 +33,7 @@ window.DG_RACING_AUTO = {
    "channel": "NTT INDYCAR SERIES",
    "kind": "loop",
    "date": "2026-12-30T16:00:18Z",
-   "viewers": "230",
+   "viewers": "196",
    "thumb": "https://i.ytimg.com/vi/dBAYSQ2xll8/mqdefault.jpg?v=6b35206b",
    "trusted": true,
    "embed": true
@@ -47,8 +47,20 @@ window.DG_RACING_AUTO = {
    "channel": "H2 Team",
    "kind": "live",
    "date": "2027-01-02T17:49:48Z",
-   "viewers": "19",
+   "viewers": "12",
    "thumb": "https://i.ytimg.com/vi/zUEWkCfpGQU/mqdefault.jpg?v=6b391e92",
+   "trusted": false,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "U0sLw7HMysQ",
+   "title": "Pro Mod in Season 7 Part 2 |NHRA Championship Drag Racing Speed For All",
+   "channel": "GrandWolfpack517 ",
+   "kind": "live",
+   "date": "2027-01-02T19:24:35Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/U0sLw7HMysQ/mqdefault.jpg?v=6b394f2d",
    "trusted": false,
    "embed": true
   },
@@ -60,7 +72,7 @@ window.DG_RACING_AUTO = {
    "kind": "live",
    "date": "2027-01-02T15:50:13Z",
    "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/JxgLOPjIh30/mqdefault.jpg?v=26",
+   "thumb": "https://i.ytimg.com/vi/JxgLOPjIh30/mqdefault.jpg?v=2c",
    "trusted": false,
    "embed": true
   },
@@ -85,8 +97,20 @@ window.DG_RACING_AUTO = {
    "channel": "H2 Team",
    "kind": "live",
    "date": "2027-01-02T17:49:48Z",
-   "viewers": "19",
+   "viewers": "12",
    "thumb": "https://i.ytimg.com/vi/zUEWkCfpGQU/mqdefault.jpg?v=6b391e92",
+   "trusted": false,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "U0sLw7HMysQ",
+   "title": "Pro Mod in Season 7 Part 2 |NHRA Championship Drag Racing Speed For All",
+   "channel": "GrandWolfpack517 ",
+   "kind": "live",
+   "date": "2027-01-02T19:24:35Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/U0sLw7HMysQ/mqdefault.jpg?v=6b394f2d",
    "trusted": false,
    "embed": true
   },
@@ -98,7 +122,7 @@ window.DG_RACING_AUTO = {
    "kind": "live",
    "date": "2027-01-02T15:50:13Z",
    "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/JxgLOPjIh30/mqdefault.jpg?v=26",
+   "thumb": "https://i.ytimg.com/vi/JxgLOPjIh30/mqdefault.jpg?v=2c",
    "trusted": false,
    "embed": true
   },
@@ -133,7 +157,7 @@ window.DG_RACING_AUTO = {
    "channel": "MotorWeek",
    "kind": "loop",
    "date": "2026-12-24T12:24:12Z",
-   "viewers": "267",
+   "viewers": "276",
    "thumb": "https://i.ytimg.com/vi/jok_qRorFSU/mqdefault.jpg?v=6b26ea73",
    "trusted": true,
    "embed": true
@@ -145,7 +169,7 @@ window.DG_RACING_AUTO = {
    "channel": "NTT INDYCAR SERIES",
    "kind": "loop",
    "date": "2026-12-30T16:00:18Z",
-   "viewers": "230",
+   "viewers": "196",
    "thumb": "https://i.ytimg.com/vi/dBAYSQ2xll8/mqdefault.jpg?v=6b35206b",
    "trusted": true,
    "embed": true
@@ -157,7 +181,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "102",
+   "viewers": "97",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
@@ -543,18 +567,6 @@ window.DG_RACING_AUTO = {
    "date": "2026-12-29T03:00:13Z",
    "viewers": null,
    "thumb": "https://i.ytimg.com/vi/5Chr8wInhIo/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "FGm4Gq-xVmk",
-   "title": "FULL RACE: RACE 28 | 2018 Auckland | Supercars Throwback",
-   "channel": "Supercars",
-   "kind": "recent",
-   "date": "2026-12-29T03:00:12Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/FGm4Gq-xVmk/mqdefault.jpg",
    "trusted": true,
    "embed": true
   }
