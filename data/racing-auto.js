@@ -1,6 +1,6 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2027-01-02T15:25+00:00",
+ "updated": "2027-01-02T15:30+00:00",
  "slots": [
   {
    "type": "video",
@@ -21,7 +21,7 @@ window.DG_RACING_AUTO = {
    "channel": "MotorWeek",
    "kind": "loop",
    "date": "2026-12-24T12:24:12Z",
-   "viewers": "300",
+   "viewers": "297",
    "thumb": "https://i.ytimg.com/vi/jok_qRorFSU/mqdefault.jpg?v=6b26ea73",
    "trusted": true,
    "embed": true
@@ -33,7 +33,7 @@ window.DG_RACING_AUTO = {
    "channel": "NTT INDYCAR SERIES",
    "kind": "loop",
    "date": "2026-12-30T16:00:18Z",
-   "viewers": "222",
+   "viewers": "243",
    "thumb": "https://i.ytimg.com/vi/dBAYSQ2xll8/mqdefault.jpg?v=6b35206b",
    "trusted": true,
    "embed": true
@@ -47,8 +47,8 @@ window.DG_RACING_AUTO = {
    "channel": "Kinroah",
    "kind": "live",
    "date": "2027-01-02T15:08:18Z",
-   "viewers": "2",
-   "thumb": "https://i.ytimg.com/vi/EeT2Je0ZinE/mqdefault.jpg?v=3",
+   "viewers": "1",
+   "thumb": "https://i.ytimg.com/vi/EeT2Je0ZinE/mqdefault.jpg?v=4",
    "trusted": false,
    "embed": false
   },
@@ -73,8 +73,8 @@ window.DG_RACING_AUTO = {
    "channel": "Kinroah",
    "kind": "live",
    "date": "2027-01-02T15:08:18Z",
-   "viewers": "2",
-   "thumb": "https://i.ytimg.com/vi/EeT2Je0ZinE/mqdefault.jpg?v=3",
+   "viewers": "1",
+   "thumb": "https://i.ytimg.com/vi/EeT2Je0ZinE/mqdefault.jpg?v=4",
    "trusted": false,
    "embed": false
   },
@@ -109,7 +109,7 @@ window.DG_RACING_AUTO = {
    "channel": "MotorWeek",
    "kind": "loop",
    "date": "2026-12-24T12:24:12Z",
-   "viewers": "300",
+   "viewers": "297",
    "thumb": "https://i.ytimg.com/vi/jok_qRorFSU/mqdefault.jpg?v=6b26ea73",
    "trusted": true,
    "embed": true
@@ -121,7 +121,7 @@ window.DG_RACING_AUTO = {
    "channel": "NTT INDYCAR SERIES",
    "kind": "loop",
    "date": "2026-12-30T16:00:18Z",
-   "viewers": "222",
+   "viewers": "243",
    "thumb": "https://i.ytimg.com/vi/dBAYSQ2xll8/mqdefault.jpg?v=6b35206b",
    "trusted": true,
    "embed": true
@@ -133,7 +133,7 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "100",
+   "viewers": "114",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
