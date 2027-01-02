@@ -9,7 +9,7 @@ window.DG_DASH = {
    "v": 90.26,
    "chg": 7.04
   },
-  "crude_at": "2027-01-02T14:02Z",
+  "crude_at": "2027-01-02T15:03Z",
   "gas": {
    "v": 3.393,
    "prev": 3.464,
@@ -22,12 +22,12 @@ window.DG_DASH = {
   }
  },
  "newsletter": {
-  "url": "https://themarketmechanics.beehiiv.com/p/jingle-bells-car-stocks-swell-batman-charged-his-ride",
-  "title": "Jingle Bells, Car Stocks Swell, Batman Charged His Ride!",
-  "image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/f274ed28-35ea-4587-94e8-3895b9d52440/The_Market_Mechanics__Holiday_Edition.png?t=1798263465",
-  "desc": "Vol. 1 · No. 42 · Saturday, December 26, 2026",
-  "date": "2026-12-26",
-  "issue": 42
+  "url": "https://themarketmechanics.beehiiv.com/p/the-ban-the-blizzard-and-the-brake-check-on-canada-2026-graded-in-27-tickers",
+  "title": "The ban, the blizzard and the brake check on Canada: 2026 graded in 27 tickers",
+  "image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/publication/logo/1057316d-2ef1-4bf0-8297-29c78595ed93/ChatGPT_Image_Jul_11__2026__04_33_10_PM.png",
+  "desc": "Vol. 1 · No. 43 · Saturday, January 2, 2027",
+  "date": "2027-01-02",
+  "issue": 43
  },
- "updated": "2027-01-02T14:03+00:00"
+ "updated": "2027-01-02T15:03+00:00"
 };
