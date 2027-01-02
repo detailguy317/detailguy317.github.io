@@ -1,6 +1,6 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2027-01-02T18:00+00:00",
+ "updated": "2027-01-02T18:30+00:00",
  "slots": [
   {
    "type": "video",
@@ -16,25 +16,25 @@ window.DG_RACING_AUTO = {
   },
   {
    "type": "video",
-   "id": "jok_qRorFSU",
-   "title": "MotorWeek 90's Christmas Retro Marathon | Seasons 9-19 (1990-2000)",
-   "channel": "MotorWeek",
-   "kind": "loop",
-   "date": "2026-12-24T12:24:12Z",
-   "viewers": "246",
-   "thumb": "https://i.ytimg.com/vi/jok_qRorFSU/mqdefault.jpg?v=6b26ea73",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
    "id": "dBAYSQ2xll8",
    "title": "🔴 Watch Full INDYCAR Races Live | Classic Race Marathon",
    "channel": "NTT INDYCAR SERIES",
    "kind": "loop",
    "date": "2026-12-30T16:00:18Z",
-   "viewers": "231",
+   "viewers": "265",
    "thumb": "https://i.ytimg.com/vi/dBAYSQ2xll8/mqdefault.jpg?v=6b35206b",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "jok_qRorFSU",
+   "title": "MotorWeek 90's Christmas Retro Marathon | Seasons 9-19 (1990-2000)",
+   "channel": "MotorWeek",
+   "kind": "loop",
+   "date": "2026-12-24T12:24:12Z",
+   "viewers": "262",
+   "thumb": "https://i.ytimg.com/vi/jok_qRorFSU/mqdefault.jpg?v=6b26ea73",
    "trusted": true,
    "embed": true
   }
@@ -47,7 +47,7 @@ window.DG_RACING_AUTO = {
    "channel": "H2 Team",
    "kind": "live",
    "date": "2027-01-02T17:49:48Z",
-   "viewers": "22",
+   "viewers": "17",
    "thumb": "https://i.ytimg.com/vi/zUEWkCfpGQU/mqdefault.jpg?v=6b391e92",
    "trusted": false,
    "embed": true
@@ -60,7 +60,7 @@ window.DG_RACING_AUTO = {
    "kind": "live",
    "date": "2027-01-02T15:50:13Z",
    "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/JxgLOPjIh30/mqdefault.jpg?v=1a",
+   "thumb": "https://i.ytimg.com/vi/JxgLOPjIh30/mqdefault.jpg?v=20",
    "trusted": false,
    "embed": true
   },
@@ -85,7 +85,7 @@ window.DG_RACING_AUTO = {
    "channel": "H2 Team",
    "kind": "live",
    "date": "2027-01-02T17:49:48Z",
-   "viewers": "22",
+   "viewers": "17",
    "thumb": "https://i.ytimg.com/vi/zUEWkCfpGQU/mqdefault.jpg?v=6b391e92",
    "trusted": false,
    "embed": true
@@ -98,7 +98,7 @@ window.DG_RACING_AUTO = {
    "kind": "live",
    "date": "2027-01-02T15:50:13Z",
    "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/JxgLOPjIh30/mqdefault.jpg?v=1a",
+   "thumb": "https://i.ytimg.com/vi/JxgLOPjIh30/mqdefault.jpg?v=20",
    "trusted": false,
    "embed": true
   },
@@ -128,25 +128,25 @@ window.DG_RACING_AUTO = {
   },
   {
    "type": "video",
-   "id": "jok_qRorFSU",
-   "title": "MotorWeek 90's Christmas Retro Marathon | Seasons 9-19 (1990-2000)",
-   "channel": "MotorWeek",
-   "kind": "loop",
-   "date": "2026-12-24T12:24:12Z",
-   "viewers": "246",
-   "thumb": "https://i.ytimg.com/vi/jok_qRorFSU/mqdefault.jpg?v=6b26ea73",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
    "id": "dBAYSQ2xll8",
    "title": "🔴 Watch Full INDYCAR Races Live | Classic Race Marathon",
    "channel": "NTT INDYCAR SERIES",
    "kind": "loop",
    "date": "2026-12-30T16:00:18Z",
-   "viewers": "231",
+   "viewers": "265",
    "thumb": "https://i.ytimg.com/vi/dBAYSQ2xll8/mqdefault.jpg?v=6b35206b",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "jok_qRorFSU",
+   "title": "MotorWeek 90's Christmas Retro Marathon | Seasons 9-19 (1990-2000)",
+   "channel": "MotorWeek",
+   "kind": "loop",
+   "date": "2026-12-24T12:24:12Z",
+   "viewers": "262",
+   "thumb": "https://i.ytimg.com/vi/jok_qRorFSU/mqdefault.jpg?v=6b26ea73",
    "trusted": true,
    "embed": true
   },
@@ -157,8 +157,20 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "85",
+   "viewers": "89",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "-Pgl5IH-IJ0",
+   "title": "😬 The restarts are intense in the #TulsaShootout alphabet soup races. 👀 Pres. by Keizer Wheels 🎥",
+   "channel": "FloRacing",
+   "kind": "recent",
+   "date": "2027-01-02T18:00:38Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/-Pgl5IH-IJ0/mqdefault.jpg",
    "trusted": true,
    "embed": true
   },
@@ -267,18 +279,6 @@ window.DG_RACING_AUTO = {
    "date": "2027-01-01T15:06:52Z",
    "viewers": null,
    "thumb": "https://i.ytimg.com/vi/0NArA8SBCnE/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "imVf6gq3cY8",
-   "title": "👑 Did we just witness the greatest micro race ever? Kyle Larson won a thriller. #TulsaShootout",
-   "channel": "FloRacing",
-   "kind": "recent",
-   "date": "2027-01-01T03:25:23Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/imVf6gq3cY8/mqdefault.jpg",
    "trusted": true,
    "embed": true
   },
