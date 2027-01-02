@@ -1,7 +1,19 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2027-01-02T16:00+00:00",
+ "updated": "2027-01-02T16:30+00:00",
  "slots": [
+  {
+   "type": "video",
+   "id": "ePyPuTVWBZQ",
+   "title": "LIVE PREVIEW: 2027 Tulsa Shootout - Saturday",
+   "channel": "FloRacing",
+   "kind": "live",
+   "date": "2027-01-02T16:10:10Z",
+   "viewers": "1993",
+   "thumb": "https://i.ytimg.com/vi/ePyPuTVWBZQ/mqdefault.jpg?v=6b309228",
+   "trusted": true,
+   "embed": true
+  },
   {
    "type": "video",
    "id": "tvwIY8ra0F8",
@@ -21,20 +33,8 @@ window.DG_RACING_AUTO = {
    "channel": "MotorWeek",
    "kind": "loop",
    "date": "2026-12-24T12:24:12Z",
-   "viewers": "282",
+   "viewers": "296",
    "thumb": "https://i.ytimg.com/vi/jok_qRorFSU/mqdefault.jpg?v=6b26ea73",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "dBAYSQ2xll8",
-   "title": "🔴 Watch Full INDYCAR Races Live | Classic Race Marathon",
-   "channel": "NTT INDYCAR SERIES",
-   "kind": "loop",
-   "date": "2026-12-30T16:00:18Z",
-   "viewers": "193",
-   "thumb": "https://i.ytimg.com/vi/dBAYSQ2xll8/mqdefault.jpg?v=6b35206b",
    "trusted": true,
    "embed": true
   }
@@ -42,14 +42,14 @@ window.DG_RACING_AUTO = {
  "live": [
   {
    "type": "video",
-   "id": "JxgLOPjIh30",
-   "title": "BeamNG.drive | Emergency Jobs & Drag Racing Lessons | RLS Career Overhaul Ep. 3",
-   "channel": "KnightmareKiwi",
+   "id": "ePyPuTVWBZQ",
+   "title": "LIVE PREVIEW: 2027 Tulsa Shootout - Saturday",
+   "channel": "FloRacing",
    "kind": "live",
-   "date": "2027-01-02T15:50:13Z",
-   "viewers": "1",
-   "thumb": "https://i.ytimg.com/vi/JxgLOPjIh30/mqdefault.jpg?v=2",
-   "trusted": false,
+   "date": "2027-01-02T16:10:10Z",
+   "viewers": "1993",
+   "thumb": "https://i.ytimg.com/vi/ePyPuTVWBZQ/mqdefault.jpg?v=6b309228",
+   "trusted": true,
    "embed": true
   },
   {
@@ -59,10 +59,22 @@ window.DG_RACING_AUTO = {
    "channel": "Kinroah",
    "kind": "live",
    "date": "2027-01-02T15:08:18Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/EeT2Je0ZinE/mqdefault.jpg?v=a",
+   "viewers": "1",
+   "thumb": "https://i.ytimg.com/vi/EeT2Je0ZinE/mqdefault.jpg?v=10",
    "trusted": false,
    "embed": false
+  },
+  {
+   "type": "video",
+   "id": "JxgLOPjIh30",
+   "title": "BeamNG.drive | Emergency Jobs & Drag Racing Lessons | RLS Career Overhaul Ep. 3",
+   "channel": "KnightmareKiwi",
+   "kind": "live",
+   "date": "2027-01-02T15:50:13Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/JxgLOPjIh30/mqdefault.jpg?v=8",
+   "trusted": false,
+   "embed": true
   },
   {
    "type": "video",
@@ -80,14 +92,14 @@ window.DG_RACING_AUTO = {
  "found": [
   {
    "type": "video",
-   "id": "JxgLOPjIh30",
-   "title": "BeamNG.drive | Emergency Jobs & Drag Racing Lessons | RLS Career Overhaul Ep. 3",
-   "channel": "KnightmareKiwi",
+   "id": "ePyPuTVWBZQ",
+   "title": "LIVE PREVIEW: 2027 Tulsa Shootout - Saturday",
+   "channel": "FloRacing",
    "kind": "live",
-   "date": "2027-01-02T15:50:13Z",
-   "viewers": "1",
-   "thumb": "https://i.ytimg.com/vi/JxgLOPjIh30/mqdefault.jpg?v=2",
-   "trusted": false,
+   "date": "2027-01-02T16:10:10Z",
+   "viewers": "1993",
+   "thumb": "https://i.ytimg.com/vi/ePyPuTVWBZQ/mqdefault.jpg?v=6b309228",
+   "trusted": true,
    "embed": true
   },
   {
@@ -97,10 +109,22 @@ window.DG_RACING_AUTO = {
    "channel": "Kinroah",
    "kind": "live",
    "date": "2027-01-02T15:08:18Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/EeT2Je0ZinE/mqdefault.jpg?v=a",
+   "viewers": "1",
+   "thumb": "https://i.ytimg.com/vi/EeT2Je0ZinE/mqdefault.jpg?v=10",
    "trusted": false,
    "embed": false
+  },
+  {
+   "type": "video",
+   "id": "JxgLOPjIh30",
+   "title": "BeamNG.drive | Emergency Jobs & Drag Racing Lessons | RLS Career Overhaul Ep. 3",
+   "channel": "KnightmareKiwi",
+   "kind": "live",
+   "date": "2027-01-02T15:50:13Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/JxgLOPjIh30/mqdefault.jpg?v=8",
+   "trusted": false,
+   "embed": true
   },
   {
    "type": "video",
@@ -133,7 +157,7 @@ window.DG_RACING_AUTO = {
    "channel": "MotorWeek",
    "kind": "loop",
    "date": "2026-12-24T12:24:12Z",
-   "viewers": "282",
+   "viewers": "296",
    "thumb": "https://i.ytimg.com/vi/jok_qRorFSU/mqdefault.jpg?v=6b26ea73",
    "trusted": true,
    "embed": true
@@ -145,7 +169,7 @@ window.DG_RACING_AUTO = {
    "channel": "NTT INDYCAR SERIES",
    "kind": "loop",
    "date": "2026-12-30T16:00:18Z",
-   "viewers": "193",
+   "viewers": "200",
    "thumb": "https://i.ytimg.com/vi/dBAYSQ2xll8/mqdefault.jpg?v=6b35206b",
    "trusted": true,
    "embed": true
@@ -157,10 +181,22 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "124",
+   "viewers": "100",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
+  },
+  {
+   "type": "video",
+   "id": "68GwJhzloTY",
+   "title": "F1 Moments That Made Us Laugh And Cry In 2026",
+   "channel": "FORMULA 1",
+   "kind": "recent",
+   "date": "2027-01-02T16:00:03Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/68GwJhzloTY/mqdefault.jpg",
+   "trusted": true,
+   "embed": false
   },
   {
    "type": "video",
@@ -531,30 +567,6 @@ window.DG_RACING_AUTO = {
    "date": "2026-12-29T03:00:12Z",
    "viewers": null,
    "thumb": "https://i.ytimg.com/vi/FGm4Gq-xVmk/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "LATll7CZhb8",
-   "title": "2013 Qatar GP | MotoGP™ Full Race",
-   "channel": "MotoGP",
-   "kind": "recent",
-   "date": "2026-12-28T19:00:13Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/LATll7CZhb8/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "IiW9ze2jLRw",
-   "title": "Issac Newton never met Dennis Hauger 😏  #indycar #racing #crazy #highlights",
-   "channel": "NTT INDYCAR SERIES",
-   "kind": "recent",
-   "date": "2026-12-28T18:00:06Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/IiW9ze2jLRw/mqdefault.jpg",
    "trusted": true,
    "embed": true
   }
