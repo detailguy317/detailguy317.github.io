@@ -1,7 +1,31 @@
 /* Written automatically by scripts/update_videos.py - don't edit by hand. */
 window.DG_RACING_AUTO = {
- "updated": "2027-01-02T04:00+00:00",
+ "updated": "2027-01-02T04:30+00:00",
  "slots": [
+  {
+   "type": "video",
+   "id": "tvwIY8ra0F8",
+   "title": "WRC More Than Machine S3 E5: Every Corner Counts | Rally Estonia, Finland & Italia Sardegna",
+   "channel": "FIA World Rally Championship",
+   "kind": "upcoming",
+   "date": "2027-01-03T10:00:00Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/tvwIY8ra0F8/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "dBAYSQ2xll8",
+   "title": "🔴 Watch Full INDYCAR Races Live | Classic Race Marathon",
+   "channel": "NTT INDYCAR SERIES",
+   "kind": "loop",
+   "date": "2026-12-30T16:00:18Z",
+   "viewers": "212",
+   "thumb": "https://i.ytimg.com/vi/dBAYSQ2xll8/mqdefault.jpg?v=6b35206b",
+   "trusted": true,
+   "embed": true
+  },
   {
    "type": "video",
    "id": "YA1ruaeoZZY",
@@ -9,32 +33,8 @@ window.DG_RACING_AUTO = {
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "56",
+   "viewers": "46",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "YTkfVUR24QU",
-   "title": "Was this the most significant crash of the season? 🤔 #RepcoSC #Supercars",
-   "channel": "Supercars",
-   "kind": "recent",
-   "date": "2027-01-02T01:00:23Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/YTkfVUR24QU/mqdefault.jpg",
-   "trusted": true,
-   "embed": true
-  },
-  {
-   "type": "video",
-   "id": "KcdS4xwyOM8",
-   "title": "🥣 New Year’s day is filled with Alphabet soup races at #TulsaShootout. Walkapedia with the latest.",
-   "channel": "FloRacing",
-   "kind": "recent",
-   "date": "2027-01-01T15:29:22Z",
-   "viewers": null,
-   "thumb": "https://i.ytimg.com/vi/KcdS4xwyOM8/mqdefault.jpg",
    "trusted": true,
    "embed": true
   }
@@ -42,12 +42,24 @@ window.DG_RACING_AUTO = {
  "live": [
   {
    "type": "video",
+   "id": "fOpp9IUJkdE",
+   "title": "🔴 LIVE! MODIF ONTHEL RACING & BALAP DRAG! | Onthel Life: Street Bike #bocilfm",
+   "channel": "ArdhiFM",
+   "kind": "live",
+   "date": "2027-01-02T04:11:38Z",
+   "viewers": "490",
+   "thumb": "https://i.ytimg.com/vi/fOpp9IUJkdE/mqdefault.jpg?v=6b3878d2",
+   "trusted": false,
+   "embed": true
+  },
+  {
+   "type": "video",
    "id": "7q7RJJlcIiU",
    "title": "🔴 LIVE: 11th Annual Hangover Nationals – New Year's Day Racing | Tucson Dragway",
    "channel": "Tucson Dragway",
    "kind": "live",
    "date": "2027-01-01T15:51:06Z",
-   "viewers": "203",
+   "viewers": "171",
    "thumb": "https://i.ytimg.com/vi/7q7RJJlcIiU/mqdefault.jpg?v=6b37c260",
    "trusted": false,
    "embed": true
@@ -68,12 +80,24 @@ window.DG_RACING_AUTO = {
  "found": [
   {
    "type": "video",
+   "id": "fOpp9IUJkdE",
+   "title": "🔴 LIVE! MODIF ONTHEL RACING & BALAP DRAG! | Onthel Life: Street Bike #bocilfm",
+   "channel": "ArdhiFM",
+   "kind": "live",
+   "date": "2027-01-02T04:11:38Z",
+   "viewers": "490",
+   "thumb": "https://i.ytimg.com/vi/fOpp9IUJkdE/mqdefault.jpg?v=6b3878d2",
+   "trusted": false,
+   "embed": true
+  },
+  {
+   "type": "video",
    "id": "7q7RJJlcIiU",
    "title": "🔴 LIVE: 11th Annual Hangover Nationals – New Year's Day Racing | Tucson Dragway",
    "channel": "Tucson Dragway",
    "kind": "live",
    "date": "2027-01-01T15:51:06Z",
-   "viewers": "203",
+   "viewers": "171",
    "thumb": "https://i.ytimg.com/vi/7q7RJJlcIiU/mqdefault.jpg?v=6b37c260",
    "trusted": false,
    "embed": true
@@ -92,12 +116,36 @@ window.DG_RACING_AUTO = {
   },
   {
    "type": "video",
+   "id": "tvwIY8ra0F8",
+   "title": "WRC More Than Machine S3 E5: Every Corner Counts | Rally Estonia, Finland & Italia Sardegna",
+   "channel": "FIA World Rally Championship",
+   "kind": "upcoming",
+   "date": "2027-01-03T10:00:00Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/tvwIY8ra0F8/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "dBAYSQ2xll8",
+   "title": "🔴 Watch Full INDYCAR Races Live | Classic Race Marathon",
+   "channel": "NTT INDYCAR SERIES",
+   "kind": "loop",
+   "date": "2026-12-30T16:00:18Z",
+   "viewers": "212",
+   "thumb": "https://i.ytimg.com/vi/dBAYSQ2xll8/mqdefault.jpg?v=6b35206b",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
    "id": "YA1ruaeoZZY",
    "title": "LIVE NOW: FloRacing 24/7",
    "channel": "FloRacing",
    "kind": "loop",
    "date": "2025-10-14T14:49:37Z",
-   "viewers": "56",
+   "viewers": "46",
    "thumb": "https://i.ytimg.com/vi/YA1ruaeoZZY/mqdefault.jpg?v=68f261ce",
    "trusted": true,
    "embed": true
@@ -111,6 +159,30 @@ window.DG_RACING_AUTO = {
    "date": "2027-01-02T01:00:23Z",
    "viewers": null,
    "thumb": "https://i.ytimg.com/vi/YTkfVUR24QU/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "XRNVKahmeoY",
+   "title": "Valentino Rossi's BEST GT Racing Moments of All Time | GT World",
+   "channel": "GTWorld",
+   "kind": "recent",
+   "date": "2027-01-01T17:00:38Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/XRNVKahmeoY/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "HKmcIa9nzrI",
+   "title": "The Best of Alpine - A Farewell to WEC | FIA WEC",
+   "channel": "FIA World Endurance Championship",
+   "kind": "recent",
+   "date": "2027-01-01T17:00:26Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/HKmcIa9nzrI/mqdefault.jpg",
    "trusted": true,
    "embed": true
   },
@@ -164,6 +236,18 @@ window.DG_RACING_AUTO = {
   },
   {
    "type": "video",
+   "id": "CNuacT-ZbtU",
+   "title": "For one final time this year...2026 was the year of the goat 🐐#BTCC",
+   "channel": "BTCC",
+   "kind": "recent",
+   "date": "2026-12-31T23:30:31Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/CNuacT-ZbtU/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
    "id": "-fAFWgmSPkw",
    "title": "NYE: who would the MotoGP riders sit with? 🤔🎆",
    "channel": "MotoGP",
@@ -183,6 +267,30 @@ window.DG_RACING_AUTO = {
    "date": "2026-12-31T03:00:25Z",
    "viewers": null,
    "thumb": "https://i.ytimg.com/vi/B1_L095dqYs/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "EWu6PaB65No",
+   "title": "The Most Insane Final Laps in NASCAR",
+   "channel": "NASCAR",
+   "kind": "recent",
+   "date": "2026-12-30T21:30:18Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/EWu6PaB65No/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "Dd-I_R9C5u8",
+   "title": "Settling an age-old internet debate 🤣 #indycar #racing",
+   "channel": "NTT INDYCAR SERIES",
+   "kind": "recent",
+   "date": "2026-12-30T19:12:30Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/Dd-I_R9C5u8/mqdefault.jpg",
    "trusted": true,
    "embed": true
   },
@@ -212,6 +320,18 @@ window.DG_RACING_AUTO = {
   },
   {
    "type": "video",
+   "id": "OphVFIuXzWk",
+   "title": "Enjoy 90 seconds of what goes on when the BTCC drivers aren't racing 😂 #BTCC",
+   "channel": "BTCC",
+   "kind": "recent",
+   "date": "2026-12-30T13:00:22Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/OphVFIuXzWk/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
    "id": "PcakXSyEw-k",
    "title": "【R.R.D.】Rd.8 Final02",
    "channel": "SUPER GT Official Channel",
@@ -231,6 +351,30 @@ window.DG_RACING_AUTO = {
    "date": "2026-12-30T03:00:10Z",
    "viewers": null,
    "thumb": "https://i.ytimg.com/vi/K5ifrdXARRo/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "z0qHx1cDUyQ",
+   "title": "Nothing Can Prepare an INDYCAR Driver for These Questions",
+   "channel": "NTT INDYCAR SERIES",
+   "kind": "recent",
+   "date": "2026-12-29T20:00:10Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/z0qHx1cDUyQ/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "3nytrm6it5M",
+   "title": "Porsche and Ferrari COLLIDE in Championship Decider! | 8 Hours of Bahrain 2021 | FIA WEC",
+   "channel": "FIA World Endurance Championship",
+   "kind": "recent",
+   "date": "2026-12-29T17:00:39Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/3nytrm6it5M/mqdefault.jpg",
    "trusted": true,
    "embed": true
   },
@@ -291,6 +435,18 @@ window.DG_RACING_AUTO = {
    "date": "2026-12-28T19:00:13Z",
    "viewers": null,
    "thumb": "https://i.ytimg.com/vi/LATll7CZhb8/mqdefault.jpg",
+   "trusted": true,
+   "embed": true
+  },
+  {
+   "type": "video",
+   "id": "IiW9ze2jLRw",
+   "title": "Issac Newton never met Dennis Hauger 😏  #indycar #racing #crazy #highlights",
+   "channel": "NTT INDYCAR SERIES",
+   "kind": "recent",
+   "date": "2026-12-28T18:00:06Z",
+   "viewers": null,
+   "thumb": "https://i.ytimg.com/vi/IiW9ze2jLRw/mqdefault.jpg",
    "trusted": true,
    "embed": true
   },
